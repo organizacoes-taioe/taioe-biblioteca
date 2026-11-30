@@ -108,6 +108,10 @@ DOCS = {
         'Decreto do Santo Ofício', 'São Pio X',
         '3 de julho de 1907', 1907, 'latim', 'la', 'ASS 40 (1907), p. 470-478', None,
         'https://www.vatican.va/archive/ass/documents/ASS-40-1907-ocr.pdf'),
+    # decreto de congregação aprovado pelo papa, como o Quam singulari; o site da Santa Sé não o tem: base no PDF das ASS
+    'sacra-tridentina-synodus': ('Sacra Tridentina Synodus', 'Sobre a comunhão frequente e cotidiana', 'Decreto', 'São Pio X',
+        '20 de dezembro de 1905', 1905, 'latim', 'la', 'ASS 38 (1905-1906), p. 400-406', None,
+        'https://www.vatican.va/archive/ass/documents/ASS-38-1905-6-ocr.pdf'),
     'tra-le-sollecitudini': ('Tra le sollecitudini', 'Sobre a música sacra', 'Motu proprio', 'São Pio X',
         '22 de novembro de 1903', 1903, 'italiano', 'it', 'ASS 36 (1903-1904), p. 329-339',
         'https://www.vatican.va/content/pius-x/it/motu_proprio/documents/hf_p-x_motu-proprio_19031122_sollecitudini.html',
@@ -131,6 +135,10 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
                        'marca à margem. As normas I a VIII são numeradas no próprio texto.'),
     'tra-le-sollecitudini': 'Os números dos parágrafos são os do próprio documento.',
+    'sacra-tridentina-synodus': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por '
+                                 'isso não há marca à margem. As normas 1 a 9 são numeradas no próprio texto. As notas '
+                                 'que as _Acta_ acrescentam, marcadas «N. R.» (nota da redação), não fazem parte do '
+                                 'decreto e ficaram de fora.'),
     'lamentabili': ('Os números das 65 proposições são os do próprio decreto. As notas que as _Acta_ acrescentam, '
                     'marcadas «N. R.» (nota da redação), não fazem parte do decreto e ficaram de fora.'),
     'sacrorum-antistitum': ('O documento não numera os parágrafos, e o site do Vaticano não o tem em outra língua; '
@@ -141,6 +149,9 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                              'numeram; a versão inglesa junta parágrafos e vai só até 43).'),
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
+    'sacra-tridentina-synodus': ('Decreto da Sagrada Congregação do Concílio, de 20 de dezembro de 1905, aprovado por '
+                                 'São Pio X, sobre a comunhão frequente e cotidiana: basta, para comungar todos os '
+                                 'dias, estar em estado de graça e aproximar-se com intenção reta.'),
     'quam-singulari': ('Decreto da Sagrada Congregação da Disciplina dos Sacramentos, de 8 de agosto de 1910, aprovado '
                        'por São Pio X, sobre a idade da primeira confissão e da primeira comunhão.'),
     'lacrimabili-statu': ('Carta encíclica de São Pio X aos arcebispos e bispos da América Latina, de 7 de junho de 1912, '
@@ -149,7 +160,7 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                     'julho de 1907, aprovado e confirmado por São Pio X no dia seguinte, com as 65 proposições '
                     'condenadas dos modernistas.'),
 }
-SEM_NOTAS = {'lamentabili', 'lacrimabili-statu'}  # documentos sem notas próprias
+SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -195,6 +206,9 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                                     'citados. Três mudam o sentido: no § 1, Cristo «morrendo» (_moriendo_) no altar da '
                                     'Cruz, onde o site tem _monendo_; no § 3, as causas destes «males» (_malorum_), onde '
                                     'tem _maiorum_; e no § 10, «entre as verdades reveladas» (_revelatis_), onde tem _revelatio_.'),
+    'sacra-tridentina-synodus': ('Os erros evidentes da leitura do PDF (OCR) e um da impressão foram corrigidos pelo '
+                                 'fac-símile e pela reimpressão oficial nas _Acta Apostolicae Sedis_ (AAS 2 (1910), '
+                                 'p. 894-898); nenhum muda o sentido.'),
     'lacrimabili-statu': ('Os erros evidentes da leitura do PDF (OCR), uma dúzia, foram corrigidos pela gramática; '
                           'nenhum muda o sentido.'),
 }

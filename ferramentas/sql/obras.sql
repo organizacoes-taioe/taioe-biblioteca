@@ -1198,6 +1198,7 @@ insert into biblioteca.obras (obra, titulo) values
   ('igreja-catolica/quas-primas', 'Quas Primas'),
   ('igreja-catolica/rerum-ecclesiae', 'Rerum Ecclesiae'),
   ('igreja-catolica/rerum-novarum', 'Rerum Novarum'),
+  ('igreja-catolica/sacra-tridentina-synodus', 'Sacra Tridentina Synodus'),
   ('igreja-catolica/sacrorum-antistitum', 'Sacrorum Antistitum'),
   ('igreja-catolica/spiritus-paraclitus', 'Spiritus Paraclitus'),
   ('igreja-catolica/studiorum-ducem', 'Studiorum Ducem'),

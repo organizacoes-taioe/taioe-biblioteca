@@ -140,6 +140,10 @@ DOCS = {
         '20 de abril de 1884', 1884, 'latim', 'la', 'ASS 16 (1883-1884), p. 417 e seguintes',
         'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_18840420_humanum-genus.html',
         'https://www.vatican.va/archive/ass/documents/ASS-16-1883-84-1-576+supplemento-17-96-ocr.pdf'),
+    'mirae-caritatis': ('Mirae Caritatis', 'Sobre a santíssima Eucaristia', 'Carta encíclica', 'Leão XIII',
+        '28 de maio de 1902', 1902, 'latim', 'la', 'ASS 34 (1901-1902), p. 641-654',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_28051902_mirae-caritatis.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-34-1901-2-ocr.pdf'),
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -179,6 +183,10 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                        'por São Pio X, sobre a idade da primeira confissão e da primeira comunhão.'),
     'lacrimabili-statu': ('Carta encíclica de São Pio X aos arcebispos e bispos da América Latina, de 7 de junho de 1912, '
                           'sobre a condição dos índios.'),
+    'mirae-caritatis': ('Carta encíclica de Leão XIII, de 28 de maio de 1902, véspera de Corpus Christi, sobre a '
+                        'santíssima Eucaristia: fonte da vida divina, mistério da fé, alimento da esperança e vínculo '
+                        'da caridade entre os homens, como Sacramento e como Sacrifício; no fim, o Papa pede que '
+                        'se restabeleça a comunhão frequente.'),
     'lamentabili': ('Decreto do Santo Ofício (a Sagrada Congregação da Romana e Universal Inquisição), de 3 de '
                     'julho de 1907, aprovado e confirmado por São Pio X no dia seguinte, com as 65 proposições '
                     'condenadas dos modernistas.'),
@@ -247,6 +255,13 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                       '_Acta_, numeradas em sequência. Duas correções mudam o sentido: no § 4 e no § 33, «o extremo dos '
                       'males» e o «dilúvio de males» (_malorum_), onde o site tem _maiorum_; e no § 15, não se encontra '
                       'o Menino senão «com» Maria (_cum_), onde o site tem _eum_.'),
+    'mirae-caritatis': ('A transcrição do site e o reconhecimento de texto das _Acta_ têm erros diferentes; os do '
+                        'site (uns quarenta) foram corrigidos pelas _Acta_, pela gramática e pelos textos citados. O '
+                        'site junta quase todo o documento num só parágrafo e põe as referências entre parênteses no '
+                        'corpo do texto, perdendo algumas; aqui os parágrafos são os das _Acta_, e as referências '
+                        'voltaram a ser notas, numeradas em sequência. Uma correção muda o sentido: no § 7, o Senhor '
+                        '«deu alimento aos que o temem» (_timentibus_, como no Salmo), onde o site e as _Acta_ têm '
+                        '_amentibus_ («aos loucos»); e uma referência errada, também nas _Acta_, foi corrigida (nota 31).'),
     'lacrimabili-statu': ('Os erros evidentes da leitura do PDF (OCR), uma dúzia, foram corrigidos pela gramática; '
                           'nenhum muda o sentido.'),
 }

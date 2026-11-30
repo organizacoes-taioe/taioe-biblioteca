@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-mirae-caritatis",
+ "rotulo": "Mirae Caritatis (Leão XIII, 1902)",
+ "url": "/biblioteca/igreja-catolica/mirae-caritatis/",
+ "escolhas": [
+  {
+   "id": "continuatio",
+   "titulo": "§ 7, a frase mais citada da encíclica, *Incarnationis continuatio quaedam et amplificatio*: «como que uma continuação e ampliação da Encarnação» ou «uma continuação e ampliação da Encarnação»?",
+   "ref": "§ 7",
+   "contexto": "O Papa diz que a Eucaristia, «pelo testemunho dos santos Padres, *Incarnationis continuatio quaedam et amplificatio censenda est*». O *quaedam* («uma certa, uma espécie de») atenua: a Eucaristia não é outra Encarnação, mas algo que a prolonga e estende. O *Magistério temático* (eixo dos sacramentos) traduziu «deve ser tida por uma continuação e ampliação da encarnação», sem o *quaedam*; a regra da tradução única pede que as duas fiquem iguais, e a escolhida passa a valer lá. Hoje no site: «a Eucaristia, pelo testemunho dos santos Padres, deve ser tida como que por uma continuação e ampliação da Encarnação».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«como que uma continuação e ampliação da Encarnação», como está",
+     "nota": "Guarda o *quaedam*, que tira da frase o risco de soar como uma segunda Encarnação; muda o texto do *Magistério temático*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«uma continuação e ampliação da Encarnação», como no *Magistério temático*",
+     "nota": "Mais firme e mais curta, mas perde a cautela do latim."
+    },
+    {
+     "id": "c",
+     "texto": "«uma espécie de prolongamento e extensão da Encarnação»",
+     "nota": "Português mais corrente, mas «espécie de» enfraquece demais, e muda as duas palavras que se costumam citar."
+    }
+   ]
+  },
+  {
+   "id": "timentibus",
+   "titulo": "§ 7, Sl 110 (111), 5 na citação do Papa: corrigir *amentibus* («aos loucos») para *timentibus* («aos que o temem»)?",
+   "ref": "§ 7",
+   "contexto": "O Papa cita o Salmo que a liturgia aplica à Eucaristia: «*Memoriam fecit mirabilium suorum misericors et miserator Dominus, escam dedit* ... *se*». O site da Santa Sé e o OCR das _Acta_ (não há imagem da página para conferir) trazem *amentibus se*, que daria «deu alimento aos loucos por ele» e não existe na Vulgata, que diz *timentibus se*, «aos que o temem». Parece erro de leitura do OCR que o site copiou. Corrigimos no original e na tradução e registramos nas notas do tradutor. Hoje no site: «_O Senhor, misericordioso e compassivo, deixou um memorial das suas maravilhas; deu alimento aos que o temem_».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "corrigir para *timentibus*, «deu alimento aos que o temem», como está",
+     "nota": "É o texto da Vulgata, que o Papa cita palavra por palavra no resto do versículo; *amentibus* não faz sentido no Salmo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "manter *amentibus* no original e traduzir «aos que o amam», como se fosse *amantibus*",
+     "nota": "Leria um erro como variante; não há testemunho dessa forma do versículo."
+    },
+    {
+     "id": "c",
+     "texto": "manter *amentibus* no original, com nota, e traduzir pela Vulgata",
+     "nota": "Deixa o erro à vista no latim, mas o original ao lado ficaria diferente da tradução sem razão de texto."
+    }
+   ]
+  }
+ ]
+}

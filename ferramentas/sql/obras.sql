@@ -1175,6 +1175,7 @@ insert into biblioteca.obras (obra, titulo) values
   ('horacio/exegi-monumentum', 'Exegi monumentum'),
   ('horacio/persicos-odi', 'Persicos odi'),
   ('horacio/tu-ne-quaesieris', 'Tu ne quaesieris'),
+  ('igreja-catolica/acerbo-nimis', 'Acerbo Nimis'),
   ('igreja-catolica/ad-beatissimi', 'Ad Beatissimi Apostolorum'),
   ('igreja-catolica/ad-catholici-sacerdotii', 'Ad Catholici Sacerdotii'),
   ('igreja-catolica/casti-connubii', 'Casti Connubii'),

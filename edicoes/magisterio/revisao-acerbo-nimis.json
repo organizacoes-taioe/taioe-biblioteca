@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-acerbo-nimis",
+ "rotulo": "Acerbo Nimis (São Pio X, 1905)",
+ "url": "/biblioteca/igreja-catolica/acerbo-nimis/",
+ "escolhas": [
+  {
+   "id": "congregatio-doctrinae",
+   "titulo": "§ 22 (prescrição IV), a associação que o Papa manda erigir em toda paróquia, *Congregatio Doctrinae christianae*: «Congregação» ou «Confraria» da Doutrina Cristã?",
+   "ref": "§ 22",
+   "contexto": "O Papa manda erigir canonicamente em cada paróquia a associação «cui vulgo nomen Congregatio Doctrinae christianae», de leigos que ajudam o pároco no catecismo. A instituição é a antiga Arquiconfraria da Doutrina Cristã, e em português costuma chamar-se «Confraria da Doutrina Cristã» (a versão inglesa do site diz «Confraternity»); mas o texto diz *Congregatio* e apresenta o nome como o de uso comum. Hoje no site: «a associação que comumente se chama Congregação da Doutrina Cristã».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Congregação da Doutrina Cristã», como está",
+     "nota": "A palavra do Papa, que ele mesmo dá como o nome usual; não troca o texto pelo nome canônico.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Confraria da Doutrina Cristã»",
+     "nota": "O nome pelo qual a obra é conhecida em português; mais claro para quem a procura, mas não é a palavra do texto."
+    }
+   ]
+  },
+  {
+   "id": "bento-xiv-condenados",
+   "titulo": "§ 2, a frase de Bento XIV que o Papa cita: «sofre para sempre essa desgraça por ignorar os mistérios da fé» ou «padece eternamente essa desgraça pela ignorância dos mistérios da fé»?",
+   "ref": "§ 2",
+   "contexto": "É a frase mais citada da encíclica: «Illud affirmamus, magnam eorum partem, qui aeternis suppliciis damnantur, eam calamitatem perpetuo subire ob ignorantiam mysteriorum fidei, quae scire et credere necessario debent, ut inter electos cooptentur». Hoje no site: «Afirmamos que grande parte dos que são condenados aos suplícios eternos sofre para sempre essa desgraça por ignorar os mistérios da fé, que necessariamente devem saber e crer para serem contados entre os eleitos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sofre para sempre essa desgraça por ignorar os mistérios da fé», como está",
+     "nota": "Simples e claro; «por ignorar» liga a culpa à pessoa, como o resto da encíclica.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«padece eternamente essa desgraça pela ignorância dos mistérios da fé»",
+     "nota": "Mais colado ao latim (*ob ignorantiam*) e à forma em que a frase costuma correr; um pouco mais pesado."
+    }
+   ]
+  }
+ ]
+}

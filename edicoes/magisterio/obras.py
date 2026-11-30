@@ -112,6 +112,10 @@ DOCS = {
     'sacra-tridentina-synodus': ('Sacra Tridentina Synodus', 'Sobre a comunhão frequente e cotidiana', 'Decreto', 'São Pio X',
         '20 de dezembro de 1905', 1905, 'latim', 'la', 'ASS 38 (1905-1906), p. 400-406', None,
         'https://www.vatican.va/archive/ass/documents/ASS-38-1905-6-ocr.pdf'),
+    'acerbo-nimis': ('Acerbo Nimis', 'Sobre o ensino da doutrina cristã', 'Carta encíclica', 'São Pio X',
+        '15 de abril de 1905', 1905, 'latim', 'la', 'ASS 37 (1904-1905), p. 613-625',
+        'https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_15041905_acerbo-nimis.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-37-1904-5-ocr.pdf'),
     'tra-le-sollecitudini': ('Tra le sollecitudini', 'Sobre a música sacra', 'Motu proprio', 'São Pio X',
         '22 de novembro de 1903', 1903, 'italiano', 'it', 'ASS 36 (1903-1904), p. 329-339',
         'https://www.vatican.va/content/pius-x/it/motu_proprio/documents/hf_p-x_motu-proprio_19031122_sollecitudini.html',
@@ -149,6 +153,9 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                              'numeram; a versão inglesa junta parágrafos e vai só até 43).'),
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
+    'acerbo-nimis': ('Carta encíclica de São Pio X, de 15 de abril de 1905, sobre o ensino da doutrina cristã: a '
+                     'ignorância religiosa como raiz dos males do tempo e o dever dos párocos de ensinar o catecismo '
+                     'às crianças e aos adultos.'),
     'sacra-tridentina-synodus': ('Decreto da Sagrada Congregação do Concílio, de 20 de dezembro de 1905, aprovado por '
                                  'São Pio X, sobre a comunhão frequente e cotidiana: basta, para comungar todos os '
                                  'dias, estar em estado de graça e aproximar-se com intenção reta.'),
@@ -209,6 +216,10 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'sacra-tridentina-synodus': ('Os erros evidentes da leitura do PDF (OCR) e um da impressão foram corrigidos pelo '
                                  'fac-símile e pela reimpressão oficial nas _Acta Apostolicae Sedis_ (AAS 2 (1910), '
                                  'p. 894-898); nenhum muda o sentido.'),
+    'acerbo-nimis': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros '
+                     'dele; os evidentes (uns vinte e cinco) foram corrigidos pela gramática e pelos textos citados. '
+                     'As referências, que o site põe entre parênteses no corpo do texto, voltaram a ser notas, '
+                     'como nas _Acta_, numeradas em sequência. Nenhuma correção muda o sentido.'),
     'lacrimabili-statu': ('Os erros evidentes da leitura do PDF (OCR), uma dúzia, foram corrigidos pela gramática; '
                           'nenhum muda o sentido.'),
 }

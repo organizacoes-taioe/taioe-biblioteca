@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-divinum-illud-munus",
+ "rotulo": "Divinum Illud Munus (Leão XIII, 1897)",
+ "url": "/biblioteca/igreja-catolica/divinum-illud-munus/",
+ "escolhas": [
+  {
+   "id": "munus",
+   "titulo": "As palavras que dão nome à encíclica, *Divinum illud munus*: a obra que Cristo recebeu do Pai e entregou ao Espírito Santo é a «missão», o «ofício» ou o «múnus»?",
+   "ref": "§§ 1, 2 e 5",
+   "contexto": "A encíclica começa: *Divinum illud munus quod humani generis causa a Patre acceptum Iesus Christus sanctissime obiit...*; e logo: *eiusmodi munus noluit quidem per se in terris usquequaque conficere et explere; verum quod ipse traditum a Patre habuerat, idem Spiritui Sancto tradidit perficiendum*. No § 2 o Papa diz que prossegue *idem ipsius munus, Apostolis creditum*, e no § 5 que a Igreja deve prosseguir *munus idem* por todos os tempos. Hoje no site: «Aquela missão divina que Jesus Cristo recebeu do Pai em favor do gênero humano e cumpriu santissimamente…»; «prosseguindo com zelo religioso a mesma missão dele, confiada aos Apóstolos»; «que ela prossiga esta mesma missão por todos os tempos» (como no *Magistério temático*). Onde *munus* é dom (§§ 4, 6, 9), ficou «dom».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«missão», como está («Aquela missão divina…»)",
+     "nota": "É o que o texto quer dizer (a obra recebida do Pai, passada ao Espírito, aos Apóstolos e à Igreja) e soa natural; perde-se só o eco de «ofício» do latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ofício» («Aquele ofício divino…»)",
+     "nota": "Mais perto da palavra latina e das versões antigas, mas em português de hoje «ofício» lembra emprego ou documento."
+    },
+    {
+     "id": "c",
+     "texto": "«múnus» («Aquele múnus divino…»)",
+     "nota": "Decalque do latim, usado na linguagem da Igreja, mas pouco conhecido do leitor comum."
+    }
+   ]
+  },
+  {
+   "id": "servatore",
+   "titulo": "Na frase de São Basílio do § 2, emendar *Senatore* («Senador»), que está no site e nas _Acta_, para *Servatore* («Salvador»)?",
+   "ref": "§ 2",
+   "contexto": "O site e o texto das _Acta_ (lido por OCR) trazem: *Dispensationes circa hominem, quae factae sunt a magno Deo et Senatore nostro Iesu Christo...* («pelo grande Deus e Senador nosso Jesus Cristo»). Basílio (*Sobre o Espírito Santo* XVI, 39) escreve «do grande Deus e Salvador nosso Jesus Cristo», eco de Tt 2, 13, e o Papa chama Cristo *Servator* no mesmo parágrafo (*Christi Servatoris*). «Senatore» parece leitura errada de «Servatore». Hoje no site: «as disposições sobre o homem que foram feitas pelo grande Deus e Salvador nosso Jesus Cristo segundo a bondade de Deus, quem negará que se cumpriram pela graça do Espírito?».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "emendar para *Servatore*, «Salvador», como está, com a correção registrada nas notas e na página «Sobre»",
+     "nota": "Segue Basílio e a Escritura; «Senador» não faz sentido aplicado a Cristo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "manter *Senatore* no latim e traduzir «Senhor», com nota",
+     "nota": "Não mexe no texto impresso, mas a tradução fica sem apoio no latim que está ao lado."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-annum-sacrum",
+ "rotulo": "Annum Sacrum (Leão XIII, 1899)",
+ "url": "/biblioteca/igreja-catolica/annum-sacrum/",
+ "escolhas": [
+  {
+   "id": "devovere",
+   "titulo": "O ato que dá o tema da encíclica, que o Papa chama *devovere*, *devotio*, *dicare*, *dedicare* e *consecratio*: tudo «consagrar», «consagração»?",
+   "ref": "título, §§ 2, 7-10, 14 e a fórmula",
+   "contexto": "Leão XIII usa cinco palavras para o mesmo ato: o subtítulo é *de hominibus Sacratissimo Cordi Iesu devovendis*; no § 7, *devotio voluntaria*; no § 8, *dicare se Cordi eius*; no § 9, *dedicamus*; no § 10, *Cuiusmodi dedicatio*; no § 14 e no título da oração, *formula Consecrationis*; e na oração, *se quisque nostrum sponte dedicat*. «Devoção», em português, é outra coisa (o culto, a piedade), e enganaria. Hoje no site: tudo «consagrar», «consagração» (por exemplo, no § 7, «uma consagração voluntária»; na oração, «cada um de nós se consagra espontaneamente ao teu Sacratíssimo Coração»).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "tudo «consagrar», «consagração», como está",
+     "nota": "É o nome com que o ato ficou conhecido («a consagração do gênero humano»), e o Papa usa as palavras como sinônimos; a oração soa natural.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "*devovere* e *consecratio* «consagrar»; *dicare*, *dedicare* e *dedicatio* «dedicar», «dedicação»",
+     "nota": "Guarda a variedade do latim, mas o leitor pode pensar que são dois atos diferentes."
+    },
+    {
+     "id": "c",
+     "texto": "*devovere*, *devotio* «devotar», «devotamento»; *consecratio* «consagração»",
+     "nota": "Mais perto do latim, mas «devotar» é pouco usado e «devotamento» soa estranho."
+    }
+   ]
+  },
+  {
+   "id": "tratamento-oracao",
+   "titulo": "Na fórmula de consagração que fecha a encíclica, a Deus por «tu» («Sê Rei, Senhor») ou por «vós» («Sede Rei, Senhor»)?",
+   "ref": "fórmula de consagração",
+   "contexto": "A oração (*Iesu dulcissime, Redemptor humani generis, respice nos...*; *Rex esto, Domine...*) está nas _Acta_ logo depois da assinatura; o site não a traz. A regra que nos foi passada é «tu» nas orações a Deus. Mas a *Miserentissimus Redemptor*, já no ar, trata por «vós» a sua oração ao mesmo Coração («Dulcíssimo Jesus... prostrados diante dos vossos altares»), e por «vós» é que a fórmula de Leão XIII se reza em português («Sede Rei, Senhor»). Hoje no site: «Dulcíssimo Jesus, Redentor do gênero humano, olha para nós, humildemente prostrados diante do teu altar. Somos teus, e teus queremos ser… Sê Rei, Senhor, não só dos fiéis…».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«tu», como está («olha para nós», «Sê Rei, Senhor»)",
+     "nota": "Segue a regra das orações e o *tu* do latim; mais tarde, igualar a oração da *Miserentissimus Redemptor*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«vós» («olhai para nós», «Sede Rei, Senhor»)",
+     "nota": "Igual à *Miserentissimus Redemptor* e à fórmula que se reza; foge da regra do «tu»."
+    }
+   ]
+  }
+ ]
+}

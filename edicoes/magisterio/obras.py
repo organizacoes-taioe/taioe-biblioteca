@@ -144,6 +144,10 @@ DOCS = {
         '28 de maio de 1902', 1902, 'latim', 'la', 'ASS 34 (1901-1902), p. 641-654',
         'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_28051902_mirae-caritatis.html',
         'https://www.vatican.va/archive/ass/documents/ASS-34-1901-2-ocr.pdf'),
+    'annum-sacrum': ('Annum Sacrum', 'Sobre a consagração do gênero humano ao Sacratíssimo Coração de Jesus',
+        'Carta encíclica', 'Leão XIII', '25 de maio de 1899', 1899, 'latim', 'la', 'ASS 31 (1898-1899), p. 646-652',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_25051899_annum-sacrum.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-31-1898-99-ocr.pdf'),
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -187,6 +191,11 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                         'santíssima Eucaristia: fonte da vida divina, mistério da fé, alimento da esperança e vínculo '
                         'da caridade entre os homens, como Sacramento e como Sacrifício; no fim, o Papa pede que '
                         'se restabeleça a comunhão frequente.'),
+    'annum-sacrum': ('Carta encíclica de Leão XIII, de 25 de maio de 1899, às vésperas do Ano Santo de 1900: o Papa '
+                     'anuncia a consagração de todo o gênero humano ao Sacratíssimo Coração de Jesus, explica por que '
+                     'Cristo é rei de todos os homens, também dos que não creem, e o que significa consagrar-se a ele. '
+                     'No fim vem a fórmula da consagração, que o Papa mandou recitar na igreja principal de cada '
+                     'cidade e de cada vila.'),
     'lamentabili': ('Decreto do Santo Ofício (a Sagrada Congregação da Romana e Universal Inquisição), de 3 de '
                     'julho de 1907, aprovado e confirmado por São Pio X no dia seguinte, com as 65 proposições '
                     'condenadas dos modernistas.'),
@@ -262,6 +271,12 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                         'voltaram a ser notas, numeradas em sequência. Uma correção muda o sentido: no § 7, o Senhor '
                         '«deu alimento aos que o temem» (_timentibus_, como no Salmo), onde o site e as _Acta_ têm '
                         '_amentibus_ («aos loucos»); e uma referência errada, também nas _Acta_, foi corrigida (nota 31).'),
+    'annum-sacrum': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros dele; '
+                     'os evidentes (uma dezena) foram corrigidos pela gramática e pelos textos citados. As referências, '
+                     'que o site põe entre parênteses no corpo do texto, voltaram a ser notas, como nas _Acta_, '
+                     'numeradas em sequência. A fórmula da consagração, que o site não traz, vem das _Acta_. Uma '
+                     'correção muda o sentido: no § 11, a «massa de males» (_malorum_), onde o site tem _maiorum_; e '
+                     'uma referência errada, também nas _Acta_, foi corrigida (nota 10).'),
     'lacrimabili-statu': ('Os erros evidentes da leitura do PDF (OCR), uma dúzia, foram corrigidos pela gramática; '
                           'nenhum muda o sentido.'),
 }

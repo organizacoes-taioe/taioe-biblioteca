@@ -152,6 +152,10 @@ DOCS = {
         '9 de maio de 1897', 1897, 'latim', 'la', 'ASS 29 (1896-1897), p. 644-658',
         'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_09051897_divinum-illud-munus.html',
         'https://www.vatican.va/archive/ass/documents/ASS-29-1896-97-ocr.pdf'),
+    'apostolicae-curae': ('Apostolicae Curae', 'Sobre as ordenações anglicanas', 'Carta apostólica', 'Leão XIII',
+        '13 de setembro de 1896', 1896, 'latim', 'la', 'ASS 29 (1896-1897), p. 193-203',
+        'https://www.vatican.va/content/leo-xiii/la/apost_letters/documents/litterae-apostolicae-apostolicae-curae-13-septembris-1896.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-29-1896-97-ocr.pdf'),
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -169,6 +173,8 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                             'por isso não há marca à margem.'),
     'studiorum-ducem': ('O documento não numera os parágrafos, e o site do Vaticano não o tem em inglês, cuja '
                         'numeração seguimos nos outros documentos; por isso não há marca à margem.'),
+    'apostolicae-curae': ('O documento não numera os parágrafos, e o site do Vaticano não o tem em outra língua; '
+                          'por isso não há marca à margem.'),
     'mit-brennender-sorge': ('Os números dos parágrafos são os do texto alemão do site da Santa Sé (as _Acta_ não '
                              'numeram; a versão inglesa junta parágrafos e vai só até 43).'),
 }
@@ -205,6 +211,12 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                             'em Cristo, na Igreja e na alma dos justos, onde ele habita como num templo, e o dever de o '
                             'conhecer, amar e invocar. No fim, o Papa manda fazer todos os anos uma novena antes de '
                             'Pentecostes.'),
+    'apostolicae-curae': ('Carta apostólica de Leão XIII, em forma de bula, de 13 de setembro de 1896, sobre as '
+                          'ordenações feitas no rito anglicano: depois de reexaminar a questão, o Papa lembra as decisões '
+                          'dos seus predecessores, mostra que o rito composto sob Eduardo VI suprimiu tudo o que '
+                          'significava o sacerdócio e o sacrifício (defeito de forma) e que mudar o rito para isso '
+                          'revela uma intenção contrária à da Igreja (defeito de intenção), e declara essas ordenações '
+                          'nulas. No fim, convida os ministros anglicanos a voltarem à unidade da Igreja.'),
     'lamentabili': ('Decreto do Santo Ofício (a Sagrada Congregação da Romana e Universal Inquisição), de 3 de '
                     'julho de 1907, aprovado e confirmado por São Pio X no dia seguinte, com as 65 proposições '
                     'condenadas dos modernistas.'),
@@ -293,6 +305,11 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                             'correção muda o sentido: no § 2, São Basílio fala do «grande Deus e Salvador nosso Jesus '
                             'Cristo» (_Servatore_), onde o site e as _Acta_ têm _Senatore_; e duas referências erradas, '
                             'também nas _Acta_, foram corrigidas (notas 2 e 41).'),
+    'apostolicae-curae': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete alguns erros '
+                          'dele; os evidentes (uns vinte) foram corrigidos pelas _Acta_ e pela gramática. As '
+                          'referências, que o site põe entre parênteses no corpo do texto, voltaram a ser notas, como '
+                          'nas _Acta_, e os parágrafos são os das _Acta_; as assinaturas dos cardeais, que o site não '
+                          'traz, vêm delas. Nenhuma correção muda o sentido.'),
     'lacrimabili-statu': ('Os erros evidentes da leitura do PDF (OCR), uma dúzia, foram corrigidos pela gramática; '
                           'nenhum muda o sentido.'),
 }

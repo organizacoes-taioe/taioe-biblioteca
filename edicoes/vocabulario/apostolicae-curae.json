@@ -1,0 +1,31 @@
+{
+ "obra": "apostolicae-curae",
+ "palavras": [
+  {"lema": "presbiteral", "formas": ["presbiteral"], "classe": "adjetivo",
+   "def": "do presbítero, isto é, do padre", "exemplo": "por forma própria da ordenação presbiteral", "capitulo": 1},
+  {"lema": "legado", "formas": ["legado"], "classe": "substantivo masculino",
+   "def": "representante enviado pelo Papa, com poderes dados por ele", "exemplo": "como Legado de latere, o Cardeal Reginaldo Pole", "capitulo": 1},
+  {"lema": "ordinal", "formas": ["ordinal"], "classe": "substantivo masculino",
+   "def": "livro com os ritos das ordenações; aqui, o que os anglicanos adotaram sob Eduardo VI", "exemplo": "segundo o Ordinal eduardiano", "capitulo": 1},
+  {"lema": "dispensa", "formas": ["dispensa"], "classe": "substantivo feminino",
+   "def": "licença da autoridade da Igreja para alguém ficar livre de uma lei ou de um impedimento", "exemplo": "precisavam do benefício da dispensa", "capitulo": 1},
+  {"lema": "breve", "formas": ["breve"], "classe": "substantivo masculino",
+   "def": "carta do Papa de forma mais simples que a bula, selada com o anel do Pescador", "exemplo": "outra carta em forma de Breve", "capitulo": 1},
+  {"lema": "instrumentos", "formas": ["instrumentos"], "classe": "substantivo masculino plural",
+   "def": "no rito da ordenação, o cálice e a patena que se entregam ao novo padre", "exemplo": "da entrega dos instrumentos", "capitulo": 1},
+  {"lema": "prefácio", "formas": ["prefácio"], "classe": "substantivo masculino",
+   "def": "na liturgia, oração solene de louvor que abre a parte principal de um rito", "exemplo": "à oração do prefácio Deus todo-poderoso", "capitulo": 1},
+  {"lema": "heterodoxo", "formas": ["heterodoxas"], "classe": "adjetivo",
+   "def": "que se afasta da doutrina da Igreja", "exemplo": "entre as seitas heterodoxas", "capitulo": 1},
+  {"lema": "inovadores", "formas": ["inovadores"], "classe": "substantivo masculino plural",
+   "def": "nome que os católicos davam aos reformadores protestantes do século XVI", "exemplo": "segundo os erros dos Inovadores", "capitulo": 1},
+  {"lema": "moto", "formas": ["moto"], "classe": "substantivo masculino",
+   "def": "por moto próprio: por iniciativa própria, sem pedido de ninguém", "exemplo": "por moto próprio e de ciência certa", "capitulo": 1},
+  {"lema": "redil", "formas": ["redil"], "classe": "substantivo masculino",
+   "def": "curral de ovelhas; figura da Igreja, rebanho de Cristo", "exemplo": "Se voltarem ao seu único redil", "capitulo": 1},
+  {"lema": "orbe", "formas": ["orbe"], "classe": "substantivo masculino",
+   "def": "o mundo, a terra", "exemplo": "por todo o orbe católico", "capitulo": 1},
+  {"lema": "pró-datário", "formas": ["pró-datário"], "classe": "substantivo masculino",
+   "def": "cardeal que dirigia a Dataria, o ofício da Cúria romana que expedia as cartas do Papa", "exemplo": "A. CARD. BIANCHI, Pró-Datário", "capitulo": 1}
+ ]
+}

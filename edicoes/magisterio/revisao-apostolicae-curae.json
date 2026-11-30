@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-apostolicae-curae",
+ "rotulo": "Apostolicae Curae (Leão XIII, 1896)",
+ "url": "/biblioteca/igreja-catolica/apostolicae-curae/",
+ "escolhas": [
+  {
+   "id": "sentenca",
+   "titulo": "A sentença final, *ordinationes ritu anglicano actas, irritas prorsus fuisse et esse, omninoque nullas*: como traduzir *irritas* e *nullas*?",
+   "ref": "parágrafo da sentença («Por isso, aderindo em tudo…»)",
+   "contexto": "É a frase célebre do documento, citada no DH 3319 e na nota da Congregação para a Doutrina da Fé de 1998. *Irritus* é o termo jurídico para o ato sem efeito; *nullus*, «nenhum», «nulo». Hoje no site, como no *Magistério temático* (eixo 9, a ordem): «pronunciamos e declaramos que as ordenações feitas segundo o rito anglicano foram e são absolutamente inválidas e inteiramente nulas». Nos outros lugares do documento, *irritus* ficou «nula» (*ordinationem irritam*) e «vão» (*irrito actu*; *irritum et inane*: «vão e nulo»).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«foram e são absolutamente inválidas e inteiramente nulas», como está",
+     "nota": "Dá o sentido jurídico de *irritas* numa palavra corrente e é a forma já usada no *Magistério temático*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«foram e são absolutamente írritas e inteiramente nulas»",
+     "nota": "Decalca o termo canônico, mas «írrito» é palavra rara para o leitor comum."
+    },
+    {
+     "id": "c",
+     "texto": "«foram e são absolutamente nulas e inteiramente vãs»",
+     "nota": "Próximo da fórmula inglesa corrente («absolutely null and utterly void»), mas troca a ordem dos termos do latim."
+    }
+   ]
+  },
+  {
+   "id": "intimo",
+   "titulo": "*Cum hoc igitur intimo formae defectu coniunctus est defectus intentionis*: o defeito de forma é «intrínseco» ou «íntimo»?",
+   "ref": "parágrafo sobre o espírito do Ordinal, no fim (a passagem à intenção)",
+   "contexto": "O *Magistério temático* traduziu esta frase duas vezes, de modo diferente: no eixo 9, parte I, «A este defeito íntimo da forma junta-se, pois, o defeito de intenção»; na parte da ordem, «A este defeito intrínseco da forma junta-se o defeito de intenção». Aqui se seguiu a segunda. Hoje no site: «A este intrínseco _defeito de forma_ junta-se, pois, o _defeito de intenção_, que o sacramento requer com igual necessidade para existir». O que se escolher aqui passa a valer também nos dois lugares do *Magistério temático*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«intrínseco», como está («A este intrínseco defeito de forma…»)",
+     "nota": "Diz com clareza que o defeito está na própria forma, não em algo de fora; é o termo corrente na teologia dos sacramentos.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«íntimo» («A este íntimo defeito de forma…»)",
+     "nota": "Mais perto da palavra latina, mas em português «íntimo» puxa para o sentido afetivo ou psicológico."
+    }
+   ]
+  }
+ ]
+}

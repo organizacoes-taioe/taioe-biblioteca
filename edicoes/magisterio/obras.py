@@ -112,6 +112,10 @@ DOCS = {
     'sacra-tridentina-synodus': ('Sacra Tridentina Synodus', 'Sobre a comunhão frequente e cotidiana', 'Decreto', 'São Pio X',
         '20 de dezembro de 1905', 1905, 'latim', 'la', 'ASS 38 (1905-1906), p. 400-406', None,
         'https://www.vatican.va/archive/ass/documents/ASS-38-1905-6-ocr.pdf'),
+    'ad-diem-illum': ('Ad Diem Illum Laetissimum', 'Sobre a Imaculada Conceição', 'Carta encíclica', 'São Pio X',
+        '2 de fevereiro de 1904', 1904, 'latim', 'la', 'ASS 36 (1903-1904), p. 449-462',
+        'https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_02021904_ad-diem-illum-laetissimum.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-36-1903-4-ocr.pdf'),
     'acerbo-nimis': ('Acerbo Nimis', 'Sobre o ensino da doutrina cristã', 'Carta encíclica', 'São Pio X',
         '15 de abril de 1905', 1905, 'latim', 'la', 'ASS 37 (1904-1905), p. 613-625',
         'https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_15041905_acerbo-nimis.html',
@@ -153,6 +157,10 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                              'numeram; a versão inglesa junta parágrafos e vai só até 43).'),
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
+    'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
+                      'Imaculada Conceição: Maria como o caminho mais seguro para chegar a Cristo, mãe dos membros de '
+                      'Cristo e dispensadora das graças, e o dogma como escola de fé, de esperança e de caridade; no '
+                      'fim, o Papa concede um jubileu extraordinário.'),
     'acerbo-nimis': ('Carta encíclica de São Pio X, de 15 de abril de 1905, sobre o ensino da doutrina cristã: a '
                      'ignorância religiosa como raiz dos males do tempo e o dever dos párocos de ensinar o catecismo '
                      'às crianças e aos adultos.'),
@@ -220,6 +228,12 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                      'dele; os evidentes (uns vinte e cinco) foram corrigidos pela gramática e pelos textos citados. '
                      'As referências, que o site põe entre parênteses no corpo do texto, voltaram a ser notas, '
                      'como nas _Acta_, numeradas em sequência. Nenhuma correção muda o sentido.'),
+    'ad-diem-illum': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros '
+                      'dele; os evidentes (uns quinze) foram corrigidos pela gramática e pelos textos citados. As '
+                      'referências, que o site põe entre parênteses no corpo do texto, voltaram a ser notas, como nas '
+                      '_Acta_, numeradas em sequência. Duas correções mudam o sentido: no § 4 e no § 33, «o extremo dos '
+                      'males» e o «dilúvio de males» (_malorum_), onde o site tem _maiorum_; e no § 15, não se encontra '
+                      'o Menino senão «com» Maria (_cum_), onde o site tem _eum_.'),
     'lacrimabili-statu': ('Os erros evidentes da leitura do PDF (OCR), uma dúzia, foram corrigidos pela gramática; '
                           'nenhum muda o sentido.'),
 }

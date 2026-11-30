@@ -148,6 +148,10 @@ DOCS = {
         'Carta encíclica', 'Leão XIII', '25 de maio de 1899', 1899, 'latim', 'la', 'ASS 31 (1898-1899), p. 646-652',
         'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_25051899_annum-sacrum.html',
         'https://www.vatican.va/archive/ass/documents/ASS-31-1898-99-ocr.pdf'),
+    'divinum-illud-munus': ('Divinum Illud Munus', 'Sobre o Espírito Santo', 'Carta encíclica', 'Leão XIII',
+        '9 de maio de 1897', 1897, 'latim', 'la', 'ASS 29 (1896-1897), p. 644-658',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_09051897_divinum-illud-munus.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-29-1896-97-ocr.pdf'),
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -196,6 +200,11 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                      'Cristo é rei de todos os homens, também dos que não creem, e o que significa consagrar-se a ele. '
                      'No fim vem a fórmula da consagração, que o Papa mandou recitar na igreja principal de cada '
                      'cidade e de cada vila.'),
+    'divinum-illud-munus': ('Carta encíclica de Leão XIII, de 9 de maio de 1897, às vésperas de Pentecostes, sobre o '
+                            'Espírito Santo: o mistério da Trindade e o que se atribui a cada Pessoa, a ação do Espírito '
+                            'em Cristo, na Igreja e na alma dos justos, onde ele habita como num templo, e o dever de o '
+                            'conhecer, amar e invocar. No fim, o Papa manda fazer todos os anos uma novena antes de '
+                            'Pentecostes.'),
     'lamentabili': ('Decreto do Santo Ofício (a Sagrada Congregação da Romana e Universal Inquisição), de 3 de '
                     'julho de 1907, aprovado e confirmado por São Pio X no dia seguinte, com as 65 proposições '
                     'condenadas dos modernistas.'),
@@ -277,6 +286,13 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                      'numeradas em sequência. A fórmula da consagração, que o site não traz, vem das _Acta_. Uma '
                      'correção muda o sentido: no § 11, a «massa de males» (_malorum_), onde o site tem _maiorum_; e '
                      'uma referência errada, também nas _Acta_, foi corrigida (nota 10).'),
+    'divinum-illud-munus': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete muitos erros '
+                            'dele; os evidentes (uns trinta) foram corrigidos pelas _Acta_, pela gramática e pelos textos '
+                            'citados. As referências, que o site põe entre parênteses no corpo do texto, voltaram a ser '
+                            'notas, como nas _Acta_, numeradas em sequência, e os parágrafos são os das _Acta_. Uma '
+                            'correção muda o sentido: no § 2, São Basílio fala do «grande Deus e Salvador nosso Jesus '
+                            'Cristo» (_Servatore_), onde o site e as _Acta_ têm _Senatore_; e duas referências erradas, '
+                            'também nas _Acta_, foram corrigidas (notas 2 e 41).'),
     'lacrimabili-statu': ('Os erros evidentes da leitura do PDF (OCR), uma dúzia, foram corrigidos pela gramática; '
                           'nenhum muda o sentido.'),
 }

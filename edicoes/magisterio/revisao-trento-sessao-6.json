@@ -1,0 +1,31 @@
+{
+ "id": "magisterio-trento-sessao-6",
+ "rotulo": "Concílio de Trento, Sessão VI (1547)",
+ "url": "/biblioteca/igreja-catolica/trento-sessao-6/",
+ "escolhas": [
+  {
+   "id": "dona-merita",
+   "titulo": "Cap. XVI, *ut eorum velit esse merita, quae sunt ipsius dona*: «os que são dons seus» ou «os que são dons dele»?",
+   "ref": "cap. XVI, 4º período: «cuja bondade para com todos os homens é tanta, que quer que sejam méritos deles os que são dons seus»",
+   "contexto": "Frase célebre, que o Concílio toma do *Indiculus* (DH 248), eco de Santo Agostinho: os nossos méritos são dons de Deus. Em português, «seus» pode parecer dos homens, e então a frase perde o sentido; mas logo antes vem «deles», que já marca os homens, e «seus» fica para Deus. Hoje no texto e no Magistério temático: «os que são dons seus».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«que quer que sejam méritos deles os que são dons seus», como está",
+     "nota": "A forma do temático, mais próxima do latim e da fórmula conhecida; o contraste «deles» × «seus» já desfaz a dúvida.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«que quer que sejam méritos deles os que são dons dele»",
+     "nota": "Sem ambiguidade nenhuma, mas mais pesado; muda também o temático."
+    },
+    {
+     "id": "c",
+     "texto": "«que quer que sejam méritos deles aquilo que são dons seus»",
+     "nota": "Pega o neutro do latim (*quae*), mas soa forçado."
+    }
+   ]
+  }
+ ]
+}

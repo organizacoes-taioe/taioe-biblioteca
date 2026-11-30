@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-trento-sessao-22",
+ "rotulo": "Sessão XXII: o sacrifício da Missa (Concílio de Trento, 1562)",
+ "url": "/biblioteca/igreja-catolica/trento-sessao-22/",
+ "escolhas": [
+  {
+   "id": "repraesentaretur",
+   "titulo": "Cap. I, *quo cruentum illud … repraesentaretur*: «se tornasse presente» ou «se representasse»?",
+   "ref": "cap. I: «um sacrifício visível […] pelo qual se tornasse presente aquele sacrifício cruento que havia de realizar-se uma só vez na cruz»",
+   "contexto": "É a frase central da doutrina: a Missa não é outro sacrifício, mas torna presente o da cruz. *Repraesentare* no latim da Igreja é «tornar presente de novo», não «encenar» nem «simbolizar», que é o que «representar» sugere hoje. O Magistério temático tem «se tornasse presente»; a nossa *Ad catholici sacerdotii*, que cita este trecho, tem «se representasse». Hoje no texto: «se tornasse presente».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«se tornasse presente», como está (e a Ad catholici sacerdotii passa a dizer o mesmo)",
+     "nota": "Diz o sentido do latim sem risco de leitura simbólica; é a forma do Magistério temático e a do Catecismo (n. 1366).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«se representasse» (e o Magistério temático passa a dizer o mesmo)",
+     "nota": "Mais colado à palavra latina, mas o leitor de hoje entende «representar» como imitar ou simbolizar, o contrário do que o Concílio ensina."
+    },
+    {
+     "id": "c",
+     "texto": "«se re-presentasse», com hífen",
+     "nota": "Guarda a palavra e marca o sentido de «tornar presente de novo», mas é artifício gráfico de teólogo, estranho ao registro do documento."
+    }
+   ]
+  },
+  {
+   "id": "vulgari-passim",
+   "titulo": "Cap. VIII, *ut vulgari passim lingua celebraretur*: «indistintamente», «em toda parte» ou «sem mais»?",
+   "ref": "cap. VIII: «não pareceu contudo conveniente aos Padres que se celebrasse indistintamente em língua vulgar»",
+   "contexto": "O advérbio *passim* decide o alcance da frase: o Concílio não condena a língua do povo na Missa (o cânon IX só condena dizer que ela deve ser celebrada *só* em língua vulgar), mas julga que não convém adotá-la por toda parte, sem distinção. Hoje no texto: «indistintamente», como no Magistério temático.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«indistintamente», como está",
+     "nota": "Diz o «sem distinção, por toda parte» de *passim* e deixa claro o alcance limitado da frase; é a forma do Magistério temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«em toda parte» («que se celebrasse em toda parte em língua vulgar»)",
+     "nota": "O sentido primeiro de *passim*, literal; fica um pouco pesado ao lado de «conservando-se em toda parte o rito antigo», logo adiante."
+    },
+    {
+     "id": "c",
+     "texto": "omitir o advérbio («que se celebrasse em língua vulgar»)",
+     "nota": "Mais simples, mas apaga a nuance e faz o Concílio parecer proibir a língua do povo, o que ele não faz."
+    }
+   ]
+  }
+ ]
+}

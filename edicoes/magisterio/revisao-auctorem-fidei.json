@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-auctorem-fidei",
+ "rotulo": "Auctorem fidei (Pio VI, 1794)",
+ "url": "/biblioteca/igreja-catolica/auctorem-fidei/",
+ "escolhas": [
+  {
+   "id": "quatenus",
+   "titulo": "A fórmula que limita cada condenação, *quatenus*: «enquanto» ou «na medida em que»?",
+   "ref": "proposições IV, V, XIV, XVI, XVII, XXI, XXIII, XXVIII, XXIX, XXXV, XXXVII, LIII, LV, LX, LXI, LXXIV, LXXVI e LXXVIII",
+   "contexto": "A bula quase nunca condena a frase do sínodo sem mais: diz em que sentido a condena, com *quatenus* («enquanto insinua que…») ou *sic intellecta* («entendida no sentido de que…»). É o método que o próprio Papa explica no prefácio, e é nele que está a doutrina: condena-se aquele sentido, não as palavras. Hoje no texto, como no *Magistério temático*: «enquanto, tomada no seu conjunto, dá a entender que aquele estado foi sequela da criação… — falsa» (XVI). Mas «enquanto» também quer dizer «ao mesmo tempo que», e a leitura pode tropeçar.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«enquanto», como está",
+     "nota": "A fórmula tradicional das traduções do Denzinger; igual ao *Magistério temático*, sem mexer lá.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«na medida em que»",
+     "nota": "Mais claro para o leitor de hoje («na medida em que insinua…»), mas mais longo numa fórmula que se repete dezoito vezes, e o *Magistério temático* teria de mudar junto."
+    }
+   ]
+  },
+  {
+   "id": "cupiditas",
+   "titulo": "Proposições XXIII e XXIV, *cupiditas dominans*: «cupidez dominante» ou «concupiscência dominante»?",
+   "ref": "proposições XXIII e XXIV",
+   "contexto": "O sínodo, seguindo Jansênio e Quesnel, divide o homem entre dois amores: a *cupiditas dominans* e a *caritas dominans*; sem a graça, a cupidez domina e corrompe todas as ações. Hoje no texto, como no *Magistério temático*: «A doutrina do sínodo sobre o duplo amor, o da cupidez dominante e o da caridade dominante…» e «entre a cupidez dominante e a caridade dominante não se põe nenhum afeto intermédio». A palavra *concupiscentia*, a de Trento, a bula não a usa aqui.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«cupidez dominante», como está",
+     "nota": "Decalca o termo do sistema jansenista e o mantém distinto da «concupiscência» de Trento; igual ao *Magistério temático*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«concupiscência dominante»",
+     "nota": "Palavra mais conhecida em teologia, mas confunde o termo do sínodo com o de Trento, que é outro (a inclinação que fica depois do batismo)."
+    },
+    {
+     "id": "c",
+     "texto": "«cobiça dominante»",
+     "nota": "Palavra corrente, mas hoje soa só a desejo de bens e de dinheiro, o que estreita o sentido."
+    }
+   ]
+  }
+ ]
+}

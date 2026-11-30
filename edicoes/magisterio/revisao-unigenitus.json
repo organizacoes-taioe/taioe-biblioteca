@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-unigenitus",
+ "rotulo": "Unigenitus Dei Filius (Clemente XI, 1713)",
+ "url": "/biblioteca/igreja-catolica/unigenitus/",
+ "escolhas": [
+  {
+   "id": "palavra-eterna",
+   "titulo": "Proposição 15: «a sua palavra eterna» (o latim da bula) ou «a sua palavra exterior» (o francês de Quesnel)?",
+   "ref": "proposição 15",
+   "contexto": "As três edições latinas que temos (os _Bullaria_ de Roma, 1735, e de Turim, 1871, e a impressão de Bolonha, 1723) dizem _suam aeternam locutionem_. O francês de Quesnel diz «sa parole extérieure», e o Denzinger corrige o latim para _externam_; o _Magistério temático_ seguiu o Denzinger. A frase opõe a palavra que vem de fora à graça que age por dentro. Hoje no texto: «Quando Deus acompanha o seu mandamento e a sua palavra eterna com a unção do seu Espírito e com a força interior da sua graça, ela opera no coração a obediência que ele pede».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«palavra eterna», como está",
+     "nota": "O que a bula diz em todas as edições; a apresentação registra a lição do francês. Corrigimos só o erro evidente, e aqui o latim tem sentido. O _Magistério temático_ passaria a dizer o mesmo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«palavra exterior», corrigindo o latim para _externam_",
+     "nota": "O que Quesnel escreveu e o que o contraste com a «força interior» pede; igual ao Denzinger e ao _Magistério temático_. Mas é emenda que nenhuma edição latina traz."
+    }
+   ]
+  },
+  {
+   "id": "gracas-exteriores",
+   "titulo": "Proposição 5: emendar «graças interiores» para «exteriores»?",
+   "ref": "proposição 5",
+   "contexto": "Os dois _Bullaria_ (Roma e Turim) dizem _exhortationes et gratiae interiores_; a impressão de Bolonha (1723), o Denzinger e o francês de Quesnel («les grâces extérieures») dizem _exteriores_. Com «interiores» a frase se contradiz: sem a unção interior, as graças interiores só endurecem. Hoje no texto: «Quando Deus não amolece o coração pela unção interior da sua graça, as exortações e as graças exteriores não servem senão para endurecê-lo mais».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«exteriores», com a emenda, como está",
+     "nota": "O sentido da frase e o francês; a impressão de 1723 já traz essa lição. Igual ao _Magistério temático_. A emenda fica registrada na apresentação.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«interiores», como os _Bullaria_",
+     "nota": "Fiel ao texto de base, mas a frase fica sem sentido claro; precisaria de nota."
+    }
+   ]
+  }
+ ]
+}

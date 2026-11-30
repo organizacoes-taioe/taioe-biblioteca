@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-sublimis-deus",
+ "rotulo": "Sublimis Deus (Paulo III, 1537)",
+ "url": "/biblioteca/igreja-catolica/sublimis-deus/",
+ "escolhas": [
+  {
+   "id": "base",
+   "titulo": "O texto de base: a bula original (fac-símile de 1914) ou o texto de Gutiérrez (1878), o mais reproduzido?",
+   "ref": "2º parágrafo («Quod videns…»), e o documento todo",
+   "contexto": "O texto latino que circula (Wikisource, MacNutt, e o que o Magistério temático traduziu) é o de Carlos Gutiérrez (1878), de edição de base desconhecida e cheio de erros. A própria bula, o pergaminho com o selo, saiu em fac-símile em Cuevas (1914), transcrita na *Ciencia Tomista* (1930). As diferenças: a bula diz que os satélites do inimigo *et eos in servitutem redigunt, tantis afflictionibus illos urgentes quantis vix bruta animalia illis servientia urgeant*, frase que falta em Gutiérrez; e tem *finem* («o fim») onde ele tem *Fidem* («a fé»), *bruta* onde ele tem *muta*, e a cláusula «de nenhuma força nem valor». Hoje no site: «…a pretexto de que não têm a fé católica; e os reduzem à escravidão, oprimindo-os com tantas aflições quantas mal impõem aos animais brutos que os servem».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "A bula original, como está",
+     "nota": "É o documento como saiu da Chancelaria; Cuevas já notava que a frase falta só nas cópias tardias. As diferenças ficam ditas na apresentação e nas notas do tradutor; o Magistério temático passa a usar este texto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "O texto de Gutiérrez, sem a frase «e os reduzem à escravidão…»",
+     "nota": "Igual ao que circula e ao Magistério temático; mas segue uma cópia de origem desconhecida contra o próprio original."
+    }
+   ]
+  },
+  {
+   "id": "sublimis",
+   "titulo": "As palavras do título, *Sublimis Deus*: «O Deus sublime» ou «O Deus excelso»?",
+   "ref": "1º parágrafo («Sublimis Deus sic dilexit humanum genus…»)",
+   "contexto": "É a frase que dá nome à bula: *Sublimis Deus sic dilexit humanum genus*, eco de Jo 3,16 (*sic Deus dilexit mundum*). O Magistério temático pôs «O Deus sublime amou de tal modo o gênero humano»; a tradução castelhana de Cuevas tem «El excelso Dios». Hoje no site: «O Deus sublime amou de tal modo o gênero humano que criou o homem de tal condição…».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«O Deus sublime», como está",
+     "nota": "Guarda a palavra do título, que o leitor reconhece, e é o que o Magistério temático já usa.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«O Deus excelso»",
+     "nota": "Soa mais solene em português, mas separa a tradução do nome por que a bula é conhecida."
+    }
+   ]
+  }
+ ]
+}

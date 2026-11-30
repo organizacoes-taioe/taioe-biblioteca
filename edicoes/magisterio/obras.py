@@ -156,6 +156,9 @@ DOCS = {
         '13 de setembro de 1896', 1896, 'latim', 'la', 'ASS 29 (1896-1897), p. 193-203',
         'https://www.vatican.va/content/leo-xiii/la/apost_letters/documents/litterae-apostolicae-apostolicae-curae-13-septembris-1896.html',
         'https://www.vatican.va/archive/ass/documents/ASS-29-1896-97-ocr.pdf'),
+    'satis-cognitum': ('Satis Cognitum', 'Sobre a unidade da Igreja', 'Carta encíclica', 'Leão XIII',
+        '29 de junho de 1896', 1896, 'latim', 'la', 'ASS 28 (1895-1896), p. 708-739', None,
+        'https://www.vatican.va/archive/ass/documents/ASS-28-1895-96-ocr.pdf'),
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -217,6 +220,11 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                           'significava o sacerdócio e o sacrifício (defeito de forma) e que mudar o rito para isso '
                           'revela uma intenção contrária à da Igreja (defeito de intenção), e declara essas ordenações '
                           'nulas. No fim, convida os ministros anglicanos a voltarem à unidade da Igreja.'),
+    'satis-cognitum': ('Carta encíclica de Leão XIII, de 29 de junho de 1896, sobre a unidade da Igreja: a Igreja que '
+                       'Cristo fundou é visível e espiritual ao mesmo tempo, única e una; a sua unidade é unidade de fé, '
+                       'guardada por um magistério vivo, e unidade de governo, que tem o seu princípio em Pedro e nos '
+                       'seus sucessores, os Romanos Pontífices, a quem estão sujeitos os bispos, cada um e todos juntos. '
+                       'No fim, o Papa chama à unidade os cristãos separados e todos os que creem em Deus.'),
     'lamentabili': ('Decreto do Santo Ofício (a Sagrada Congregação da Romana e Universal Inquisição), de 3 de '
                     'julho de 1907, aprovado e confirmado por São Pio X no dia seguinte, com as 65 proposições '
                     'condenadas dos modernistas.'),
@@ -310,6 +318,12 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                           'referências, que o site põe entre parênteses no corpo do texto, voltaram a ser notas, como '
                           'nas _Acta_, e os parágrafos são os das _Acta_; as assinaturas dos cardeais, que o site não '
                           'traz, vêm delas. Nenhuma correção muda o sentido.'),
+    'satis-cognitum': ('Os erros evidentes da leitura do PDF (OCR), mais de cem, foram corrigidos pela '
+                       'gramática e pelos textos citados; os parágrafos e os itálicos são os das _Acta_, e as notas, que '
+                       'nelas recomeçam a cada página, vão numeradas em sequência. Uma correção é conjectura nossa: no '
+                       '§ 10, os bens imortais «mais excelentes» (_praestabiliora_) que as coisas perecíveis, onde o '
+                       'PDF tem _praestabilem_, que não concorda com nada; e duas referências erradas das notas foram '
+                       'corrigidas (notas 30 e 42).'),
     'lacrimabili-statu': ('Os erros evidentes da leitura do PDF (OCR), uma dúzia, foram corrigidos pela gramática; '
                           'nenhum muda o sentido.'),
 }

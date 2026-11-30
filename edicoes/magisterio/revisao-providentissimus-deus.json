@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-providentissimus-deus",
+ "rotulo": "Providentissimus Deus (Leão XIII, 1893)",
+ "url": "/biblioteca/igreja-catolica/providentissimus-deus/",
+ "escolhas": [
+  {
+   "id": "dictante",
+   "titulo": "§ 20, *Spiritu Sancto dictante, conscripti sunt*: «sob o ditado do Espírito Santo» ou outra forma?",
+   "ref": "§ 20, a frase «Com efeito, todos os livros que a Igreja recebe como sagrados e canônicos…»",
+   "contexto": "É a frase central da encíclica sobre a extensão da inspiração: todos os livros, inteiros e com todas as suas partes, foram escritos *Spiritu Sancto dictante* (literalmente, «ditando o Espírito Santo»). O verbo volta no mesmo parágrafo, na citação de São Gregório (*qui scribenda dictavit*, «aquele que ditou o que se devia escrever»). «Ditar» é a palavra do original, mas em português pode sugerir um ditado mecânico, que o próprio Papa exclui logo depois (o Espírito Santo move os escritores, que «concebiam retamente na mente» e «queriam escrever fielmente»). Hoje no site: «foram escritos inteiros, com todas as suas partes, sob o ditado do Espírito Santo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sob o ditado do Espírito Santo», como está",
+     "nota": "Fiel ao latim e coerente com o «ditou» de São Gregório no mesmo parágrafo; o contexto já afasta a ideia de ditado mecânico.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ditando-os o Espírito Santo»",
+     "nota": "Também literal, mais próximo da construção latina, porém mais pesado."
+    },
+    {
+     "id": "c",
+     "texto": "«por inspiração do Espírito Santo»",
+     "nota": "Evita o mal-entendido, mas apaga a palavra do Papa e a confunde com *Spiritu Sancto inspirante*, que ele usa em outro lugar."
+    }
+   ]
+  },
+  {
+   "id": "critica-sublimior",
+   "titulo": "§ 17, *critica sublimior*: «crítica superior» ou «alta crítica»?",
+   "ref": "§ 17, «foi introduzido erradamente, e com dano da religião, um artifício honrado com o nome de crítica superior…»",
+   "contexto": "O Papa critica o método que julga a origem, a integridade e a autoridade de um livro bíblico só por razões internas, conhecido pelo nome inglês *Higher Criticism* e pelo alemão *höhere Kritik*. Em português correm as duas formas, «crítica superior» e «alta crítica»; o termo aparece duas vezes no parágrafo. Hoje no site: «crítica superior».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«crítica superior», como está",
+     "nota": "Decalca o latim *sublimior* (comparativo) e é a forma dos manuais católicos de introdução bíblica.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«alta crítica»",
+     "nota": "Forma corrente nas histórias da exegese, calcada no inglês; perde o comparativo do latim."
+    }
+   ]
+  }
+ ]
+}

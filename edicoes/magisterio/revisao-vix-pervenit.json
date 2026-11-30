@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-vix-pervenit",
+ "rotulo": "Vix Pervenit (Bento XIV, 1745)",
+ "url": "/biblioteca/igreja-catolica/vix-pervenit/",
+ "escolhas": [
+  {
+   "id": "mutuum",
+   "titulo": "Proposições I a V, o termo-chave *mutuum*: «mútuo» ou «empréstimo»?",
+   "ref": "§ 3, I-V",
+   "contexto": "Toda a doutrina da encíclica gira em torno do *mutuum*, o empréstimo de coisa que se consome com o uso (dinheiro, trigo), em que se devolve o equivalente, e não a mesma coisa. A usura, diz a proposição I, «tem no contrato de mútuo a sua sede e o seu lugar próprios»; as proposições III a V distinguem o mútuo de «outros contratos, de natureza inteiramente diversa da do mútuo». O *Magistério temático* já usa «mútuo». Hoje no texto: «consiste em que alguém, pelo próprio mútuo, que por sua natureza só exige que se devolva tanto quanto se recebeu, queira que se lhe devolva mais do que recebeu». O verbo *mutuari* (Mt 5,42) e *creditur* ficam «pedir emprestado» e «se empresta».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«mútuo» em todo o texto, como está",
+     "nota": "O termo exato do direito (também no Código Civil brasileiro), que o Papa contrapõe aos outros contratos; a apresentação explica a palavra uma vez. Igual ao *Magistério temático*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«empréstimo» em todo o texto («contrato de empréstimo»)",
+     "nota": "Mais claro para o leitor comum, mas «empréstimo» também cobre o comodato (emprestar uma casa, um livro), em que não há a mesma questão; a distinção do Papa entre o mútuo e os outros contratos fica menos nítida."
+    },
+    {
+     "id": "c",
+     "texto": "«empréstimo (mútuo)» na primeira vez, e «mútuo» depois",
+     "nota": "Explica dentro do próprio texto, mas acrescenta ao documento uma palavra que ele não tem."
+    }
+   ]
+  },
+  {
+   "id": "sors",
+   "titulo": "Proposições I, III e V, *sors*: «capital» ou «principal»?",
+   "ref": "§ 3, I, III, V",
+   "contexto": "*Sors* é a soma emprestada, aquilo que se deve devolver. A proposição I: «pretenda que, além do capital (*ultra sortem*), lhe é devido algum lucro em razão do próprio mútuo. Portanto, todo lucro desse tipo que supere o capital é ilícito e usurário»; a V fala do «acréscimo moderado além do capital inteiro e salvo» (*ultra sortem integram salvamque*). O *Magistério temático* usa «capital».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«capital», como está",
+     "nota": "A palavra corrente para a soma emprestada, distinta dos juros; igual ao *Magistério temático*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«principal»",
+     "nota": "O termo técnico das finanças, mais preciso, mas soa a jargão bancário fora desse meio."
+    },
+    {
+     "id": "c",
+     "texto": "«a soma emprestada»",
+     "nota": "Claríssimo, mas longo, e pesa nas frases em que se repete («além da soma emprestada inteira e salva»)."
+    }
+   ]
+  }
+ ]
+}

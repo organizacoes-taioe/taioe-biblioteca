@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-mirari-vos",
+ "rotulo": "Mirari Vos (Gregório XVI, 1832)",
+ "url": "/biblioteca/igreja-catolica/mirari-vos/",
+ "escolhas": [
+  {
+   "id": "libertas-artis-librariae",
+   "titulo": "§ 15, *libertas artis librariae*: «liberdade de imprensa» ou «liberdade do ofício de livreiro»?",
+   "ref": "§ 15",
+   "contexto": "Logo depois da «liberdade de consciência» e da «liberdade de opiniões», o Papa condena a «deterrima illa ac numquam satis exsecranda et detestabilis libertas artis librariae ad scripta quaelibet edenda in vulgus». *Ars libraria* é, ao pé da letra, a «arte livreira»: o ofício de imprimir e vender livros. É a frase que costuma ser citada como a condenação da liberdade de imprensa; o resto do parágrafo e o seguinte falam de livros, folhetos e escritos, da censura e do Índice. Hoje no site: «aquela péssima, e nunca assaz execrada e detestável, liberdade de imprensa para publicar quaisquer escritos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«liberdade de imprensa», como está",
+     "nota": "O nome que a coisa tem em português e o modo como a frase é citada; «imprensa» aqui é a arte de imprimir, que é o sentido do latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«liberdade do ofício de livreiro»",
+     "nota": "Mais perto da letra, mas soa estranho e esconde do leitor que se trata do que hoje se chama liberdade de imprensa."
+    },
+    {
+     "id": "c",
+     "texto": "«liberdade da arte de imprimir»",
+     "nota": "Meio-termo literal; correto, mas pesado, e perde o nome conhecido."
+    }
+   ]
+  },
+  {
+   "id": "hesterni-sumus",
+   "titulo": "§ 18, Tertuliano citado: «Somos de ontem» (*Hesterni*, a emenda) ou «Somos estrangeiros» (*Externi*, como está nas *Acta*)?",
+   "ref": "§ 18",
+   "contexto": "Para mostrar que os primeiros cristãos podiam ter-se rebelado e não o fizeram, o Papa cita o *Apologético* de Tertuliano (cap. 37): «Hesterni sumus, et vestra omnia implevimus…», a frase célebre «Somos de ontem, e enchemos tudo o que é vosso». O site do Vaticano e as _Acta Sanctae Sedis_ (1868), que são o nosso texto de base, trazem «Externi sumus» («Somos estrangeiros»), que não é o que Tertuliano escreveu e destoa do argumento; a edição de Bolduque da encíclica traz «Hesterni». Corrigimos para *Hesterni*, com registro nas notas do tradutor. Hoje no site: «“Somos de ontem”, diz ele, “e enchemos tudo o que é vosso”».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Somos de ontem», com a emenda, como está",
+     "nota": "O texto de Tertuliano e de outra edição da encíclica; o erro das _Acta_ é de cópia (as duas palavras quase se confundem).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Somos estrangeiros», como nas _Acta_",
+     "nota": "Fiel à letra do texto de base, mas atribui a Tertuliano o que ele não disse, e a frase perde o sentido (os cristãos estão por toda parte justamente porque não são estrangeiros)."
+    }
+   ]
+  }
+ ]
+}

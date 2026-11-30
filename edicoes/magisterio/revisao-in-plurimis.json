@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-in-plurimis",
+ "rotulo": "In Plurimis (Leão XIII, 1888)",
+ "url": "/biblioteca/igreja-catolica/in-plurimis/",
+ "escolhas": [
+  {
+   "id": "servus",
+   "titulo": "*servus*: «escravo» em todo o documento, também nas citações de São Paulo e São Pedro, ou «servo» nas citações?",
+   "ref": "citações de Ef 6, 1Tm 6, Tt 2, 1Pd 2, 1Cor 7,22 e Filêmon",
+   "contexto": "A carta trata da escravidão, e o latim usa sempre *servus*. Nas citações da Escritura (Ef 6, 1Tm 6, Tt 2, 1Pd 2, a carta a Filêmon), as Bíblias portuguesas antigas dizem «servos»; as recentes, «escravos». Em 1Cor 7,22 o Papa joga com as duas palavras: o escravo «é liberto do Senhor», o homem livre «é escravo de Cristo». Hoje no site: «_Obedecei aos senhores segundo a carne com temor e tremor… mas como escravos de Cristo_» e «_já não como escravo, mas, em vez de escravo, como irmão caríssimo_».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«escravo» em tudo, como está",
+     "nota": "Uma palavra só para o mesmo *servus* do Papa, que lê essas passagens justamente como palavra sobre a escravidão; guarda o jogo de 1Cor 7,22.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«servo» nas citações da Escritura, «escravo» no resto",
+     "nota": "Soa como as Bíblias tradicionais, mas parece falar de outra coisa que o texto do Papa ao redor, e enfraquece o jogo «liberto» × «escravo»."
+    }
+   ]
+  },
+  {
+   "id": "aethiops",
+   "titulo": "*Aethiops*, *maurus*, *Aethiopia*: «negro» e «África», ou à letra, «etíope», «mouro» e «Etiópia»?",
+   "ref": "parágrafos sobre o tráfico (os Papas desde o século XV e a África de 1888) e sobre Pedro Claver",
+   "contexto": "No latim do Papa, *Aethiops* e *maurus* querem dizer o africano negro, não o habitante da Etiópia de hoje nem o mouro do norte da África: os escravos «trazidos da *Aethiopia*» para a América, os «*Indi* e *Mauri*» que os Papas defenderam, «o homem *Aethiops*» que os traficantes têm por pouco mais que um animal, as tribos de *Aethiopes* atacadas, os *mauri* a quem Pedro Claver se dedicou. O próprio texto diz *Nigritae* e cita em italiano *la tratta dei Negri*. Só o «rei *maurus* de Valência» é mouro de fato. Hoje no site: «escravos trazidos da África», «os índios e os negros», «o negro, ou o homem de nação semelhante», «as tribos de negros», «os bandos de escravos negros».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«negro» e «África», como está (e «rei mouro de Valência»)",
+     "nota": "Diz o que o Papa quis dizer, com a palavra que o português do tempo usava, e concorda com «negros» da *In supremo apostolatus*, citada na carta.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "à letra: «etíope», «mouro», «Etiópia»",
+     "nota": "Fiel à palavra latina, mas o leitor de hoje entende o país da Etiópia e os mouros do norte da África, e o sentido se perde."
+    },
+    {
+     "id": "c",
+     "texto": "«africano» e «África»",
+     "nota": "Evita a palavra «negro», mas é mais largo que o latim (os traficantes não atacavam qualquer africano) e se afasta de *Nigritae* e *Negri*, que o texto também usa."
+    }
+   ]
+  }
+ ]
+}

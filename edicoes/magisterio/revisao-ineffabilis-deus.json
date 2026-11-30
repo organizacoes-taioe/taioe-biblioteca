@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ineffabilis-deus",
+ "rotulo": "Ineffabilis Deus (Pio IX, 1854)",
+ "url": "/biblioteca/igreja-catolica/ineffabilis-deus/",
+ "escolhas": [
+  {
+   "id": "conceptio",
+   "titulo": "*Conceptio*, o termo-chave da bula: «conceição» ou «concepção»?",
+   "ref": "toda a bula (título, definição, festa)",
+   "contexto": "O nome do dogma e da festa é, em português, «Imaculada Conceição», e é o que se usa em toda a tradição (catecismos, liturgia, o Catecismo da Igreja Católica, o Magistério temático). Mas a bula fala também do fato biológico, «no primeiro instante da sua conceição», e discute «o primeiro e o segundo instante da conceição»; aí o português de hoje diria «concepção», e «conceição» pode soar só como nome próprio. Hoje no site: «Conceição» em tudo (maiúscula quando é a festa ou o dogma, como no latim), também na fórmula da definição.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«conceição» em tudo, como está",
+     "nota": "Um só termo, como o latim; liga a definição ao nome do dogma e da festa, e é a forma do Magistério temático e da tradução corrente da definição.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Imaculada Conceição» no nome do dogma e da festa; «concepção» quando se fala do instante («no primeiro instante da sua concepção»)",
+     "nota": "Mais claro ao leitor de hoje; parte em dois uma palavra que a bula usa como uma só, justamente no ponto que ela define."
+    }
+   ]
+  },
+  {
+   "id": "praeservatam-immunem",
+   "titulo": "Na definição, *ab omni originalis culpae labe praeservatam immunem*: «preservada imune de toda mancha da culpa original» ou «preservada livre de toda mancha…»?",
+   "ref": "a definição e a citação de Alexandre VII",
+   "contexto": "É a frase célebre da bula. *Immunem* reforça *praeservatam*: preservada de modo a ficar isenta. «Preservada imune» é o decalque consagrado (Magistério temático, traduções correntes, catecismos); em português comum «imune» lembra a medicina, e «preservada livre» ou «preservada intacta» soa mais natural. A mesma fórmula aparece antes, na citação de Alexandre VII. Hoje no site: «foi preservada imune de toda mancha da culpa original».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«preservada imune de toda mancha da culpa original», como está",
+     "nota": "A forma consagrada, igual ao Magistério temático; guarda as duas palavras do latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«preservada livre de toda mancha da culpa original»",
+     "nota": "Mais natural; perde a forma tradicional da definição, que o leitor católico reconhece."
+    }
+   ]
+  }
+ ]
+}

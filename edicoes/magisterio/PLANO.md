@@ -22,6 +22,10 @@ nossa é nova, do texto oficial. A fila e o resto da lista estão em `taioe.com.
    forte por documento; notas do tradutor em `traducao/notas-<doc>.md`).
 2. `python3 edicoes/magisterio/conferir.py <doc>` sem ✗; leitura de conferência pelo principal.
 3. Correções do texto de base em `CORRECOES` de `obras.py`; `python3 edicoes/magisterio/obras.py <doc>`.
+   Documento que não está nas _Acta_ (AAS/ASS), como os de antes de 1865 (Bullarium, Atti de Pio IX,
+   Acta Gregorii XVI, edições avulsas): entrada em `BASE` (a frase do texto de base e as fontes, prontas);
+   a citação em `DOCS` fica só como registro. Concílio: o 4º campo de `DOCS` leva o grupo («Concílio
+   Vaticano I») e a `ABERTURA` diz o papa que promulgou.
 4. `python3 ferramentas/traducoes.py magisterio/<doc>`, `node ferramentas/site/gerar.mjs`,
    `node ferramentas/site/conferir.mjs`; PR com `public/`, `enderecos.json` e `obras.sql`; Catálogo
    `ferramentas/sql/obras.sql` no teste e na produção; merge; conferir no site.
@@ -95,6 +99,37 @@ em partes entre tradutores com termos fixos, uniformizada no fim.
 | *Humani Generis Redemptionem* | Bento XV | 1917 | latim | ~3,1 mil (39 notas) | no ar; site conferido com o OCR das _Acta_, ~30 erros corrigidos (3 mudam o sentido); 2 decisões nas pendências |
 | *Lacrimabili Statu* | São Pio X | 1912 | latim | ~1,2 mil (sem notas) | no ar; o site não tem o latim: transcrito do PDF das AAS, 12 erros corrigidos; 2 decisões nas pendências |
 | *Quam Singulari* (decreto da Congregação dos Sacramentos) | São Pio X | 1910 | latim | ~2 mil (11 notas) | no ar; sem página no site: transcrito do PDF das AAS, 16 erros corrigidos; partiu dos trechos do Magistério temático; 2 decisões nas pendências |
+
+## Pedidos de 30/11
+
+Da lista de sugestões, em ordem cronológica reversa. Os 10 primeiros foram um PR cada (#137 a #146); os 12
+seguintes, traduzidos em paralelo, foram juntos num só (branch `pedido-libertas`). Duas decisões de cada nas
+pendências (`revisao-<documento>.json`). Palavras: as do original.
+
+| documento | papa/concílio | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Sacra Tridentina Synodus* (decreto da Congregação do Concílio) | São Pio X | 1905 | latim | ~1,5 mil | pronto (no ar, PR #137) |
+| *Acerbo Nimis* | São Pio X | 1905 | latim | ~3,5 mil | pronto (no ar, PR #138) |
+| *Ad Diem Illum Laetissimum* | São Pio X | 1904 | latim | ~4,6 mil | pronto (no ar) |
+| *E Supremi* | São Pio X | 1903 | latim | ~3,4 mil | pronto (no ar) |
+| *Mirae Caritatis* | Leão XIII | 1902 | latim | ~4,4 mil | pronto (no ar) |
+| *Annum Sacrum* | Leão XIII | 1899 | latim | ~2,1 mil | pronto (no ar) |
+| *Divinum Illud Munus* | Leão XIII | 1897 | latim | ~5,1 mil | pronto (no ar) |
+| *Apostolicae Curae* | Leão XIII | 1896 | latim | ~3,7 mil | pronto (no ar) |
+| *Satis Cognitum* | Leão XIII | 1896 | latim | ~10,5 mil | pronto (no ar; sem página no site, do PDF das ASS) |
+| *Providentissimus Deus* | Leão XIII | 1893 | latim | ~8 mil | pronto (no ar, PR #146) |
+| *Libertas Praestantissimum* | Leão XIII | 1888 | latim | ~7,4 mil | pronto |
+| *In Plurimis* | Leão XIII | 1888 | latim | ~4,9 mil | pronto (conferido com a Desclée, vol. III) |
+| *Arcanum Divinae Sapientiae* | Leão XIII | 1880 | latim | ~6,3 mil | pronto; § 6 _plus una_ e § 5 _procreationibus_ confirmados pela Desclée, vol. I |
+| *Aeterni Patris* | Leão XIII | 1879 | latim | ~6,1 mil | pronto (conferido com as _Acta Leonis XIII_, vol. I) |
+| *Pastor Aeternus* | Concílio Vaticano I | 1870 | latim | ~2,3 mil | pronto |
+| *Dei Filius* | Concílio Vaticano I | 1870 | latim | ~3,2 mil | pronto |
+| *Quanta Cura* (com o _Syllabus_) | Pio IX | 1864 | latim | ~5,7 mil | pronto |
+| *Ineffabilis Deus* | Pio IX | 1854 | latim | ~4,6 mil | pronto (fora das _Acta_: duas edições de 1855) |
+| *Qui Pluribus* | Pio IX | 1846 | latim | ~4,4 mil | pronto (fora das _Acta_: _Atti_ de Pio IX) |
+| *In Supremo Apostolatus* | Gregório XVI | 1839 | latim | ~1,3 mil | pronto (fora das _Acta_: _Acta Gregorii XVI_; frase central restituída) |
+| *Mirari Vos* | Gregório XVI | 1832 | latim | ~3,7 mil | pronto (reimpressa nas ASS 4) |
+| *Vix Pervenit* | Bento XIV | 1745 | latim | ~1,8 mil | pronto (fora das _Acta_: _Bullarium_; sem notas) |
 
 ## Depois
 

@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-quanta-cura",
+ "rotulo": "Quanta Cura e Syllabus (Pio IX, 1864)",
+ "url": "/biblioteca/igreja-catolica/quanta-cura/",
+ "escolhas": [
+  {
+   "id": "civibus-et-ecclesiae",
+   "titulo": "Encíclica, a faculdade de dar esmolas: tirá-la «aos cidadãos e à Igreja» ou «aos cidadãos da Igreja»?",
+   "ref": "encíclica, parágrafo «Et quoniam»",
+   "contexto": "Entre as opiniões condenadas, a de que se deve tirar «a faculdade de dar publicamente esmolas por motivo de caridade cristã». O site do Vaticano (e uma edição de 1865) tem _auferendam esse civibus Ecclesiae facultatem_: «tirar aos cidadãos da Igreja», isto é, aos fiéis. As _Acta Sanctae Sedis_ (o texto oficial) e uma edição de 1869 têm _civibus et Ecclesiae_: «tirar aos cidadãos e à Igreja». Hoje no site: «se deve tirar aos cidadãos e à Igreja a faculdade «de dar publicamente esmolas por motivo de caridade cristã»».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«aos cidadãos e à Igreja», como está (lição das _Acta_)",
+     "nota": "É o texto oficial; a esmola pública é tanto dos fiéis como das obras da Igreja, e as traduções correntes leem assim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«aos cidadãos da Igreja», como o site do Vaticano",
+     "nota": "Também faz sentido (os fiéis), mas o site segue aqui um texto que difere das _Acta_ em várias palavras."
+    }
+   ]
+  },
+  {
+   "id": "syllabus",
+   "titulo": "O nome da segunda parte: «Syllabus», «Sílabo» ou «Elenco dos erros»?",
+   "ref": "título da segunda parte e referências",
+   "contexto": "O anexo da encíclica se chama em latim _Syllabus complectens praecipuos nostrae aetatis errores_, «Syllabus que contém os principais erros do nosso tempo». Em português o documento é conhecido pelo nome latino; existe a forma aportuguesada «Sílabo», pouco usada fora de livros antigos, e a tradução «Elenco» ou «Índice dos erros». O _Magistério temático_ usa «Syllabus». Hoje no site: o título da parte é «Syllabus», e a linha de título começa por «SYLLABUS QUE CONTÉM OS PRINCIPAIS ERROS DO NOSSO TEMPO».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Syllabus», como está",
+     "nota": "É o nome por que o documento é citado e procurado; igual ao do _Magistério temático_.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Sílabo»",
+     "nota": "Forma portuguesa do nome, mas rara hoje e pouco reconhecível."
+    },
+    {
+     "id": "c",
+     "texto": "«Elenco dos erros» (com «Syllabus» entre parênteses na primeira vez)",
+     "nota": "Diz o que é o texto, mas o leitor que procura o «Syllabus» não o reconhece de imediato."
+    }
+   ]
+  }
+ ]
+}

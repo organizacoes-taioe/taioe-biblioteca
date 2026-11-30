@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-aeterni-patris",
+ "rotulo": "Aeterni Patris (Leão XIII, 1879)",
+ "url": "/biblioteca/igreja-catolica/aeterni-patris/",
+ "escolhas": [
+  {
+   "id": "famulari",
+   "titulo": "§ 8, *in morem ancillae et pedisequae famulari*: a razão «serve» às doutrinas celestes ou «familiariza-se» com elas?",
+   "ref": "§ 8, «e tenha como suma honra que lhe seja permitido, à maneira de serva e criada, servir às doutrinas celestes…»",
+   "contexto": "É a frase célebre da filosofia como «serva» da fé. O site do Vaticano e o PDF das _Acta Sanctae Sedis_ (que vêm da mesma leitura por OCR) trazem *familiari caelestibus doctrinis*; as _Acta Leonis XIII_ (Roma, 1881) trazem *famulari*, «servir». Com *familiari* a frase não tem verbo para *quod sibi liceat*, e a imagem da serva pede *famulari*. O _Magistério temático_ (eixo 1), que traduziu este trecho da leitura do site, tem «familiarizar-se com as doutrinas celestes»; se a escolha for «servir», o temático passa a copiar daqui. Hoje no site: «servir às doutrinas celestes».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«servir às doutrinas celestes», pela leitura *famulari* (como está)",
+     "nota": "A leitura das _Acta Leonis XIII_; dá verbo à frase e combina com «serva e criada».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«familiarizar-se com as doutrinas celestes», pela leitura *familiari*",
+     "nota": "Segue o texto do site e o que está no _Magistério temático_, mas a gramática da frase não o sustenta."
+    }
+   ]
+  },
+  {
+   "id": "non-probabile",
+   "titulo": "§ 31, *vel denique quoquo modo non probabile*: «não é aceitável» ou «não é provável»?",
+   "ref": "§ 31, «se algo foi investigado pelos doutores escolásticos com excessiva sutileza… ou, enfim, de algum modo não é aceitável, de modo nenhum temos em mente propô-lo à imitação da nossa época»",
+   "contexto": "A ressalva célebre de Leão XIII sobre o que não se recomenda nos escolásticos, citada depois por São Pio X na _Pascendi_ e na _Sacrorum Antistitum_, ambas já na Biblioteca. As duas traduções nossas divergem: a _Pascendi_ tem «de algum modo não é aceitável»; a _Sacrorum Antistitum_, «não é de modo algum provável». *Probabilis* no latim de então é «digno de aprovação», não «provável» no sentido de hoje. Aqui seguimos a _Pascendi_, palavra por palavra. A escolha vale também para a outra encíclica, que se acerta junto.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de algum modo não é aceitável», como na _Pascendi_ (como está)",
+     "nota": "Dá o sentido de *probabilis* («que merece aprovação»); a _Sacrorum Antistitum_ passa a dizer o mesmo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«não é de modo algum provável», como na _Sacrorum Antistitum_",
+     "nota": "Mais literal na forma, mas «provável» hoje soa como «que deve ser verdade», o que muda o sentido; a _Pascendi_ e esta passam a dizer o mesmo."
+    }
+   ]
+  }
+ ]
+}

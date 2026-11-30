@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-in-supremo-apostolatus",
+ "rotulo": "In supremo apostolatus (Gregório XVI, 1839)",
+ "url": "/biblioteca/igreja-catolica/in-supremo-apostolatus/",
+ "escolhas": [
+  {
+   "id": "iniuste",
+   "titulo": "A proibição central: restituir «índios, negros ou outros homens semelhantes» e «injustamente», que faltam nas *Acta*?",
+   "ref": "4º parágrafo («ne quis audeat in posterum…»)",
+   "contexto": "As *Acta Gregorii* (1901), nossa base, e os *Collectanea* da Propaganda Fide, que vêm da mesma coleção, dão só *ne quis audeat in posterum vexare aut spoliare suis bonis aut in servitutem redigere*, sem objeto para os verbos e sem antecedente para o *in eos* que vem logo depois: falta um pedaço. A impressão romana oficial de 1840 (*Typis Collegii Urbani*) e o Denzinger-Hünermann (DH 2746) dão *ne quis audeat in posterum Indos, Nigritas, seu alios huiusmodi homines iniuste vexare…*. A palavra *iniuste* pesa na leitura: o Papa proíbe maltratar e escravizar «injustamente». O italiano do vatican.va e o Magistério temático seguem o texto curto. Hoje no site: «que ninguém ouse daqui em diante maltratar injustamente índios, negros ou outros homens semelhantes, ou despojá-los dos seus bens, ou reduzi-los à escravidão…».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Restituir tudo pela impressão de 1840 e pelo DH, como está",
+     "nota": "O texto promulgado e o da edição de referência; a frase volta a ter sentido completo. A falta e a fonte ficam ditas na apresentação e nas notas do tradutor.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Restituir «índios, negros ou outros homens semelhantes», sem «injustamente»",
+     "nota": "Conserta a gramática, mas corta uma palavra que as duas testemunhas completas têm."
+    },
+    {
+     "id": "c",
+     "texto": "Seguir as *Acta* ao pé da letra: «que ninguém ouse daqui em diante maltratar ou despojar dos seus bens, ou reduzir à escravidão…»",
+     "nota": "Como o vatican.va em italiano e o Magistério temático; mas a frase fica sem objeto e o «contra eles» seguinte, sem referência."
+    }
+   ]
+  },
+  {
+   "id": "servitus",
+   "titulo": "*Servitus* e *in servitutem redigere*: «escravidão» ou «servidão»?",
+   "ref": "todo o documento (1º a 4º parágrafos)",
+   "contexto": "O documento fala dos *servi* (os escravos, a quem os apóstolos mandavam obedecer aos senhores) e da *servitus* em que caíam os prisioneiros de guerra e caem os índios e os negros. O Magistério temático, que traduziu o excerto do DH, pôs «reduzir à servidão»; em português de hoje «servidão» lembra também a do servo da gleba, que não se vende. Hoje no site: «escravos» e «escravidão» («reduzir à escravidão índios, negros ou outros infelizes»).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«escravidão» (e «escravos» para *servi*), como está",
+     "nota": "É do que o texto trata (gente comprada e vendida); a mesma família de palavras para *servi* e *servitus*, como no latim. O Magistério temático passaria a usar a mesma.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«servidão» para *servitus*, «escravos» para *servi*",
+     "nota": "Igual ao Magistério temático e mais perto da letra; separa as duas palavras que o latim liga."
+    }
+   ]
+  }
+ ]
+}

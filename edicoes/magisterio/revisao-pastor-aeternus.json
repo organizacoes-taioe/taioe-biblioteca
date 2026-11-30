@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-pastor-aeternus",
+ "rotulo": "Pastor Aeternus (Concílio Vaticano I, 1870)",
+ "url": "/biblioteca/igreja-catolica/pastor-aeternus/",
+ "escolhas": [
+  {
+   "id": "principalitas",
+   "titulo": "Cap. II, a frase de Santo Ireneu *propter potentiorem principalitatem … omnem convenire Ecclesiam*: «mais alta preeminência» ou «mais poderosa principalidade»?",
+   "ref": "Cap. II",
+   "contexto": "O Concílio retoma Ireneu: «Hac de causa ad Romanam Ecclesiam propter potentiorem principalitatem necesse semper fuit omnem convenire Ecclesiam, hoc est, eos, qui sunt undique fideles, ut in ea Sede … tamquam membra in capite consociata, in unam corporis compagem coalescerent». Aqui *convenire* é «vir, acorrer» (os fiéis se juntam à Igreja Romana para formar um só corpo). Na *Satis cognitum* (§ 13), já no site, a mesma frase de Ireneu está como «por causa da sua mais alta preeminência, é necessário que concorde toda Igreja»; o *Magistério temático* (eixo 8) traduz este trecho do Concílio como «por causa da sua mais poderosa principalidade, viesse ter toda a Igreja». Hoje no texto: «sempre foi necessário que à Igreja Romana, por causa da sua mais alta preeminência, acorresse toda a Igreja, isto é, os fiéis de toda parte».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«por causa da sua mais alta preeminência, acorresse toda a Igreja», como está",
+     "nota": "Igual à *Satis cognitum* no substantivo; claro em português. O temático passa a usar a mesma forma.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«por causa da sua mais poderosa principalidade, viesse ter toda a Igreja», como o temático",
+     "nota": "Mais perto da letra (*potentior*, *principalitas*), mas «principalidade» é palavra rara; a *Satis cognitum* teria de mudar junto."
+    },
+    {
+     "id": "c",
+     "texto": "«por causa da sua autoridade mais poderosa, se unisse toda a Igreja»",
+     "nota": "Mais livre: «autoridade» interpreta *principalitas*, que os estudiosos discutem; também obrigaria a mudar a *Satis cognitum*."
+    }
+   ]
+  },
+  {
+   "id": "prima-salus",
+   "titulo": "Cap. IV, a fórmula de Hormisdas *prima salus est, rectae fidei regulam custodire*: «A primeira salvação é…» ou «A primeira condição da salvação é…»?",
+   "ref": "Cap. IV",
+   "contexto": "O Concílio cita a profissão de fé do papa Hormisdas, subscrita em Constantinopla IV, que começa assim: «prima salus est, rectae fidei regulam custodire». *Salus* é salvação; o sentido é que o primeiro passo para salvar-se é guardar a regra da fé. Ao pé da letra, em português, «a primeira salvação» soa estranho; as traduções correntes dizem «a primeira condição de salvação». O *Magistério temático* tem «A primeira salvação é guardar a regra da reta fé». Hoje no texto: «A primeira salvação é guardar a regra da reta fé».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«A primeira condição da salvação é guardar a regra da reta fé»",
+     "nota": "Claro, e é a forma corrente em português; acrescenta «condição», que o latim deixa implícita.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«A primeira salvação é guardar a regra da reta fé», como está e como o temático",
+     "nota": "Ao pé da letra; o leitor pode estranhar «primeira salvação»."
+    },
+    {
+     "id": "c",
+     "texto": "«O primeiro passo para a salvação é guardar a regra da reta fé»",
+     "nota": "Também claro, mas mais livre e menos solene."
+    }
+   ]
+  }
+ ]
+}

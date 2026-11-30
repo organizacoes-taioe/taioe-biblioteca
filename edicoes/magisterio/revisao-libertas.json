@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-libertas",
+ "rotulo": "Libertas Praestantissimum (Leão XIII, 1888)",
+ "url": "/biblioteca/igreja-catolica/libertas/",
+ "escolhas": [
+  {
+   "id": "licentia",
+   "titulo": "Em todo o texto, *licentia*, o abuso que o Papa opõe à *libertas*: «licença» ou «licenciosidade»?",
+   "ref": "§ 14-35",
+   "contexto": "A encíclica inteira se apoia na oposição entre a liberdade verdadeira e a *licentia*: os liberais buscam, «com o nome de liberdade, uma licença absurda» (§ 14); a moral independente dá ao homem «uma licença sem limites» (§ 15); da liberdade de imprensa sem freio, «a licença ganhará tanto quanto a liberdade perder: pois a liberdade será tanto maior e mais segura quanto maiores forem os freios da licença» (§ 23); a liberdade de ensino pretende «a licença de ensinar a seu arbítrio» (§ 24). Em português, «licença» tem esse sentido (a «licença dos costumes»), mas hoje lembra primeiro a permissão. Na tradução está «licença».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«licença», como está",
+     "nota": "A palavra do latim e o termo clássico da filosofia moral (liberdade e licença); o contexto, sempre em contraste com a liberdade, não deixa dúvida, e serve também onde o sentido é «permissão abusiva» (§ 24).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«licenciosidade»",
+     "nota": "Inequívoca, mas pesada e repetida dezenas de vezes; fica estranha em «a licenciosidade de ensinar a seu arbítrio»."
+    },
+    {
+     "id": "c",
+     "texto": "«libertinagem»",
+     "nota": "Forte e clara, mas hoje puxa para a moral sexual, que não é o assunto do Papa."
+    }
+   ]
+  },
+  {
+   "id": "promiscua",
+   "titulo": "§ 42, *promiscuam religionum libertatem*: «liberdade indiscriminada de religiões» ou «liberdade promíscua de religiões»?",
+   "ref": "§ 42",
+   "contexto": "Na conclusão o Papa diz que não é lícito pedir, defender ou conceder «a liberdade de pensar, de escrever, de ensinar, e do mesmo modo a liberdade [*promiscuam*] de religiões, como se fossem outros tantos direitos que a natureza tivesse dado ao homem». *Promiscuus* é o que se dá a todos sem distinção (o mesmo texto usa *promiscue* no § 21 e no § 23: direitos dados «indistintamente» a todas as religiões, à verdade e à mentira). O *Magistério temático*, que traduziu este trecho, tem «liberdade promíscua de religiões». Na tradução está «liberdade indiscriminada de religiões».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«liberdade indiscriminada de religiões», como está (e o Magistério temático passa a usá-la)",
+     "nota": "Diz o sentido do latim (a mesma liberdade para todas, sem distinguir a verdadeira das falsas) e combina com o «indistintamente» dos §§ 21 e 23.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«liberdade promíscua de religiões», como no Magistério temático",
+     "nota": "Decalque do latim, usado em traduções antigas; em português, «promíscuo» hoje soa sobretudo no sentido sexual, e o leitor pode estranhar."
+    },
+    {
+     "id": "c",
+     "texto": "«liberdade para todas as religiões, sem distinção»",
+     "nota": "A mais clara, mas desfaz a fórmula curta, que é a citada (DH 3252)."
+    }
+   ]
+  }
+ ]
+}

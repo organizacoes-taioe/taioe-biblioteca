@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-sacra-tridentina-synodus",
+ "rotulo": "Sacra Tridentina Synodus (Congregação do Concílio, São Pio X, 1905)",
+ "url": "/biblioteca/igreja-catolica/sacra-tridentina-synodus/",
+ "escolhas": [
+  {
+   "id": "recta-mens",
+   "titulo": "*Recta mens* (normas 1, 2 e 5), a segunda condição para a comunhão cotidiana: «intenção reta» ou «reta disposição de espírito»?",
+   "ref": "normas 1, 2 e 5",
+   "contexto": "É o termo-chave do decreto, ao lado do estado de graça: quem está em graça e se aproxima *cum recta piaque mente* não pode ser afastado da comunhão; a norma 2 define a *recta mens*: não ir por costume, vaidade ou respeito humano, mas para agradar a Deus, unir-se a ele e remediar as próprias fraquezas. «Intenção reta» é a forma consagrada em português (catecismos, manuais, o *Quam singulari* e o Magistério temático); mas *mens* diz mais que «intenção»: é a disposição interior inteira. Hoje no site: «intenção reta» (norma 1: «intenção reta e piedosa»).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«intenção reta», como está",
+     "nota": "A forma consagrada, igual ao Magistério temático e ao resumo que o *Quam singulari* faz deste decreto («a reta intenção»); a norma 2 explica o alcance.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«reta disposição de espírito»",
+     "nota": "Mais perto de *mens*; mas se confunde com as «disposições» de que o decreto trata o tempo todo (*dispositiones*), que são outra coisa."
+    },
+    {
+     "id": "c",
+     "texto": "«mente reta»",
+     "nota": "Literal; em português soa a «pensamento correto», e não a intenção."
+    }
+   ]
+  },
+  {
+   "id": "propositio-baii",
+   "titulo": "*Propositio Baii*: o decreto atribui a Baio a proposição do «amor de Deus puríssimo», condenada em 1690, que é jansenista. Corrigir ou deixar?",
+   "ref": "exposição, parágrafo «Ad haec Sancta Sedes…»",
+   "contexto": "O decreto de Alexandre VIII de 7 de dezembro de 1690 (*Sanctissimus Dominus noster*) condenou 31 proposições dos jansenistas; a 23ª é a que exige, para comungar, um amor de Deus «puríssimo e sem mistura alguma». Baio (Michel de Bay, †1589) foi condenado por Pio V em 1567, noutro documento. As duas edições oficiais (ASS 1905 e AAS 1910) trazem «propositio Baii». A nossa regra é não mexer no texto do documento; o Magistério temático também traduziu como está. Hoje no site: «a proposição de Baio».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a proposição de Baio», como está, sem nada acrescentar",
+     "nota": "Fiel ao texto oficial; o erro é do próprio decreto e fica registrado nas notas do tradutor.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a proposição de Baio» e uma nota geral da Biblioteca explicando que é jansenista",
+     "nota": "Esclarece o leitor sem mexer no texto; a nota passaria pelo lote de notas gerais em `/admin/notas/`."
+    },
+    {
+     "id": "c",
+     "texto": "«uma proposição jansenista»",
+     "nota": "Corrige o fato, mas emenda o documento oficial contra as duas edições."
+    }
+   ]
+  }
+ ]
+}

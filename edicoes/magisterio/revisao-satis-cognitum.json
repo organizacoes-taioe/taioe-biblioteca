@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-satis-cognitum",
+ "rotulo": "Satis Cognitum (Leão XIII, 1896)",
+ "url": "/biblioteca/igreja-catolica/satis-cognitum/",
+ "escolhas": [
+  {
+   "id": "unica-una",
+   "titulo": "§ 4-6, *unica* e *una*: «única» e «una», ou «uma só» nos dois casos?",
+   "ref": "§ 6, primeira frase («Mas aquele que a fundou única fundou-a também una»)",
+   "contexto": "O Papa distingue duas coisas: que a Igreja de Cristo é *unica* (só existe uma, § 4-5) e que é *una* (unida em si, com todos os seus membros ligados, § 6 em diante). A frase que passa de uma à outra: «At vero qui *unicam* condidit, is idem condidit *unam*». Em português, «uma só» serve para as duas e apagaria a distinção. Hoje no site: «Mas aquele que a fundou única fundou-a também _una_»; e, no § 4, «é necessário que ela seja única em todas as terras». O *Magistério temático* (eixo 7) já usa «única» e «una» nesses trechos.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«única» para *unica* e «una» para *una*, como está",
+     "nota": "Guarda a distinção do Papa com duas palavras correntes; «una» é a do Credo («Creio na Igreja una»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«uma só» para *unica* e «unida» para *una* («fundou-a uma só e fundou-a também unida»)",
+     "nota": "Mais claro para quem não conhece o Credo, mas perde o eco de «una» e muda o termo teológico."
+    }
+   ]
+  },
+  {
+   "id": "principalitas",
+   "titulo": "§ 13, Santo Ireneu, *propter potiorem principalitatem necesse est omnem convenire Ecclesiam*: como traduzir?",
+   "ref": "§ 13, a citação de Ireneu («Muito ilustre é o de Ireneu…»)",
+   "contexto": "É uma das frases mais citadas sobre o primado romano (*Contra as heresias* III, 3, 2), e das mais discutidas: *potior principalitas* pode ser a preeminência, a autoridade ou a origem mais antiga da Igreja romana; *convenire*, «concordar» ou «acorrer». O Papa a cita como prova da autoridade de Roma, e a versão inglesa do site diz «on account of its preeminent authority… be in concord». Hoje no site: «_Pois com esta Igreja_, diz, _por causa da sua mais alta preeminência, é necessário que concorde toda Igreja_».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«por causa da sua mais alta preeminência, é necessário que concorde toda Igreja», como está",
+     "nota": "Dá o sentido que o Papa tira do texto, em palavras correntes.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«por causa da sua principalidade mais poderosa, é necessário que concorde toda Igreja»",
+     "nota": "Decalca o latim, como fazem algumas traduções de Ireneu, mas «principalidade» é palavra rara."
+    },
+    {
+     "id": "c",
+     "texto": "«por causa da sua autoridade mais poderosa, é necessário que toda Igreja esteja de acordo»",
+     "nota": "Mais explícita, mas troca a palavra que o texto usa por uma interpretação."
+    }
+   ]
+  }
+ ]
+}

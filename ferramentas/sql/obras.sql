@@ -1207,6 +1207,7 @@ insert into biblioteca.obras (obra, titulo) values
   ('igreja-catolica/rerum-novarum', 'Rerum Novarum'),
   ('igreja-catolica/sacra-tridentina-synodus', 'Sacra Tridentina Synodus'),
   ('igreja-catolica/sacrorum-antistitum', 'Sacrorum Antistitum'),
+  ('igreja-catolica/satis-cognitum', 'Satis Cognitum'),
   ('igreja-catolica/spiritus-paraclitus', 'Spiritus Paraclitus'),
   ('igreja-catolica/studiorum-ducem', 'Studiorum Ducem'),
   ('igreja-catolica/tra-le-sollecitudini', 'Tra le sollecitudini'),

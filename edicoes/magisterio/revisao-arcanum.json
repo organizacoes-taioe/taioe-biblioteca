@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-arcanum",
+ "rotulo": "Arcanum Divinae Sapientiae (Leão XIII, 1880)",
+ "url": "/biblioteca/igreja-catolica/arcanum/",
+ "escolhas": [
+  {
+   "id": "sacramentum-magnum",
+   "titulo": "§ 9, Ef 5,32 *Sacramentum hoc magnum est*: «Este sacramento é grande» ou «Este mistério é grande»?",
+   "ref": "§ 9",
+   "contexto": "O Papa cita Ef 5,25-32 e logo diz que, por estas causas, o matrimônio «extitit *sacramentum magnum*, *honorabile in omnibus*»: o argumento é que Cristo elevou o matrimônio a Sacramento. O latim da Vulgata diz *sacramentum*; as Bíblias de hoje traduzem do grego *mystérion*, «mistério». A *Casti Connubii*, já no site, cita a mesma expressão como «mistério grande» (§ 80 da nossa tradução). Hoje no texto: «Este sacramento é grande: eu digo, porém, em Cristo e na Igreja» e «o matrimônio tornou-se _sacramento grande_, _honroso em tudo_».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sacramento» aqui e também na *Casti Connubii* (que passa a dizer «sacramento grande»)",
+     "nota": "Segue a palavra que o Papa cita e sobre a qual raciocina; as duas encíclicas ficam iguais.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sacramento» aqui; a *Casti Connubii* fica com «mistério grande»",
+     "nota": "Não mexe no que está no ar, mas as duas encíclicas traduzem a mesma citação de modos diferentes."
+    },
+    {
+     "id": "c",
+     "texto": "«mistério» nas duas («Este mistério é grande», «mistério grande»)",
+     "nota": "A forma das Bíblias atuais; perde o elo, claro no latim, entre a citação e o Sacramento de que fala o Papa."
+    }
+   ]
+  },
+  {
+   "id": "principes",
+   "titulo": "*principes*, *principes reipublicae* (os que detêm o poder civil): «governantes» ou «príncipes»?",
+   "ref": "§ 4, 7, 17, 19-24, 37",
+   "contexto": "A encíclica fala o tempo todo dos *principes* (*principes reipublicae*, *principes civitatis*), os que detêm o poder civil, a quem os regalistas queriam entregar o contrato matrimonial. A nossa convenção do Magistério traduz por «governantes» e deixa «príncipes» só quando se trata de reis e imperadores (assim ficaram os imperadores do § 22 e os reis do § 34). O *Magistério temático*, que já traduziu os §§ 5, 9, 13, 23 e 24, diz «príncipes do Estado». Hoje no texto (§ 23): «entregar o contrato ao poder e ao arbítrio dos governantes do Estado».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«governantes» («governantes do Estado»), como está; o *Magistério temático* passa a copiar daqui",
+     "nota": "Segue a convenção e a leitura de hoje: o Papa fala de qualquer poder civil, também das repúblicas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«príncipes» («príncipes do Estado»), como no *Magistério temático*",
+     "nota": "Mais perto da palavra latina e do tom do século XIX, mas soa a monarquia onde o Papa fala do Estado em geral."
+    }
+   ]
+  }
+ ]
+}

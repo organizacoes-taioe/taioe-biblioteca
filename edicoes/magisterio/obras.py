@@ -163,9 +163,87 @@ DOCS = {
         'Leão XIII', '18 de novembro de 1893', 1893, 'latim', 'la', 'ASS 26 (1893-1894), p. 269-292',
         'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_18111893_providentissimus-deus.html',
         'https://www.vatican.va/archive/ass/documents/ASS-26-1893-94-ocr.pdf'),
+    'libertas': ('Libertas Praestantissimum', 'Sobre a liberdade humana', 'Carta encíclica', 'Leão XIII',
+        '20 de junho de 1888', 1888, 'latim', 'la', 'ASS 20 (1887-1888), p. 593-613',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_20061888_libertas.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-20-1887-ocr.pdf'),
+    'in-plurimis': ('In Plurimis', 'Sobre a abolição da escravidão no Brasil', 'Carta encíclica', 'Leão XIII',
+        '5 de maio de 1888', 1888, 'latim', 'la', 'ASS 20 (1887-1888), p. 545-559',
+        'https://www.vatican.va/content/leo-xiii/la/letters/documents/hf_l-xiii_let_18880505_in-plurimis.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-20-1887-ocr.pdf'),
+    'arcanum': ('Arcanum Divinae Sapientiae', 'Sobre o matrimônio cristão', 'Carta encíclica', 'Leão XIII',
+        '10 de fevereiro de 1880', 1880, 'latim', 'la', 'ASS 12 (1879-1880), p. 385-402',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_10021880_arcanum.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-12-1879-ocr.pdf'),
+    'aeterni-patris': ('Aeterni Patris', 'Sobre a restauração da filosofia cristã', 'Carta encíclica', 'Leão XIII',
+        '4 de agosto de 1879', 1879, 'latim', 'la', 'ASS 12 (1879), p. 97-115',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_04081879_aeterni-patris.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-12-1879-ocr.pdf'),
+    'pastor-aeternus': ('Pastor Aeternus', 'Sobre a Igreja de Cristo: o primado e a infalibilidade do Papa',
+        'Constituição dogmática', 'Concílio Vaticano I',
+        '18 de julho de 1870', 1870, 'latim', 'la', 'ASS 6 (1870-1871), p. 40-47',
+        'https://www.vatican.va/archive/hist_councils/i-vatican-council/documents/vat-i_const_18700718_pastor-aeternus_la.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-06-1870-71-ocr.pdf'),
+    'dei-filius': ('Dei Filius', 'Constituição dogmática sobre a fé católica', 'Constituição dogmática',
+        'Concílio Vaticano I', '24 de abril de 1870', 1870, 'latim', 'la', 'ASS 5 (1869-1870), p. 481-493',
+        'https://www.vatican.va/archive/hist_councils/i-vatican-council/documents/vat-i_const_18700424_dei-filius_la.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-05-1869-70-ocr.pdf'),
+    'quanta-cura': ('Quanta Cura', 'Sobre os principais erros do nosso tempo, com o Syllabus', 'Carta encíclica',
+        'Pio IX', '8 de dezembro de 1864', 1864, 'latim', 'la', 'ASS 3 (1867), p. 160-176',
+        'https://www.vatican.va/content/pius-ix/la/documents/encyclica-quanta-cura-8-decembris-1864.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-03-1867-ocr.pdf'),
+    'ineffabilis-deus': ('Ineffabilis Deus', 'Sobre a Imaculada Conceição da Virgem Maria', 'Carta apostólica', 'Pio IX',
+        '8 de dezembro de 1854', 1854, 'latim', 'la', 'Pii IX P. M. Acta, parte I, vol. 1, p. 597-619', None,
+        'https://archive.org/details/cihm_93378'),
+    'qui-pluribus': ('Qui Pluribus', 'Sobre a fé e a religião', 'Carta encíclica', 'Pio IX',
+        '9 de novembro de 1846', 1846, 'latim', 'la', 'Atti del Sommo Pontefice Pio IX, vol. I, p. 4-24', None,
+        'https://archive.org/details/atti-del-sommo-pontefice-pio-ix-feliceme'),
+    'in-supremo-apostolatus': ('In Supremo Apostolatus', 'Contra o comércio de escravos', 'Carta apostólica', 'Gregório XVI',
+        '3 de dezembro de 1839', 1839, 'latim', 'la', 'vol. 2 (1901), n. CCLVII, p. 387-388', None,
+        'https://archive.org/details/actagregoriipapa0002vinc'),
+    'mirari-vos': ('Mirari Vos', 'Sobre os erros do tempo', 'Carta encíclica', 'Gregório XVI',
+        '15 de agosto de 1832', 1832, 'latim', 'la', 'ASS 4 (1868), p. 336-345',
+        'https://www.vatican.va/content/gregorius-xvi/en/documents/encyclica-mirari-vos-15-augusti-1832.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-04-1868-ocr.pdf'),
+    'vix-pervenit': ('Vix Pervenit', 'Sobre a usura e outros lucros injustos', 'Carta encíclica', 'Bento XIV',
+        '1º de novembro de 1745', 1745, 'latim', 'la', 'Bullarium, t. I (Veneza, 1754), const. CXLIII, p. 353-355', None,
+        'https://archive.org/details/bub_gb_tcu6AnCfsqsC'),
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
+BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que não estão nas _Acta_ (AAS e ASS)
+    'ineffabilis-deus': (
+        'O texto de base é o latim oficial, publicado nas _Pii IX Pontificis Maximi Acta_ (parte I, vol. 1, '
+        'p. 597-619); como o site da Santa Sé não tem o texto latino e esse volume não está em fac-símile livre, '
+        'seguimos duas edições de 1855, a de Roma, em latim e francês, e a de Baltimore, conferidas uma com a '
+        'outra (da de Baltimore vêm a grafia e os parágrafos). ',
+        [{'nome': 'Litterae apostolicae de dogmatica definitione Immaculatae Conceptionis (Roma, 1855)',
+          'url': 'https://archive.org/details/cihm_93378', 'nota': 'latim e francês, em fac-símile'},
+         {'nome': 'Official documents connected with the definition of the dogma of the Immaculate Conception '
+                  '(Baltimore, 1855)',
+          'url': 'https://archive.org/details/DogmaOfTheImmaculateConception', 'nota': 'o latim, em fac-símile'}]),
+    'qui-pluribus': (
+        'O texto de base é o latim dos _Atti del Sommo Pontefice Pio IX_ (vol. I, p. 4-24), transcrito das '
+        'imagens do volume (o site da Santa Sé só tem a encíclica em italiano). ',
+        [{'nome': 'Atti del Sommo Pontefice Pio IX, vol. I, p. 4-24',
+          'url': 'https://archive.org/details/atti-del-sommo-pontefice-pio-ix-feliceme',
+          'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Acta SS. D. N. Pii PP. IX ex quibus excerptus est Syllabus (Roma, 1865), p. 3-17',
+          'url': 'https://archive.org/details/actassdnpiippix00piusgoog', 'nota': 'a edição usada na conferência'}]),
+    'in-supremo-apostolatus': (
+        'O texto de base é o latim das _Acta Gregorii Papae XVI_ (vol. 2, Roma, 1901, n. CCLVII, p. 387-388), '
+        'transcrito das imagens do volume (o site da Santa Sé só tem o documento em italiano). ',
+        [{'nome': 'Acta Gregorii Papae XVI, vol. 2 (Roma, 1901), n. CCLVII, p. 387-388',
+          'url': 'https://archive.org/details/actagregoriipapa0002vinc', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Letters of the late Bishop England to the Hon. John Forsyth (Baltimore, 1844), p. vii-viii',
+          'url': 'https://archive.org/details/lettersoflatebis00engl_0',
+          'nota': 'a impressão romana de 1840, em fac-símile, usada na conferência'}]),
+    'vix-pervenit': (
+        'O texto de base é o latim do _Bullarium_ de Bento XIV (t. I, Veneza, 1754, const. CXLIII, p. 353-355), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o texto). ',
+        [{'nome': 'Bullarium de Bento XIV, t. I (Veneza, 1754), const. CXLIII, p. 353-355',
+          'url': 'https://archive.org/details/bub_gb_tcu6AnCfsqsC', 'nota': 'o texto de base, em fac-símile'}]),
+}
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
                        'marca à margem. As normas I a VIII são numeradas no próprio texto.'),
@@ -184,6 +262,26 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                           'por isso não há marca à margem.'),
     'mit-brennender-sorge': ('Os números dos parágrafos são os do texto alemão do site da Santa Sé (as _Acta_ não '
                              'numeram; a versão inglesa junta parágrafos e vai só até 43).'),
+    'in-plurimis': ('O documento não numera os parágrafos, e o site do Vaticano não o tem em outra língua; '
+                    'por isso não há marca à margem.'),
+    'pastor-aeternus': ('A constituição não numera os parágrafos, e o site do Vaticano não a tem em inglês; ela se '
+                        'divide num proêmio e em quatro capítulos, cada um com o seu cânon, e é por eles que se cita. '
+                        'Por isso não há marca à margem.'),
+    'dei-filius': ('Os capítulos (I a IV) e os cânones, numerados dentro de cada um dos quatro grupos, são os do '
+                   'próprio documento; por isso não há marca à margem.'),
+    'quanta-cura': ('A encíclica não numera os parágrafos, e o site do Vaticano não a tem em outra língua; por isso não '
+                    'há marca à margem. As 80 proposições do _Syllabus_ têm os números do próprio documento (I a '
+                    'LXXX), e depois de cada uma vêm os atos de Pio IX em que o erro foi condenado.'),
+    'ineffabilis-deus': ('A bula não numera os parágrafos, e o site do Vaticano não a tem em latim nem em inglês; '
+                         'por isso não há marca à margem.'),
+    'qui-pluribus': ('A pequena marca à margem dá a numeração dos parágrafos mais usada nas citações, a da versão '
+                     'inglesa corrente (o site do Vaticano não tem a encíclica em inglês).'),
+    'in-supremo-apostolatus': ('O documento não numera os parágrafos, e o site do Vaticano não o tem em inglês, cuja '
+                               'numeração seguimos nos outros documentos; por isso não há marca à margem.'),
+    'mirari-vos': ('A pequena marca à margem dá a numeração dos parágrafos mais usada nas citações, a da tradução '
+                   'inglesa corrente (o site do Vaticano não tem versão inglesa deste documento).'),
+    'vix-pervenit': ('Os números à margem (1 a 11) são os dos parágrafos no _Bullarium_ de Bento XIV; o primeiro '
+                     'parágrafo não tem número. Os das cinco proposições (I a V) são do próprio texto.'),
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -238,8 +336,69 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
     'lamentabili': ('Decreto do Santo Ofício (a Sagrada Congregação da Romana e Universal Inquisição), de 3 de '
                     'julho de 1907, aprovado e confirmado por São Pio X no dia seguinte, com as 65 proposições '
                     'condenadas dos modernistas.'),
+    'libertas': ('Carta encíclica de Leão XIII, de 20 de junho de 1888, sobre a liberdade humana: o que é a '
+                 'liberdade natural e a moral, por que a lei, longe de a tirar, é a sua guarda, e como a lei '
+                 'humana depende da lei eterna. Depois, o Papa examina o liberalismo e as liberdades modernas '
+                 '(de culto, de palavra e de imprensa, de ensino, de consciência), o que nelas é verdadeiro e '
+                 'o que é falso, e até onde a Igreja pode tolerá-las.'),
+    'in-plurimis': ('Carta encíclica de Leão XIII aos bispos do Brasil, de 5 de maio de 1888, oito dias antes da Lei '
+                    'Áurea: o Papa se alegra com a libertação dos escravos no Brasil, mostra que a escravidão contraria '
+                    'o que Deus estabeleceu no princípio e como a Igreja, desde os Apóstolos, a abrandou e combateu, '
+                    'denuncia o tráfico de escravos que ainda se fazia por terra na África e pede aos bispos que a '
+                    'abolição se faça em paz, com conselhos aos libertos.'),
+    'arcanum': ('Carta encíclica de Leão XIII, de 10 de fevereiro de 1880, sobre o matrimônio cristão: instituído '
+                'por Deus, uno e perpétuo, corrompido entre os pagãos, restaurado por Cristo, que o elevou a '
+                'Sacramento e confiou a sua disciplina à Igreja. Entre cristãos o contrato não se separa do '
+                'sacramento, e por isso o poder sobre o matrimônio não passou ao Estado. O Papa mostra os males do '
+                'divórcio e pede aos bispos que instruam os fiéis e os noivos.'),
+    'aeterni-patris': ('Carta encíclica de Leão XIII, de 4 de agosto de 1879, sobre a restauração da filosofia cristã '
+                       'nas escolas católicas: o que a filosofia bem usada faz pela fé (prepara o caminho para ela, '
+                       'dá à teologia a forma de ciência e a defende) e o que a fé faz pela razão, a história da '
+                       'filosofia cristã, dos Apologistas aos Escolásticos, e o lugar de Santo Tomás de Aquino, que o '
+                       'Papa manda restabelecer nas escolas, tirando a sua doutrina das próprias fontes.'),
+    'pastor-aeternus': ('Primeira constituição dogmática sobre a Igreja de Cristo, aprovada pelo Concílio Vaticano I '
+                        'na sessão de 18 de julho de 1870 e promulgada por Pio IX: o primado de jurisdição que Cristo '
+                        'deu a Pedro, a sua perpetuidade nos Romanos Pontífices e a natureza desse poder, pleno, '
+                        'ordinário e imediato sobre toda a Igreja; no último capítulo, a definição da infalibilidade '
+                        'do Papa quando fala _ex cathedra_.'),
+    'dei-filius': ('Constituição dogmática do Concílio Vaticano I, promulgada por Pio IX na sessão III, em 24 de '
+                   'abril de 1870, sobre a fé católica: Deus criador, distinto do mundo; a revelação e a '
+                   'Escritura; a fé, dom de Deus e ato livre, razoável pelos sinais que a acompanham; e a relação '
+                   'entre a fé e a razão, que nunca se contradizem. Cada capítulo tem os seus cânones, com anátema.'),
+    'quanta-cura': ('Carta encíclica de Pio IX, de 8 de dezembro de 1864, que condena os erros do tempo sobre a '
+                    'religião e a sociedade (a sociedade governada sem levar em conta a religião, a liberdade de '
+                    'consciência e de culto como direito de todo homem, a Igreja sujeita ao poder civil) e concede um '
+                    'jubileu para 1865. Com ela foi enviado aos bispos o _Syllabus_, a lista dos 80 erros já '
+                    'condenados em atos anteriores do Papa, em dez seções, cada um com a referência ao ato de onde vem.'),
+    'ineffabilis-deus': ('Carta apostólica de Pio IX, em forma de bula, de 8 de dezembro de 1854, que define o dogma '
+                         'da Imaculada Conceição. O Papa mostra a doutrina na liturgia e nos atos dos seus '
+                         'predecessores, no Concílio de Trento, na Escritura lida pelos Padres e no modo de falar '
+                         'da Igreja antiga; conta a consulta aos bispos do mundo inteiro e declara revelado por Deus '
+                         'que a Virgem Maria, no primeiro instante da sua conceição, foi preservada de toda mancha do '
+                         'pecado original.'),
+    'qui-pluribus': ('Carta encíclica de Pio IX, de 9 de novembro de 1846, a primeira do pontificado: contra os que '
+                     'opõem a razão à fé e querem fazer a religião progredir como uma filosofia, contra a indiferença '
+                     'em matéria de religião, as sociedades secretas, as sociedades bíblicas e o comunismo; e, aos '
+                     'Bispos, a defesa da fé, a união com a Sé de Pedro, a santidade e a formação do clero.'),
+    'in-supremo-apostolatus': ('Carta apostólica de Gregório XVI, em forma de breve, de 3 de dezembro de 1839, contra o '
+                               'comércio de escravos: o Papa lembra como a fé cristã aliviou e, em muitos povos, extinguiu '
+                               'a escravidão, e as condenações dos seus predecessores, e proíbe a todos os cristãos reduzir '
+                               'à escravidão índios, negros ou outros homens e exercer ou defender como lícito o comércio '
+                               'dos negros.'),
+    'mirari-vos': ('Carta encíclica de Gregório XVI a todos os bispos, de 15 de agosto de 1832, sobre os males do '
+                   'tempo: o indiferentismo religioso e a «liberdade de consciência» que dele nasce, a liberdade de '
+                   'imprensa, a revolta contra os príncipes e a separação entre a Igreja e o Estado; o Papa defende '
+                   'também o celibato do clero e a indissolubilidade do matrimônio. Escrita no tempo das ideias de '
+                   'Lamennais, que não nomeia, foi reimpressa em 1868 nas _Acta Sanctae Sedis_, porque a _Quanta '
+                   'cura_ de Pio IX a cita.'),
+    'vix-pervenit': ('Carta encíclica de Bento XIV aos bispos da Itália, de 1º de novembro de 1745, sobre a usura. '
+                     'Depois de ouvir cardeais, teólogos e canonistas, o Papa aprova cinco proposições: é usura '
+                     'exigir, só em razão do empréstimo (o mútuo), qualquer coisa além do capital, por pequena que '
+                     'seja e por rico que seja quem recebe o empréstimo; isso não exclui títulos de outra natureza '
+                     'nem outros contratos justos, com os quais o dinheiro pode dar lucro honesto. No fim, dá aos '
+                     'bispos regras para a pregação e o conselho nessa matéria.'),
 }
-SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus'}  # documentos sem notas próprias
+SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -341,18 +500,105 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                               '_Acta_, foi corrigida (nota 63: o Salmo CXVIII, não o XVIII).'),
     'lacrimabili-statu': ('Os erros evidentes da leitura do PDF (OCR), uma dúzia, foram corrigidos pela gramática; '
                           'nenhum muda o sentido.'),
+    'libertas': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros dele; '
+                 'os evidentes (uns quarenta de palavra e uns quinze de pontuação) foram corrigidos pela gramática e por outra edição das '
+                 'cartas de Leão XIII. '
+                 'As referências, que o site põe entre parênteses no corpo do texto, voltaram a ser notas, como '
+                 'nas _Acta_, numeradas em sequência. Três correções mudam o sentido: no § 44, a Igreja não '
+                 'rejeita «nenhuma» (_nullum_) forma de governo, onde o site tem _ullum_; e no § 18 e no § 30, '
+                 '«entrar em conflito» (_confligere_, _confligitur_), onde o site tem _confugere_ e _confugitur_ '
+                 '(«refugiar-se»). Na nota 2, a referência a Santo Agostinho, que as _Acta_ dão como n. 11, '
+                 'foi corrigida para n. 15.'),
+    'in-plurimis': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os seus erros '
+                    '(uns cinquenta), que foram corrigidos por outra edição da época, a da Desclée (_Allocutiones, '
+                    'epistolae, constitutiones_, vol. III), pela gramática e pelos textos citados. Duas correções '
+                    'mudam o sentido: «não só não recusou» (_non modo non_), onde falta um «não», e o modo «pagão» '
+                    '(_ethnicam_) de tratar os escravos, onde o site tem _ethicam_. As referências, que o site põe '
+                    'entre parênteses no corpo do texto, voltaram a ser notas, como nas _Acta_, numeradas em sequência, '
+                    'com a nota 1, que o site não tem; e duas datas erradas das notas, também nas _Acta_, foram '
+                    'corrigidas (notas 25 e 26).'),
+    'arcanum': ('A transcrição do site vem do mesmo reconhecimento de texto (OCR) das _Acta_ e repete os erros '
+                'dele; os evidentes (uns cinquenta) foram corrigidos pela gramática, pelos textos citados e por outra '
+                'edição da época, a da Desclée (_Allocutiones, epistolae, constitutiones_, vol. I). As referências, '
+                'que o site põe entre parênteses no corpo do texto, voltaram a ser notas, como nas _Acta_, numeradas '
+                'em sequência, e os parágrafos são os das _Acta_. Uma correção muda o sentido: no § 6, entre os '
+                'hebreus era lícito a cada homem ter «mais de uma» esposa (_plus una_), como na edição da Desclée, '
+                'onde o site e as _Acta_ têm _plus non_.'),
+    'aeterni-patris': ('O site e o PDF das _Acta_ vêm da mesma leitura por OCR, com uns oitenta erros; foram corrigidos '
+                       'pela gramática, pelos textos citados e pela edição das _Acta Leonis XIII_ (vol. I, Roma, 1881), '
+                       'e as referências, que o site põe entre parênteses no corpo do texto, voltaram a ser notas, como '
+                       'nas _Acta_, numeradas em sequência. Três correções mudam o sentido: no § 8, a razão como serva '
+                       'que pode «servir» (_famulari_) às doutrinas celestes, onde o OCR lia _familiari_; no § 5, a '
+                       '«invicta» (_invictamque_) estabilidade da Igreja, onde lia _incidamque_; e no § 4, «proveito e '
+                       'utilidade» (_utilitatemque_) da doutrina revelada, onde lia _unitatemque_.'),
+    'pastor-aeternus': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros '
+                        'dele; os evidentes (uns quinze, quase todos nas notas) foram corrigidos pela gramática e pela '
+                        'edição das atas do Concílio (_Acta et decreta sacrosancti et oecumenici Concilii Vaticani_, '
+                        'Friburgo, 1871, p. 181-187), de onde vêm também o título completo e a data no fim, que o site '
+                        'e as _Acta_ não trazem. No capítulo III, o site repetia o fim do cânon anterior. As '
+                        'referências, que o site põe entre parênteses no corpo do texto, voltaram a ser notas, como '
+                        'nas _Acta_, numeradas em sequência. Uma correção muda o sentido: no proêmio, os fiéis '
+                        '«unidos» (_continerentur_) pelo vínculo da fé e da caridade, onde o site e as _Acta_ têm '
+                        '_contuerentur_ («contemplassem»); e uma referência errada foi corrigida (nota 7: a carta XI '
+                        'de Santo Ambrósio, não a XL).'),
+    'dei-filius': ('A transcrição do site vem do reconhecimento de texto das _Acta_ e repete os erros dele; os '
+                   'evidentes (uns vinte) foram corrigidos pela gramática e pelo texto corrente da constituição. '
+                   'As referências, que o site põe entre parênteses no texto, voltaram a ser notas, como nas '
+                   '_Acta_, numeradas em sequência, e os parágrafos são os das _Acta_. Três correções mudam o '
+                   'sentido: no cap. III, «pôr em dúvida essa mesma fé» (_fidem eandem_), onde o site tem _idem '
+                   'eandem_; no cap. IV, «a pretexto de uma inteligência mais alta» (_altioris intelligentiae_), '
+                   'onde tem _altior_; e no cânon 3 do grupo II, «elevado» (_evehi_), onde tem _evelli_ '
+                   '(«arrancado»).'),
+    'quanta-cura': ('As _Acta_ trazem a encíclica só até o pedido de orações, e o _Syllabus_ inteiro; o resto da '
+                    'encíclica foi conferido com duas edições latinas de 1865 e 1869. Os erros de digitação do site '
+                    '(uns cinquenta) foram corrigidos, e o _Syllabus_, que o site dá pelo texto do Denzinger, voltou ao '
+                    'das _Acta_. Algumas correções mudam o sentido: na encíclica, tirar «aos cidadãos e à Igreja» '
+                    '(_civibus et Ecclesiae_) a faculdade de dar esmolas, onde o site tem «aos cidadãos da Igreja»; no '
+                    '_Syllabus_, a nota inteira depois da proposição LXXVI, que o site resume, e a fonte da proposição '
+                    'LXXX, a alocução _Iamdudum cernimus_, de 18 de março de 1861 (o site dá outra).'),
+    'ineffabilis-deus': ('Os erros da leitura do texto (OCR), uns trinta, foram corrigidos pela comparação das duas; um deles '
+                         'muda o sentido: entre as penas da constituição de Alexandre VII citada na bula, a '
+                         '«inabilidade perpétua para pregar» (_ad concionandum_), onde a leitura dava _ad '
+                         'condonandum_ («para perdoar»). As duas edições têm os mesmos parágrafos e a mesma nota.'),
+    'qui-pluribus': ('Os erros evidentes da leitura digital (uns oitenta) foram corrigidos pela gramática e pela '
+                     'edição romana de 1865 (_Acta SS. D. N. Pii PP. IX_); as notas, que recomeçam a cada página, '
+                     'vão numeradas em sequência. Duas referências do próprio original estavam trocadas e foram '
+                     'acertadas: o «obséquio racional» é de Rm 12,1, e «não há poder que não venha de Deus», de '
+                     'Rm 13,1-2.'),
+    'in-supremo-apostolatus': ('As _Acta_, que tiraram o texto de uma coleção da Propaganda Fide, perdem um pedaço da frase '
+                               'central e três notas; restituímos tudo pela impressão romana de 1840 (_Typis Collegii '
+                               'Urbani_) e pelo Denzinger-Hünermann (DH 2745-2746), e pelas mesmas fontes corrigimos três '
+                               'erros evidentes. A restituição muda o sentido: ninguém ouse «maltratar injustamente índios, '
+                               'negros ou outros homens semelhantes» (_Indos, Nigritas, seu alios huiusmodi homines iniuste '
+                               'vexare_), onde as _Acta_ têm só _vexare_, sem objeto.'),
+    'mirari-vos': ('A transcrição do site foi conferida com as _Acta_ e com outra edição do século XIX, a de '
+                   'Bolduque (Holanda); os erros evidentes (uns quarenta) foram '
+                   'corrigidos. Três mudam o sentido: no § 16, os que chegam a «proclamar» (_ut eam praedicent_) '
+                   'que a censura repugna ao direito, onde o site tem _et eam praecident_; no § 18, São Maurício '
+                   'e os seus soldados preferem «morrer a matar» (_occidere_), onde o site tem _occidi_; e, no '
+                   'mesmo parágrafo, Tertuliano diz «Somos de ontem» (_Hesterni_), como no _Apologético_ e na '
+                   'edição de Bolduque, onde o site e as _Acta_ têm _Externi_ («estrangeiros»).'),
+    'vix-pervenit': ('O texto foi conferido com a reimpressão de Prato (1845) e com o da '
+                     'Wikisource latina. Quatro erros de impressão foram corrigidos (por exemplo, _concedito_ por '
+                     '_concredito_, «confiado», no § 11); nenhum muda o sentido.'),
 }
 
 
 def meta(doc):
     tit, sub, tipo, papa, data, ano, lingua, cod, citacao, url, pdf = DOCS[doc]
-    acta = ACTA[citacao[:3]]
     numeracao = NUMERACAO.get(doc, 'A pequena marca à margem dá a numeração dos parágrafos mais usada nas '
                                    'citações, a da versão inglesa do site do Vaticano.')
     abertura = ABERTURA.get(doc, f'{tipo} de {papa}, de {data}.')
-    texto = (f'**O documento.** {abertura} O texto de base é o {lingua} oficial, publicado nas '
-             f'{acta} ({citacao}), ' + ('na transcrição do site da Santa Sé. ' if url else
-             'transcrito do PDF do volume (o site da Santa Sé não tem página com o texto). ') + CORRECOES.get(doc, ''))
+    if doc in BASE:     # documento anterior às Acta (ou que não está nelas): a frase e as fontes vêm prontas
+        base, fontes = BASE[doc]
+    else:
+        acta = ACTA[citacao[:3]]
+        base = (f'O texto de base é o {lingua} oficial, publicado nas {acta} ({citacao}), ' + (
+                'na transcrição do site da Santa Sé. ' if url else
+                'transcrito do PDF do volume (o site da Santa Sé não tem página com o texto). '))
+        fontes = [{'nome': f'Site da Santa Sé, texto em {lingua}', 'url': url}] * bool(url) + [
+                  {'nome': f'{acta.strip("_")}, {citacao}', 'url': pdf, 'nota': 'o texto oficial, em fac-símile'}]
+    texto = f'**O documento.** {abertura} ' + base + CORRECOES.get(doc, '')
     return {
         'id': doc, 'autor': 'igreja-catolica', 'titulo': tit, 'subtitulo': sub,
         'ano': ano, 'datas': f'{papa}, {ano}', 'genero': 'Magistério', 'grupo': papa, 'documento': True,
@@ -367,10 +613,7 @@ def meta(doc):
                 ', e as notas são as dele. ') + numeracao + '\n\n'
                 f'**O original ao lado.** O botão «{lingua.capitalize()}», no alto da página de leitura, mostra o texto '
                 f'{ADJETIVO[cod]} junto da tradução.'),
-            'fontes': [
-                {'nome': f'Site da Santa Sé, texto em {lingua}', 'url': url}] * bool(url) + [
-                {'nome': f'{acta.strip("_")}, {citacao}', 'url': pdf, 'nota': 'o texto oficial, em fac-símile'},
-            ],
+            'fontes': fontes,
         },
     }
 

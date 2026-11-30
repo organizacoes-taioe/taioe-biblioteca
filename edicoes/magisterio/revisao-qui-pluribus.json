@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-qui-pluribus",
+ "rotulo": "Qui Pluribus (Pio IX, 1846)",
+ "url": "/biblioteca/igreja-catolica/qui-pluribus/",
+ "escolhas": [
+  {
+   "id": "obsequium",
+   "titulo": "§ 7 e § 9, o *obsequium* que a razão presta à fé: «obséquio» nos dois lugares ou «obediência» no segundo?",
+   "ref": "§ 7, § 9",
+   "contexto": "O Papa usa a mesma palavra duas vezes. No § 7, com São Paulo (Rm 12,1): a razão, certa de que Deus falou, deve prestar-lhe «rationabile obsequium». No § 9, a conclusão: a razão «omne eidem fidei obsequium praebeat oportet». É o termo que o Vaticano I retoma na *Dei Filius* («plenum intellectus et voluntatis obsequium»). O *Magistério temático* traduziu «obséquio racional» no § 7 e «plena obediência» no § 9. Hoje no site: «e de Lhe prestar, como sapientissimamente ensina o Apóstolo, _um obséquio racional_» e «deve prestar a essa mesma fé todo o obséquio».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«obséquio» nos dois lugares («um obséquio racional»; «todo o obséquio»), como está",
+     "nota": "A mesma palavra latina fica a mesma em português, e o leitor vê que o § 9 conclui o § 7; é o termo técnico consagrado (Dei Filius). O temático passa a usar «todo o obséquio».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«obséquio racional» no § 7 e «plena obediência» no § 9, como no temático",
+     "nota": "«Obediência» é mais claro para o leitor de hoje, mas perde o laço entre as duas frases e o termo técnico."
+    }
+   ]
+  },
+  {
+   "id": "indifferentia",
+   "titulo": "§ 15, *de cujuslibet religionis indifferentia systema*: «sistema da indiferença em matéria de religião» ou «sistema do indiferentismo religioso»?",
+   "ref": "§ 15",
+   "contexto": "É a passagem mais citada da encíclica (o Syllabus, prop. 16, remete a ela): o sistema segundo o qual tanto faz uma religião como outra, e os homens podem salvar-se no culto de qualquer uma. O latim diz *indifferentia*, «indiferença», e não usa o nome da doutrina, «indiferentismo», que os manuais dão a esta encíclica. Hoje no site: «Para aqui tende o horrendo sistema da indiferença em matéria de religião, sumamente contrário até à própria luz natural da razão».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o sistema da indiferença em matéria de religião», como está",
+     "nota": "Segue a palavra do Papa e diz claramente de que indiferença se trata.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o sistema do indiferentismo religioso»",
+     "nota": "O nome técnico, que o leitor reconhece; mas o Papa não o usa aqui."
+    },
+    {
+     "id": "c",
+     "texto": "«o sistema da indiferença de qualquer religião»",
+     "nota": "Mais literal (*cujuslibet religionis*), porém pouco claro em português."
+    }
+   ]
+  }
+ ]
+}

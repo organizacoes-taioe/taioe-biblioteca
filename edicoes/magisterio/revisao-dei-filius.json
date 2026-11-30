@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-dei-filius",
+ "rotulo": "Dei Filius (Concílio Vaticano I, 1870)",
+ "url": "/biblioteca/igreja-catolica/dei-filius/",
+ "escolhas": [
+  {
+   "id": "obsequium",
+   "titulo": "Cap. III, *obsequium*: «obséquio» ou «submissão»?",
+   "ref": "cap. III, 1º e 2º parágrafos: «somos obrigados a prestar pela fé ao Deus que revela o pleno obséquio da inteligência e da vontade» e «para que o obséquio da nossa fé fosse conforme à razão»",
+   "contexto": "É o termo-chave da definição da fé: o homem, criatura, deve a Deus que revela o *plenum intellectus et voluntatis obsequium*. A palavra volta logo depois (*fidei nostrae obsequium*) e passa ao Vaticano II (*religiosum obsequium*, Lumen gentium 25). Em latim é a atitude de quem se põe a serviço e se rende; em português, «obséquio» é a forma técnica dos manuais, mas no uso comum soa a «favor, gentileza». Hoje no texto: «obséquio», nas duas vezes.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«obséquio», como está",
+     "nota": "O termo técnico consagrado, o mesmo do Magistério temático e das traduções do Vaticano II; liga o texto à tradição que o cita.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«submissão» («a plena submissão da inteligência e da vontade»)",
+     "nota": "Mais claro para o leitor comum, mas perde a palavra que a teologia cita e acentua só a sujeição."
+    },
+    {
+     "id": "c",
+     "texto": "«homenagem»",
+     "nota": "Recolhe o sentido de serviço prestado a Deus, mas soa a ato exterior e não é a forma corrente."
+    }
+   ]
+  },
+  {
+   "id": "eadem-sententia",
+   "titulo": "Cap. IV, *eodem sensu eademque sententia*: «na mesma sentença» ou «no mesmo pensamento»?",
+   "ref": "cap. IV, fim: «mas somente no seu próprio gênero, isto é, no mesmo dogma, no mesmo sentido e na mesma sentença»",
+   "contexto": "É a frase célebre de São Vicente de Lérins (*Commonitorium*, n. 28) sobre o progresso do dogma, que o Concílio faz sua. *Sententia* aqui é o juízo, o conteúdo do que se afirma. No Magistério temático está «na mesma sentença»; na nossa tradução da *Pascendi*, que cita o mesmo trecho, está «no mesmo pensamento». Hoje no texto: «na mesma sentença».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«no mesmo sentido e na mesma sentença», como está (e a Pascendi passa a dizer o mesmo)",
+     "nota": "A forma consagrada em português, a do Magistério temático; «sentença» no sentido de juízo, de doutrina afirmada.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«no mesmo sentido e no mesmo pensamento», como na Pascendi",
+     "nota": "Mais claro para quem lê «sentença» como decisão de juiz, mas se afasta da fórmula conhecida."
+    },
+    {
+     "id": "c",
+     "texto": "«no mesmo sentido e no mesmo juízo»",
+     "nota": "Exato quanto ao latim, mas pouco usado; obriga a mudar também o temático e a Pascendi."
+    }
+   ]
+  }
+ ]
+}

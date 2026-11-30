@@ -1200,6 +1200,7 @@ insert into biblioteca.obras (obra, titulo) values
   ('igreja-catolica/non-abbiamo-bisogno', 'Non Abbiamo Bisogno'),
   ('igreja-catolica/pacem-dei-munus', 'Pacem, Dei Munus Pulcherrimum'),
   ('igreja-catolica/pascendi', 'Pascendi Dominici Gregis'),
+  ('igreja-catolica/providentissimus-deus', 'Providentissimus Deus'),
   ('igreja-catolica/quadragesimo-anno', 'Quadragesimo Anno'),
   ('igreja-catolica/quam-singulari', 'Quam Singulari'),
   ('igreja-catolica/quas-primas', 'Quas Primas'),

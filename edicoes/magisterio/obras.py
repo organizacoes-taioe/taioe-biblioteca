@@ -159,6 +159,10 @@ DOCS = {
     'satis-cognitum': ('Satis Cognitum', 'Sobre a unidade da Igreja', 'Carta encíclica', 'Leão XIII',
         '29 de junho de 1896', 1896, 'latim', 'la', 'ASS 28 (1895-1896), p. 708-739', None,
         'https://www.vatican.va/archive/ass/documents/ASS-28-1895-96-ocr.pdf'),
+    'providentissimus-deus': ('Providentissimus Deus', 'Sobre os estudos da Sagrada Escritura', 'Carta encíclica',
+        'Leão XIII', '18 de novembro de 1893', 1893, 'latim', 'la', 'ASS 26 (1893-1894), p. 269-292',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_18111893_providentissimus-deus.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-26-1893-94-ocr.pdf'),
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -225,6 +229,12 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                        'guardada por um magistério vivo, e unidade de governo, que tem o seu princípio em Pedro e nos '
                        'seus sucessores, os Romanos Pontífices, a quem estão sujeitos os bispos, cada um e todos juntos. '
                        'No fim, o Papa chama à unidade os cristãos separados e todos os que creem em Deus.'),
+    'providentissimus-deus': ('Carta encíclica de Leão XIII, de 18 de novembro de 1893, sobre os estudos da Sagrada '
+                              'Escritura: o valor da Bíblia para a doutrina, a pregação e a vida, o cuidado que a Igreja '
+                              'sempre teve com ela, e como se deve ensiná-la nos seminários, interpretá-la com a Igreja e '
+                              'os Padres e defendê-la dos racionalistas e da crítica de então. O Papa ensina que a '
+                              'inspiração se estende a todas as partes da Escritura e exclui todo erro, e que entre a '
+                              'Escritura bem entendida e as ciências da natureza não pode haver verdadeiro desacordo.'),
     'lamentabili': ('Decreto do Santo Ofício (a Sagrada Congregação da Romana e Universal Inquisição), de 3 de '
                     'julho de 1907, aprovado e confirmado por São Pio X no dia seguinte, com as 65 proposições '
                     'condenadas dos modernistas.'),
@@ -324,6 +334,11 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                        '§ 10, os bens imortais «mais excelentes» (_praestabiliora_) que as coisas perecíveis, onde o '
                        'PDF tem _praestabilem_, que não concorda com nada; e duas referências erradas das notas foram '
                        'corrigidas (notas 30 e 42).'),
+    'providentissimus-deus': ('Os erros de digitalização do site (uns cinquenta) foram corrigidos pelas _Acta_, cuja '
+                              'divisão em parágrafos seguimos; no § 14, o site repetia uma frase inteira e perdia a '
+                              'palavra _aeque_ («igualmente»). As referências, que o site põe entre parênteses no corpo do texto, voltaram a ser '
+                              'notas, como nas _Acta_, numeradas em sequência; e uma referência errada, também nas '
+                              '_Acta_, foi corrigida (nota 63: o Salmo CXVIII, não o XVIII).'),
     'lacrimabili-statu': ('Os erros evidentes da leitura do PDF (OCR), uma dúzia, foram corrigidos pela gramática; '
                           'nenhum muda o sentido.'),
 }

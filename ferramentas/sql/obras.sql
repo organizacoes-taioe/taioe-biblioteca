@@ -1190,6 +1190,7 @@ insert into biblioteca.obras (obra, titulo) values
   ('igreja-catolica/lacrimabili-statu', 'Lacrimabili Statu'),
   ('igreja-catolica/lamentabili', 'Lamentabili sane exitu'),
   ('igreja-catolica/maximum-illud', 'Maximum Illud'),
+  ('igreja-catolica/mirae-caritatis', 'Mirae Caritatis'),
   ('igreja-catolica/miserentissimus-redemptor', 'Miserentissimus Redemptor'),
   ('igreja-catolica/mit-brennender-sorge', 'Mit brennender Sorge'),
   ('igreja-catolica/mortalium-animos', 'Mortalium Animos'),

@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-trento-sessao-4",
+ "rotulo": "Concílio de Trento, Sessão IV (1546)",
+ "url": "/biblioteca/igreja-catolica/trento-sessao-4/",
+ "escolhas": [
+  {
+   "id": "authentica",
+   "titulo": "Decreto sobre a Vulgata, *pro authentica habeatur*: «autêntica» ou «oficial»?",
+   "ref": "2º decreto, 1º parágrafo: «estabelece e declara que esta mesma antiga edição Vulgata [...] seja tida por autêntica nas lições públicas, nas disputas, nas pregações e nas explicações»",
+   "contexto": "É a frase célebre sobre a Vulgata. *Authentica* é termo jurídico: o texto que faz fé, que vale como prova no uso público da Igreja; não é um juízo de que a Vulgata seja a tradução mais exata, e o próprio decreto manda imprimi-la «do modo mais correto possível». Pio XII (*Divino afflante Spiritu*, 1943) explicou que a autenticidade é «jurídica», não «crítica». O Magistério temático diz «autêntica». Hoje no texto: «autêntica», nas duas vezes.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«autêntica», como está",
+     "nota": "O termo técnico, o mesmo do Magistério temático e de toda a teologia que cita o decreto; o sentido jurídico é o que a palavra tem nos documentos (cópia autêntica).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«oficial» («seja tida como a edição oficial»)",
+     "nota": "Mais claro para o leitor comum quanto ao alcance, mas perde a palavra que a tradição cita e discute."
+    },
+    {
+     "id": "c",
+     "texto": "«autêntica», com «isto é, oficial» numa nota geral",
+     "nota": "Guarda o termo e explica o alcance, mas depende do lote de notas gerais."
+    }
+   ]
+  },
+  {
+   "id": "nomes-dos-livros",
+   "titulo": "Índice dos livros, *Parabolae*: «as Parábolas» ou «os Provérbios»?",
+   "ref": "1º decreto, Antigo Testamento: «o Saltério davídico de cento e cinquenta salmos, as Parábolas, o Eclesiastes»",
+   "contexto": "O Concílio chama o livro dos Provérbios de *Parabolae*, o nome que São Jerônimo dá na Vulgata (*Parabolae Salomonis*). Os outros nomes do índice já seguem a divisão e os títulos do Concílio («os quatro dos Reis», «os dois dos Paralipômenos», «o primeiro de Esdras e o segundo, que se chama Neemias»), na forma portuguesa usual. O Magistério temático diz «os Provérbios». Hoje no texto: «as Parábolas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«as Parábolas», como está (e o temático passa a dizer o mesmo)",
+     "nota": "É o nome que o Concílio dá, como os outros do índice; o leitor que o estranhar tem o latim ao lado.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os Provérbios», como no temático",
+     "nota": "O nome que o leitor reconhece, mas troca o título que o Concílio usa num índice que vale justamente pela letra."
+    }
+   ]
+  }
+ ]
+}

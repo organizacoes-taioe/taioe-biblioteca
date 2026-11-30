@@ -1,0 +1,85 @@
+{
+ "obra": "immensa-pastorum",
+ "palavras": [
+  {
+   "lema": "fraternidade",
+   "formas": ["fraternidades"],
+   "classe": "substantivo feminino",
+   "def": "Vossa Fraternidade: tratamento que o Papa dá aos bispos",
+   "exemplo": "É bem conhecido de Vossas Fraternidades quais e quão grandes incômodos",
+   "capitulo": 1
+  },
+  {
+   "lema": "ermo",
+   "formas": ["ermos"],
+   "classe": "substantivo masculino",
+   "def": "lugar deserto, sem moradores, longe das povoações",
+   "exemplo": "os míseros índios que habitam os ermos montanhosos e asperíssimos",
+   "capitulo": 1
+  },
+  {
+   "lema": "édito",
+   "formas": ["éditos"],
+   "classe": "substantivo masculino",
+   "def": "ordem de uma autoridade publicada para que todos a conheçam",
+   "exemplo": "o punissem com as gravíssimas penas dos éditos reais",
+   "capitulo": 1
+  },
+  {
+   "lema": "breve",
+   "formas": ["breve"],
+   "classe": "substantivo masculino",
+   "def": "carta do Papa, mais curta e de forma mais simples que a bula, selada com o anel do Pescador",
+   "exemplo": "a carta apostólica, em semelhante forma de breve, dada por Paulo III",
+   "capitulo": 1
+  },
+  {
+   "lema": "coletor",
+   "formas": ["coletor"],
+   "classe": "substantivo masculino",
+   "def": "enviado da Santa Sé encarregado de recolher num país as rendas devidas a ela",
+   "exemplo": "ao então Coletor Geral dos direitos e espólios devidos à Câmara Apostólica",
+   "capitulo": 1
+  },
+  {
+   "lema": "espólio",
+   "formas": ["espólios"],
+   "classe": "substantivo masculino",
+   "def": "bens deixados por um clérigo ao morrer, que em certos casos cabiam à Santa Sé",
+   "exemplo": "dos direitos e espólios devidos à Câmara Apostólica",
+   "capitulo": 1
+  },
+  {
+   "lema": "câmara",
+   "formas": ["câmara"],
+   "classe": "substantivo feminino",
+   "def": "Câmara Apostólica: repartição que administrava os bens e as rendas da Santa Sé",
+   "exemplo": "dos direitos e espólios devidos à Câmara Apostólica nos Reinos de Portugal",
+   "capitulo": 1
+  },
+  {
+   "lema": "incurso",
+   "formas": ["incursos"],
+   "classe": "adjetivo",
+   "def": "que incorreu numa pena, sujeito a ela",
+   "exemplo": "vós os declarareis incursos na pena dessa excomunhão",
+   "capitulo": 1
+  },
+  {
+   "lema": "jornada",
+   "formas": ["jornada", "jornadas"],
+   "classe": "antigo, substantivo feminino",
+   "def": "caminho que se faz num dia de viagem; aqui, como limite da distância para chamar alguém a juízo",
+   "exemplo": "também Nosso Predecessor, sobre uma jornada, e a do Concílio geral sobre duas jornadas",
+   "capitulo": 1
+  },
+  {
+   "lema": "derrogar",
+   "formas": ["derrogamos"],
+   "classe": "verbo",
+   "def": "tirar a força, no todo ou em parte, de uma lei ou disposição anterior",
+   "exemplo": "derrogamos especial e expressamente, só por esta vez",
+   "capitulo": 1
+  }
+ ]
+}

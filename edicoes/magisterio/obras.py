@@ -205,9 +205,55 @@ DOCS = {
         '15 de agosto de 1832', 1832, 'latim', 'la', 'ASS 4 (1868), p. 336-345',
         'https://www.vatican.va/content/gregorius-xvi/en/documents/encyclica-mirari-vos-15-augusti-1832.html',
         'https://www.vatican.va/archive/ass/documents/ASS-04-1868-ocr.pdf'),
+    'auctorem-fidei': ('Auctorem Fidei', 'Contra os erros do sínodo de Pistoia', 'Constituição apostólica', 'Pio VI',
+        '28 de agosto de 1794', 1794, 'latim', 'la', 'Roma, Typographia Rev. Camerae Apostolicae, 1794', None,
+        'https://archive.org/details/bub_gb_Cb2mRqdVrPcC'),
     'vix-pervenit': ('Vix Pervenit', 'Sobre a usura e outros lucros injustos', 'Carta encíclica', 'Bento XIV',
         '1º de novembro de 1745', 1745, 'latim', 'la', 'Bullarium, t. I (Veneza, 1754), const. CXLIII, p. 353-355', None,
         'https://archive.org/details/bub_gb_tcu6AnCfsqsC'),
+    'immensa-pastorum': ('Immensa Pastorum', 'Sobre a liberdade dos índios do Brasil e de outras partes da América',
+        'Carta apostólica', 'Bento XIV', '20 de dezembro de 1741', 1741, 'latim', 'la',
+        'Bullarium, t. I (Veneza, 1754), const. XXXVIII, p. 60-62', None,
+        'https://archive.org/details/bub_gb_tcu6AnCfsqsC'),
+    # constituição apostólica de Clemente XI; o site da Santa Sé não tem o texto: base no _Bullarium_ de Turim
+    'unigenitus': ('Unigenitus Dei Filius', 'Contra as proposições de Pasquier Quesnel', 'Constituição apostólica',
+        'Clemente XI', '8 de setembro de 1713', 1713, 'latim', 'la',
+        'Bullarium Romanum, t. XXI (Turim, 1871), const. CLXXXVII, p. 567-575', None,
+        'https://archive.org/details/bub_gb_ljX5faJthEEC'),
+    'profissao-de-fe-tridentina': ('Profissão de fé tridentina', 'Bula Iniunctum Nobis, sobre a fórmula da profissão de fé',
+        'Bula', 'Pio IV', '13 de novembro de 1564', 1564, 'latim', 'la',
+        'Canones et decreta (Leipzig, 1854), p. 226-228', None,
+        'https://archive.org/details/canonesetdecreta0000coun'),
+    'trento-sessao-22': ('Concílio de Trento, Sessão XXII', 'Sobre o sacrifício da Missa',
+        'Decretos', 'Concílio de Trento', '17 de setembro de 1562', 1562, 'latim', 'la',
+        'Canones et decreta (Roma, 1834; Leipzig, 1854), p. 116-123', None,
+        'https://archive.org/details/canonesetdecreta0000coun'),
+    'trento-sessao-13': ('Concílio de Trento, Sessão XIII', 'Sobre o santíssimo sacramento da Eucaristia',
+        'Decretos', 'Concílio de Trento', '11 de outubro de 1551', 1551, 'latim', 'la',
+        'Canones et decreta (Roma, 1564), p. 71-79', None,
+        'https://archive.org/details/bub_gb_r8JnbonCTFwC'),
+    'trento-sessao-6': ('Concílio de Trento, Sessão VI', 'Sobre a justificação',
+        'Decretos', 'Concílio de Trento', '13 de janeiro de 1547', 1547, 'latim', 'la',
+        'Canones et decreta (Roma, 1564), fol. 13v-19v', None,
+        'https://archive.org/details/gri_canonesetdec00coun'),
+    'trento-sessao-4': ('Concílio de Trento, Sessão IV', 'Sobre as Escrituras canônicas, as tradições e a Vulgata',
+        'Decretos', 'Concílio de Trento', '8 de abril de 1546', 1546, 'latim', 'la',
+        'Canones et decreta (Roma, 1564), p. 20-23', None,
+        'https://archive.org/details/bub_gb_r8JnbonCTFwC'),
+    'sublimis-deus': ('Sublimis Deus', 'Sobre a liberdade dos índios', 'Bula', 'Paulo III',
+        '2 de junho de 1537', 1537, 'latim', 'la', 'fac-símile da bula original, em Cuevas, Documentos inéditos (México, 1914), diante da p. 88', None,
+        'https://archive.org/details/ajl4375.0001.001.umich.edu'),
+    'exsurge-domine': ('Exsurge Domine', 'Contra os erros de Martinho Lutero', 'Bula', 'Leão X',
+        '15 de junho de 1520', 1520, 'latim', 'la',
+        'Bullarium Romanum, t. V (Turim, 1860), const. XLIV, p. 748-757', None,
+        'https://archive.org/details/BR-Tomo-05'),
+}
+TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
+    'profissao-de-fe-tridentina': 'Iniunctum Nobis',
+    'trento-sessao-22': 'Concilium Tridentinum, Sessio XXII',
+    'trento-sessao-13': 'Concilium Tridentinum, Sessio XIII',
+    'trento-sessao-6': 'Concilium Tridentinum, Sessio VI',
+    'trento-sessao-4': 'Concilium Tridentinum, Sessio IV',
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -238,11 +284,111 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
          {'nome': 'Letters of the late Bishop England to the Hon. John Forsyth (Baltimore, 1844), p. vii-viii',
           'url': 'https://archive.org/details/lettersoflatebis00engl_0',
           'nota': 'a impressão romana de 1840, em fac-símile, usada na conferência'}]),
+    'auctorem-fidei': (
+        'O texto de base é a impressão romana oficial de 1794 (Roma, Tipografia da Reverenda Câmara Apostólica), '
+        'transcrita das imagens do volume e conferida com outra impressão do mesmo ano e com o _Bullarii Romani '
+        'continuatio_ (t. IX, Roma, 1845, const. CMLXXXV, p. 395 e seguintes); o site da Santa Sé não tem o texto. ',
+        [{'nome': 'Damnatio quamplurium propositionum… (Roma, Typographia Rev. Camerae Apostolicae, 1794)',
+          'url': 'https://archive.org/details/bub_gb_Cb2mRqdVrPcC', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarii Romani continuatio, t. IX (Roma, 1845), const. CMLXXXV, p. 395 e seguintes',
+          'url': 'https://archive.org/details/BRC-Tomo-09', 'nota': 'a edição usada na conferência'}]),
     'vix-pervenit': (
         'O texto de base é o latim do _Bullarium_ de Bento XIV (t. I, Veneza, 1754, const. CXLIII, p. 353-355), '
         'transcrito das imagens do volume (o site da Santa Sé não tem o texto). ',
         [{'nome': 'Bullarium de Bento XIV, t. I (Veneza, 1754), const. CXLIII, p. 353-355',
           'url': 'https://archive.org/details/bub_gb_tcu6AnCfsqsC', 'nota': 'o texto de base, em fac-símile'}]),
+    'immensa-pastorum': (
+        'O texto de base é o latim do _Bullarium_ de Bento XIV (t. I, Veneza, 1754, const. XXXVIII, p. 60-62), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido com a reimpressão '
+        'de Prato (1845). ',
+        [{'nome': 'Bullarium de Bento XIV, t. I (Veneza, 1754), const. XXXVIII, p. 60-62',
+          'url': 'https://archive.org/details/bub_gb_tcu6AnCfsqsC', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Benedicti XIV Opera omnia, t. 15 = Bullarium, t. I (Prato, 1845), const. XXXVIII, p. 123-125',
+          'url': 'https://archive.org/details/bub_gb_LN9U_pXq0skC', 'nota': 'a edição usada na conferência'}]),
+    'unigenitus': (
+        'O texto de base é o latim do _Bullarium Romanum_ (edição de Turim, t. XXI, 1871, const. CLXXXVII de '
+        'Clemente XI, p. 567-575), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e '
+        'conferido com o _Bullarium_ de Roma (t. X, parte 1, 1735) e com a impressão da constituição em '
+        'Bolonha (1723). ',
+        [{'nome': 'Bullarium Romanum, t. XXI (Turim, 1871), const. CLXXXVII, p. 567-575',
+          'url': 'https://archive.org/details/bub_gb_ljX5faJthEEC', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarium Romanum, t. X, parte 1 (Roma, 1735), const. CLXXXVII, p. 340 e seguintes',
+          'url': 'https://archive.org/details/bub_gb_9NqqlzjfsEQC', 'nota': 'a edição usada na conferência'},
+         {'nome': 'L. Andruzzi, Clementina constitutio Unigenitus Ecclesiae traditionum vindex (Bolonha, 1723)',
+          'url': 'https://archive.org/details/bub_gb_YI_yoTZizAkC',
+          'nota': 'a constituição impressa por inteiro, usada na conferência'}]),
+    'profissao-de-fe-tridentina': (
+        'O texto de base é o latim da bula na edição dos _Canones et decreta_ do Concílio de Trento de Leipzig '
+        '(Tauchnitz, 1854, p. 226-228, que repete a romana de 1834), conferido com o _Bullarium Romanum_ de Turim '
+        '(t. VII, 1862, const. CVI, p. 327-329) e com outra edição dos _Canones et decreta_ (1845); o site da Santa '
+        'Sé não tem o texto. É o texto de 1564, sem os acréscimos feitos à fórmula em 1877, depois do Concílio '
+        'Vaticano I. ',
+        [{'nome': 'Canones et decreta sacrosancti oecumenici Concilii Tridentini (Leipzig, Tauchnitz, 1854), p. 226-228',
+          'url': 'https://archive.org/details/canonesetdecreta0000coun', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarium Romanum, ed. de Turim, t. VII (1862), const. CVI, p. 327-329',
+          'url': 'https://archive.org/details/bullarumdiplomat07cath', 'nota': 'a edição usada na conferência'},
+         {'nome': 'Canones et decreta sacrosancti oecumenici Concilii Tridentini (1845), p. 263-266',
+          'url': 'https://archive.org/details/bub_gb_JKRwbaxjTawC', 'nota': 'outra edição, usada na conferência'}]),
+    'trento-sessao-22': (
+        'O texto de base é o latim dos _Canones et decreta_ do Concílio na edição romana de 1834 (Propaganda '
+        'Fide), reimpressa em Leipzig (Tauchnitz, 1854, p. 116-123), a mesma que Richter reproduz (1853), '
+        'conferido palavra a palavra com a edição oficial de 1564 (Roma, Paulo Manúcio, p. 139-147); os '
+        'títulos dos capítulos são os da edição de 1834 (a de 1564 só os numera). ',
+        [{'nome': 'Canones et decreta sacrosancti oecumenici Concilii Tridentini (Leipzig, Tauchnitz, 1854), p. 116-123',
+          'url': 'https://archive.org/details/canonesetdecreta0000coun', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Canones, et decreta sacrosancti oecumenici, et generalis Concilii Tridentini (Roma, 1564), p. 139-147',
+          'url': 'https://archive.org/details/bub_gb_r8JnbonCTFwC', 'nota': 'a edição oficial, usada na conferência'}]),
+    'trento-sessao-13': (
+        'O texto de base é o latim da edição oficial dos _Canones et decreta_ do Concílio (Roma, Paulo Manúcio, '
+        '1564, p. 71-79), transcrito das imagens do volume e conferido palavra a palavra com a edição de Leipzig '
+        '(Tauchnitz, 1854, que repete a romana de 1834); as palavras e a forma dos nomes são as de 1564, e a '
+        'grafia foi modernizada (_u_ e _v_, _ae_). ',
+        [{'nome': 'Canones, et decreta sacrosancti oecumenici, et generalis Concilii Tridentini (Roma, 1564), p. 71-79',
+          'url': 'https://archive.org/details/bub_gb_r8JnbonCTFwC', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Canones et decreta sacrosancti oecumenici Concilii Tridentini (Leipzig, Tauchnitz, 1854), p. 55-65',
+          'url': 'https://archive.org/details/canonesetdecreta0000coun', 'nota': 'a edição usada na conferência'}]),
+    'trento-sessao-6': (
+        'O texto de base é o latim da edição oficial dos _Canones et decreta_ do Concílio (Roma, Paulo Manúcio, '
+        '1564, fol. 13v-19v), transcrito das imagens do volume e conferido palavra a palavra com a edição de Leipzig '
+        '(Tauchnitz, 1854, que repete a romana de 1834); as palavras, a forma dos nomes e as maiúsculas são as de '
+        '1564, a grafia foi modernizada (_u_ e _v_, _ae_) e a pontuação é a de Leipzig. ',
+        [{'nome': 'Canones et decreta sacrosancti oecumenici et generalis Concilii Tridentini (Roma, 1564), fol. 13v-19v',
+          'url': 'https://archive.org/details/gri_canonesetdec00coun', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Canones et decreta sacrosancti oecumenici Concilii Tridentini (Leipzig, Tauchnitz, 1854), p. 25-39',
+          'url': 'https://archive.org/details/canonesetdecreta0000coun', 'nota': 'a edição usada na conferência'}]),
+    'trento-sessao-4': (
+        'O texto de base é o latim da edição oficial dos _Canones et decreta_ do Concílio (Roma, Paulo Manúcio, '
+        '1564, p. 20-23), transcrito das imagens do volume e conferido palavra a palavra com a edição de Leipzig '
+        '(Tauchnitz, 1854, que repete a romana de 1834); as palavras e a forma dos nomes são as de 1564, e a '
+        'grafia foi modernizada (_u_ e _v_, _ae_). ',
+        [{'nome': 'Canones, et decreta sacrosancti oecumenici, et generalis Concilii Tridentini (Roma, 1564), p. 20-23',
+          'url': 'https://archive.org/details/bub_gb_r8JnbonCTFwC', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Canones et decreta sacrosancti oecumenici Concilii Tridentini (Leipzig, Tauchnitz, 1854), p. 15-18',
+          'url': 'https://archive.org/details/canonesetdecreta0000coun', 'nota': 'a edição usada na conferência'}]),
+    'sublimis-deus': (
+        'O texto de base é a própria bula, o pergaminho com o selo de chumbo, que Mariano Cuevas publicou em '
+        'fac-símile nos _Documentos inéditos del siglo XVI para la historia de México_ (México, 1914, diante da '
+        'p. 88), na transcrição da revista _La Ciencia Tomista_ (1930), conferida com o fac-símile (o site da '
+        'Santa Sé não tem o documento). ',
+        [{'nome': 'Mariano Cuevas, Documentos inéditos del siglo XVI para la historia de México (México, 1914), '
+                  'lâmina diante da p. 88',
+          'url': 'https://archive.org/details/ajl4375.0001.001.umich.edu', 'nota': 'a bula original, em fac-símile'},
+         {'nome': 'La Ciencia Tomista 42 (1930), p. 57-58',
+          'url': 'https://archive.org/details/ciencia-tomista_july-august-1930_42_124',
+          'nota': 'a transcrição do fac-símile, que seguimos'},
+         {'nome': 'Carlos Gutiérrez, Fray Bartolomé de las Casas (Madrid, 1878), p. 425-429',
+          'url': 'https://archive.org/details/fraybartolomdel00castgoog', 'nota': 'outra edição, usada na conferência'}]),
+    'exsurge-domine': (
+        'O texto de base é o latim do _Bullarium Romanum_ (edição de Turim, t. V, 1860, const. XLIV de Leão X, '
+        'p. 748-757), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido com a '
+        'edição romana de Cocquelines (t. III, parte III, 1743) e com o texto da Wikisource latina. ',
+        [{'nome': 'Bullarium Romanum, t. V (Turim, 1860), const. XLIV, p. 748-757',
+          'url': 'https://archive.org/details/BR-Tomo-05', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarum privilegiorum ac diplomatum Romanorum pontificum amplissima collectio, t. III, parte III '
+                  '(Roma, 1743), const. XLIV, p. 487-493',
+          'url': 'https://archive.org/details/bub_gb_ToYm2SO0V9kC', 'nota': 'a edição usada na conferência'},
+         {'nome': 'Wikisource latina, «Exsurge, Domine»', 'url': 'https://la.wikisource.org/wiki/Exsurge,_Domine',
+          'nota': 'outra tradição do texto, usada na conferência'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -280,8 +426,33 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                                'numeração seguimos nos outros documentos; por isso não há marca à margem.'),
     'mirari-vos': ('A pequena marca à margem dá a numeração dos parágrafos mais usada nas citações, a da tradução '
                    'inglesa corrente (o site do Vaticano não tem versão inglesa deste documento).'),
+    'auctorem-fidei': ('Os números das 85 proposições (I a LXXXV) são os da própria constituição; o resto do texto '
+                       'não é numerado. Antes de cada proposição, em itálico, vem o lugar das atas do sínodo de onde '
+                       'ela foi tirada, como a impressão o dá, e a censura vem depois de um travessão.'),
     'vix-pervenit': ('Os números à margem (1 a 11) são os dos parágrafos no _Bullarium_ de Bento XIV; o primeiro '
                      'parágrafo não tem número. Os das cinco proposições (I a V) são do próprio texto.'),
+    'immensa-pastorum': ('Os números à margem (1 a 8) são os dos parágrafos no _Bullarium_ de Bento XIV; o primeiro '
+                         'parágrafo não tem número.'),
+    'unigenitus': ('Os números das 101 proposições são os do próprio documento (no _Bullarium_, em algarismos '
+                   'romanos). O resto da constituição não tem numeração usada nas citações; por isso não há marca '
+                   'à margem.'),
+    'profissao-de-fe-tridentina': ('Os números à margem (1 a 4) são os dos parágrafos no _Bullarium Romanum_; o começo '
+                                   'não tem número. A fórmula da profissão (o § 2), que as edições imprimem num bloco '
+                                   'só, vai dividida em parágrafos, um por artigo.'),
+    'trento-sessao-22': ('Os capítulos (I a IX) e os cânones (I a IX) são os do próprio documento, e é por eles que '
+                         'se cita; por isso não há marca à margem.'),
+    'trento-sessao-13': ('Os capítulos (I a VIII) e os cânones (I a XI) são os do Concílio, e por isso não há '
+                         'marca à margem. Na edição de 1564 o número do capítulo vem depois do título; aqui vem '
+                         'antes.'),
+    'trento-sessao-6': ('Os capítulos (I a XVI) e os cânones (I a XXXIII) têm a numeração do próprio decreto, e é por ela '
+                        'que se cita; por isso não há marca à margem.'),
+    'trento-sessao-4': ('A sessão não numera os parágrafos, e por isso não há marca à margem. O decreto sobre as '
+                        'Escrituras, que nas edições é um parágrafo só, vai dividido em blocos, com o índice dos '
+                        'livros à parte; no fim, o anúncio da sessão seguinte, que encerra o texto.'),
+    'sublimis-deus': ('A bula não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca à '
+                      'margem. No pergaminho o texto corre sem divisão: os parágrafos são nossos.'),
+    'exsurge-domine': ('Os números à margem (1 a 20) são os dos parágrafos no _Bullarium_ de Turim; o proêmio não '
+                       'tem número. Os das 41 proposições condenadas são do próprio texto.'),
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -391,14 +562,91 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                    'também o celibato do clero e a indissolubilidade do matrimônio. Escrita no tempo das ideias de '
                    'Lamennais, que não nomeia, foi reimpressa em 1868 nas _Acta Sanctae Sedis_, porque a _Quanta '
                    'cura_ de Pio IX a cita.'),
+    'auctorem-fidei': ('Constituição apostólica de Pio VI, de 28 de agosto de 1794, contra o sínodo diocesano de '
+                       'Pistoia, reunido em 1786 pelo bispo Scipione de\' Ricci. O Papa condena 85 proposições do '
+                       'sínodo, cada uma com a sua censura e, muitas vezes, com o sentido exato em que a condena: '
+                       'sobre a autoridade da Igreja e do Papa, a graça, os sacramentos, o culto e as devoções, as '
+                       'festas e as ordens religiosas. No fim, reprova a adoção, pelo sínodo, da Declaração galicana '
+                       'de 1682 e proíbe o livro das atas.'),
     'vix-pervenit': ('Carta encíclica de Bento XIV aos bispos da Itália, de 1º de novembro de 1745, sobre a usura. '
                      'Depois de ouvir cardeais, teólogos e canonistas, o Papa aprova cinco proposições: é usura '
                      'exigir, só em razão do empréstimo (o mútuo), qualquer coisa além do capital, por pequena que '
                      'seja e por rico que seja quem recebe o empréstimo; isso não exclui títulos de outra natureza '
                      'nem outros contratos justos, com os quais o dinheiro pode dar lucro honesto. No fim, dá aos '
                      'bispos regras para a pregação e o conselho nessa matéria.'),
+    'immensa-pastorum': ('Carta apostólica de Bento XIV, em forma de breve, de 20 de dezembro de 1741, aos bispos do '
+                         'Brasil e dos outros domínios do rei de Portugal na América, sobre a liberdade dos índios. O '
+                         'Papa lamenta que, apesar das leis dos seus predecessores, ainda haja cristãos que escravizam, '
+                         'vendem e despojam os índios, mesmo os batizados, e os afastam da fé; conta que o rei D. João V '
+                         'prometeu punir esses abusos, pede aos bispos que ajudem os índios ao lado dos ministros do rei, '
+                         'renova as cartas de Paulo III (1537) e de Urbano VIII (1639) e manda que proíbam, sob pena de '
+                         'excomunhão reservada ao Papa, reduzir os índios à escravidão, vendê-los, separá-los das famílias '
+                         'ou despojá-los dos seus bens, e ensinar que isso é lícito.'),
+    'unigenitus': ('Constituição apostólica de Clemente XI, de 8 de setembro de 1713, que condena 101 proposições '
+                   'tiradas das _Reflexões morais sobre o Novo Testamento_, do teólogo francês Pasquier Quesnel, '
+                   'livro de espírito jansenista muito lido na França. As proposições tratam da graça, que agiria de '
+                   'modo irresistível, da caridade e do temor, da Igreja, da leitura da Escritura e da excomunhão. O '
+                   'Papa as condena em bloco, com uma lista de qualificações que lhes cabem «respectivamente», sem '
+                   'dizer qual toca a cada uma, e proíbe de novo o livro.'),
+    'profissao-de-fe-tridentina': ('Bula de Pio IV, de 13 de novembro de 1564, que dá a fórmula única da profissão de '
+                                   'fé que o Concílio de Trento mandou fazer aos bispos, aos que recebem benefícios '
+                                   'com cura de almas e, por esta bula, também aos providos de mosteiros e casas de religiosos. Ao '
+                                   'Credo da missa, a fórmula acrescenta, artigo por artigo, a doutrina do Concílio: '
+                                   'a Escritura e as tradições, os sete sacramentos, a justificação, a missa e a '
+                                   'eucaristia, o purgatório, os santos e as imagens, as indulgências, a obediência '
+                                   'ao Romano Pontífice; e termina com um juramento. Foi a profissão de fé católica '
+                                   'até 1967.'),
+    'trento-sessao-22': ('Doutrina, cânones e um decreto da Sessão XXII do Concílio de Trento, celebrada em 17 de '
+                         'setembro de 1562, no pontificado de Pio IV, sobre o sacrifício da Missa. Cristo, sacerdote '
+                         'segundo a ordem de Melquisedec, deixou à Igreja na última ceia um sacrifício visível, que '
+                         'torna presente o da cruz: a vítima é a mesma, e só o modo de oferecer é diverso, e por '
+                         'isso a Missa é verdadeiro sacrifício, propiciatório pelos vivos e pelos defuntos. Seguem '
+                         'as Missas em honra dos santos, o cânon, as cerimônias, a Missa em que só o sacerdote '
+                         'comunga, a água misturada ao vinho e a língua da Missa, e nove cânones com anátema. O '
+                         'decreto que fecha esta parte manda aos bispos tirar da celebração da Missa o que a '
+                         'avareza, a irreverência e a superstição introduziram. Ficam de fora o decreto de reforma '
+                         'e o decreto sobre o pedido da concessão do cálice, da mesma sessão.'),
+    'trento-sessao-13': ('Decreto da Sessão XIII do Concílio de Trento, celebrada em 11 de outubro de 1551, no '
+                         'pontificado de Júlio III, sobre o santíssimo sacramento da Eucaristia. Em oito capítulos, '
+                         'ensina a presença verdadeira, real e substancial de Cristo no sacramento, a razão por que '
+                         'foi instituído, a sua excelência sobre os outros sacramentos, a transubstanciação, o culto '
+                         'que lhe é devido, a reserva do sacramento e a comunhão dos enfermos, a preparação para '
+                         'recebê-lo e os modos de recebê-lo; seguem onze cânones com anátema. Ficam de fora o decreto de reforma e os '
+                         'outros atos da mesma sessão.'),
+    'trento-sessao-6': ('Decreto sobre a justificação, aprovado na Sessão VI do Concílio de Trento, celebrada em 13 de '
+                        'janeiro de 1547, no pontificado de Paulo III. Contra a doutrina protestante da justificação só '
+                        'pela fé, o Concílio expõe em dezesseis capítulos como o homem passa do pecado à graça: a '
+                        'impotência da natureza e da Lei, a vinda de Cristo, a preparação do adulto, que a graça previne '
+                        'e com a qual ele coopera livremente, a justificação como remissão dos pecados e renovação '
+                        'interior, o crescimento na graça, a perseverança, a recuperação da graça perdida pela '
+                        'penitência e o mérito das boas obras; seguem-se trinta e três cânones com anátema. O decreto '
+                        'de reforma da mesma sessão, sobre a residência dos bispos, ficou de fora.'),
+    'trento-sessao-4': ('Decretos da Sessão IV do Concílio de Trento, celebrada em 8 de abril de 1546, no pontificado '
+                        'de Paulo III. O primeiro recebe com igual reverência os livros da Escritura e as tradições '
+                        'não escritas que vêm dos Apóstolos, e dá o índice dos livros sagrados, com anátema a quem '
+                        'não os receber inteiros; o segundo declara autêntica, no uso público da Igreja, a antiga '
+                        'edição latina Vulgata, proíbe interpretar a Escritura contra o sentido da Igreja e o '
+                        'consenso unânime dos Padres, e dá regras para a impressão dos livros sagrados e contra o '
+                        'uso profano das palavras da Escritura.'),
+    'sublimis-deus': ('Bula de Paulo III, de 2 de junho de 1537, a todos os fiéis, sobre os índios da América: '
+                      'Deus criou o homem para vê-lo face a face, e por isso todo homem é capaz da fé; contra os '
+                      'que diziam que os índios deviam ser postos a serviço como animais e os reduziam à '
+                      'escravidão, o Papa declara que eles são verdadeiros homens, que não podem ser privados da '
+                      'liberdade nem dos seus bens, nem escravizados, e que devem ser chamados à fé pela pregação '
+                      'e pelo exemplo. Poucos dias antes, o Papa escrevera no mesmo sentido ao arcebispo de Toledo '
+                      '(o breve _Pastorale officium_, de 29 de maio).'),
+    'exsurge-domine': ('Bula de Leão X, de 15 de junho de 1520, contra os erros de Martinho Lutero. Depois de pedir a '
+                       'Deus, a São Pedro, a São Paulo e a toda a Igreja que se levantem em defesa da vinha do Senhor, o '
+                       'Papa transcreve 41 proposições tiradas dos escritos de Lutero, sobre a graça, os sacramentos, a '
+                       'penitência, as indulgências, o poder do Papa e dos concílios e o purgatório, e as condena em '
+                       'bloco, cada uma com a nota que lhe cabe (herética, escandalosa, falsa, ofensiva aos ouvidos '
+                       'piedosos ou sedutora das mentes simples), sem dizer qual. Manda queimar os livros de Lutero, '
+                       'proíbe-lhe a pregação e lhe dá sessenta dias para se retratar; passado o prazo, ele e os seus '
+                       'seguidores ficam declarados hereges.'),
 }
-SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit'}  # documentos sem notas próprias
+SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
+             'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
+             'trento-sessao-6', 'trento-sessao-4', 'sublimis-deus', 'exsurge-domine'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -578,9 +826,59 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                    'e os seus soldados preferem «morrer a matar» (_occidere_), onde o site tem _occidi_; e, no '
                    'mesmo parágrafo, Tertuliano diz «Somos de ontem» (_Hesterni_), como no _Apologético_ e na '
                    'edição de Bolduque, onde o site e as _Acta_ têm _Externi_ («estrangeiros»).'),
+    'auctorem-fidei': ('Quatro erros de impressão foram corrigidos (por exemplo, _accommodatoria_ por '
+                       '_accommodatiora_, como na outra impressão de 1794 e no _Bullarium_); nenhum muda o sentido. '
+                       'As notas, que na impressão recomeçam a cada página, vão numeradas em sequência.'),
     'vix-pervenit': ('O texto foi conferido com a reimpressão de Prato (1845) e com o da '
                      'Wikisource latina. Quatro erros de impressão foram corrigidos (por exemplo, _concedito_ por '
                      '_concredito_, «confiado», no § 11); nenhum muda o sentido.'),
+    'immensa-pastorum': ('Dois erros de impressão foram '
+                         'corrigidos (_incredidilem_ por _incredibilem_, «incrível», e _observantias_ por '
+                         '_observantia_, «reverência», no § 3); nenhum muda o sentido.'),
+    'unigenitus': ('Pela impressão de Bolonha se corrigiram três falhas que os dois _Bullaria_, o de Turim e o de '
+                   'Roma, têm em comum: nas proposições 21 e 97, palavras saltadas (a 97 dizia só que os membros mais '
+                   'unidos à Igreja são tratados «como separados dela», sem «como indignos de estar na Igreja, ou»); '
+                   'e, na 5, «graças interiores», onde o sentido e o francês de Quesnel pedem «exteriores». Pelo '
+                   '_Bullarium_ de Roma se emendaram dois erros de impressão, que não mudam o sentido. Na proposição '
+                   '15, as três edições dizem «a sua palavra eterna» (_aeternam_), onde o francês de Quesnel tem '
+                   '«exterior»; seguimos as edições.'),
+    'profissao-de-fe-tridentina': ('Na leitura digital, os erros evidentes (uns vinte) foram corrigidos pelas outras duas '
+                                   'edições; nenhum muda o sentido. Onde as edições divergem em miudezas (_idem item '
+                                   'servari_, _descendit de coelo_), ficou a de Leipzig, que concorda com a de 1845.'),
+    'trento-sessao-22': ('A edição de 1834 omite uma palavra no cap. IX, restituída pela de 1564: o Concílio decide '
+                         'os cânones «com o consenso unânime de todos os Padres» (_unanimi Patrum omnium '
+                         'consensu_). Fora isso, as duas edições só divergem em _et_ e _ac_, e ficou a de 1834. '
+                         'As referências que a edição de 1834 põe no pé da página são do editor e ficaram de fora.'),
+    'trento-sessao-13': ('Três erros de impressão de 1564 foram corrigidos: _delarat_ por _declarat_ (cap. VII), '
+                         '_suspicere_ por _suscipere_ (cap. VIII) e _contrarinm_ por _contrarium_ (cân. XI). Onde as '
+                         'duas edições divergem, ficou a de 1564, sem mudança de sentido: por exemplo, _spiritalem_ '
+                         'e _spiritaliter_ (Leipzig: _spiritualem_, _spiritualiter_), _Demum vero_ (_Demum autem_), '
+                         '_quae illis haereses_ (_quae ab illis haereses_) e, no título dos cânones, _De sacrosancto_ '
+                         '(_De sanctissimo_). As notas da edição de Leipzig, que são do editor, ficaram de fora.'),
+    'trento-sessao-6': ('Três erros de impressão de 1564 foram corrigidos pela edição de Leipzig (por exemplo, _ammissam_ '
+                        'por _amissam_). Onde as duas edições divergem, ficou a de 1564; uma diferença toca de leve o '
+                        'sentido: no cap. XIV, a penitência é a «reparação de quem caiu» (_lapsi reparatio_), onde a de '
+                        'Leipzig tem _lapsis_, «para os que caíram». As notas da edição de Leipzig, que são do editor, '
+                        'ficaram de fora.'),
+    'trento-sessao-4': ('Um erro de impressão de 1564 foi corrigido (_potissimun_ por _potissimum_). Onde as duas '
+                        'edições divergem, ficou a de 1564: _ab ipsius Christi ore_ («da boca do próprio Cristo»), onde a '
+                        'de Leipzig tem _ipsius Christi ore_, sem mudança de sentido, '
+                        'e os nomes de alguns livros (_Hester_, _Hieremias_, _Abacuch_, onde a de Leipzig tem '
+                        '_Esther_, _Ieremias_, _Habacuc_). As notas da edição de Leipzig, que são do editor, ficaram '
+                        'de fora.'),
+    'sublimis-deus': ('A transcrição foi conferida também com o texto de Gutiérrez (1878); cinco erros de '
+                      'impressão foram corrigidos (por exemplo, _qui temporibus_ por _que temporibus_), nenhum muda o '
+                      'sentido. O texto de Gutiérrez, o mais reproduzido, e o de Hernáez (1879), que começa em _Veritas '
+                      'ipsa_, perdem algumas palavras; uma pesa: falta nos dois a frase sobre os que «os reduzem à '
+                      'escravidão, oprimindo-os com tantas aflições quantas mal impõem aos animais brutos que os '
+                      'servem», que está na bula.'),
+    'exsurge-domine': ('Três lições '
+                       'foram corrigidas; uma muda o sentido: na proposição 8, «nem mesmo todos os [pecados] mortais, '
+                       'porque é impossível que conheças todos os mortais» (_sed nec omnia mortalia, quia impossibile est '
+                       'ut omnia mortalia cognoscas_), como em Raynaldus, na Wikisource e no texto de Lutero, onde o '
+                       '_Bullarium_ tem «mas todos os mortais, porque é impossível que conheças todos os veniais». '
+                       'Nas proposições 18, 29 e 38 as três edições trazem lições diferentes das do texto de Lutero '
+                       '(_onerum_, _enarrandi_ e _agendae_, por _operum_, _enervandi_ e _augendae_); seguimos as edições.'),
 }
 
 
@@ -602,7 +900,7 @@ def meta(doc):
     return {
         'id': doc, 'autor': 'igreja-catolica', 'titulo': tit, 'subtitulo': sub,
         'ano': ano, 'datas': f'{papa}, {ano}', 'genero': 'Magistério', 'grupo': papa, 'documento': True,
-        'traducao': {'lingua': lingua, 'codigo': cod, 'titulo': tit},
+        'traducao': {'lingua': lingua, 'codigo': cod, 'titulo': TITULO_ORIGINAL.get(doc, tit)},
         'original_ao_lado': True,
         'edicao': {
             'titulo': 'Sobre esta tradução',

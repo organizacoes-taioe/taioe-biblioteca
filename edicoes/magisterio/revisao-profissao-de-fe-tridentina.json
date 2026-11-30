@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-profissao-de-fe-tridentina",
+ "rotulo": "Profissão de fé tridentina (Pio IV, 1564)",
+ "url": "/biblioteca/igreja-catolica/profissao-de-fe-tridentina/",
+ "escolhas": [
+  {
+   "id": "igreja-romana",
+   "titulo": "*Sanctam catholicam et apostolicam Romanam ecclesiam*: em que ordem ficam os adjetivos?",
+   "ref": "§ 2, artigo sobre a Igreja Romana",
+   "contexto": "O latim diz *Sanctam catholicam et apostolicam Romanam ecclesiam omnium ecclesiarum matrem et magistram agnosco*. O *Magistério temático* traduz a mesma frase de dois jeitos: no eixo 7, «Reconheço a santa, católica e apostólica Igreja Romana, mãe e mestra de todas as igrejas»; no eixo 8, «Reconheço a santa Igreja católica e apostólica romana como mãe e mestra de todas as igrejas». Hoje no texto: a forma do eixo 7. A escolha vale também para unificar o temático.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a santa, católica e apostólica Igreja Romana, mãe e mestra de todas as igrejas», como está",
+     "nota": "Guarda a ordem do latim e põe «mãe e mestra» como aposto, sem o «como» que o latim não tem; igual ao eixo 7 do temático (o eixo 8 passaria a esta forma).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a santa Igreja católica e apostólica romana como mãe e mestra de todas as igrejas»",
+     "nota": "Soa mais familiar, mas junta «católica e apostólica romana» numa fórmula que o latim não tem e acrescenta «como»; igual ao eixo 8 do temático (o eixo 7 passaria a esta forma)."
+    }
+   ]
+  },
+  {
+   "id": "spondeo-voveo",
+   "titulo": "*spondeo, voveo ac iuro*: «prometo, voto e juro» ou «prometo, faço voto e juro»?",
+   "ref": "§ 2, fórmula final",
+   "contexto": "O juramento que fecha a profissão: *eandem integram et immaculatam … retinere et confiteri … ego idem N. spondeo, voveo ac iuro*. O *Magistério temático* (eixo 7) tem «eu, N., prometo, voto e juro conservá-la». Hoje no texto: «eu, N., prometo, faço voto e juro conservá-la e confessá-la íntegra e imaculada».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«prometo, faço voto e juro», como está",
+     "nota": "Em português de hoje «voto» como verbo lembra o voto nas eleições; «faço voto» diz sem ambiguidade a promessa feita a Deus. Mudaria o eixo 7 do temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«prometo, voto e juro», como no temático",
+     "nota": "Três verbos simples, como no latim, e igual ao temático; mas «voto» pode ser lido como «votar»."
+    }
+   ]
+  }
+ ]
+}

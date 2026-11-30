@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-trento-sessao-13",
+ "rotulo": "Concílio de Trento, Sessão XIII (1551)",
+ "url": "/biblioteca/igreja-catolica/trento-sessao-13/",
+ "escolhas": [
+  {
+   "id": "synodus",
+   "titulo": "*Synodus*, nas quatro sessões de Trento (IV, VI, XIII e XXII) e na *Dei Filius*: «Concílio» ou «Sínodo»?",
+   "ref": "Em todas as sessões: «O sacrossanto, ecumênico e geral Concílio de Trento […]», «o santo Concílio ensina e professa»",
+   "contexto": "O Concílio de Trento chama-se a si mesmo *Synodus* (do grego, «assembleia»), e o latim da época usa as duas palavras para a mesma coisa; a *Dei Filius*, do Vaticano I, também. Em português, «sínodo» hoje lembra sobretudo o Sínodo dos Bispos, que não decide nada; «concílio» é o nome que o leitor reconhece. O Magistério temático diz «o santo sínodo», com minúscula. A escolha vale para as Sessões IV, VI, XIII e XXII e para a *Dei Filius*. Hoje no texto das cinco: «Concílio», com maiúscula.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Concílio», como está nas quatro sessões e na *Dei Filius*",
+     "nota": "O nome que o leitor reconhece; o latim ao lado mostra *Synodus*. O temático passa a dizer o mesmo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Sínodo», com maiúscula, nas quatro sessões e na *Dei Filius*",
+     "nota": "Mais perto da letra e da maiúscula da edição de 1564, mas soa como outro tipo de assembleia, sem autoridade para definir a fé."
+    }
+   ]
+  },
+  {
+   "id": "virtute",
+   "titulo": "Cânon I, *in signo, vel figura, aut virtute*: «pela sua virtude» ou «pela sua força»?",
+   "ref": "Cânon I: «mas disser que ele está nele somente como em sinal ou figura, ou pela sua virtude: seja anátema»",
+   "contexto": "O cânon condena três maneiras de negar a presença real: Cristo estaria no sacramento só como em sinal, só como em figura, ou só pela sua *virtus*, isto é, pela força ou eficácia que dali age (a «presença virtual» que se atribuía aos calvinistas). Em português, «virtude» pode soar como virtude moral; «força» ou «eficácia» deixa claro o sentido, mas perde o termo que a teologia usa («presença virtual»). O Magistério temático diz «pela sua virtude». Hoje no texto: «pela sua virtude».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«pela sua virtude», como está",
+     "nota": "O termo da tradição, o mesmo do temático; o contexto (sinal, figura) afasta o sentido moral.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«pela sua força»",
+     "nota": "Claro para qualquer leitor, mas afasta-se do termo que a teologia cita."
+    },
+    {
+     "id": "c",
+     "texto": "«pela sua eficácia»",
+     "nota": "Dá o sentido exato, mas é mais explicação do que tradução."
+    }
+   ]
+  }
+ ]
+}

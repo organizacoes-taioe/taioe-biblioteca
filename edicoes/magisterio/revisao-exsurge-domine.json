@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-exsurge-domine",
+ "rotulo": "Exsurge Domine (Leão X, 1520)",
+ "url": "/biblioteca/igreja-catolica/exsurge-domine/",
+ "escolhas": [
+  {
+   "id": "prop8",
+   "titulo": "Proposição 8: seguir o *Bullarium* ou a lição de Raynaldus e de Lutero?",
+   "ref": "§ 1, proposição 8",
+   "contexto": "O *Bullarium* de Turim (e o de Cocquelines) traz: *Nullo modo praesumas confiteri peccata venialia, sed omnia mortalia, quia impossibile est ut omnia venialia cognoscas*. Uma nota do próprio editor de Turim diz que Raynaldus lê *sed nec omnia mortalia, quia impossibile est ut omnia mortalia cognoscas*, e acha essa lição «menos exata»; mas é a da Wikisource (que traz as subscrições da impressão romana de 1520), a do Denzinger (DH 1458) e a do texto de Lutero de onde a frase foi tirada, e só ela combina com a frase seguinte da proposição. O *Magistério temático* segue essa lição. Hoje no texto: «De modo nenhum presumas confessar os pecados veniais, nem mesmo todos os mortais, porque é impossível que conheças todos os mortais. Por isso, na Igreja primitiva só se confessavam os pecados mortais manifestos.»",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "corrigir pela lição de Raynaldus, como está",
+     "nota": "É o que Lutero escreveu e o que a bula condena; a frase seguinte («só se confessavam os mortais manifestos») só tem sentido assim. Igual ao *Magistério temático*. A correção vai nas notas e na apresentação.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "seguir o *Bullarium*: «… mas todos os mortais, porque é impossível que conheças todos os veniais»",
+     "nota": "Fiel à edição de base, mas a proposição fica quase ortodoxa (confessar todos os mortais) e briga com a frase seguinte; e destoa do *Magistério temático*."
+    }
+   ]
+  },
+  {
+   "id": "licoes",
+   "titulo": "Proposições 18, 29 e 38: o texto da bula ou o de Lutero (como o *Magistério temático*)?",
+   "ref": "§ 1, proposições 18, 29 e 38",
+   "contexto": "Nestas três, as três edições da bula que conferimos (Turim, Cocquelines e a Wikisource) concordam numa lição diferente da do texto de Lutero que o Denzinger reproduz: 18, *remissiones bonorum onerum* («dispensas de encargos bons»), onde Lutero tem *operum* («das boas obras»); 29, *enarrandi auctoritatem conciliorum* («discorrer sobre a autoridade dos concílios»), onde Lutero tem *enervandi* («enfraquecer»); 38, *extra statum merendi vel agendae caritatis* («de praticar a caridade»), onde Lutero tem *augendae* («de crescer na caridade»). O *Magistério temático* traduziu as lições de Lutero. Hoje no texto: as lições da bula.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "o texto da bula nas três, como está, e o *Magistério temático* passa a segui-lo",
+     "nota": "Traduz o que a bula de fato diz, nas três edições; a diferença fica nas notas do tradutor. As três lições têm sentido, embora mais fraco.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "corrigir as três pelo texto de Lutero («das boas obras», «enfraquecer», «crescer na caridade»)",
+     "nota": "Mais claro e igual ao *Magistério temático*, mas muda o texto da bula sem nenhuma edição dela que o apoie."
+    }
+   ]
+  }
+ ]
+}

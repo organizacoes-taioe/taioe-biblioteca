@@ -103,8 +103,10 @@ em partes entre tradutores com termos fixos, uniformizada no fim.
 ## Pedidos de 30/11
 
 Da lista de sugestões, em ordem cronológica reversa. Os 10 primeiros foram um PR cada (#137 a #146); os 12
-seguintes, traduzidos em paralelo, foram juntos num só (branch `pedido-libertas`). Duas decisões de cada nas
-pendências (`revisao-<documento>.json`). Palavras: as do original.
+seguintes, traduzidos em paralelo, foram juntos num só (branch `pedido-libertas`), e os 10 depois deles também
+(branch `pedido-auctorem-fidei`). Duas decisões de cada nas pendências (`revisao-<documento>.json`); nas sessões
+de Trento, a de _synodus_ («Concílio») fica só na da Sessão XIII e vale para as quatro e a _Dei Filius_. Palavras:
+as do original. As sessões de Trento levam o título «Concílio de Trento, Sessão N» e o grupo «Concílio de Trento».
 
 | documento | papa/concílio | data | língua | palavras | estado |
 |---|---|---|---|---|---|
@@ -130,6 +132,16 @@ pendências (`revisao-<documento>.json`). Palavras: as do original.
 | *In Supremo Apostolatus* | Gregório XVI | 1839 | latim | ~1,3 mil | pronto (fora das _Acta_: _Acta Gregorii XVI_; frase central restituída) |
 | *Mirari Vos* | Gregório XVI | 1832 | latim | ~3,7 mil | pronto (reimpressa nas ASS 4) |
 | *Vix Pervenit* | Bento XIV | 1745 | latim | ~1,8 mil | pronto (fora das _Acta_: _Bullarium_; sem notas) |
+| *Auctorem Fidei* | Pio VI | 1794 | latim | ~9,6 mil | pronto (impressão romana de 1794; 85 proposições) |
+| *Immensa Pastorum* | Bento XIV | 1741 | latim | ~1,3 mil | pronto (_Bullarium_ de Bento XIV; sem notas) |
+| *Unigenitus Dei Filius* | Clemente XI | 1713 | latim | ~3,5 mil | pronto (_Bullarium_ de Turim; 101 proposições) |
+| *Iniunctum Nobis* (Profissão de fé tridentina) | Pio IV | 1564 | latim | ~0,9 mil | pronto (_Canones et decreta_, Leipzig 1854) |
+| Sessão XXII (sacrifício da Missa) | Concílio de Trento | 1562 | latim | ~1,8 mil | pronto (base Leipzig 1854, conferida com 1564) |
+| Sessão XIII (Eucaristia) | Concílio de Trento | 1551 | latim | ~1,9 mil | pronto (base Roma 1564) |
+| Sessão VI (justificação) | Concílio de Trento | 1547 | latim | ~4,1 mil | pronto (base Roma 1564) |
+| Sessão IV (Escrituras e tradições) | Concílio de Trento | 1546 | latim | ~0,8 mil | pronto (base Roma 1564) |
+| *Sublimis Deus* | Paulo III | 1537 | latim | ~0,4 mil | pronto (a bula em fac-símile, Cuevas 1914) |
+| *Exsurge Domine* | Leão X | 1520 | latim | ~4,2 mil | pronto (_Bullarium_ de Turim; 41 proposições) |
 
 ## Depois
 

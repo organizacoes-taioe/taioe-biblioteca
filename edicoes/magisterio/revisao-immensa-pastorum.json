@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-immensa-pastorum",
+ "rotulo": "Immensa Pastorum (Bento XIV, 1741)",
+ "url": "/biblioteca/igreja-catolica/immensa-pastorum/",
+ "escolhas": [
+  {
+   "id": "quaesito-colore",
+   "titulo": "§ 5, na lista das proibições, *quocumque pretextu, et quaesito colore*: «disfarce» ou «desculpa»?",
+   "ref": "§ 5",
+   "contexto": "A lista do que fica proibido sob excomunhão vem das cartas de Paulo III e Urbano VIII e já está traduzida duas vezes na Biblioteca, em citações que não concordam neste ponto: a *Lacrimabili statu* de Pio X tem «sob qualquer pretexto e com qualquer disfarce que se busque»; a *In supremo apostolatus* de Gregório XVI, «sob qualquer pretexto e com qualquer desculpa buscada». *Color* é a aparência que se dá a um ato para encobri-lo. Hoje no texto: «e também prestar conselho, auxílio, favor e ajuda aos que fazem essas coisas, sob qualquer pretexto e com qualquer disfarce que se busque, ou pregar ou ensinar que isso é lícito».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«com qualquer disfarce que se busque», como está, e igualar a *In supremo apostolatus*",
+     "nota": "«Disfarce» é o sentido de *color* (a aparência que encobre); igual à *Lacrimabili statu*, que cita este mesmo documento. A *In supremo apostolatus* passaria a dizer o mesmo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«com qualquer desculpa buscada», e igualar a *Lacrimabili statu*",
+     "nota": "Também correto, mas «desculpa» fica perto demais de «pretexto», a palavra anterior, e perde a ideia de encobrir."
+    },
+    {
+     "id": "c",
+     "texto": "deixar cada documento como está",
+     "nota": "Sem mudança nos outros dois, mas a mesma fórmula fica com duas traduções na Biblioteca."
+    }
+   ]
+  },
+  {
+   "id": "indemnitas",
+   "titulo": "A ementa, *libertati, et indemnitati consulitur*: «incolumidade», «segurança» ou «bens»?",
+   "ref": "ementa (2º bloco)",
+   "contexto": "A ementa do *Bullarium*, que faz as vezes de título do documento, diz que ele «provê à liberdade e à *indemnitas* dos índios». *Indemnitas* é o estar livre de dano: o documento protege os índios da escravidão (a liberdade) e também do despojo dos bens, da separação das famílias, da deportação e dos maus-tratos. Hoje no texto: «PROVÊ-SE À LIBERDADE E À INCOLUMIDADE DOS ÍNDIOS QUE VIVEM NAS PROVÍNCIAS DO PARAGUAI E DO BRASIL E JUNTO AO RIO DA PRATA».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«incolumidade», como está",
+     "nota": "O sentido exato de *indemnitas*: não sofrer dano, nas pessoas e nas coisas. Palavra conhecida, ainda que culta.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«segurança»",
+     "nota": "Mais simples, mas soa a proteção policial e perde o «sem dano» do latim."
+    },
+    {
+     "id": "c",
+     "texto": "«indenidade»",
+     "nota": "Decalque do latim, termo jurídico raro; a regra da casa evita palavra rara."
+    }
+   ]
+  }
+ ]
+}

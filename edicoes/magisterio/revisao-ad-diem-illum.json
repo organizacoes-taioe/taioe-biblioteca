@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-ad-diem-illum",
+ "rotulo": "Ad Diem Illum Laetissimum (São Pio X, 1904)",
+ "url": "/biblioteca/igreja-catolica/ad-diem-illum/",
+ "escolhas": [
+  {
+   "id": "congruo-condigno",
+   "titulo": "§ 14, *de congruo* e *de condigno*: «de côngruo» e «de condigno», ou «por conveniência» e «por justiça»?",
+   "ref": "§ 14",
+   "contexto": "No trecho mais citado da encíclica (DH 3370), o Papa marca o limite do mérito de Maria com os termos técnicos da teologia: «*de congruo*, ut aiunt, promeret nobis quae Christus *de condigno* promeruit». O mérito *de condigno* é o mérito em sentido estrito, que dá direito à recompensa; o *de congruo*, o que se apoia só na conveniência e na liberalidade de Deus. O próprio Papa os apresenta como termos de escola («ut aiunt», «como dizem»). O Magistério temático (eixo 6) traduziu «de côngruo… de condigno», com uma nota que explica os dois. Hoje no site: «ela nos merece _de côngruo_, como dizem, o que Cristo mereceu _de condigno_».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de côngruo» e «de condigno», como está",
+     "nota": "Os termos de escola, como no latim e no Magistério temático; o «como dizem» do próprio Papa avisa que são técnicos. O vocabulário da página pode explicá-los.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«por conveniência» e «por justiça» (ou «em sentido próprio»)",
+     "nota": "Claro para quem não conhece a teologia, mas o «como dizem» fica sem objeto, e a tradução passa a interpretar os termos."
+    },
+    {
+     "id": "c",
+     "texto": "«de côngruo, isto é, por conveniência,… de condigno, isto é, por justiça»",
+     "nota": "Junta as duas coisas, mas acrescenta ao texto do Papa uma explicação que ele não deu."
+    }
+   ]
+  },
+  {
+   "id": "reparatrix",
+   "titulo": "§ 12, *reparatrix perditi orbis* (de Eádmero): «reparadora do mundo perdido» ou «restauradora do mundo perdido»?",
+   "ref": "§ 12",
+   "contexto": "O Papa cita o monge Eádmero: pela comunhão de dores e de vontade com Cristo, Maria «*promeruit ut reparatrix perditi orbis dignissime fieret*», e por isso é dispensadora dos dons que Jesus nos adquiriu. *Reparatrix* é o feminino de *reparator*, palavra que o mesmo documento usa para Cristo («reparatoris necessitudinem», § 22: «a necessidade de um reparador»). É uma das fórmulas que a discussão sobre a corredenção cita, e o termo pesa. O Magistério temático traduziu «reparadora do mundo perdido». Hoje no site: «ela _mereceu tornar-se, com toda a dignidade, reparadora do mundo perdido_».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«reparadora do mundo perdido», como está",
+     "nota": "A palavra do latim, igual à do Magistério temático, e o mesmo radical de «reparador», que o texto usa para Cristo no § 22: o leitor vê o paralelo que o Papa faz.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«restauradora do mundo perdido»",
+     "nota": "Soa mais natural, mas «restaurador» já traduz outra palavra do documento (*restitutor*, § 6 e § 10), e o paralelo com «reparador» se perde."
+    }
+   ]
+  }
+ ]
+}

@@ -1183,6 +1183,7 @@ insert into biblioteca.obras (obra, titulo) values
   ('igreja-catolica/catecismo-pio-x', 'Catecismo Maior de São Pio X'),
   ('igreja-catolica/divini-illius-magistri', 'Divini Illius Magistri'),
   ('igreja-catolica/divini-redemptoris', 'Divini Redemptoris'),
+  ('igreja-catolica/e-supremi', 'E Supremi'),
   ('igreja-catolica/humani-generis-redemptionem', 'Humani Generis Redemptionem'),
   ('igreja-catolica/humanum-genus', 'Humanum Genus'),
   ('igreja-catolica/immortale-dei', 'Immortale Dei'),

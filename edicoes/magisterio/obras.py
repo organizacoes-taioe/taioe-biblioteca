@@ -116,6 +116,10 @@ DOCS = {
         '2 de fevereiro de 1904', 1904, 'latim', 'la', 'ASS 36 (1903-1904), p. 449-462',
         'https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_02021904_ad-diem-illum-laetissimum.html',
         'https://www.vatican.va/archive/ass/documents/ASS-36-1903-4-ocr.pdf'),
+    'e-supremi': ('E Supremi', 'Sobre a restauração de todas as coisas em Cristo', 'Carta encíclica', 'São Pio X',
+        '4 de outubro de 1903', 1903, 'latim', 'la', 'ASS 36 (1903-1904), p. 129-139',
+        'https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_04101903_e-supremi.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-36-1903-4-ocr.pdf'),
     'acerbo-nimis': ('Acerbo Nimis', 'Sobre o ensino da doutrina cristã', 'Carta encíclica', 'São Pio X',
         '15 de abril de 1905', 1905, 'latim', 'la', 'ASS 37 (1904-1905), p. 613-625',
         'https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_15041905_acerbo-nimis.html',
@@ -161,6 +165,10 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                       'Imaculada Conceição: Maria como o caminho mais seguro para chegar a Cristo, mãe dos membros de '
                       'Cristo e dispensadora das graças, e o dogma como escola de fé, de esperança e de caridade; no '
                       'fim, o Papa concede um jubileu extraordinário.'),
+    'e-supremi': ('Carta encíclica de São Pio X, de 4 de outubro de 1903, a primeira do pontificado: o Papa '
+                  'apresenta o seu programa, «restaurar todas as coisas em Cristo», contra o afastamento de Deus '
+                  'que marca o tempo, e aponta os meios: a Igreja, sacerdotes santos e bem formados, o ensino da '
+                  'religião, a caridade e a ação dos católicos unidos aos Bispos.'),
     'acerbo-nimis': ('Carta encíclica de São Pio X, de 15 de abril de 1905, sobre o ensino da doutrina cristã: a '
                      'ignorância religiosa como raiz dos males do tempo e o dever dos párocos de ensinar o catecismo '
                      'às crianças e aos adultos.'),
@@ -224,6 +232,11 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'sacra-tridentina-synodus': ('Os erros evidentes da leitura do PDF (OCR) e um da impressão foram corrigidos pelo '
                                  'fac-símile e pela reimpressão oficial nas _Acta Apostolicae Sedis_ (AAS 2 (1910), '
                                  'p. 894-898); nenhum muda o sentido.'),
+    'e-supremi': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros '
+                  'dele; os evidentes (uns trinta) foram corrigidos pela gramática e pelos textos citados. O site '
+                  'junta vários parágrafos num só e perdeu muitos itálicos; aqui os parágrafos e os itálicos são '
+                  'os das _Acta_, e as notas, numeradas em sequência. Uma correção muda o sentido: no § 5, os '
+                  '«males» (_malorum_) que se esperam no fim dos tempos, onde o site tem _maiorum_.'),
     'acerbo-nimis': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros '
                      'dele; os evidentes (uns vinte e cinco) foram corrigidos pela gramática e pelos textos citados. '
                      'As referências, que o site põe entre parênteses no corpo do texto, voltaram a ser notas, '

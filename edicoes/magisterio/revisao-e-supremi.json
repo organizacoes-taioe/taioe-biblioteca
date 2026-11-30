@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-e-supremi",
+ "rotulo": "E Supremi (São Pio X, 1903)",
+ "url": "/biblioteca/igreja-catolica/e-supremi/",
+ "escolhas": [
+  {
+   "id": "instaurare",
+   "titulo": "§ 4, o lema do pontificado, *instaurare omnia in Christo*: «restaurar todas as coisas em Cristo» ou «instaurar todas as coisas em Cristo»?",
+   "ref": "§ 4",
+   "contexto": "É a frase que define São Pio X, tirada de Ef 1, 10 na Vulgata: «hoc unum declaramus propositum esse Nobis *instaurare omnia in Christo*» e, no fim do parágrafo, «hoc unum dabimus semper: *Instaurare omnia in Christo!*». O latim *instaurare* é «renovar, restabelecer», e o próprio documento fala depois em «restitutio» e «instauratio» do gênero humano em Cristo. O texto italiano oficial das _Acta_ diz «ristorare» e «restaurare ogni cosa in Cristo». Em português correm as duas formas: «restaurar tudo em Cristo» (a mais comum no Brasil) e «instaurar todas as coisas em Cristo» (decalque do latim, que em português hoje soa como «começar, estabelecer»). A Biblioteca já usa «restaurar todas as coisas em Cristo» na *Ad diem illum* (que cita esta encíclica) e na *Ubi arcano*. Hoje no site: «temos este único propósito: _restaurar todas as coisas em Cristo_».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«restaurar todas as coisas em Cristo», como está",
+     "nota": "Diz o que o latim diz, é a forma corrente e é a mesma das outras encíclicas da Biblioteca.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«instaurar todas as coisas em Cristo»",
+     "nota": "Guarda a palavra latina, conhecida de quem cita o lema, mas «instaurar» em português de hoje quer dizer «estabelecer», não «restabelecer»."
+    },
+    {
+     "id": "c",
+     "texto": "«restaurar tudo em Cristo»",
+     "nota": "Mais curto, como o lema costuma ser citado, mas perde o «todas as coisas» de Ef 1, 10 (*omnia*), que o Papa cita."
+    }
+   ]
+  },
+  {
+   "id": "partes-ordinis",
+   "titulo": "§ 7, *partes ordinis… partes faventium Deo*: «o partido dos que estão com Deus» ou «o partido de Deus»?",
+   "ref": "§ 7",
+   "contexto": "O Papa fala dos que, em nome da paz, formam associações e partidos «que chamam da ordem», e responde: «Partes ordinis, quae pacem afferre turbatis rebus reapse queant, unae sunt: *partes faventium Deo*». *Partes* é «partido, facção»; *faventes Deo*, «os que estão a favor de Deus, os que tomam o lado de Deus». O texto italiano, que as _Acta_ publicam logo depois como segundo texto oficial, diz «il partito di Dio», e é assim que a frase costuma ser citada; a escolha pesa porque o Papa joga com a palavra dos partidos políticos sem fundar partido nenhum. Hoje no site: «Partido da _ordem_, capaz de trazer realmente a paz a uma sociedade perturbada, há um só: o partido dos que estão com Deus».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o partido dos que estão com Deus», como está",
+     "nota": "Literal (*faventium Deo*): mostra que o «partido» são as pessoas que tomam o lado de Deus, e guarda o jogo com os partidos da ordem.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o partido de Deus»",
+     "nota": "Mais forte e mais curto, como no texto italiano oficial, mas pode soar como um partido político com esse nome, que o Papa não propõe."
+    },
+    {
+     "id": "c",
+     "texto": "«o dos que estão do lado de Deus»",
+     "nota": "Evita repetir «partido», mas enfraquece o paralelo *partes ordinis… partes faventium Deo* do latim."
+    }
+   ]
+  }
+ ]
+}

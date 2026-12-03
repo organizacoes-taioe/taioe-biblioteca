@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-efeso",
+ "rotulo": "Concílio de Éfeso (431)",
+ "url": "/biblioteca/igreja-catolica/efeso/",
+ "escolhas": [
+  {
+   "id": "terceira-carta",
+   "titulo": "A terceira carta de Cirilo, com os doze anatematismos, fica no documento ou sai?",
+   "ref": "Título «Cópia da carta de Cirilo, bispo de Alexandria, a Nestório, sobre a excomunhão», seções I a XI e os anatematismos 1 a 12",
+   "contexto": "Em Éfeso, só a segunda carta de Cirilo foi votada, bispo por bispo, como conforme à fé de Niceia. A terceira, escrita com o sínodo de Alexandria, foi lida na mesma sessão e entrou nas atas, mas sem voto próprio; os doze anatematismos ganharam peso depois, quando o Concílio de Constantinopla II (553) os defendeu contra Teodoreto e Ibas. Ela é também o maior pedaço: 3,3 das 4,6 mil palavras do grego. Hoje no texto: a terceira carta inteira, com os anatematismos, entre a segunda carta e a sentença, e a página «Sobre» diz que entrou nas atas sem voto.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Fica inteira, com os anatematismos, como está",
+     "nota": "É o texto pelo qual Éfeso ficou conhecido junto com a segunda carta; os anatematismos são os mais citados, e sem o corpo da carta perdem o sentido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Ficam só os doze anatematismos, sem o corpo da carta",
+     "nota": "Documento mais curto (cerca de 2 mil palavras a menos), mas os anatematismos ficam sem a exposição que os explica e sem o símbolo que a carta transcreve."
+    },
+    {
+     "id": "c",
+     "texto": "Sai inteira; ficam só a segunda carta, a sentença e o decreto",
+     "nota": "Só o que o Concílio votou; a terceira carta pode vir depois como documento próprio, de Cirilo."
+    }
+   ]
+  },
+  {
+   "id": "licoes-de-mansi",
+   "titulo": "Onde o grego de Mansi diverge da edição moderna e do Magistério temático, seguir Mansi ou a edição moderna?",
+   "ref": "Sentença: «como o impiíssimo Nestório não quis obedecer à nossa convocação»; terceira carta, § VII: «celebramos nas Igrejas o sacrifício incruento»",
+   "contexto": "Mansi, nosso texto de base, chama Nestório na sentença de «impiíssimo» (ἀσεβεστάτου), e na terceira carta diz que nas Igrejas se celebra «o sacrifício incruento» (θυσίαν). A edição moderna das atas, que o Magistério temático traduziu, lê «o muito honrado» (τιμιωτάτου, o tratamento de cortesia, que também está à margem de Labbe e de Mansi) e «o culto incruento» (λατρείαν, também em Bindley e à margem de Mansi). Há outras divergências menores do mesmo tipo, listadas nas notas. Hoje no texto: as lições de Mansi, no grego e na tradução, com as da edição moderna registradas nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Seguir Mansi, como está («o impiíssimo Nestório», «o sacrifício incruento»)",
+     "nota": "O original ao lado fica sendo o texto de uma só edição, a que está em fac-símile; é a regra dos outros concílios gregos (Calcedônia, Niceia II).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Adotar as lições da edição moderna nesses lugares («o muito honrado Nestório», «o culto incruento»)",
+     "nota": "Fica igual ao Magistério temático e à edição crítica, mas o grego ao lado deixa de ser o de Mansi nesses pontos, e a edição moderna não está em fac-símile livre para se conferir."
+    }
+   ]
+  }
+ ]
+}

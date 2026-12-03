@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-simbolo-dos-apostolos",
+ "rotulo": "Símbolo dos Apóstolos (forma atual, séc. VIII)",
+ "url": "/biblioteca/igreja-catolica/simbolo-dos-apostolos/",
+ "escolhas": [
+  {
+   "id": "conceptus",
+   "titulo": "*Qui conceptus est de Spiritu sancto*: «concebido do Espírito Santo» ou «concebido pelo poder do Espírito Santo»?",
+   "ref": "2.º parágrafo: «que foi concebido do Espírito Santo, nasceu da Virgem Maria»",
+   "contexto": "O latim diz só *de Spiritu sancto*, «do Espírito Santo», como no Credo da Missa (*incarnatus est de Spiritu sancto*, «se encarnou do Espírito Santo»). A forma rezada no Brasil, e a que o Catecismo de São Pio X da Biblioteca usa, diz «pelo poder do Espírito Santo», que explica a palavra. O resto está igual ao do Catecismo, menos «donde há de vir julgar» (no Catecismo, «a julgar»), que segue o Símbolo *Quicumque* e o Credo da Missa. Hoje no texto: «concebido do Espírito Santo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«foi concebido do Espírito Santo», como está",
+     "nota": "A palavra do latim, igual ao Credo da Missa («se encarnou do Espírito Santo»); o Catecismo de São Pio X, que traduz do italiano e segue a forma rezada, fica como está.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«foi concebido pelo poder do Espírito Santo» (igual ao Catecismo de São Pio X)",
+     "nota": "É a forma que o leitor reza e a do Catecismo, mas acrescenta «pelo poder», que não está no latim."
+    }
+   ]
+  },
+  {
+   "id": "credo-in",
+   "titulo": "*Credo in Spiritum sanctum, sanctam Ecclesiam catholicam…*: «na santa Igreja» ou «a santa Igreja»?",
+   "ref": "3.º parágrafo: «Creio no Espírito Santo, na santa Igreja Católica, na comunhão dos santos, na remissão dos pecados, na ressurreição da carne, na vida eterna»",
+   "contexto": "O latim diz *credo in* («creio em») só para Deus: o Pai, o Filho e o Espírito Santo; a Igreja, a comunhão dos santos e o resto vêm sem *in*, como coisas que se creem, e não como alguém em quem se crê (o Catecismo Romano de 1566 explica a diferença). O português corrente, o Catecismo de São Pio X e o Credo da Missa da Biblioteca («e na Igreja una, santa…») dizem «na». Hoje no texto: «na santa Igreja Católica, na comunhão dos santos…».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«na santa Igreja Católica, na comunhão dos santos, na remissão…», como está",
+     "nota": "A forma rezada e a dos outros textos da Biblioteca; a diferença do latim fica no original ao lado.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Creio no Espírito Santo; a santa Igreja Católica, a comunhão dos santos, a remissão dos pecados, a ressurreição da carne, a vida eterna» (e o mesmo no Credo da Missa: «e a Igreja una…»)",
+     "nota": "Guarda a distinção do latim, mas soa estranho a quem reza o Credo e se afasta do Catecismo."
+    }
+   ]
+  }
+ ]
+}

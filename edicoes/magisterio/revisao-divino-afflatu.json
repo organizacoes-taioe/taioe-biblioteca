@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-divino-afflatu",
+ "rotulo": "Divino afflatu (constituição apostólica, São Pio X, 1911)",
+ "url": "/biblioteca/igreja-catolica/divino-afflatu/",
+ "escolhas": [
+  {
+   "id": "rubricas",
+   "titulo": "As rubricas anexas à constituição (_Rubricae… ad normam constitutionis «Divino afflatu»_) entram?",
+   "ref": "depois do registro da bula (AAS 3, p. 639-651)",
+   "contexto": "Logo depois da constituição, as _Acta_ e o site da Santa Sé publicam as rubricas que ela anuncia e aprova junto com o novo Saltério: uns 3,2 mil palavras de normas técnicas em 13 títulos (como rezar o Ofício pelo novo Saltério, precedência, ocorrência e concorrência das festas, comemorações, Missas), mais prescrições provisórias para 1912-1913. Não têm data nem assinatura próprias. Hoje no texto: ficam de fora, e a página «Sobre» diz isso.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Ficam de fora, como está",
+     "nota": "Só a constituição, o ato do Papa; as rubricas são regulamento litúrgico, hoje sem uso fora da forma antiga do rito, e quase o triplo do texto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Entram, traduzidas, depois da constituição",
+     "nota": "O documento fica completo como nas _Acta_; muita tradução de termos técnicos (duplex, semiduplex, ocorrência, concorrência) para pouco leitor."
+    }
+   ]
+  },
+  {
+   "id": "feriae",
+   "titulo": "_Feriae_ (os dias da semana no calendário litúrgico): «férias» ou «dias de semana»?",
+   "ref": "parágrafos «Etenim procedente…» e «Quoniam vero…»",
+   "contexto": "O texto diz que os Ofícios dos Santos fizeram calar os Ofícios _de Dominicis diebus deque Feriis_, e que as antigas Missas _de Dominicis infra annum et de Feriis, praesertim quadragesimalibus_ devem recuperar o lugar. _Feria_ é o dia comum da semana, sem festa de santo. Em português litúrgico o termo é «féria» (o «ofício da féria», «féria de Quaresma»), mas o leitor comum entende «férias» como descanso. Hoje no texto: «os Ofícios dos domingos e das férias»; «as antiquíssimas Missas dos domingos do ano e das férias, sobretudo as da Quaresma».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«férias», como está",
+     "nota": "O termo técnico da liturgia, o mesmo dos breviários e missais em português; estranho ao leigo, mas o contexto (domingos e férias) ajuda.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«dias de semana» («os Ofícios dos domingos e dos dias de semana»)",
+     "nota": "Claro para todos; perde o termo técnico que o leitor encontra nos livros litúrgicos."
+    },
+    {
+     "id": "c",
+     "texto": "«dias feriais»",
+     "nota": "Meio-termo: mais reconhecível como termo litúrgico, sem o equívoco de «férias»; pouco usado no Brasil."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-simbolo-niceno-constantinopolitano",
+ "rotulo": "Símbolo niceno-constantinopolitano (381; forma latina do Missal)",
+ "url": "/biblioteca/igreja-catolica/simbolo-niceno-constantinopolitano/",
+ "escolhas": [
+  {
+   "id": "consubstantialem",
+   "titulo": "*Consubstantialem Patri*: «consubstancial ao Pai» ou «da mesma substância do Pai»?",
+   "ref": "2.º parágrafo: «gerado, não feito, consubstancial ao Pai, por quem todas as coisas foram feitas»",
+   "contexto": "É a palavra de Niceia contra Ário (no grego, *homoousios*): o Filho tem a mesma e única substância do Pai. O texto segue o Missal também no resto: «Deus de Deus» (do símbolo de Niceia) e «que procede do Pai e do Filho» (o *Filioque*, acrescentado no Ocidente; o grego diz só «do Pai»), como na Profissão de fé tridentina. A Calcedônia, a Profissão de fé tridentina e o Magistério temático dizem «consubstancial ao Pai»; algumas versões portuguesas dizem «da mesma substância do Pai». Hoje no texto: «consubstancial ao Pai».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«consubstancial ao Pai», como está (igual à Calcedônia e à Profissão de fé tridentina)",
+     "nota": "O termo técnico, decalque do latim e do grego, o mesmo em toda a Biblioteca e o da forma mais corrente do Credo em português.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«da mesma substância do Pai» (aqui, na Calcedônia e na Profissão de fé tridentina)",
+     "nota": "Diz o sentido sem termo técnico, mas perde a palavra que os concílios fixaram e que o leitor encontra nos outros documentos."
+    }
+   ]
+  },
+  {
+   "id": "pilatos",
+   "titulo": "*Crucifixus etiam pro nobis: sub Pontio Pilato passus*: «crucificado sob Pôncio Pilatos» ou «padeceu sob Pôncio Pilatos»?",
+   "ref": "2.º parágrafo: «Foi também crucificado por nós sob Pôncio Pilatos, padeceu e foi sepultado.»",
+   "contexto": "O latim deixa *sub Pontio Pilato* entre as duas palavras. O Missal de 1894, a base, põe dois-pontos depois de *pro nobis* e liga Pilatos a «padeceu»; o de 1570 põe a vírgula depois de *Pilato* e liga Pilatos a «crucificado», como o grego do concílio («crucificado por nós sob Pôncio Pilatos, e padeceu») e a Profissão de fé tridentina. Hoje no texto: a leitura de 1570.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Foi também crucificado por nós sob Pôncio Pilatos, padeceu e foi sepultado», como está",
+     "nota": "O sentido do grego e do Missal de 1570, igual à Profissão de fé tridentina; as palavras são as mesmas nas duas edições, só a pontuação muda.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Foi também crucificado por nós; padeceu sob Pôncio Pilatos e foi sepultado»",
+     "nota": "Segue a pontuação da edição de base e lembra o Símbolo dos Apóstolos («padeceu sob Pôncio Pilatos»), mas se afasta do grego."
+    }
+   ]
+  }
+ ]
+}

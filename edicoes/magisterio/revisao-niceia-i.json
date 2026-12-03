@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-niceia-i",
+ "rotulo": "Concílio de Niceia I (325)",
+ "url": "/biblioteca/igreja-catolica/niceia-i/",
+ "escolhas": [
+  {
+   "id": "canon-12-entrar",
+   "titulo": "Cânon XII: «a aparência de *entrar* na igreja» (emenda) ou «de *não* entrar» (o grego de Mansi)?",
+   "ref": "Cânon XII: «mas os que o levaram com indiferença e julgaram que a aparência de entrar na igreja lhes bastava para a conversão, cumpram em todo caso o tempo inteiro»",
+   "contexto": "O cânon trata dos que voltaram atrás depois de deixar o serviço militar. O grego de Mansi, nosso texto de base, diz *τοῦ μὴ εἰσιέναι*, «a aparência de *não* entrar na igreja», mas a nota do próprio Mansi (de Hardouin, pelo canonista Zonaras) diz que é melhor ler sem o «não», e assim leem a versão latina impressa ao lado («julgaram bastar entrar nas igrejas») e Bright. Hoje no texto: emendado para «a aparência de entrar na igreja», no grego e na tradução, com a correção dita na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a aparência de entrar na igreja», com a emenda, como está",
+     "nota": "O sentido corrente: os penitentes que se contentam com a presença exterior na igreja, sem obras de conversão, cumprem o tempo todo. É a leitura da nota de Mansi, do latim e de Bright.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a aparência de não entrar na igreja», como o grego de Mansi",
+     "nota": "Fiel à letra da edição de base, mas a frase fica obscura, e o próprio editor a dá por errada."
+    }
+   ]
+  },
+  {
+   "id": "forma-do-simbolo",
+   "titulo": "O símbolo: a forma de Mansi (com «ou criado») ou a de Bright, tirada das atas de Calcedônia?",
+   "ref": "Símbolo, o fim: «ou que dizem ser o Filho de Deus de outra hipóstase ou substância, ou criado, ou alterável, ou mutável — a esses a Igreja católica e apostólica anatematiza»",
+   "contexto": "Mansi dá aqui o símbolo de 325 com pequenas diferenças da forma que Bright tira das atas de Calcedônia: «ou criado» no anatematismo (Bright não tem), e a ordem «alterável, ou mutável» (Bright: «mutável ou alterável»), além de duas ou três palavras de ligação. O sentido não muda; «ou criado» está também no Magistério temático. Hoje no texto: a forma de Mansi, com as diferenças ditas nas notas e na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "A forma de Mansi, como está",
+     "nota": "É o texto da edição de base; o original ao lado e a tradução dizem a mesma coisa, e a página «Sobre» avisa da diferença.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Trocar pela forma de Bright (sem «ou criado»)",
+     "nota": "Segue a forma que Calcedônia leu em 451, mas o símbolo deixa de ser o de Mansi neste trecho e passa a destoar do Magistério temático."
+    }
+   ]
+  }
+ ]
+}

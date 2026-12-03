@@ -296,6 +296,50 @@ DOCS = {
         'Concílio de Calcedônia', '22 de outubro de 451', 451, 'grego', 'grc',
         'Mansi, Sacrorum conciliorum collectio, t. VII (Florença, 1762), col. 108-117 e 357-370', None,
         'https://archive.org/details/sacrorumconcilio0007joan'),
+    'tomus-ad-flavianum': ('Tomus ad Flavianum', 'Sobre a encarnação do Verbo e as duas naturezas de Cristo',
+        'Carta dogmática', 'São Leão Magno', '13 de junho de 449', 449, 'latim', 'la',
+        'Ballerini (Veneza, 1753), na Patrologia Latina, vol. 54, ep. 28, col. 755-782', None,
+        'https://archive.org/details/patrologiaecursu0054mign'),
+    'niceia-i': ('Concílio de Niceia I', 'O símbolo de fé e os cânones', 'Símbolo e cânones',
+        'Concílio de Niceia I', '19 de junho de 325', 325, 'grego', 'grc',
+        'Mansi, Sacrorum conciliorum collectio, t. II (Florença, 1759), col. 665-678', None,
+        'https://archive.org/details/sacrorumconcilio0002phil'),
+    'simbolo-niceno-constantinopolitano': ('Símbolo niceno-constantinopolitano', 'O Credo da Missa, na forma latina do Missal Romano',
+        'Símbolo de fé', 'Símbolos da fé', '381', 381, 'latim', 'la',
+        'Missale Romanum (Ratisbona, Pustet, 1894), Ordo Missae, p. 270', None,
+        'https://archive.org/details/missaleromanume01churgoog'),
+    'simbolo-dos-apostolos': ('Símbolo dos Apóstolos', 'O Credo batismal da Igreja de Roma', 'Símbolo de fé',
+        'Símbolos da fé', 'séc. VIII', 200, 'latim', 'la',
+        'Breviarium Romanum, pars hiemalis (Ratisbona, Pustet, 1888), Psalterium, p. 1', None,
+        'https://archive.org/details/p1breviariumroma00cathuoft'),
+    'divini-cultus': ('Divini Cultus Sanctitatem', 'Sobre a liturgia, o canto gregoriano e a música sacra',
+        'Constituição apostólica', 'Pio XI',
+        '20 de dezembro de 1928', 1928, 'latim', 'la', 'AAS 21 (1929), p. 33-41',
+        'https://www.vatican.va/content/pius-xi/la/apost_constitutions/documents/hf_p-xi_apc_19281220_divini-cultus-sanctitatem.html',
+        'https://www.vatican.va/archive/aas/documents/AAS-21-1929-ocr.pdf'),
+    'providentissima-mater-ecclesia': ('Providentissima Mater Ecclesia', 'Sobre a promulgação do Código de Direito Canônico',
+        'Constituição apostólica', 'Bento XV',
+        '27 de maio de 1917', 1917, 'latim', 'la', 'AAS 9 (1917), parte II, p. 5-8', None,
+        'https://www.vatican.va/archive/aas/documents/AAS-09-II-1917-ocr.pdf'),
+    'divino-afflatu': ('Divino Afflatu', 'Sobre a nova disposição do Saltério no Breviário Romano',
+        'Constituição apostólica', 'São Pio X',
+        '1º de novembro de 1911', 1911, 'latim', 'la', 'AAS 3 (1911), p. 633-638',
+        'https://www.vatican.va/content/pius-x/la/apost_constitutions/documents/hf_p-x_apc_19111101_divino-afflatu.html',
+        'https://www.vatican.va/archive/aas/documents/AAS-03-1911-ocr.pdf'),
+    'comissao-biblica-genesis': ('O caráter histórico do Gênesis',
+        'Sobre os três primeiros capítulos do Gênesis',
+        'Resposta da Pontifícia Comissão Bíblica', 'São Pio X',
+        '30 de junho de 1909', 1909, 'latim', 'la', 'AAS 1 (1909), p. 567-569', None,
+        'https://www.vatican.va/archive/aas/documents/AAS-01-1909-ocr.pdf'),
+    'constantinopla-i': ('Concílio de Constantinopla I', 'O Símbolo dos cento e cinquenta Padres e os cânones',
+        'Símbolo e cânones', 'Concílio de Constantinopla I', '9 de julho de 381', 381, 'grego', 'grc',
+        'Mansi, Sacrorum conciliorum collectio, t. VI (Florença, 1761), col. 957, e t. III (Florença, 1759), '
+        'col. 557-564', None,
+        'https://archive.org/details/sacrorumconcilio0003phil'),
+    'efeso': ('Concílio de Éfeso', 'As cartas de Cirilo a Nestório, a sentença e o decreto sobre a fé',
+        'Cartas, sentença e decreto', 'Concílio de Éfeso', '22 de junho de 431', 431, 'grego', 'grc',
+        'Mansi, Sacrorum conciliorum collectio, t. IV (Florença, 1760), col. 888-892, 1068-1084, 1211-1212 e 1361-1364',
+        None, 'https://archive.org/details/sacrorumconcilio0004phil'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -308,9 +352,17 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'orange-ii': 'Concilium Arausicanum II',
     'simbolo-quicumque': 'Symbolum Quicumque',
     'calcedonia': 'Ἡ ἐν Χαλκηδόνι Σύνοδος',
+    'niceia-i': 'Ἡ ἐν Νικαίᾳ Σύνοδος',
+    'simbolo-niceno-constantinopolitano': 'Symbolum Nicaenum-Constantinopolitanum',
+    'simbolo-dos-apostolos': 'Symbolum Apostolorum',
+    'comissao-biblica-genesis': 'De charactere historico trium priorum capitum Geneseos',
+    'constantinopla-i': 'Ἡ ἐν Κωνσταντινουπόλει Σύνοδος',
+    'efeso': 'Ἡ ἐν Ἐφέσῳ Σύνοδος',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
+    'simbolo-niceno-constantinopolitano': 'Concílio de Constantinopla I, 381; forma latina do Missal Romano',
+    'simbolo-dos-apostolos': 'séc. III (o antigo símbolo romano); forma atual, séc. VIII',
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -560,6 +612,79 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
           'url': 'https://archive.org/details/sacrorumconcilio0007joan', 'nota': 'o texto de base, em fac-símile'},
          {'nome': 'W. Bright, The Canons of the First Four General Councils (Oxford, 1880), p. 31-47',
           'url': 'https://archive.org/details/canonsoffirstfou00oxfouoft', 'nota': 'a edição usada na conferência'}]),
+    'tomus-ad-flavianum': (
+        'O texto de base é o latim da edição dos irmãos Pedro e Jerônimo Ballerini (_S. Leonis Magni opera_, '
+        'Veneza, 1753-1757, ep. 28), reproduzida por Migne na _Patrologia Latina_ (vol. 54, col. 755-782), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido palavra a palavra com '
+        'a edição crítica de E. Schwartz (_Acta conciliorum oecumenicorum_, t. II, vol. 2, parte 1, 1932, '
+        'p. 24-33). ',
+        [{'nome': 'Patrologia Latina, vol. 54 (Paris, Garnier, 1881), ep. 28, col. 755-782',
+          'url': 'https://archive.org/details/patrologiaecursu0054mign', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'E. Schwartz, Acta conciliorum oecumenicorum, t. II, vol. 2, parte 1 (Berlim e Leipzig, 1932), '
+                  'p. 24-33',
+          'url': 'https://archive.org/details/ActaConciliorumOecumenicorum.ConciliumUniversaleChalcedonensiscomplete',
+          'nota': 'a edição usada na conferência'}]),
+    'niceia-i': (
+        'O texto de base é o grego da coleção de Mansi (_Sacrorum conciliorum nova et amplissima collectio_, '
+        't. II, Florença, 1759, col. 665-678, onde vem ao lado da versão latina de Gentien Hervet), transcrito das '
+        'imagens do volume (o site da Santa Sé não tem o texto) e conferido palavra a palavra com a edição de '
+        'W. Bright (Oxford, 1880); as palavras são as de Mansi, e a acentuação, as maiúsculas e a pontuação seguem o '
+        'uso moderno de Bright. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. II (Florença, 1759), col. 665-678',
+          'url': 'https://archive.org/details/sacrorumconcilio0002phil', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'W. Bright, The Canons of the First Four General Councils (Oxford, 1880), p. 5 e 7-13',
+          'url': 'https://archive.org/details/canonsoffirstfou00oxfouoft', 'nota': 'a edição usada na conferência'}]),
+    'simbolo-niceno-constantinopolitano': (
+        'O texto de base é o latim do Ordinário da Missa no _Missale Romanum_ de Pustet (Ratisbona, 1894, «editio '
+        'octava juxta editionem typicam», p. 270), transcrito das imagens do volume e conferido com o do Missal de '
+        'São Pio V impresso em Veneza em 1570. ',
+        [{'nome': 'Missale Romanum, editio octava juxta editionem typicam (Ratisbona, F. Pustet, 1894), Ordo Missae, '
+                  'p. 270',
+          'url': 'https://archive.org/details/missaleromanume01churgoog', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Missale Romanum ex decreto sacrosancti concilii Tridentini restitutum (Veneza, 1570), Ordinarium '
+                  'Missae',
+          'url': 'https://archive.org/details/bub_gb_adC-aRGza70C', 'nota': 'a edição usada na conferência'}]),
+    'simbolo-dos-apostolos': (
+        'O texto de base é o latim do _Breviarium Romanum_ de Pustet (Ratisbona, 1888, parte de inverno, Saltério, '
+        'p. 1), que o manda dizer no começo das Matinas e da Prima e no fim das Completas, transcrito das imagens do '
+        'volume e conferido com o do Breviário de São Pio V impresso em 1568. ',
+        [{'nome': 'Breviarium Romanum, pars hiemalis (Ratisbona, F. Pustet, 1888), Psalterium, p. 1',
+          'url': 'https://archive.org/details/p1breviariumroma00cathuoft', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Breviarium Romanum ex decreto sacrosancti Concilii Tridentini restitutum (1568), Psalterium, p. 1',
+          'url': 'https://archive.org/details/breviarium-romanum-1568', 'nota': 'a edição usada na conferência'}]),
+    'constantinopla-i': (
+        'O texto de base é o grego da coleção de Mansi (_Sacrorum conciliorum nova et amplissima collectio_): '
+        'o Símbolo como foi lido no Concílio de Calcedônia, na ação II (t. VI, Florença, 1761, col. 957), e a '
+        'mensagem a Teodósio e os cânones como Mansi os dá entre os documentos do próprio concílio (t. III, '
+        'Florença, 1759, col. 557-564). Foi transcrito das imagens dos volumes (o site da Santa Sé não tem o '
+        'texto) e conferido: o Símbolo, com o que Mansi dá no t. III e na definição de Calcedônia; a mensagem, '
+        'com a coleção de Hardouin (t. 1, Paris, 1715); os cânones, palavra a palavra, com a edição de '
+        'W. Bright (Oxford, 1880). As palavras são as de Mansi, e a acentuação, as maiúsculas e a pontuação '
+        'seguem o uso moderno de Bright. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. VI (Florença, 1761), col. 957',
+          'url': 'https://archive.org/details/sacrorumconcilio0006joan', 'nota': 'o texto de base do Símbolo, em fac-símile'},
+         {'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. III (Florença, 1759), col. 557-565',
+          'url': 'https://archive.org/details/sacrorumconcilio0003phil', 'nota': 'o texto de base dos cânones, em fac-símile'},
+         {'nome': 'W. Bright, The Canons of the First Four General Councils (Oxford, 1880), p. 19-22',
+          'url': 'https://archive.org/details/canonsoffirstfou00oxfouoft', 'nota': 'a edição usada na conferência dos cânones'},
+         {'nome': 'Hardouin, Acta conciliorum et epistolae decretales, t. 1 (Paris, 1715), col. 807-808',
+          'url': 'https://archive.org/details/bub_gb_ul6dX1qT_EQC', 'nota': 'a edição usada na conferência da mensagem'}]),
+    'efeso': (
+        'O texto de base é o grego da coleção de Mansi (_Sacrorum conciliorum nova et amplissima collectio_, '
+        't. IV, Florença, 1760: a segunda carta de Cirilo, col. 888-892; a terceira, col. 1068-1084; a sentença, '
+        'col. 1211-1212; o decreto, col. 1361-1364), transcrito das imagens do volume (o site da Santa Sé não tem '
+        'o texto) e conferido palavra a palavra com as edições de T. H. Bindley (as duas cartas), de Labbe e '
+        'Cossart (a sentença) e de W. Bright (o decreto); as palavras são as de Mansi, e a acentuação, as '
+        'maiúsculas e a pontuação seguem o uso moderno de Bindley. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. IV (Florença, 1760), '
+                  'col. 888-892, 1068-1084, 1211-1212 e 1361-1364',
+          'url': 'https://archive.org/details/sacrorumconcilio0004phil', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'T. H. Bindley, The Oecumenical Documents of the Faith, 2ª ed. (Londres, 1906), p. 104-107 e 121-133',
+          'url': 'https://archive.org/details/theoecumenicaldo00unknuoft', 'nota': 'a edição usada na conferência das cartas'},
+         {'nome': 'Labbe e Cossart, Sacrosancta concilia, t. III (Paris, 1671), col. 534',
+          'url': 'https://archive.org/details/gri_33125010892988', 'nota': 'a edição usada na conferência da sentença'},
+         {'nome': 'W. Bright, The Canons of the First Four General Councils (Oxford, 1880)',
+          'url': 'https://archive.org/details/canonsoffirstfou00oxfouoft', 'nota': 'a edição usada na conferência do decreto'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -648,6 +773,30 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                    'é numerada, e por isso não há marca à margem. Os parágrafos da definição são nossos (Mansi '
                    'a imprime quase sem divisão). O chamado cânon 28, que Mansi dá à parte, vai numa nota '
                    'nossa, no fim do cânon 27.'),
+    'tomus-ad-flavianum': 'Os números à margem (1 a 6) são os dos capítulos na edição dos Ballerini, pelos quais a '
+                           'carta se cita; os títulos que os editores dão aos capítulos ficaram de fora. Os '
+                           'parágrafos longos foram divididos em mais blocos.',
+    'niceia-i': 'Os cânones (I a XX) têm a numeração da edição, e é por ela que se citam; o símbolo não é '
+                 'numerado, e por isso não há marca à margem.',
+    'simbolo-niceno-constantinopolitano': 'O Missal imprime o Credo num parágrafo só, sem numeração; por isso não há '
+                                           'marca à margem, e a divisão em quatro parágrafos é nossa.',
+    'simbolo-dos-apostolos': 'O Breviário imprime o Símbolo num parágrafo só e não numera os doze artigos; por isso '
+                              'não há marca à margem, e a divisão em três parágrafos (o Pai, o Filho, o Espírito Santo) '
+                              'é nossa.',
+    'divini-cultus': 'Os números I a XI das disposições são os do próprio documento; a introdução e o fecho não são '
+                      'numerados, e o site do Vaticano não tem o documento em outra língua; por isso não há marca à '
+                      'margem.',
+    'providentissima-mater-ecclesia': 'A constituição não numera os parágrafos, e o site do Vaticano não a tem em '
+                                       'nenhuma língua; por isso não há marca à margem.',
+    'divino-afflatu': 'A constituição não numera os parágrafos, e o site do Vaticano não a tem em outra língua; '
+                       'por isso não há marca à margem.',
+    'comissao-biblica-genesis': 'As oito dúvidas (I a VIII) são numeradas no próprio documento.',
+    'constantinopla-i': 'Os cânones (I a VII) têm a numeração da edição, e é por ela que se citam; o Símbolo e a '
+                         'mensagem ao imperador não são numerados, e por isso não há marca à margem.',
+    'efeso': 'As seções da terceira carta (I a XI) e os doze anatematismos (1 a 12) têm os números de Mansi, e é pelos '
+              'seus números que os anatematismos se citam; o resto não é numerado, e por isso não há marca à margem. Os parágrafos '
+              'longos de Mansi foram divididos em mais blocos. O decreto sobre a fé é o que as coleções de cânones '
+              'contam como cânon 7 de Éfeso.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -926,13 +1075,98 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                    'diaconisas, os bens das igrejas. O chamado cânon 28, sobre as prerrogativas da sé de '
                    'Constantinopla, votado numa sessão posterior, na ausência dos legados do Papa, e que Leão '
                    'não aprovou, vai em nota.'),
+    'tomus-ad-flavianum': 'Carta dogmática de São Leão Magno a Flaviano, bispo de Constantinopla, de 13 de junho de '
+                           '449, chamada Tomo a Flaviano. Depois de ler as atas do sínodo que condenara o monge '
+                           'Eutiques, o Papa expõe a fé na encarnação: um só e o mesmo Filho de Deus, verdadeiro Deus '
+                           'e verdadeiro homem, em quem cada natureza conserva a sua propriedade e faz, em comunhão '
+                           'com a outra, o que lhe é próprio; e julga a fórmula de Eutiques, «duas naturezas antes '
+                           'da união, uma só depois», tão ímpia na primeira metade quanto na segunda. No fim, pede '
+                           'misericórdia para Eutiques, se ele se retratar, e anuncia os legados que envia ao '
+                           'Oriente. Lida no Concílio de Calcedônia em 451, foi aclamada pelos bispos («Pedro falou '
+                           'por Leão») e recebida na definição de fé do concílio.',
+    'niceia-i': 'Símbolo e cânones do Concílio de Niceia, o primeiro ecumênico, convocado pelo imperador Constantino e '
+                 'reunido em 325, no pontificado de Silvestre I, que se fez representar por dois presbíteros, Vito e '
+                 'Vicente. Contra Ário, que fazia do Filho a primeira das criaturas, o símbolo confessa o Filho gerado, '
+                 'não feito, «consubstancial ao Pai», e o anatematismo final condena as fórmulas arianas uma a uma. '
+                 'Os 20 cânones são de disciplina: a ordenação dos eunucos e dos neófitos, a eleição dos bispos e o '
+                 'poder do metropolita, as prerrogativas de Alexandria, de Roma e de Antioquia e a honra de Jerusalém '
+                 '(Élia), a volta dos novacianos e dos paulianistas, a penitência dos que caíram na perseguição, o '
+                 'viático dos moribundos, a usura dos clérigos, o lugar dos diáconos e a oração de pé no domingo e no '
+                 'tempo pascal. Não há ata das sessões: a data, 19 de junho de 325, é a que as atas de Calcedônia dão '
+                 'ao símbolo e a que Mansi põe à frente dos cânones («no mês de Désio, no dia dezenove, o décimo '
+                 'terceiro antes das calendas de julho»); o Concílio durou, segundo a tradição latina, até o fim de '
+                 'agosto.',
+    'simbolo-niceno-constantinopolitano': 'Símbolo de fé atribuído ao primeiro Concílio de Constantinopla, o segundo ecumênico, reunido em 381: retoma '
+        'o de Niceia (325) e, contra os que negavam a divindade do Espírito Santo, confessa-o Senhor e vivificante, '
+        'que procede do Pai e é adorado e glorificado com o Pai e o Filho. O Concílio de Calcedônia (451) o leu e o '
+        'recebeu junto com o de Niceia. É o Credo rezado na Missa. Esta é a forma '
+        'latina do Missal Romano, que difere do grego do concílio em alguns pontos: diz «Creio», no singular, onde o '
+        'grego diz «Cremos»; tem «Deus de Deus», tirado do símbolo de Niceia; e diz que o Espírito Santo procede «do '
+        'Pai e do Filho» (_Filioque_), palavras que o Ocidente latino acrescentou e que não estão no grego.',
+    'simbolo-dos-apostolos': 'Símbolo de fé latino que a tradição atribui aos Apóstolos. Vem do símbolo do batismo da Igreja de Roma, o '
+        'chamado antigo símbolo romano, cujos artigos já se reconhecem nos escritores dos séculos II e III e que se '
+        'conhece por inteiro no século IV: em grego, numa carta de Marcelo de Ancira ao papa Júlio I, e em latim, no '
+        'comentário de Rufino de Aquileia. A forma atual, mais longa (com «Criador do céu e da terra», «desceu aos '
+        'infernos», «a comunhão dos santos» e «a vida eterna»), aparece inteira pela primeira vez no século VIII, num '
+        'escrito de São Pirmínio, e, difundida pela liturgia do reino franco, tornou-se a forma recebida também em '
+        'Roma. Confessa a fé no Pai criador; no Filho, concebido, morto, ressuscitado, que há de vir julgar os vivos '
+        'e os mortos; e no Espírito Santo, na Igreja, no perdão dos pecados e na vida eterna. O Catecismo Romano '
+        '(1566) o explica artigo por artigo.',
+    'divini-cultus': 'Constituição apostólica de Pio XI, de 20 de dezembro de 1928, dia do seu jubileu de ouro '
+                      'sacerdotal, vinte e cinco anos depois do _Motu proprio_ _Tra le sollecitudini_ de São Pio X: '
+                      'o Papa lembra o laço entre a liturgia e a fé e manda promover o canto gregoriano e a música '
+                      'sacra na formação do clero, no ofício coral, nas capelas musicais e nas _scholae_ de meninos; '
+                      'trata do uso dos instrumentos e do órgão e pede que o canto gregoriano volte ao povo, para que '
+                      'os fiéis participem mais ativamente do culto.',
+    'providentissima-mater-ecclesia': 'Constituição apostólica de Bento XV, de 27 de maio de 1917, festa de Pentecostes, '
+                                       'que promulga o Código de Direito Canônico: o Papa lembra como a Igreja sempre '
+                                       'fez as suas leis, conta o trabalho de reuni-las num só código, começado por São '
+                                       'Pio X em 1904, e determina que o Código obrigue a partir do Pentecostes de 1918. '
+                                       'O Código, que as _Acta_ publicam em seguida, ficou de fora.',
+    'divino-afflatu': 'Constituição apostólica de São Pio X, de 1º de novembro de 1911, festa de Todos os Santos, '
+                       'sobre a nova disposição do Saltério no Breviário Romano: para que o clero volte a rezar o '
+                       'Saltério inteiro a cada semana, sem que se perca o culto dos Santos nem cresça o peso do '
+                       'Ofício, o Papa aprova uma nova distribuição dos Salmos e manda adotá-la a partir de 1º de '
+                       'janeiro de 1913. As rubricas que as _Acta_ publicam em seguida (p. 639-651), com as normas '
+                       'práticas da nova recitação, não fazem parte da constituição e ficaram de fora.',
+    'comissao-biblica-genesis': 'Respostas da Pontifícia Comissão Bíblica, de 30 de junho de 1909, ratificadas no '
+                                 'mesmo dia por São Pio X, que mandou publicá-las, sobre o caráter histórico dos três '
+                                 'primeiros capítulos do Gênesis: oito dúvidas, cada uma com a sua resposta.',
+    'constantinopla-i': 'Símbolo e cânones do Concílio de Constantinopla I, o segundo concílio ecumênico, reunido '
+                         'pelo imperador Teodósio em 381 e encerrado em 9 de julho. Só bispos do Oriente tomaram '
+                         'parte nele, mas a Igreja inteira o recebeu como ecumênico, sobretudo pelo seu Símbolo: '
+                         'o de Niceia, ampliado contra os que negavam a divindade do Espírito Santo, que é Senhor '
+                         'e vivificante, procede do Pai e com o Pai e o Filho é adorado e glorificado. O Símbolo '
+                         'vem aqui na forma grega em que o Concílio de Calcedônia o leu, em 451, como a fé dos '
+                         'cento e cinquenta Padres, sem o _Filioque_, que o Ocidente acrescentou depois. Seguem-se '
+                         'a mensagem com que o Concílio enviou os cânones a Teodósio, pedindo-lhe que os '
+                         'confirmasse, e os cânones: o 1 confirma a fé de Niceia e anatematiza as heresias do '
+                         'tempo; o 2 manda que cada bispo se limite à sua circunscrição; o 3 dá ao bispo de '
+                         'Constantinopla as prerrogativas de honra depois do bispo de Roma, «por ser ela a nova '
+                         'Roma», cânon que a Sé Apostólica por muito tempo não aceitou; o 4 anula a ordenação de '
+                         'Máximo, o Cínico. Os cânones 5 a 7, que as coleções gregas acrescentam e as latinas '
+                         'antigas não têm, são posteriores: o 5 e o 6, provavelmente do sínodo reunido em '
+                         'Constantinopla em 382; o 7, sobre o modo de receber os que vêm das heresias, de um texto '
+                         'do século V. Ficam aqui, como nas edições.',
+    'efeso': 'Os textos dogmáticos do Concílio de Éfeso, o terceiro ecumênico, reunido em 431 no pontificado de '
+              'Celestino I, contra Nestório, bispo de Constantinopla, que recusava chamar Maria Mãe de Deus. Na sessão '
+              'de 22 de junho (a ação I das edições), os bispos ouviram a segunda carta de Cirilo de Alexandria a '
+              'Nestório, que explica o símbolo de Niceia: o Verbo uniu a si segundo a hipóstase uma carne animada de '
+              'alma racional, e por isso a Virgem é Mãe de Deus; e a declararam, um a um, conforme à fé de Niceia. '
+              'Ouviram também a terceira carta de Cirilo e do sínodo de Alexandria, com os doze anatematismos, que '
+              'entrou nas atas sem voto próprio e que o Concílio de Constantinopla II, em 553, defendeu. No fim da '
+              'mesma sessão, o Concílio depôs Nestório. Na sessão de 22 de julho (ação VI), proibiu apresentar outra '
+              'fé além da de Niceia: é o decreto que as coleções de cânones contam como cânon 7. Ficaram de fora a '
+              'carta de Nestório lida na mesma sessão, os votos e as assinaturas dos bispos, os textos que o '
+              'decreto manda anexar (a exposição apresentada por Carísio e os dogmas de Nestório) e os outros cânones, de disciplina.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
              'trento-sessao-6', 'trento-sessao-4', 'sublimis-deus', 'exsurge-domine',
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
-             'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia'}  # documentos sem notas próprias
+             'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -1219,6 +1453,52 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                    'símbolo de Niceia ficou na forma que Mansi dá neste lugar, com acréscimos tirados do de '
                    'Constantinopla; Bright imprime a forma de 325. As notas e as variantes de Mansi ficaram de '
                    'fora.'),
+    'tomus-ad-flavianum': 'Quatro erros de impressão da _Patrologia Latina_ foram corrigidos pela edição de '
+                           'Schwartz, sem mudança de sentido. Uma lição dos Ballerini foi trocada: no § 4, o Filho de '
+                           'Deus entra «nestas regiões ínfimas do mundo» (_infima_), com Schwartz, a versão grega antiga e '
+                           'o Denzinger, onde os Ballerini imprimem «nestas coisas fracas do mundo» '
+                           '(_infirma_). Nas outras diferenças entre as duas edições, nenhuma de doutrina, ficaram '
+                           'os Ballerini; por exemplo, no § 2, «sempre virgem» e as palavras «Admirável, Conselheiro» '
+                           'na citação de Isaías, que Schwartz não tem.',
+    'niceia-i': 'Uma emenda muda o sentido: no cânon XII, onde o grego de Mansi diz que alguns penitentes julgaram '
+                 'bastar «a aparência de _não_ entrar na igreja» (_τοῦ μὴ εἰσιέναι_), lemos «a aparência de entrar na '
+                 'igreja», com a nota do próprio Mansi («_rectius_», tirada de Hardouin e de Zonaras), com a versão '
+                 'latina impressa ao lado e com Bright. Quatro erros evidentes de impressão foram corrigidos (por '
+                 'exemplo, no cânon XII, «honras», _τιμάς_, onde o sentido e a versão latina pedem «alguns», _τινάς_), '
+                 'e, no título dos cânones, «cônsules» (_ὑπάτων_) por «prefeitos» (_ὑπάρχων_), como manda a margem de '
+                 'Mansi. O símbolo é o que Mansi dá neste lugar, com «ou criado» no anatematismo; Bright, que o tira '
+                 'das atas de Calcedônia, não tem essas palavras. As notas e as variantes de Mansi ficaram de fora.',
+    'simbolo-niceno-constantinopolitano': 'Não houve erro de impressão a corrigir: o Missal de 1894 e o de 1570 têm as mesmas palavras e diferem só na '
+        'grafia e na pontuação. Onde a pontuação muda o sentido, a tradução segue a de 1570, que é também a do grego: '
+        '«foi também crucificado por nós sob Pôncio Pilatos, padeceu e foi sepultado» (pela de 1894, «foi também '
+        'crucificado por nós; padeceu sob Pôncio Pilatos e foi sepultado»).',
+    'simbolo-dos-apostolos': 'Não houve erro de impressão a corrigir: o Breviário de 1888 e o de 1568 têm as mesmas '
+                              'palavras e diferem só na grafia, nas maiúsculas e na pontuação.',
+    'divini-cultus': 'Os erros de digitalização do site (uns dez) foram corrigidos pelas _Acta_, cuja divisão em '
+                      'parágrafos seguimos; também por elas a referência a Celestino I, que o site põe entre '
+                      'parênteses no texto, voltou a ser nota. Nenhuma correção muda o sentido.',
+    'providentissima-mater-ecclesia': 'Os erros evidentes da leitura do PDF (OCR), uns quinze, além das palavras coladas '
+                                       'ou de letras espaçadas, foram corrigidos pelas imagens da edição vaticana do Código '
+                                       '(Roma, 1918), da mesma composição; nenhum muda o sentido. As notas, que nas _Acta_ '
+                                       'recomeçam a cada página, vão numeradas em sequência.',
+    'divino-afflatu': 'Os erros de digitalização do site (uns vinte) foram corrigidos pelas _Acta_, cuja divisão em '
+                       'parágrafos seguimos; também por elas voltou ao texto a palavra _imprimis_ («em primeiro '
+                       'lugar»), que o site perdia. As notas vão numeradas em sequência, como no site.',
+    'comissao-biblica-genesis': 'O texto foi conferido com a edição oficial da Comissão, o _Enchiridion Biblicum_ '
+                                 '(Roma, 1927); os dois erros evidentes da leitura do PDF (OCR) foram corrigidos, e '
+                                 'nenhum muda o sentido.',
+    'constantinopla-i': 'No texto de Mansi não houve erro a corrigir. Onde Bright diverge, ficou Mansi, sem '
+                         'mudança relevante de sentido: por exemplo, no cânon 6, «no andamento da causa» '
+                         '(_τάξει_), onde Bright tem «no exame da causa» (_ἐξετάσει_). O Símbolo da ação II e o da '
+                         'definição de Calcedônia diferem só em duas expressões, que dão o mesmo português. As '
+                         'notas, as variantes à margem e as versões latinas de Mansi ficaram de fora.',
+    'efeso': 'Duas palavras de Mansi foram emendadas, sem mudar a doutrina: na terceira carta, § V, a união «como '
+              'numa unidade de dignidade», onde Mansi tem um «Deus» que não cabe na frase (_ὡς Θεὸν ἑνότητι_), e, no § VII, o '
+              '«filho do homem», onde Mansi tem «filho e homem», contra a sua própria margem. Onde Mansi diverge da '
+              'lição corrente nas traduções e à margem das edições antigas, ficou '
+              'Mansi; pesam duas lições: na sentença, «o impiíssimo Nestório» (à margem de Labbe: «o muito honrado»), e, na '
+              'terceira carta, § VII, «o sacrifício incruento» (Bindley e a margem de Mansi: «o culto incruento»). As notas e as '
+              'variantes à margem de Mansi ficaram de fora.',
 }
 
 

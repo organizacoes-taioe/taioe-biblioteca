@@ -164,6 +164,33 @@ leva a linha de datas em `DATAS` (`obras.py`). Palavras: as do original.
 | *Famuli Vestrae Pietatis* (carta a Anastásio) | São Gelásio I | 494 | latim | ~2,1 mil | pronto (Thiel 1868) |
 | Definição de fé e 27 cânones | Concílio de Calcedônia | 451 | grego | ~3,5 mil | pronto (Mansi + Bright; cân. 28 em nota) |
 
+## Pedidos de 03/12
+
+Os 6 que restavam na lista (menos o Catecismo Romano, que fica por último) e os 4 primeiros da reserva ainda não
+feitos (`anexos/sugestoes-pesquisa.md`, «Reserva»), traduzidos em paralelo e juntos num só PR (branch
+`pedido-tomus-ad-flavianum`; regras dos agentes em `/mnt/arquivos/claude-tmp/magisterio-0312/BRIEF.md`, só no desktop;
+cada um grava `<doc>/entrada.py`, colado no `obras.py` pelo `scripts/integrar.py` dali). Duas decisões de cada nas
+pendências. Constantinopla I tem o Símbolo em grego; o «Símbolo niceno-constantinopolitano» é a forma latina do Missal
+(com o _Filioque_), no grupo «Símbolos da fé». Na reserva, os próximos são *Vehementer Nos* (1906) e
+*Praestantia Scripturae* (1907), depois *Graves de Communi Re* etc.
+
+| documento | papa/concílio | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Divini Cultus Sanctitatem* | Pio XI | 1928 | latim | ~2,3 mil | pronto (site conferido com as AAS 21) |
+| *Providentissima Mater Ecclesia* (promulga o Código de 1917) | Bento XV | 1917 | latim | ~1 mil | pronto (só nas AAS 9, parte II; sem o Código) |
+| *Divino Afflatu* | São Pio X | 1911 | latim | ~1,3 mil | pronto (sem as rubricas anexas) |
+| Resposta sobre os três primeiros capítulos do Gênesis | Comissão Bíblica (São Pio X) | 1909 | latim | ~0,5 mil | pronto (AAS 1) |
+| *Tomus ad Flavianum* | São Leão Magno | 449 | latim | ~2,5 mil | pronto (Ballerini/PL 54, conferido com Schwartz, ACO) |
+| Cartas de Cirilo, sentença e decreto sobre a fé | Concílio de Éfeso | 431 | grego | ~4,6 mil | pronto (Mansi IV + Bindley 1906; com os 12 anatematismos) |
+| Símbolo, mensagem a Teodósio e cânones 1-7 | Concílio de Constantinopla I | 381 | grego | ~1,3 mil | pronto (Mansi III e VI + Bright) |
+| Símbolo niceno-constantinopolitano (Credo da Missa) | Símbolos da fé | 381 | latim | ~0,2 mil | pronto (Missal, Pustet 1894, conferido com 1570) |
+| Símbolo e 20 cânones | Concílio de Niceia I | 325 | grego | ~1,7 mil | pronto (Mansi II + Bright) |
+| Símbolo dos Apóstolos | Símbolos da fé | séc. III/VIII | latim | 76 | pronto (Breviário, Pustet 1888, conferido com 1568) |
+
+Para uniformizar depois: o Símbolo dentro de `niceia-ii` usa outras palavras que `calcedonia` e `constantinopla-i`
+(«Filho unigênito de Deus», «Senhor e que dá a vida», «Confesso/Espero»); no Magistério temático, o eixo 4 traduz o
+§ 4 do *Tomus* por «nestas baixezas do mundo» (aqui, «regiões ínfimas»).
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -143,6 +143,27 @@ as do original. As sessões de Trento levam o título «Concílio de Trento, Ses
 | *Sublimis Deus* | Paulo III | 1537 | latim | ~0,4 mil | pronto (a bula em fac-símile, Cuevas 1914) |
 | *Exsurge Domine* | Leão X | 1520 | latim | ~4,2 mil | pronto (_Bullarium_ de Turim; 41 proposições) |
 
+## Pedidos de 02/12
+
+Os 10 seguintes da lista, traduzidos em paralelo e juntos num só PR (branch `pedido-cantate-domino`): os
+primeiros do Magistério anteriores a 1500 e os primeiros em grego (`'grc': 'grego'` em `ADJETIVO`; o site já
+tinha o grego das obras dos Padres). Duas decisões de cada nas pendências. Os concílios e os símbolos têm grupo
+próprio («Concílio de Florença», «Símbolos da fé» etc.); documento sem papa nem concílio, como os símbolos,
+leva a linha de datas em `DATAS` (`obras.py`). Palavras: as do original.
+
+| documento | papa/concílio | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Cantate Domino* (união com os coptas) | Concílio de Florença | 1442 | latim | ~3,5 mil | pronto (_Bullarium_ de Turim) |
+| *Laetentur Caeli* (união com os gregos) | Concílio de Florença | 1439 | latim | ~1,3 mil | pronto (_Bullarium_ de Turim + Mansi) |
+| *Benedictus Deus* | Bento XII | 1336 | latim | ~1,1 mil | pronto (_Bullarium_ de Turim) |
+| *Unam Sanctam* | Bonifácio VIII | 1302 | latim | ~0,8 mil | pronto (Friedberg, com as lições do registro) |
+| Constituições 1, 2, 3 e 21 | Concílio de Latrão IV | 1215 | latim | ~2,3 mil | pronto (Mansi + _Decretales_) |
+| Definição sobre as imagens, com os anátemas | Concílio de Niceia II | 787 | grego | ~1,8 mil | pronto (Mansi + Hardouin; sem os 22 cânones) |
+| Cânones sobre a graça | Concílio de Orange II | 529 | latim | ~2,3 mil | pronto (Maassen, MGH) |
+| Símbolo *Quicumque* (atanasiano) | Símbolos da fé | c. 500 | latim | ~0,7 mil | pronto (Ommanney 1897; 40 versículos) |
+| *Famuli Vestrae Pietatis* (carta a Anastásio) | São Gelásio I | 494 | latim | ~2,1 mil | pronto (Thiel 1868) |
+| Definição de fé e 27 cânones | Concílio de Calcedônia | 451 | grego | ~3,5 mil | pronto (Mansi + Bright; cân. 28 em nota) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

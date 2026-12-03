@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-benedictus-deus",
+ "rotulo": "Benedictus Deus (Bento XII, 1336)",
+ "url": "/biblioteca/igreja-catolica/benedictus-deus/",
+ "escolhas": [
+  {
+   "id": "face-a-face",
+   "titulo": "*visione intuitiva, et etiam faciali*: «visão intuitiva e também face a face» ou «visão intuitiva e também facial»?",
+   "ref": "§ 3: «viram e veem a essência divina com visão intuitiva e também face a face, sem mediação de criatura alguma que faça as vezes de objeto visto»; e, no fim do mesmo §, «tal visão intuitiva e face a face e fruição»",
+   "contexto": "É a frase central da definição. *Facialis* é palavra da escolástica, tirada do «face a face» de 1Cor 13,12 (*facie ad faciem*); a bula a usa como adjetivo, junto de *intuitiva*. O Magistério temático diz «face a face». Hoje no texto: «face a face», nas duas vezes.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«face a face», como está",
+     "nota": "Claro para qualquer leitor e com o eco de São Paulo que a palavra latina carrega; é a forma do Magistério temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«facial» («visão intuitiva e também facial»)",
+     "nota": "Decalque do termo técnico, mas em português «facial» lembra o rosto e soa estranho ao leitor comum."
+    }
+   ]
+  },
+  {
+   "id": "mox",
+   "titulo": "§ 3, as almas das crianças batizadas: restituir o «logo» (*mox*) que falta no *Bullarium*?",
+   "ref": "§ 3: «que morrem antes do uso do livre-arbítrio, logo depois da sua morte e da purificação mencionada [...] estiveram, estão e estarão no céu»",
+   "contexto": "Os dois *Bullaria* (Roma, 1741, e Turim, 1859, que o repete) dizem só *post mortem suam*; os *Annales* de Raynaldus e o texto do registro vaticano (*Acta Benedicti XII*, 1958) dizem *mox post mortem suam*, e é por esse *mox* («logo») que a definição costuma ser lembrada. O § 4 diz *mox post mortem* dos que morrem em pecado mortal. Hoje no texto: *mox* restituído, com «logo depois da sua morte», e a correção anotada na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "restituir *mox*, «logo depois da sua morte», como está",
+     "nota": "Salto evidente das duas edições que se copiam; duas testemunhas independentes têm a palavra, e o sentido de toda a frase (antes da ressurreição e do juízo) a pede.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "seguir o *Bullarium*: «depois da sua morte», sem «logo»",
+     "nota": "Fiel à edição de base, sem emenda; o sentido quase não muda, porque a frase diz em seguida «mesmo antes da retomada dos seus corpos e do juízo geral»."
+    }
+   ]
+  }
+ ]
+}

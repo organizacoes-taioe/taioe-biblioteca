@@ -1,0 +1,45 @@
+{
+ "obra": "simbolo-quicumque",
+ "palavras": [
+  {
+   "lema": "imenso",
+   "formas": ["imenso", "imensos"],
+   "classe": "adjetivo",
+   "def": "sem medida nem limite, que nada pode conter; aqui, não quer dizer «muito grande»",
+   "exemplo": "Imenso o Pai, imenso o Filho, e imenso o Espírito Santo",
+   "capitulo": 1
+  },
+  {
+   "lema": "procedente",
+   "formas": ["procedente"],
+   "classe": "adjetivo",
+   "def": "que procede, que vem de outro como de sua origem; diz-se do Espírito Santo, que vem do Pai e do Filho",
+   "exemplo": "não feito, nem criado, nem gerado, mas procedente",
+   "capitulo": 1
+  },
+  {
+   "lema": "subsistir",
+   "formas": ["subsistindo"],
+   "classe": "verbo",
+   "def": "existir como um ser completo; aqui, ser formado de alma e de corpo",
+   "exemplo": "subsistindo de alma racional e de carne humana",
+   "capitulo": 1
+  },
+  {
+   "lema": "assunção",
+   "formas": ["assunção"],
+   "classe": "substantivo feminino",
+   "def": "ato de assumir, de tomar para si; aqui, o Filho de Deus tomou a natureza humana",
+   "exemplo": "mas pela assunção da humanidade em Deus",
+   "capitulo": 1
+  },
+  {
+   "lema": "infernos",
+   "formas": ["infernos"],
+   "classe": "substantivo masculino plural",
+   "def": "a morada dos mortos, onde as almas dos justos esperavam a salvação; não é o inferno dos condenados",
+   "exemplo": "desceu aos infernos, ao terceiro dia ressuscitou dos mortos",
+   "capitulo": 1
+  }
+ ]
+}

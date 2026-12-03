@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-gelasio-famuli-vestrae-pietatis",
+ "rotulo": "Famuli Vestrae Pietatis (São Gelásio I, 494)",
+ "url": "/biblioteca/igreja-catolica/gelasio-famuli-vestrae-pietatis/",
+ "escolhas": [
+  {
+   "id": "duo-sunt",
+   "titulo": "§ 2, a frase célebre: como traduzir *auctoritas sacrata pontificum et regalis potestas*?",
+   "ref": "§ 2",
+   "contexto": "É a frase pela qual a carta é conhecida («Duo sunt»), citada por toda a tradição sobre os dois poderes. Gelásio dá ao Papa a *auctoritas* (a autoridade moral, que guia) e ao imperador a *potestas* (o poder de governar e de mandar); a diferença das duas palavras é o centro da doutrina. Hoje no texto, igual ao *Magistério temático*: «São duas, de fato, augusto imperador, as coisas pelas quais principalmente se rege este mundo: a autoridade sagrada dos pontífices e o poder real». A tabela das convenções do Magistério já fixa *potestas* = «poder» e *auctoritas* = «autoridade».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a autoridade sagrada dos pontífices e o poder real», como está",
+     "nota": "Guarda a diferença entre «autoridade» e «poder» com as palavras de todo dia e segue a tabela das convenções; igual ao *Magistério temático*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a sagrada autoridade dos pontífices e a potestade régia»",
+     "nota": "«Potestade» é o termo técnico do direito e da teologia, e marca mais a distância entre as duas palavras latinas; mas soa raro ao leitor comum e foge da tabela, que usa «poder» em todos os documentos."
+    },
+    {
+     "id": "c",
+     "texto": "«a autoridade consagrada dos pontífices e o poder real»",
+     "nota": "*Sacrata* é particípio («tornada sagrada»), e «consagrada» o traduz ao pé da letra; mas em português «autoridade consagrada» também quer dizer «reconhecida, famosa», e o sentido fica ambíguo."
+    }
+   ]
+  },
+  {
+   "id": "elevare-se",
+   "titulo": "§ 3, *elevare se illius privilegio vel confessioni*: «erguer-se contra» ou «elevar-se ao» privilégio de Pedro?",
+   "ref": "§ 3",
+   "contexto": "«Ninguém jamais pode, por qualquer desígnio humano, *elevare se* ao privilégio ou à confissão daquele que a voz de Cristo antepôs a todos.» O dativo admite duas leituras: «erguer-se contra» (rebelar-se) ou «elevar-se até» (igualar-se). O contexto é a pretensão do bispo de Constantinopla, e logo adiante vem «o que foi constituído por juízo divino pode ser atacado, mas não vencido». O *Magistério temático* tem «elevar-se ao privilégio ou à confissão»; aqui pusemos «erguer-se contra o privilégio ou a confissão».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«erguer-se contra o privilégio ou a confissão», como está",
+     "nota": "Casa com a frase seguinte («pode ser atacado… vencido não pode ser») e com o resto da carta, que fala dos que se levantam contra a Sé Apostólica; é a leitura das traduções correntes. O *Magistério temático* passaria a dizer o mesmo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«elevar-se ao privilégio ou à confissão», como no *Magistério temático*",
+     "nota": "Também possível: ninguém pode igualar-se a Pedro (a ambição de Constantinopla ao segundo lugar); mas a frase seguinte, sobre atacar e vencer, fica menos ligada."
+    }
+   ]
+  }
+ ]
+}

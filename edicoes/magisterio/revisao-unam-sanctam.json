@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-unam-sanctam",
+ "rotulo": "Unam Sanctam (Bonifácio VIII, 1302)",
+ "url": "/biblioteca/igreja-catolica/unam-sanctam/",
+ "escolhas": [
+  {
+   "id": "pronunciamus",
+   "titulo": "A frase que define: com ou sem «e pronunciamos»?",
+   "ref": "penúltimo bloco (a definição)",
+   "contexto": "O *Corpus iuris canonici* na edição romana de 1582, que Friedberg imprime, diz *declaramus, dicimus, diffinimus et pronunciamus omnino esse de necessitate salutis*. O aparato de Friedberg mostra que os manuscritos do *Corpus* e o registro original da bula não têm *et pronunciamus*, e o texto do registro em Raynaldus (1302, n. 13) também não; o Denzinger (DH 875) e o *Magistério temático* seguem o registro. Em outros dez lugares, sem mudança de sentido, já ficou a lição do registro. Hoje no texto: «Além disso, declaramos, dizemos e definimos que estar sujeito ao Romano Pontífice é, para toda criatura humana, absolutamente necessário à salvação.»",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "sem «e pronunciamos», pelo registro, como está",
+     "nota": "É o que a bula diz no registro e nos manuscritos; igual ao Denzinger e ao *Magistério temático*. A diferença vai nas notas e na apresentação.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "com «e pronunciamos», como a edição romana do *Corpus* que Friedberg imprime",
+     "nota": "Fiel ao texto impresso da edição de base e ao que os canonistas leram desde 1582, mas é um acréscimo dos editores romanos, e a frase fica diferente da que se cita."
+    }
+   ]
+  },
+  {
+   "id": "definicao",
+   "titulo": "Como dizer a definição: «absolutamente necessário à salvação» ou mais junto do latim?",
+   "ref": "penúltimo bloco (a definição)",
+   "contexto": "*Porro subesse Romano Pontifici omni humanae creaturae declaramus, dicimus et diffinimus omnino esse de necessitate salutis.* É a frase célebre da bula, a única com forma de definição. *Porro* liga ao que vem antes («além disso», «por fim»); *omni humanae creaturae* é o dativo («para toda criatura humana»); *de necessitate salutis* é expressão técnica («de necessidade para a salvação»). Hoje no texto, igual ao *Magistério temático* (eixo 8): «Além disso, declaramos, dizemos e definimos que estar sujeito ao Romano Pontífice é, para toda criatura humana, absolutamente necessário à salvação.»",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "como está: «… é, para toda criatura humana, absolutamente necessário à salvação»",
+     "nota": "Claro e natural em português; igual ao *Magistério temático*, que já a usa.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "mais junto do latim: «Por fim, declaramos, dizemos e definimos que é de todo necessário para a salvação que toda criatura humana esteja sujeita ao Romano Pontífice»",
+     "nota": "Segue a forma escolástica (*de necessitate salutis*: «de todo necessário para a salvação») e põe a criatura humana como sujeito; mais pesado, e o *Magistério temático* teria de mudar."
+    }
+   ]
+  }
+ ]
+}

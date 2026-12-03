@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-cantate-domino",
+ "rotulo": "Cantate Domino (Concílio de Florença, 1442)",
+ "url": "/biblioteca/igreja-catolica/cantate-domino/",
+ "escolhas": [
+  {
+   "id": "merito-ou-fe",
+   "titulo": "§ 11: «pelo mérito do mediador» (o *Bullarium*) ou «pela fé no mediador» (a bula original)?",
+   "ref": "§ 11: «ninguém concebido de homem e de mulher jamais foi libertado do domínio do diabo senão pelo mérito do mediador entre Deus e os homens, Jesus Cristo»",
+   "contexto": "Os dois *Bullaria* (Turim e Cocquelines), que são o nosso texto de base, leem *per meritum mediatoris*. Segundo a nota do Magistério temático, a bula original e Fulgêncio de Ruspe, de quem a frase é tirada (*De fide ad Petrum*), leem *per fidem mediatoris*, «pela fé no mediador»; o temático traduz assim. As duas lições são ortodoxas (Trento, sessão V, cân. 3, fala do «mérito do único mediador»), mas dizem coisas diferentes: uma põe a causa em Cristo, a outra no modo de recebê-la. Não temos a bula original em fac-símile para conferir. Hoje no texto: «pelo mérito do mediador», no latim e na tradução.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Seguir o *Bullarium*: «pelo mérito», como está, com a outra lição registrada nas notas",
+     "nota": "Fiel ao texto de base que se mostra ao lado; não corrige o que não podemos conferir numa imagem.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Emendar para *per fidem* / «pela fé no mediador», como a bula original e o temático",
+     "nota": "Dá o texto do Concílio, mas o latim ao lado deixa de ser o do *Bullarium*, e a emenda se apoia só no texto crítico moderno."
+    }
+   ]
+  },
+  {
+   "id": "jacobitas",
+   "titulo": "*Iacobini*: «jacobitas» ou «jacobinos»?",
+   "ref": "Proêmio e § 2, 27 e 28: «hoje os jacobitas, povo também numeroso no Egito, se uniram à santa Sé Apostólica»; «João, patriarca dos jacobitas»",
+   "contexto": "A bula chama *Iacobini* os cristãos coptas do Egito, separados desde Calcedônia (o sumário do *Bullarium* diz *Iacobitae*). Em português o nome usual é «jacobitas», e o Magistério temático fala em «decreto para os jacobitas» e «união com os coptas». «Jacobinos», a forma literal, lembra antes os da Revolução Francesa (e os dominicanos franceses). Hoje no texto: «jacobitas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«jacobitas», como está",
+     "nota": "O nome que o leitor encontra nos livros de história e nos documentos da Igreja; o latim ao lado mostra a forma do texto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«jacobinos», como o latim",
+     "nota": "Mais literal, mas confunde o leitor."
+    },
+    {
+     "id": "c",
+     "texto": "«coptas»",
+     "nota": "O nome de hoje, claro para o leitor, mas anacrônico e mais largo que o do texto."
+    }
+   ]
+  }
+ ]
+}

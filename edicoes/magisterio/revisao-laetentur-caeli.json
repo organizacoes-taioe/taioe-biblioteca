@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-laetentur-caeli",
+ "rotulo": "Laetentur Caeli (1439)",
+ "url": "/biblioteca/igreja-catolica/laetentur-caeli/",
+ "escolhas": [
+  {
+   "id": "quemadmodum-etiam",
+   "titulo": "Definição do primado, *quemadmodum etiam … continetur*: «como também se contém» ou «do modo que se contém»?",
+   "ref": "§ 8: «foi entregue por nosso Senhor Jesus Cristo o pleno poder de apascentar, reger e governar a Igreja universal, como também se contém nas atas dos Concílios ecumênicos e nos sagrados cânones»",
+   "contexto": "É a frase final da definição do primado, que a *Pastor aeternus* (1870) renova palavra por palavra. O latim diz *quemadmodum etiam*, «como também», e lê as atas e os cânones como confirmação do que se define; o grego oficial, assinado ao lado, diz καθ' ὃν τρόπον, «do modo que», que soa como limite (o poder do Papa seria o que as atas e os cânones dizem), e houve quem lesse assim o próprio latim. Traduzimos o latim. O Magistério temático e a nossa *Pastor aeternus* dizem «como também se contém». Hoje no texto: «como também se contém».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«como também se contém», como está",
+     "nota": "É o que diz o latim (*etiam*), o texto que traduzimos; igual ao temático e à *Pastor aeternus*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«do modo que se contém»",
+     "nota": "Segue o grego e a leitura restritiva; mas o latim tem *etiam*, e destoaria da *Pastor aeternus*, que cita a mesma frase."
+    }
+   ]
+  },
+  {
+   "id": "poenis-purgatoriis",
+   "titulo": "Purgatório, § 5: emendar o *Bullarium* para *poenis purgatoriis*, «com penas purgatórias»?",
+   "ref": "§ 5: «as suas almas são purificadas depois da morte com penas purgatórias»",
+   "contexto": "O *Bullarium* de Turim, nossa base, diz *poenis purgatorii*, «com as penas do purgatório», com o substantivo. A edição de Mansi diz *poenis purgatoriis*, com o adjetivo, e o grego oficial também usa um adjetivo («penas purificadoras»). Em Florença os gregos aceitaram a purificação depois da morte, mas discutiram o nome e o lugar do purgatório e o fogo; o decreto evita o substantivo. O Magistério temático diz «penas purgatórias» no texto paralelo do II Concílio de Lyon. Hoje no texto: *purgatoriis* no latim e «penas purgatórias» na tradução.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "emendar para *purgatoriis*, «com penas purgatórias», como está",
+     "nota": "Segue Mansi e o grego, e guarda o cuidado do decreto com o nome; a emenda fica nas notas e na apresentação.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "manter *purgatorii* do *Bullarium*, «com as penas do purgatório»",
+     "nota": "Fiel à edição de base e mais familiar ao leitor, mas põe na boca do Concílio um nome que ele evitou."
+    }
+   ]
+  }
+ ]
+}

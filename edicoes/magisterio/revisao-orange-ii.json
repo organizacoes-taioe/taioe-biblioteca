@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-orange-ii",
+ "rotulo": "Concílio de Orange II (529)",
+ "url": "/biblioteca/igreja-catolica/orange-ii/",
+ "escolhas": [
+  {
+   "id": "inclinatum-attenuatum",
+   "titulo": "Definição de fé, *inclinatum et attenuatum*: o livre-arbítrio «inclinado e atenuado» ou «abatido e enfraquecido»?",
+   "ref": "Definição de fé, 1º parágrafo: «pelo pecado do primeiro homem o livre-arbítrio ficou de tal modo inclinado e atenuado, que ninguém, depois dele, pode amar a Deus como convém»",
+   "contexto": "É a frase mais citada do concílio: o livre-arbítrio não foi extinto, mas ficou dobrado e sem força. *Inclinatum* é «dobrado, curvado para baixo»; *attenuatum*, «debilitado». Trento (sessão VI, cap. 1) retoma as duas palavras (*viribus attenuatum et inclinatum*), e a nossa tradução de Trento diz «atenuado nas forças e inclinado». O Magistério temático diz «inclinado e atenuado». Hoje no texto: «inclinado e atenuado».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«inclinado e atenuado», como está",
+     "nota": "As palavras que a teologia cita, as mesmas do temático e da nossa Sessão VI de Trento; o leitor que estranhar «inclinado» tem o latim ao lado.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«abatido e enfraquecido»",
+     "nota": "Mais claro para o leitor comum (inclinado pode soar como «propenso»), mas desfaz o eco com Trento e com o temático, que teriam de mudar junto."
+    }
+   ]
+  },
+  {
+   "id": "credulitatis-affectus",
+   "titulo": "Cânon V, *credulitatis affectus*: «o afeto de crer» ou «a disposição de crer»?",
+   "ref": "Cân. V: «também o início da fé e o próprio afeto de crer, pelo qual cremos naquele que justifica o ímpio»",
+   "contexto": "É o termo-chave contra os semipelagianos, que diziam que o «piedoso afeto de crer» (*pius credulitatis affectus*) vinha do homem e a graça só o seguia. *Affectus* é o movimento interior da vontade que se inclina a crer, não um sentimento de ternura. O Magistério temático diz «o próprio afeto de crer». Hoje no texto: «o próprio afeto de crer».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o afeto de crer», como está",
+     "nota": "Guarda o termo que a história da controvérsia usa e o temático já adotou; em português «afeto» ainda tem o sentido de disposição da alma.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a disposição de crer»",
+     "nota": "Mais claro: não deixa o leitor pensar em carinho; mas perde a palavra da controvérsia, e o temático teria de mudar junto."
+    }
+   ]
+  }
+ ]
+}

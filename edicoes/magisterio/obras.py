@@ -247,6 +247,55 @@ DOCS = {
         '15 de junho de 1520', 1520, 'latim', 'la',
         'Bullarium Romanum, t. V (Turim, 1860), const. XLIV, p. 748-757', None,
         'https://archive.org/details/BR-Tomo-05'),
+    # bula de união com os coptas (jacobitas), do Concílio de Florença; o site da Santa Sé não tem o texto: base no _Bullarium_ de Turim
+    'cantate-domino': ('Cantate Domino', 'Decreto de união com os coptas (jacobitas)', 'Bula', 'Concílio de Florença',
+        '4 de fevereiro de 1442', 1442, 'latim', 'la',
+        'Bullarium Romanum, t. V (Turim, 1860), const. XXVII de Eugênio IV, p. 58-65', None,
+        'https://archive.org/details/BR-Tomo-05'),
+    # bula de união com os gregos, do Concílio de Florença; o site da Santa Sé não tem o texto: base no _Bullarium_ de Turim
+    'laetentur-caeli': ('Laetentur Caeli', 'Decreto de união com os gregos', 'Bula', 'Concílio de Florença',
+        '6 de julho de 1439', 1439, 'latim', 'la',
+        'Bullarium Romanum, t. V (Turim, 1860), const. XXI de Eugênio IV, p. 39-42', None,
+        'https://archive.org/details/BR-Tomo-05'),
+    # constituição de Bento XII; o site da Santa Sé só tem o latim do registro (1958): base no _Bullarium_ de Turim
+    'benedictus-deus': ('Benedictus Deus', 'Sobre a visão de Deus depois da morte', 'Constituição apostólica',
+        'Bento XII', '29 de janeiro de 1336', 1336, 'latim', 'la',
+        'Bullarium Romanum, t. IV (Turim, 1859), const. V, p. 345-347', None,
+        'https://archive.org/details/BR-Tomo-04'),
+    # bula de Bonifácio VIII; o site da Santa Sé não tem o texto: base no Corpus iuris canonici de Friedberg
+    'unam-sanctam': ('Unam Sanctam', 'Sobre a unidade da Igreja e o poder do Romano Pontífice', 'Bula',
+        'Bonifácio VIII', '18 de novembro de 1302', 1302, 'latim', 'la',
+        'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Extravagantes communes I,8,1, col. 1245-1246',
+        None, 'https://archive.org/details/BD1141952'),
+    'latrao-iv': ('Concílio de Latrão IV', 'A fé católica, o erro de Joaquim de Fiore, os hereges e a confissão anual',
+        'Constituições', 'Concílio de Latrão IV', '30 de novembro de 1215', 1215, 'latim', 'la',
+        'Mansi, t. 22 (Veneza, 1778), col. 981-990 e 1007-1010', None,
+        'https://archive.org/details/sacrorumconcilio0000joan_u1u8'),
+    # definição (horos) do Concílio de Niceia II, sessão VII; o site da Santa Sé não tem o texto: base em Mansi
+    'niceia-ii': ('Concílio de Niceia II', 'Definição sobre as sagradas imagens, com os anátemas', 'Definição de fé',
+        'Concílio de Niceia II', '13 de outubro de 787', 787, 'grego', 'grc',
+        'Mansi, t. 13 (Florença, 1767), col. 373-380 e 397-400', None,
+        'https://archive.org/details/bub_gb_2R_lqw91wXYC'),
+    # concílio provincial da Gália (529), confirmado por Bonifácio II (531); o site da Santa Sé não tem o texto
+    'orange-ii': ('Concílio de Orange II', 'Sobre a graça e o livre-arbítrio', 'Cânones',
+        'Concílio de Orange II', '3 de julho de 529', 529, 'latim', 'la',
+        'Maassen, Concilia aevi Merovingici (Hannover, 1893), p. 44-54', None,
+        'https://archive.org/details/conciliaaevimero01maas'),
+    # símbolo de fé de autor desconhecido (atribuído a Santo Atanásio); base na edição de Ommanney (1897)
+    'simbolo-quicumque': ('Símbolo Quicumque', 'O Símbolo atanasiano, sobre a Trindade e a encarnação', 'Símbolo de fé',
+        'Símbolos da fé', 'c. 500', 500, 'latim', 'la',
+        'Ommanney, A critical dissertation on the Athanasian Creed (Oxford, 1897), apêndice E, p. 473-478', None,
+        'https://archive.org/details/criticaldisserta00omma'),
+    # carta de São Gelásio I ao imperador Anastásio; o site da Santa Sé não tem o texto: base em Thiel (1868)
+    'gelasio-famuli-vestrae-pietatis': ('Famuli Vestrae Pietatis', 'Sobre a autoridade dos pontífices e o poder real',
+        'Carta', 'São Gelásio I', '494', 494, 'latim', 'la',
+        'Thiel, Epistolae Romanorum pontificum genuinae, t. I (Braunsberg, 1868), ep. 12, p. 349-358', None,
+        'https://archive.org/details/epistolaeromanor01cath'),
+    # definição de fé e cânones do Concílio de Calcedônia; o site da Santa Sé não tem o texto: base em Mansi, t. VII
+    'calcedonia': ('Concílio de Calcedônia', 'A definição de fé e os cânones', 'Definição de fé e cânones',
+        'Concílio de Calcedônia', '22 de outubro de 451', 451, 'grego', 'grc',
+        'Mansi, Sacrorum conciliorum collectio, t. VII (Florença, 1762), col. 108-117 e 357-370', None,
+        'https://archive.org/details/sacrorumconcilio0007joan'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -254,8 +303,16 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'trento-sessao-13': 'Concilium Tridentinum, Sessio XIII',
     'trento-sessao-6': 'Concilium Tridentinum, Sessio VI',
     'trento-sessao-4': 'Concilium Tridentinum, Sessio IV',
+    'latrao-iv': 'Concilium Lateranense IV',
+    'niceia-ii': 'Ὅρος τῆς ἁγίας μεγάλης καὶ οἰκουμενικῆς ἐν Νικαίᾳ συνόδου τὸ δεύτερον',
+    'orange-ii': 'Concilium Arausicanum II',
+    'simbolo-quicumque': 'Symbolum Quicumque',
+    'calcedonia': 'Ἡ ἐν Χαλκηδόνι Σύνοδος',
 }
-ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão'}
+DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
+    'simbolo-quicumque': 'c. 500, autor anônimo',
+}
+ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
 BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que não estão nas _Acta_ (AAS e ASS)
     'ineffabilis-deus': (
@@ -389,6 +446,120 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
           'url': 'https://archive.org/details/bub_gb_ToYm2SO0V9kC', 'nota': 'a edição usada na conferência'},
          {'nome': 'Wikisource latina, «Exsurge, Domine»', 'url': 'https://la.wikisource.org/wiki/Exsurge,_Domine',
           'nota': 'outra tradição do texto, usada na conferência'}]),
+    'cantate-domino': (
+        'O texto de base é o latim do _Bullarium Romanum_ (edição de Turim, t. V, 1860, const. XXVII de Eugênio IV, '
+        'p. 58-65), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido com outro '
+        'exemplar do mesmo tomo e com a edição romana de Cocquelines (t. III, parte III, 1743). A bula transcrevia, '
+        'depois do § 23, os decretos de união com os gregos (_Laetentur Caeli_) e com os armênios; os dois '
+        '_Bullaria_ não os repetem aqui, e eles também ficaram de fora. ',
+        [{'nome': 'Bullarium Romanum, t. V (Turim, 1860), const. XXVII, p. 58-65',
+          'url': 'https://archive.org/details/BR-Tomo-05', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarum privilegiorum ac diplomatum Romanorum pontificum amplissima collectio, t. III, parte III '
+                  '(Roma, 1743), const. XXVII, p. 36-41',
+          'url': 'https://archive.org/details/bub_gb_ToYm2SO0V9kC', 'nota': 'a edição usada na conferência'}]),
+    'laetentur-caeli': (
+        'O texto de base é o latim do _Bullarium Romanum_ (edição de Turim, t. V, 1860, const. XXI de Eugênio IV, '
+        'p. 39-42), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido com a '
+        'coleção de Mansi (t. XXXI, Veneza, 1798), que dá o latim ao lado do grego oficial: o decreto foi lido e '
+        'assinado nas duas línguas, e traduzimos o latim. Das assinaturas ficam a do Papa e as dos cardeais, como '
+        'no _Bullarium_; as dos outros bispos latinos e as dos gregos, a começar pelo imperador João VIII '
+        'Paleólogo, ficaram de fora. ',
+        [{'nome': 'Bullarium Romanum, t. V (Turim, 1860), const. XXI, p. 39-42',
+          'url': 'https://archive.org/details/BR-Tomo-05', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, t. XXXI (Veneza, 1798), '
+                  'col. 1026-1035',
+          'url': 'https://archive.org/details/sacrorumconcilio0031jonn',
+          'nota': 'a edição usada na conferência, com o texto grego'}]),
+    'benedictus-deus': (
+        'O texto de base é o latim do _Bullarium Romanum_ (edição de Turim, t. IV, 1859, const. V de Bento XII, '
+        'p. 345-347), transcrito das imagens do volume e conferido com a edição romana de Cocquelines (t. III, '
+        'parte II, 1741), que a de Turim repete, e com os _Annales ecclesiastici_ de Raynaldus (ano de 1336, n. 3), '
+        'que trazem a constituição sem o proêmio; nos pontos duvidosos, também com o texto do registro vaticano, '
+        'publicado nas _Acta Benedicti XII_ (1958) e no site da Santa Sé. ',
+        [{'nome': 'Bullarium Romanum, t. IV (Turim, 1859), const. V, p. 345-347',
+          'url': 'https://archive.org/details/BR-Tomo-04', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarum privilegiorum ac diplomatum Romanorum pontificum amplissima collectio, t. III, parte II '
+                  '(Roma, 1741), const. V',
+          'url': 'https://archive.org/details/A210079', 'nota': 'a edição usada na conferência'},
+         {'nome': 'Raynaldus, Annales ecclesiastici, ano de 1336, n. 3 (ed. de Bar-le-Duc, t. 25, p. 50-51)',
+          'url': 'https://archive.org/details/annalesecclesias25barouoft',
+          'nota': 'outra edição, sem o proêmio, usada na conferência'},
+         {'nome': 'Site da Santa Sé, texto em latim (do registro, Acta Benedicti XII, 1958)',
+          'url': 'https://www.vatican.va/content/benedictus-xii/la/documents/constitutio-benedictus-deus-29-ian-1336.html',
+          'nota': 'usado nas emendas'}]),
+    'unam-sanctam': (
+        'O texto de base é o latim do _Corpus iuris canonici_ na edição de Emil Friedberg (parte II, Leipzig, '
+        '1881, _Extravagantes communes_ I,8,1, col. 1245-1246), transcrito das imagens do volume (o site da '
+        'Santa Sé não tem o texto), com as lições do registro original da bula que o aparato de Friedberg dá, '
+        'conferidas com o texto do registro publicado por Raynaldus nos _Annales ecclesiastici_ (ano 1302, '
+        'n. 13-15). ',
+        [{'nome': 'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881; reimpressão de Graz, 1955), '
+                  'Extravagantes communes I,8,1, col. 1245-1246',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'O. Raynaldus, Annales ecclesiastici, ano 1302, n. 13-15, em Baronius, Annales ecclesiastici, '
+                  'ed. Theiner, t. 23 (Bar-le-Duc, 1871), p. 303-304',
+          'url': 'https://archive.org/details/annalesecclesias23barouoft',
+          'nota': 'o texto do registro, usado na conferência'}]),
+    'latrao-iv': (
+        'O texto de base é o latim da coleção de concílios de Mansi (t. 22, Veneza, 1778, col. 981-990 e '
+        '1007-1010), que o dá ao lado de uma tradução grega antiga, transcrito das imagens do volume (o site da '
+        'Santa Sé não tem o texto) e conferido com as _Decretales_ de Gregório IX, que recolhem as quatro '
+        'constituições, na edição de Friedberg; as palavras são as de Mansi, e a grafia foi modernizada. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 22 (Veneza, 1778), col. 981-990 e 1007-1010',
+          'url': 'https://archive.org/details/sacrorumconcilio0000joan_u1u8', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Corpus iuris canonici, ed. Friedberg, t. II, Decretales de Gregório IX (Leipzig, 1879-1881; '
+                  'reimpressão de Graz, 1955), X 1.1.1-2, 5.7.13 e 5.38.12',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'a edição usada na conferência'}]),
+    'niceia-ii': (
+        'O texto de base é o grego da coleção de Mansi (t. 13, Florença, 1767, col. 373-380 e 397-400), '
+        'transcrito das imagens do volume e conferido palavra a palavra com o da coleção de Hardouin (t. 4, '
+        'Paris, 1714, col. 451-456 e 469-472); o site da Santa Sé não tem o texto. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 13 (Florença, 1767), col. 373-380 e 397-400',
+          'url': 'https://archive.org/details/bub_gb_2R_lqw91wXYC', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Hardouin, Acta conciliorum et epistolae decretales, t. 4 (Paris, 1714), col. 451-456 e 469-472',
+          'url': 'https://archive.org/details/bub_gb_GaOg7ZDWMQ0C', 'nota': 'a edição usada na conferência'}]),
+    'orange-ii': (
+        'O texto de base é o latim da edição crítica de Friedrich Maassen (_Monumenta Germaniae Historica_, '
+        '_Concilia_, t. I, Hannover, 1893, p. 44-54), feita sobre oito manuscritos, transcrito das imagens do '
+        'volume e conferido com a edição de Mansi (t. 8, Florença, 1762, col. 711-720, que repete a de Sirmond, '
+        '1629); o site da Santa Sé não tem o texto. ',
+        [{'nome': 'F. Maassen, Concilia aevi Merovingici (MGH, Concilia, t. I; Hannover, 1893), p. 44-54',
+          'url': 'https://archive.org/details/conciliaaevimero01maas', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 8 (Florença, 1762), '
+                  'col. 711-720',
+          'url': 'https://archive.org/details/sacrorumconcilio0008joan', 'nota': 'a edição usada na conferência'}]),
+    'simbolo-quicumque': (
+        'O texto de base é o latim publicado por G. D. W. Ommanney (_A critical dissertation on the Athanasian '
+        'Creed_, Oxford, 1897, apêndice E, p. 473-478), que reproduz o texto de Waterland (1724) com as variantes '
+        'dos manuscritos, transcrito das imagens do volume e conferido com o de A. E. Burn (_The Athanasian Creed '
+        'and its early commentaries_, Cambridge, 1896, p. 4-6), que reconstrói o texto dos manuscritos dos '
+        'séculos VIII e IX. ',
+        [{'nome': 'G. D. W. Ommanney, A critical dissertation on the Athanasian Creed (Oxford, 1897), apêndice E, p. 473-478',
+          'url': 'https://archive.org/details/criticaldisserta00omma', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'A. E. Burn, The Athanasian Creed and its early commentaries (Cambridge, 1896), p. 4-6',
+          'url': 'https://archive.org/details/athanasiancreediv4n1burn', 'nota': 'a edição usada na conferência'}]),
+    'gelasio-famuli-vestrae-pietatis': (
+        'O texto de base é o latim da edição crítica de Andreas Thiel, _Epistolae Romanorum pontificum genuinae_ '
+        '(t. I, Braunsberg, 1868, ep. 12 de Gelásio, p. 349-358), transcrito das imagens do volume (o site da Santa '
+        'Sé não tem o texto) e conferido com o texto da _Patrologia Latina_ de Migne (vol. 59, col. 41-47). ',
+        [{'nome': 'A. Thiel, Epistolae Romanorum pontificum genuinae, t. I (Braunsberg, 1868), ep. 12, p. 349-358',
+          'url': 'https://archive.org/details/epistolaeromanor01cath', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Patrologia Latina, vol. 59 (Paris, 1847), col. 41-47 (ep. 8)',
+          'url': 'https://archive.org/details/patrologiaecursu0059mign', 'nota': 'a edição usada na conferência'},
+         {'nome': 'Wikisource latina, «Epistolae et decreta (Gelasius I)»',
+          'url': 'https://la.wikisource.org/wiki/Epistolae_et_decreta_(Gelasius_I)',
+          'nota': 'o texto da Patrologia Latina, transcrito'}]),
+    'calcedonia': (
+        'O texto de base é o grego da coleção de Mansi (_Sacrorum conciliorum nova et amplissima collectio_, '
+        't. VII, Florença, 1762: a definição na ação V, col. 108-117; os cânones na ação XV, col. 357-370), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido palavra a palavra com '
+        'a edição de W. Bright (Oxford, 1880); as palavras são as de Mansi, e a acentuação, as maiúsculas e a '
+        'pontuação seguem o uso moderno de Bright. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. VII (Florença, 1762), '
+                  'col. 108-117 e 357-370',
+          'url': 'https://archive.org/details/sacrorumconcilio0007joan', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'W. Bright, The Canons of the First Four General Councils (Oxford, 1880), p. 31-47',
+          'url': 'https://archive.org/details/canonsoffirstfou00oxfouoft', 'nota': 'a edição usada na conferência'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -453,6 +624,30 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                       'margem. No pergaminho o texto corre sem divisão: os parágrafos são nossos.'),
     'exsurge-domine': ('Os números à margem (1 a 20) são os dos parágrafos no _Bullarium_ de Turim; o proêmio não '
                        'tem número. Os das 41 proposições condenadas são do próprio texto.'),
+    'cantate-domino': ('Os números à margem (1 a 28) são os dos parágrafos no _Bullarium_ de Turim; o proêmio não tem '
+                       'número. A declaração do abade André, que no _Bullarium_ faz parte do § 28, vai em parágrafo '
+                       'próprio.'),
+    'laetentur-caeli': ('Os números à margem (1 a 9) são os dos parágrafos no _Bullarium_ de Turim; o exórdio não '
+                        'tem número.'),
+    'benedictus-deus': ('Os números à margem (1 a 6) são os dos parágrafos no _Bullarium_ de Turim; o proêmio não '
+                        'tem número.'),
+    'unam-sanctam': ('A bula não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca à '
+                     'margem. Nas edições o texto corre num parágrafo só: os parágrafos são nossos.'),
+    'latrao-iv': ('Os números das constituições (I, II, III e XXI) e os seus títulos são os de Mansi, e é por esses '
+                  'números que se citam; dentro delas não há numeração, e por isso não há marca à margem.'),
+    'niceia-ii': ('As edições não numeram os parágrafos, e a definição se cita pelas colunas de Mansi; por isso não '
+                  'há marca à margem. Os parágrafos longos de Mansi foram divididos em mais blocos.'),
+    'orange-ii': ('Os números dos 25 capítulos (I a XXV) são os do próprio concílio, e é por eles que se cita; por '
+                  'isso não há marca à margem. Os títulos dos capítulos IX a XXV (menos o XIV, o XV e o XVI) vêm dos '
+                  'manuscritos, como Maassen os imprime, e o título de abertura é o de dois deles.'),
+    'simbolo-quicumque': ('Os números à margem (1 a 40) são os dos versículos na edição de Ommanney, os mesmos de '
+                          'Waterland e de Burn; outras edições dividem o texto de outro modo.'),
+    'gelasio-famuli-vestrae-pietatis': ('Os números à margem (1 a 12) são os dos parágrafos na edição de Thiel. '
+                                        'O título é o que Thiel dá à carta, que não tem data no fim.'),
+    'calcedonia': ('Os cânones (I a XXVII) têm a numeração da edição, e é por ela que se citam; a definição não '
+                   'é numerada, e por isso não há marca à margem. Os parágrafos da definição são nossos (Mansi '
+                   'a imprime quase sem divisão). O chamado cânon 28, que Mansi dá à parte, vai numa nota '
+                   'nossa, no fim do cânon 27.'),
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -643,10 +838,101 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                        'piedosos ou sedutora das mentes simples), sem dizer qual. Manda queimar os livros de Lutero, '
                        'proíbe-lhe a pregação e lhe dá sessenta dias para se retratar; passado o prazo, ele e os seus '
                        'seguidores ficam declarados hereges.'),
+    'cantate-domino': ('Bula de Eugênio IV, de 4 de fevereiro de 1442 (1441 no estilo florentino, em que o ano começava '
+                       'em março), promulgada em sessão do Concílio de Florença, que selou a união da Igreja copta do '
+                       'Egito, a dos jacobitas, com a Igreja Romana, depois da dos gregos (1439) e da dos armênios '
+                       '(1439). Diante do abade André, enviado do patriarca João, a Igreja Romana expõe a fé que crê, '
+                       'professa e prega: a Trindade, a criação e os livros da Escritura, a encarnação de Cristo, '
+                       'verdadeiro Deus e verdadeiro homem, com a lista das heresias condenadas, o fim da lei de '
+                       'Moisés, o batismo das crianças, a distinção dos alimentos, a necessidade da Igreja para a '
+                       'salvação e os concílios que ela recebe. Seguem a forma das palavras da consagração, o pão da '
+                       'Missa, as segundas e outras núpcias, e a aceitação do decreto pelo abade em nome dos '
+                       'jacobitas. No Egito, a união não teve efeito duradouro.'),
+    'laetentur-caeli': ('Bula de Eugênio IV, de 6 de julho de 1439, lida em latim e em grego na sessão solene do '
+                        'Concílio de Florença, que selou a união da Igreja grega com a latina. Depois de celebrar o '
+                        'fim da divisão, conta como latinos e gregos discutiram a processão do Espírito Santo e '
+                        'viram que diziam o mesmo com palavras diversas, e define: o Espírito Santo procede '
+                        'eternamente do Pai e do Filho como de um só princípio, e o _Filioque_ foi acrescentado ao '
+                        'Credo de modo legítimo; o pão da Missa pode ser ázimo ou fermentado; as almas que ainda '
+                        'devem satisfazer pelos pecados são purificadas depois da morte e ajudadas pelos sufrágios; '
+                        'as almas purificadas veem logo a Deus, e as que morrem em pecado mortal descem logo ao '
+                        'inferno; o Romano Pontífice tem o primado sobre toda a Igreja; e renova a ordem dos '
+                        'patriarcas. No Oriente, a união foi mal recebida e não durou.'),
+    'benedictus-deus': ('Constituição apostólica de Bento XII, de 29 de janeiro de 1336, que encerra a controvérsia '
+                        'sobre a visão de Deus depois da morte, que dividira os teólogos no pontificado de João XXII, '
+                        'seu predecessor, morto antes de decidi-la. O Papa define que as almas dos justos, sem nada a '
+                        'purificar ou já purificadas, veem a essência divina face a face logo depois da morte, antes da '
+                        'ressurreição dos corpos e do juízo geral; que essa visão faz cessar nelas a fé e a esperança e '
+                        'não se interrompe mais; que as almas dos que morrem em pecado mortal descem logo ao inferno; e '
+                        'que, ainda assim, todos os homens comparecerão com os seus corpos no dia do juízo.'),
+    'unam-sanctam': ('Bula de Bonifácio VIII, de 18 de novembro de 1302, no conflito com o rei Filipe IV da '
+                     'França. A Igreja é uma só, fora da qual não há salvação: um só corpo místico, com uma só '
+                     'cabeça, Cristo e o seu vigário, Pedro e o sucessor de Pedro, como mostram a pomba do Cântico, '
+                     'a arca de Noé e a túnica sem costura. No poder da Igreja há duas espadas, a espiritual e a '
+                     'temporal; a temporal está sujeita à espiritual, que a institui e a julga, e o poder supremo '
+                     'só por Deus é julgado. No fim, o Papa define que estar sujeito ao Romano Pontífice é '
+                     'necessário à salvação para toda criatura humana. Em 1306, Clemente V declarou que a bula não '
+                     'sujeitava o rei e o reino da França à Igreja Romana mais do que antes.'),
+    'latrao-iv': ('Constituições do Concílio de Latrão IV, o décimo segundo concílio ecumênico, reunido por '
+                  'Inocêncio III e encerrado em 30 de novembro de 1215. Aqui estão as três primeiras, as doutrinais, '
+                  'e a 21. A primeira é a profissão de fé com que o concílio abre os seus decretos, contra os cátaros '
+                  'e os albigenses: um só Deus, que criou do nada todas as coisas, a encarnação, a Igreja fora da qual '
+                  'ninguém se salva, a eucaristia (com a palavra «transubstanciados»), o batismo e a penitência. A '
+                  'segunda condena o tratado do abade Joaquim de Fiore contra Pedro Lombardo sobre a unidade da '
+                  'Trindade, e a doutrina de Amalrico de Bena. A terceira condena os hereges e dá as penas contra eles '
+                  'e contra os que os protegem. A 21 manda a todo fiel confessar os pecados ao menos uma vez por ano '
+                  'e comungar ao menos na Páscoa, e protege o segredo da confissão. As outras constituições, '
+                  'disciplinares, ficaram de fora.'),
+    'niceia-ii': ('Definição de fé (_horos_) do Concílio de Niceia II, o sétimo concílio ecumênico, lida e assinada '
+                  'na sessão VII, em 13 de outubro de 787, no pontificado de Adriano I, cujos legados assinaram em '
+                  'primeiro lugar. Depois de recordar a fé dos seis concílios anteriores, com o Credo de Niceia e '
+                  'Constantinopla (sem o _Filioque_, que não está no grego), o Concílio define, contra os '
+                  'iconoclastas, que as santas imagens de Cristo, da Mãe de Deus, dos anjos e dos santos se exponham '
+                  'e recebam veneração de honra, e não a adoração, que só a Deus se deve, porque a honra da imagem '
+                  'passa ao protótipo; e manda depor ou excomungar quem as rejeitar. Seguem-se as aclamações da '
+                  'mesma sessão, com os anátemas contra os iconoclastas e o conciliábulo de 754. Ficaram de fora as '
+                  'assinaturas dos bispos e os 22 cânones disciplinares.'),
+    'orange-ii': ('Cânones do segundo Concílio de Orange, sínodo dos bispos do sul da Gália reunido em 3 de julho de '
+                  '529, sob a presidência de São Cesário de Arles, na dedicação de uma basílica. Contra os que diziam '
+                  'que o início da fé vem do próprio homem, os bispos assinam 25 capítulos que a Sé Apostólica lhes '
+                  'enviara, tirados em grande parte de Santo Agostinho: o pecado de Adão feriu o homem inteiro, e o '
+                  'início da fé, o querer ser purificado, a oração e todo bem que conduz à salvação já são dom da '
+                  'graça. Segue-se a definição de fé, que rejeita também a predestinação ao mal. O papa Bonifácio II '
+                  'confirmou o concílio em 531, e a Igreja o recebeu como regra de fé.'),
+    'simbolo-quicumque': ('Símbolo de fé latino, de autor desconhecido, composto provavelmente no sul da Gália entre '
+                          '430 e 500 e atribuído desde a Idade Média a Santo Atanásio, por isso chamado «Símbolo '
+                          'atanasiano». Em quarenta versículos, expõe a fé na Trindade, um só Deus em três pessoas '
+                          'iguais e coeternas, que não se confundem nem se separam, e na encarnação: Cristo, Deus e '
+                          'homem, é um só, não por mistura das naturezas, mas pela unidade da pessoa. Abre e fecha '
+                          'dizendo que essa fé é necessária para a salvação. Rezado por séculos no Ofício divino, foi '
+                          'recebido pela Igreja como regra de fé: os concílios da Idade Média o citam, e o de Florença '
+                          'o manda receber.'),
+    'gelasio-famuli-vestrae-pietatis': ('Carta de São Gelásio I ao imperador Anastásio I, de 494, conhecida pelas palavras '
+                                        '«Duo sunt», «são duas». No tempo do cisma de Acácio, o Papa explica por que não '
+                                        'escrevera antes e lembra ao imperador que o mundo é governado por duas coisas, a '
+                                        'autoridade sagrada dos pontífices e o poder real, e que nas coisas divinas o '
+                                        'imperador depende do juízo dos sacerdotes, e acima de todos da Sé Apostólica. '
+                                        'Depois pede que o nome de Acácio, morto fora da comunhão católica, seja tirado da '
+                                        'recitação da Igreja, e responde às objeções dos bispos do Oriente, que chamavam '
+                                        'soberba a Sé Apostólica. É o texto sobre os dois poderes que a tradição mais citou.'),
+    'calcedonia': ('Definição de fé e cânones do Concílio de Calcedônia, o quarto ecumênico, reunido em 451, no '
+                   'pontificado de Leão I. A definição, aprovada na sessão de 22 de outubro (a ação V das '
+                   'edições), recebe os símbolos de Niceia e de Constantinopla, que transcreve, as cartas '
+                   'sinodais de Cirilo de Alexandria e a carta de Leão a Flaviano, e confessa, contra Nestório '
+                   'e contra Eutiques, um só e o mesmo Cristo, perfeito na divindade e perfeito na humanidade, '
+                   'reconhecido em duas naturezas sem confusão, sem mudança, sem divisão, sem separação, numa '
+                   'só pessoa e numa só hipóstase. Os 27 cânones são de disciplina: a simonia, os monges e os '
+                   'mosteiros, os clérigos que mudam de igreja, os juízos entre clérigos e bispos, as '
+                   'diaconisas, os bens das igrejas. O chamado cânon 28, sobre as prerrogativas da sé de '
+                   'Constantinopla, votado numa sessão posterior, na ausência dos legados do Papa, e que Leão '
+                   'não aprovou, vai em nota.'),
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
-             'trento-sessao-6', 'trento-sessao-4', 'sublimis-deus', 'exsurge-domine'}  # documentos sem notas próprias
+             'trento-sessao-6', 'trento-sessao-4', 'sublimis-deus', 'exsurge-domine',
+             'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
+             'latrao-iv', 'niceia-ii', 'orange-ii',
+             'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -879,6 +1165,60 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                        '_Bullarium_ tem «mas todos os mortais, porque é impossível que conheças todos os veniais». '
                        'Nas proposições 18, 29 e 38 as três edições trazem lições diferentes das do texto de Lutero '
                        '(_onerum_, _enarrandi_ e _agendae_, por _operum_, _enervandi_ e _augendae_); seguimos as edições.'),
+    'cantate-domino': ('Um erro dos dois _Bullaria_ foi corrigido, como o próprio editor de Turim propõe: no § 14, '
+                       '«nada é de rejeitar» (_nihil reiiciendum_, como em 1Tm 4,4), onde as edições têm _recipiendum_, '
+                       '«de receber». Onde o _Bullarium_ se afasta da bula original, seguimos o _Bullarium_: no § 11, '
+                       'ninguém foi libertado do domínio do diabo «senão pelo mérito do mediador», onde a bula diz «pela '
+                       'fé no mediador»; e, no § 10, falta uma oração na condenação de Apolinário. As outras diferenças '
+                       'entre as duas edições não mudam o sentido.'),
+    'laetentur-caeli': ('Pela edição de Mansi e pelo grego se corrigiram duas falhas do _Bullarium_: no § 1, a '
+                        'palavra _Latini_, sem a qual a frase parece continuar a falar dos gregos; e, no § 3, as '
+                        'palavras _habet, a quo etiam aeternaliter_, sem as quais a frase não se constrói. No § 5 '
+                        'ficou _poenis purgatoriis_, «com penas purgatórias», de Mansi e do grego, onde o '
+                        '_Bullarium_ diz _poenis purgatorii_, «com as penas do purgatório». As outras diferenças '
+                        'entre as duas edições não mudam o sentido.'),
+    'benedictus-deus': ('Três lições foram corrigidas; uma toca o ponto da definição: no § 3, as almas das crianças '
+                        'batizadas estão no céu «logo depois da sua morte» (_mox post mortem suam_), como em Raynaldus '
+                        'e no registro, onde os dois _Bullaria_ saltam o _mox_. No § 1, uma frase sem sentido nos '
+                        '_Bullaria_, sobre as outras disputas dos teólogos, foi emendada pelo registro; no § 3, '
+                        '_intercessione_ virou _intercisione_ («interrupção»), como em Raynaldus. A sanção final vem '
+                        'abreviada na edição («etc.»).'),
+    'unam-sanctam': ('Friedberg imprime o texto da edição romana do _Corpus_ (1582); onde o aparato dele dá a lição '
+                     'do registro e Raynaldus concorda, ficou a do registro, em onze lugares. Uma toca a frase que '
+                     'define: o registro e os manuscritos do _Corpus_ dizem «declaramos, dizemos e definimos», sem o '
+                     '«e pronunciamos» que a edição romana acrescenta; as outras não mudam o sentido (por exemplo, '
+                     '«poder divino», _divina potestas_, onde a edição romana tem só _divina_). Na citação de Rm '
+                     '13,1, onde as duas testemunhas do registro discordam, ficou a edição romana.'),
+    'latrao-iv': ('Dois erros de impressão de Mansi foram corrigidos pelas _Decretales_, na const. 2: _Fillus_ por '
+                  '_Filius_ e _Pater ergo_ por _Patet ergo_ («é claro, portanto»). Onde as _Decretales_ têm outra '
+                  'redação, ficou Mansi: por exemplo, na const. 1, «segundo os seus méritos» (_Decretales_: «segundo '
+                  'as suas obras») e o batismo «com a invocação da Trindade indivisa» (_Decretales_: «de Deus e da '
+                  'Trindade indivisa»); na const. 3, «quer espiritual, quer temporal» (_Decretales_: «quer perpétuo, '
+                  'quer temporário»).'),
+    'niceia-ii': ('Pela edição de Hardouin se restituiu uma aclamação que falta no grego de Mansi, «Aos que chamam '
+                  'ídolos às imagens sagradas, anátema», que está também na versão latina impressa ao lado em Mansi; '
+                  'e se corrigiram duas palavras mal impressas, sem mudança de sentido.'),
+    'orange-ii': ('Maassen reproduz a grafia merovíngia de um dos manuscritos (_fuissit_, _volumtas_, _habit_), que '
+                  'se normalizou pelo uso clássico; onde esse manuscrito erra o caso, ficou a forma dos outros. Onde '
+                  'Maassen e Mansi divergem ficou Maassen, sem mudança relevante de sentido: por exemplo, no cân. VI, '
+                  '«oramos» (_orantibus_), que falta em Mansi. A carta de Bonifácio II que confirma o concílio, uma '
+                  'segunda série de assinaturas que Maassen dá à parte e as notas do editor ficaram de fora.'),
+    'simbolo-quicumque': ('Não houve erro de impressão a corrigir. Onde Burn diverge, ficou o texto de Ommanney, sem '
+                          'mudança de doutrina: por exemplo, «ao terceiro dia» (_tertia die_, v. 36), que falta em Burn '
+                          'e em vários manuscritos antigos, e, no v. 25, a ordem «a unidade na Trindade e a Trindade na '
+                          'unidade», que Burn inverte.'),
+    'gelasio-famuli-vestrae-pietatis': ('No texto de Thiel não houve correção. Onde Thiel e Migne divergem, ficou Thiel, que '
+                                        'segue os manuscritos; uma diferença pesa: no § 2, os sacerdotes prestam contas '
+                                        '«pelos próprios reis dos homens» (_hominum_), onde Migne, com Barônio e sem '
+                                        'manuscrito, tem «ao Senhor» (_Domino_).'),
+    'calcedonia': ('Uma emenda muda o sentido: na confissão, onde o grego de Mansi tem «de duas naturezas» '
+                   '(_ἐκ δύο φύσεων_), lemos «em duas naturezas» (_ἐν δύο φύσεσιν_), com a versão latina do '
+                   'próprio Mansi (_in duabus naturis_), com Bright e com a citação corrente. Três erros '
+                   'evidentes dos cânones foram corrigidos pela margem de Mansi ou por Bright; um deles pesa: no '
+                   'cânon 17, «exarca» (_ἐξάρχῳ_), onde Mansi tem «prefeito» (_ἐπάρχῳ_), o magistrado civil. O '
+                   'símbolo de Niceia ficou na forma que Mansi dá neste lugar, com acréscimos tirados do de '
+                   'Constantinopla; Bright imprime a forma de 325. As notas e as variantes de Mansi ficaram de '
+                   'fora.'),
 }
 
 
@@ -899,7 +1239,7 @@ def meta(doc):
     texto = f'**O documento.** {abertura} ' + base + CORRECOES.get(doc, '')
     return {
         'id': doc, 'autor': 'igreja-catolica', 'titulo': tit, 'subtitulo': sub,
-        'ano': ano, 'datas': f'{papa}, {ano}', 'genero': 'Magistério', 'grupo': papa, 'documento': True,
+        'ano': ano, 'datas': DATAS.get(doc, f'{papa}, {ano}'), 'genero': 'Magistério', 'grupo': papa, 'documento': True,
         'traducao': {'lingua': lingua, 'codigo': cod, 'titulo': TITULO_ORIGINAL.get(doc, tit)},
         'original_ao_lado': True,
         'edicao': {

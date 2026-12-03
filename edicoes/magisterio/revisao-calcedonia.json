@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-calcedonia",
+ "rotulo": "Concílio de Calcedônia (451)",
+ "url": "/biblioteca/igreja-catolica/calcedonia/",
+ "escolhas": [
+  {
+   "id": "duas-naturezas",
+   "titulo": "Confissão: «reconhecido *em* duas naturezas» (emenda) ou «*de* duas naturezas» (o grego de Mansi)?",
+   "ref": "Definição, a confissão: «um só e o mesmo Cristo, Filho, Senhor, Unigênito, reconhecido em duas naturezas sem confusão, sem mudança, sem divisão, sem separação»",
+   "contexto": "É a frase central do Concílio. O grego de Mansi, nosso texto de base, traz *ἐκ δύο φύσεων*, «de duas naturezas», a fórmula que Dióscoro aceitava e que não basta contra Eutiques (que admitia duas naturezas «antes da união»). A versão latina do próprio Mansi tem *in duabus naturis* («ex duabus» só à margem), e Bright, a citação corrente e o Magistério temático leem *ἐν δύο φύσεσιν*, «em duas naturezas». Hoje no texto: emendado para «em duas naturezas», no grego e na tradução, com a correção registrada nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«em duas naturezas», com a emenda no grego, como está",
+     "nota": "O texto que o Concílio definiu e que a Igreja cita; a lição de Mansi é tida por erro da tradição grega, e a correção fica dita na página «Sobre».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«de duas naturezas», como o grego de Mansi",
+     "nota": "Fiel à letra da edição de base, mas põe na boca do Concílio justamente a fórmula que ele quis superar."
+    }
+   ]
+  },
+  {
+   "id": "simbolo-niceno",
+   "titulo": "O símbolo de Niceia dentro da definição: a forma de Mansi (com acréscimos) ou a de 325?",
+   "ref": "Título «Símbolo dos trezentos e dezoito Padres de Niceia»: «desceu dos céus e se encarnou do Espírito Santo e de Maria, a Virgem, e se fez homem; e foi crucificado por nós sob Pôncio Pilatos [...] e o seu reino não terá fim; e no Espírito Santo, o Senhor e vivificante»",
+   "contexto": "Neste lugar, Mansi (no grego e no latim) dá o símbolo de Niceia já misturado com frases do de Constantinopla (a cruz sob Pilatos, a sepultura, «segundo as Escrituras», «à direita do Pai», «o seu reino não terá fim», «o Senhor e vivificante») e sem «tanto as que estão no céu como as que estão na terra» e «ou criado». Bright, que cita este mesmo lugar, imprime a forma de 325, como o Magistério temático. Hoje no texto: a forma de Mansi, com a diferença explicada nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "A forma de Mansi, como está",
+     "nota": "É o texto da edição de base, igual no grego e no latim; a página «Sobre» avisa que não é a forma de 325, e o leitor tem a de 325 no Magistério temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Trocar pela forma de 325, como Bright",
+     "nota": "Dá ao leitor o símbolo de Niceia exato, mas o original ao lado deixa de ser o de Mansi neste trecho, e a escolha de Bright não se pode conferir aqui com os manuscritos."
+    }
+   ]
+  }
+ ]
+}

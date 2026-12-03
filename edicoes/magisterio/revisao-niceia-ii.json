@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-niceia-ii",
+ "rotulo": "Concílio de Niceia II (787)",
+ "url": "/biblioteca/igreja-catolica/niceia-ii/",
+ "escolhas": [
+  {
+   "id": "proskynesis",
+   "titulo": "*Proskýnēsis timētikḗ* × *latreía*: «veneração de honra» e «adoração»?",
+   "ref": "Definição: «e a tributar a elas a saudação e a veneração de honra, não, certamente, a verdadeira adoração, segundo a nossa fé, que convém somente à natureza divina»; adiante, «quem venera a imagem venera nela a hipóstase de quem nela está pintado»",
+   "contexto": "É o termo-chave da definição. O grego usa *proskýnēsis* (prostração, reverência) para o que se presta às imagens e o distingue da *latreía*, o culto que só a Deus se deve. A versão latina antiga traduziu *proskýnēsis* por *adoratio*, e foi esse latim que causou a polêmica dos Livros Carolinos. O Magistério temático diz «veneração de honra» e «adoração» (*latreía*), e «venerar» para *proskyneîn*. Hoje no texto: como no temático. Nas aclamações, *aspázesthai* (beijar, saudar com respeito) ficou «saudar», também como no temático.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«veneração de honra» (*proskýnēsis*) e «adoração» (*latreía*), como está",
+     "nota": "Diz em português a distinção que o Concílio quis fazer, e é o que o temático já tem.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«adoração de honra» e «verdadeira adoração» (*latreía*), à letra da versão latina",
+     "nota": "Segue a palavra que o Ocidente leu, mas em português «adoração» soa como culto a Deus e apaga a distinção."
+    },
+    {
+     "id": "c",
+     "texto": "«prostração de honra» e «culto de adoração»",
+     "nota": "Mais perto do gesto que o grego nomeia, mas soa estranho e perde a palavra corrente na teologia."
+    }
+   ]
+  },
+  {
+   "id": "hypostasis",
+   "titulo": "*Tou engraphoménou tēn hypóstasin*: «a hipóstase de quem nela está pintado» ou «a pessoa representada»?",
+   "ref": "Definição: «Porque a honra da imagem passa ao protótipo, e quem venera a imagem venera nela a hipóstase de quem nela está pintado»",
+   "contexto": "É a frase célebre da definição; a primeira metade é de São Basílio. *Hypóstasis* é o termo técnico da cristologia (a pessoa, distinta da natureza): quem venera a imagem de Cristo venera a sua pessoa, não a madeira nem as cores. O Magistério temático diz «a hipóstase de quem nela está pintado». Hoje no texto: como no temático.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a hipóstase de quem nela está pintado», como está",
+     "nota": "Guarda o termo técnico, que a definição usa de propósito, e é o que o temático já tem.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a pessoa de quem nela está pintado»",
+     "nota": "Mais claro para o leitor comum e fiel ao sentido, mas perde a palavra técnica que liga a frase à cristologia dos concílios."
+    }
+   ]
+  }
+ ]
+}

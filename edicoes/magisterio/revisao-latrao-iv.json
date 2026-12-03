@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-latrao-iv",
+ "rotulo": "Concílio de Latrão IV (1215)",
+ "url": "/biblioteca/igreja-catolica/latrao-iv/",
+ "escolhas": [
+  {
+   "id": "exterminare",
+   "titulo": "Const. 3, *exterminare* e *exterminium*: «expulsar» ou «exterminar»?",
+   "ref": "Const. 3: os poderes seculares jurem que «procurarão de boa-fé, segundo as suas forças, expulsar das terras sujeitas à sua jurisdição todos os hereges»; e, adiante, «que, expulsos os hereges, a possuam» e «se cingirem para a expulsão dos hereges»",
+   "contexto": "No latim clássico e medieval, *exterminare* é pôr para fora dos limites (*ex terminis*): banir, expulsar. O concílio manda que os senhores tirem os hereges das suas terras; a pena de morte não está no texto (os condenados são entregues ao poder secular «para serem punidos com o castigo devido», em outro parágrafo). Em português, «exterminar» faz ler «matar a todos», que não é o que o latim diz. Hoje no texto: «expulsar», «expulsos», «expulsão».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«expulsar», como está",
+     "nota": "O sentido do latim da época; o leitor não lê no texto uma ordem que ele não dá.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«exterminar»",
+     "nota": "A palavra que o leitor reconhece do latim e que muitas traduções usam, mas com o sentido moderno de matar."
+    },
+    {
+     "id": "c",
+     "texto": "«expulsar», com «em latim, *exterminare*» numa nota geral",
+     "nota": "Guarda o sentido e mostra a palavra discutida, mas depende do lote de notas gerais."
+    }
+   ]
+  },
+  {
+   "id": "spiritalem",
+   "titulo": "Const. 3, *sive spiritalem, sive temporalem*: «espiritual ou temporal» (Mansi) ou «perpétuo ou temporário» (Decretais)?",
+   "ref": "Const. 3: «De tal modo que, daqui em diante, sempre que alguém for elevado a um poder, quer espiritual, quer temporal, seja obrigado a confirmar este capítulo com juramento.»",
+   "contexto": "O texto de base (Mansi) diz *sive spiritalem, sive temporalem*: todo aquele que assumir um poder, espiritual ou temporal, jure expulsar os hereges. As Decretais de Gregório IX (1234), que recolhem a constituição, e a variante que o próprio Mansi dá à margem dizem *sive perpetuam sive temporalem*: um poder perpétuo (o senhor por herança) ou temporário (o cônsul, o podestà por um mandato). O parágrafo fala dos poderes seculares, e por isso «perpétuo ou temporário» tem mais lógica; mas «espiritual» também se entende (os bispos e abades que eram senhores de terras). Hoje no texto: a leitura de Mansi, «quer espiritual, quer temporal».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter Mansi, «quer espiritual, quer temporal», e registrar a variante nas notas, como está",
+     "nota": "Segue o texto de base, que se entende; só se emenda o erro evidente.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Emendar pelas Decretais: *sive perpetuam, sive temporalem*, «quer perpétuo, quer temporário»",
+     "nota": "A leitura mais lógica no parágrafo e a do direito canônico, mas troca o texto de base num ponto em que ele faz sentido."
+    }
+   ]
+  }
+ ]
+}

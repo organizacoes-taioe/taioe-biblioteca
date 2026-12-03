@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-simbolo-quicumque",
+ "rotulo": "Símbolo Quicumque (c. 500)",
+ "url": "/biblioteca/igreja-catolica/simbolo-quicumque/",
+ "escolhas": [
+  {
+   "id": "veneremur",
+   "titulo": "*Ut unum Deum in Trinitate et Trinitatem in Unitate veneremur*: «veneremos» ou «adoremos»?",
+   "ref": "v. 3: «Ora, a fé católica é esta: que veneremos um só Deus na Trindade, e a Trindade na unidade»; o mesmo verbo volta no v. 25 («se há de venerar a unidade na Trindade e a Trindade na unidade»)",
+   "contexto": "É a frase central do símbolo. *Venerari* é «venerar», «honrar com culto»; aplicado a Deus, é culto de adoração, e muitas versões portuguesas dizem «adoremos». O Magistério temático diz «veneremos» e «venerar». Hoje no texto: «veneremos» (v. 3) e «venerar» (v. 25).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«veneremos» e «venerar», como está (igual ao temático)",
+     "nota": "A palavra do latim, na mesma forma nas duas vezes; o leitor tem o latim ao lado.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«adoremos» e «adorar» (nos dois versículos; o temático passa a dizer o mesmo)",
+     "nota": "Deixa claro que é o culto devido só a Deus e é a forma de muitas versões correntes, mas troca o verbo do autor (o latim tem *adorare*, e ele não o usou)."
+    }
+   ]
+  },
+  {
+   "id": "ad-inferos",
+   "titulo": "*Descendit ad inferos*: «desceu aos infernos» ou «desceu à mansão dos mortos»?",
+   "ref": "v. 36: «O qual padeceu pela nossa salvação, desceu aos infernos, ao terceiro dia ressuscitou dos mortos»",
+   "contexto": "*Inferi* são a morada dos mortos, não o inferno dos condenados (que o símbolo chama, no v. 39, de «fogo eterno»). O Credo dos Apóstolos no Brasil diz hoje «desceu à mansão dos mortos»; a forma tradicional, e a do temático, é «desceu aos infernos», no plural. Hoje no texto: «desceu aos infernos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«desceu aos infernos», como está (igual ao temático)",
+     "nota": "A forma tradicional; o plural já distingue do «inferno» dos condenados, e é como se lê o mesmo artigo nos outros símbolos antigos.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«desceu à mansão dos mortos»",
+     "nota": "Evita a confusão com o inferno e é a forma que o leitor brasileiro reza no Credo, mas é paráfrase, não tradução da palavra."
+    }
+   ]
+  }
+ ]
+}

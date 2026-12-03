@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-constantinopla-i",
+ "rotulo": "Concílio de Constantinopla I (381)",
+ "url": "/biblioteca/igreja-catolica/constantinopla-i/",
+ "escolhas": [
+  {
+   "id": "canones-5-7",
+   "titulo": "Os cânones 5 a 7, que são posteriores ao concílio: no texto, em nota ou fora?",
+   "ref": "Cânones V a VII: «Sobre o tomo dos ocidentais…», «Visto que muitos, querendo confundir e transtornar a boa ordem eclesiástica…», «Os que, vindos dos hereges, se juntam à ortodoxia…»",
+   "contexto": "Mansi e Bright dão sete cânones, mas só os quatro primeiros são do concílio de 381: as coleções latinas antigas param no 4; o 5 e o 6 são, provavelmente, do sínodo de Constantinopla de 382, e o 7 é de um texto do século V (Mansi avisa que ele falta nas coleções que contam só seis cânones). Em Calcedônia, o cânon 28, que Mansi imprime à parte, foi para uma nota. Hoje no texto: os sete cânones seguidos, como em Mansi, e a apresentação explica que o 5, o 6 e o 7 são posteriores.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "No texto, em sequência, como está",
+     "nota": "É como as edições os dão e como a tradição grega os cita; a apresentação diz de onde vêm.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Só os cânones 1 a 4 no texto, e os 5 a 7 numa nota depois do 4",
+     "nota": "Separa à vista o que é do concílio, como se fez com o cânon 28 de Calcedônia, mas tira do corpo o que Mansi imprime nele."
+    },
+    {
+     "id": "c",
+     "texto": "Só os cânones 1 a 4",
+     "nota": "Fica só o que é certamente de 381; o leitor perde os cânones sobre as acusações contra bispos e sobre a recepção dos hereges."
+    }
+   ]
+  },
+  {
+   "id": "prerrogativas-de-honra",
+   "titulo": "Cânon 3: «as prerrogativas de honra» ou «o primado de honra» depois do bispo de Roma?",
+   "ref": "Cânon III: «O bispo de Constantinopla, porém, tenha as prerrogativas de honra depois do bispo de Roma, por ser ela a nova Roma.»",
+   "contexto": "O grego tem *τὰ πρεσβεῖα τῆς τιμῆς*, literalmente «as prerrogativas (ou precedências) da honra». A versão latina de Dionísio, o Exíguo, que o Ocidente leu, diz *honoris primatum*, e daí vem o «primado de honra» corrente nos manuais; a de Hervet, em Mansi, *priores honoris partes*. Em Calcedônia, no cânon 28, que retoma este, *πρεσβεῖα* ficou «prerrogativas». Hoje no texto: «as prerrogativas de honra».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«as prerrogativas de honra», como está",
+     "nota": "Segue a letra do grego e a tradução de Calcedônia, e não dá ao bispo de Constantinopla um «primado», palavra que na Igreja é a do bispo de Roma.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o primado de honra»",
+     "nota": "É a forma que o leitor encontra nos manuais e no latim de Dionísio, mas se afasta do grego e de Calcedônia."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-providentissima-mater-ecclesia",
+ "rotulo": "Providentissima Mater Ecclesia (Bento XV, 1917)",
+ "url": "/biblioteca/igreja-catolica/providentissima-mater-ecclesia/",
+ "escolhas": [
+  {
+   "id": "perfecta-societas",
+   "titulo": "*perfecta societas*: «sociedade perfeita» ou «sociedade completa»?",
+   "ref": "1º parágrafo",
+   "contexto": "A frase de abertura: a Igreja foi constituída por Cristo «de tal modo que fosse dotada de todas as notas que convêm a qualquer _perfecta societas_». É o termo técnico do direito público eclesiástico: a sociedade que tem em si todos os meios para o seu fim e não depende de outra (como o Estado na sua ordem); daí o direito «próprio e nativo» de fazer leis, de que fala o parágrafo seguinte. Em português, «perfeita» pode ser lido como «sem defeito». Hoje no texto: «que convêm a qualquer sociedade perfeita».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sociedade perfeita», como está",
+     "nota": "O termo consagrado nos manuais e nos documentos em português; quem conhece a doutrina o reconhece logo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sociedade completa»",
+     "nota": "Diz o sentido técnico (completa, autossuficiente) sem o equívoco de «perfeita»; mas desfaz o termo que o leitor encontraria em outros textos."
+    },
+    {
+     "id": "c",
+     "texto": "«sociedade perfeita e soberana»",
+     "nota": "Explica o termo; acrescenta uma palavra que o latim não tem."
+    }
+   ]
+  },
+  {
+   "id": "nomes-cardeais",
+   "titulo": "Os nomes dos Cardeais: na forma das pessoas (Pietro Gasparri) ou na latina do texto (Pedro Gasparri)?",
+   "ref": "5º parágrafo e assinaturas",
+   "contexto": "O documento nomeia catorze Cardeais em latim: *Petrus Gasparri*, *Dominicus Ferrata*, *Ioseph Calasanctius Vives y Tuto*, *Gulielmus van Rossum*, *Basilius Pompili*… Nas traduções da Biblioteca os santos e os personagens antigos vão na forma portuguesa, mas estes são homens do século XX, conhecidos pelo nome próprio. Hoje no texto: os nomes das próprias pessoas, italianos, espanhol e holandês (Pietro Gasparri, Domenico Ferrata, José de Calasanz Vives y Tutó, Willem van Rossum, Basilio Pompilj); o mesmo na _Divini Cultus_ (Camillo Laurenti, Joseph Wilpert).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "os nomes das próprias pessoas, como está",
+     "nota": "É como são conhecidos e se acham nas obras de consulta; o latim fica ao lado, no original.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "os nomes aportuguesados (Pedro Gasparri, Domingos Ferrata, José Calasâncio Vives y Tutó, Guilherme van Rossum)",
+     "nota": "Segue o costume de traduzir o nome, como o latim fazia; mas soa estranho para homens de 1917 e dificulta a busca."
+    }
+   ]
+  }
+ ]
+}

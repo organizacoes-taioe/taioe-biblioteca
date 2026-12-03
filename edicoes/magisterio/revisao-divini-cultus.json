@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-divini-cultus",
+ "rotulo": "Divini Cultus Sanctitatem (Pio XI, 1928)",
+ "url": "/biblioteca/igreja-catolica/divini-cultus/",
+ "escolhas": [
+  {
+   "id": "actuose-participare",
+   "titulo": "*actuose participare*: «participar ativamente» ou «tomar parte ativa»?",
+   "ref": "introdução, 4º parágrafo, e n. IX",
+   "contexto": "O Papa diz que os fiéis vão às igrejas para haurir a piedade «_actuose participando_» dos mistérios e das orações, e no n. IX manda restituir o canto gregoriano ao povo «_quo actuosius fideles divinum cultum participent_». É o eco da «partecipazione attiva» da _Tra le sollecitudini_ de São Pio X, que traduzimos «participação ativa», e a fórmula depois ficou célebre. Hoje no texto: «participando ativamente dos veneráveis mistérios da Igreja» e «para que os fiéis participem mais ativamente do culto divino».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«participar ativamente», como está",
+     "nota": "Literal e na mesma família da «participação ativa» da _Tra le sollecitudini_; o leitor reconhece a fórmula.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«tomar parte ativa» («tomando parte ativa nos mistérios», «para que os fiéis tomem parte mais ativa no culto»)",
+     "nota": "Mais corrente em português e mais perto do italiano de São Pio X («prendere parte attiva»); afasta-se um pouco do verbo latino."
+    },
+    {
+     "id": "c",
+     "texto": "«participar de modo atuante»",
+     "nota": "Dá o matiz de *actuosus* (que age, que opera); soa técnico e perde a fórmula conhecida."
+    }
+   ]
+  },
+  {
+   "id": "schola",
+   "titulo": "*schola* (o coro de cantores da igreja): fica em latim, «_schola_», ou vira «escola de canto»?",
+   "ref": "n. II, V, VI e IX, e a *Schola* de São Gregório na introdução",
+   "contexto": "O documento fala das «_scholae_ e capelas musicais», das antigas _scholae_ que as capelas substituíram, das «_scholae puerorum_» (coros de meninos) e das vozes «do sacerdote ou da _schola_» que o povo alterna; e da célebre _Schola_ fundada por São Gregório Magno. Na _Tra le sollecitudini_ ficou «_Schola cantorum_», em latim. Onde o latim diz escola no sentido comum (as primeiras escolas, as Escolas e Institutos de música, a Pontifícia Escola Superior de Música Sacra), a tradução diz «escola». Hoje no texto: «as _scholae_ e as capelas musicais», «_scholae_ de meninos», «as vozes do sacerdote ou da _schola_».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«_schola_», em latim e itálico, como está",
+     "nota": "É o nome técnico, usado ainda hoje na liturgia, e o mesmo da _Tra le sollecitudini_; distingue o coro da escola comum.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«escola de canto» («escolas de canto de meninos», «as vozes do sacerdote ou da escola de canto»)",
+     "nota": "Tudo em português; mas acrescenta «de canto», que o latim não diz, e pesa nas frases do n. IX."
+    },
+    {
+     "id": "c",
+     "texto": "«coro» («coros de meninos», «as vozes do sacerdote ou do coro»)",
+     "nota": "O mais claro para o leitor; confunde-se com *chorus* (o coro dos cônegos e o «ofício coral»), que o documento distingue."
+    }
+   ]
+  }
+ ]
+}

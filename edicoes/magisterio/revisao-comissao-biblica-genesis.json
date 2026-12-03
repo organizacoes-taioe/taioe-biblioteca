@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-comissao-biblica-genesis",
+ "rotulo": "Comissão Bíblica, o caráter histórico do Gênesis (São Pio X, 1909)",
+ "url": "/biblioteca/igreja-catolica/comissao-biblica-genesis/",
+ "escolhas": [
+  {
+   "id": "contexto-posterior",
+   "titulo": "A página «Sobre» deve dizer como a Santa Sé leu depois estas respostas?",
+   "ref": "página «Sobre esta tradução»",
+   "contexto": "Em 1907 Pio X declarou que as decisões da Comissão Bíblica obrigavam em consciência (_Praestantia Scripturae_). Em 1948 a própria Comissão, na carta ao cardeal Suhard, mandou ler estas respostas à luz da _Divino afflante Spiritu_, sem impedir o estudo científico ulterior; em 1955 o secretário e o subsecretário declararam que, salvo o que toca a fé e os costumes, o exegeta tem plena liberdade diante delas; e desde 1971 a Comissão é órgão consultivo, não do magistério. O Magistério temático dá esse contexto nas notas de autoridade. Hoje no texto: a página «Sobre» diz só o que é o documento, sem esse contexto, como nos outros.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Só o documento, como está",
+     "nota": "Igual aos outros documentos da Biblioteca: tradução sem comentários.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Acrescentar à página «Sobre» uma frase com 1907, 1948, 1955 e 1971",
+     "nota": "Ajuda o leitor a medir a autoridade do texto hoje; é o único documento da Biblioteca com esse tipo de nota."
+    }
+   ]
+  },
+  {
+   "id": "reparator",
+   "titulo": "III, _Reparatoris futuri promissio_: «Reparador» ou «Redentor»?",
+   "ref": "dúvida III",
+   "contexto": "Entre os fatos cujo sentido histórico não se pode pôr em dúvida, a dúvida III põe por último a promessa do _Reparator_ futuro (Gn 3,15). O latim não usa _Redemptor_, mas _Reparator_, «o que restaura» o que o pecado destruiu. O Magistério temático traduziu «Reparador» nas quatro vezes em que dá a dúvida (só um resumo dele diz «Redentor»). Hoje no texto: «e a promessa do Reparador futuro».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a promessa do Reparador futuro», como está",
+     "nota": "Fiel ao latim e ao Magistério temático; «Reparador» é menos comum, mas claro.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a promessa do futuro Redentor»",
+     "nota": "Mais natural em português; troca o termo do documento por outro."
+    }
+   ]
+  }
+ ]
+}

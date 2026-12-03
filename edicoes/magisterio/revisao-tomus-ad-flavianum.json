@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-tomus-ad-flavianum",
+ "rotulo": "Tomus ad Flavianum (São Leão Magno, 449)",
+ "url": "/biblioteca/igreja-catolica/tomus-ad-flavianum/",
+ "escolhas": [
+  {
+   "id": "texto-de-base",
+   "titulo": "Texto de base: a edição dos Ballerini (Patrologia Latina) ou a edição crítica de Schwartz?",
+   "ref": "o texto inteiro",
+   "contexto": "Há duas edições livres da carta: a dos irmãos Ballerini (1753), que Migne reproduz na _Patrologia Latina_ (vol. 54), e a edição crítica de E. Schwartz (_Acta conciliorum oecumenicorum_, 1932), feita sobre mais manuscritos. Elas divergem em umas vinte palavras, nenhuma de doutrina; as maiores: Schwartz não tem «Admirável, Conselheiro» na citação de Isaías (§ 2), nem «sempre virgem» em «à bem-aventurada Maria, sempre virgem» (§ 2), nem «e substância» em «de uma e de outra natureza e substância» (§ 3), nem «em Cristo Jesus» no fim do § 5, nem «e tão blasfema» no § 6. Schwartz dá também a grafia dos manuscritos (_uerbum_, _inprudens_, _karissime_). Hoje no texto: os Ballerini, a base do _Magistério temático_, com quatro erros de impressão da PL corrigidos por Schwartz e uma lição de Schwartz no § 4 (a outra decisão); as diferenças ficam listadas nas notas do tradutor.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Os Ballerini, como está",
+     "nota": "O texto em fac-símile mais difundido, com grafia regular e os capítulos (1 a 6) pelos quais a carta se cita; casa com os trechos do _Magistério temático_.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Schwartz em tudo, com a grafia dele",
+     "nota": "O texto crítico, mais próximo dos manuscritos antigos; mas a grafia medieval (_uerbum_, _conprehendit_) estranha ao leitor do original, e a tradução perde «sempre virgem» e duas palavras de Isaías."
+    },
+    {
+     "id": "c",
+     "texto": "As palavras de Schwartz, com a grafia dos Ballerini",
+     "nota": "Junta o texto crítico à grafia legível; mas é um texto que nenhuma das duas edições imprime."
+    }
+   ]
+  },
+  {
+   "id": "infima",
+   "titulo": "§ 4: o Filho de Deus entra nas «regiões ínfimas» (_infima_) ou nas «fraquezas» (_infirma_) do mundo?",
+   "ref": "§ 4: «Entra, pois, o Filho de Deus nestas regiões ínfimas do mundo, descendo do trono celeste sem se afastar da glória do Pai»",
+   "contexto": "É o começo da passagem mais citada da carta. Os Ballerini imprimem _hæc mundi infirma_ («estas coisas fracas do mundo»), com parte dos manuscritos, e dizem na nota que os outros códices e a versão grega antiga têm _infima_ («as partes mais baixas»); _infima_ é o texto de Schwartz e do Denzinger. Hoje no texto: _infima_, contra a nossa base, «nestas regiões ínfimas do mundo», como no eixo 6 do _Magistério temático_ (o eixo 4 tem «nestas baixezas do mundo»).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "_infima_, «nestas regiões ínfimas do mundo», como está",
+     "nota": "A lição dos outros manuscritos, da versão grega antiga, de Schwartz e do Denzinger; casa com «descendo do trono celeste». O eixo 4 do _Magistério temático_ passaria a dizer o mesmo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "_infirma_, «nestas fraquezas do mundo», como os Ballerini",
+     "nota": "Fiel à edição de base, e com eco de 1Cor 1,27 (_infirma mundi elegit Deus_); mas destoa do texto que a Igreja cita e do grego."
+    }
+   ]
+  }
+ ]
+}

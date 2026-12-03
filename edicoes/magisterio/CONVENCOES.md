@@ -63,6 +63,13 @@ notas do próprio documento, sem comentários. Os termos se fixam aqui, sem fila
 | PIUS PP. XI, LEO PP. XIII | PIO PP. XI, LEÃO PP. XIII |
 | Principatus (o do Papa) | Principado |
 | convictus (domesticus, civilis) | convivência (doméstica, civil) |
+| dilectio tua; fraternitas vestra (Leão Magno) | a tua dileção; vossa fraternidade |
+| sacramentum (em Leão Magno) | mistério |
+| παροικία (cânones antigos) | diocese |
+| συνείσακτος | mulher subintroduzida |
+| feriae (liturgia) | férias |
+
+Nos documentos antigos que não usam maiúscula no plural do autor (o *Tomus*), «nós» fica em minúscula.
 
 Termo novo que se repete: registre-o nas notas do tradutor, com a solução, para entrar nesta tabela.
 

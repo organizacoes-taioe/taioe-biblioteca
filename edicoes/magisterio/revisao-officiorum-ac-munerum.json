@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-officiorum-ac-munerum",
+ "rotulo": "Officiorum ac Munerum (Leão XIII, 1897)",
+ "url": "/biblioteca/igreja-catolica/officiorum-ac-munerum/",
+ "escolhas": [
+  {
+   "id": "texto-de-base",
+   "titulo": "Texto de base: a reimpressão das *Acta* (a do site), corrigida pela primeira impressão, ou a primeira impressão em tudo?",
+   "ref": "art. 1 («Todos os livros que, antes do ano de 1600…») e art. 8 («Proíbem-se todas as versões…»)",
+   "contexto": "A constituição saiu nas *Acta Sanctae Sedis* 29 (p. 388-400) e foi reimpressa no volume 30 (p. 39-53), com o comentário de Pennacchi; o site da Santa Sé copia a reimpressão. As duas diferem em poucas palavras, e cada uma tem os seus descuidos: no art. 1, a primeira diz *Libri omnes, qui… Summi Pontifices… damnarunt, et in novo Indice non recensentur* (sem concordância: «os livros que os Papas condenaram» pede *quos*), e a reimpressão, *quos… damnarunt, et qui in Novo Indice non recensentur*; no art. 8, a reimpressão diz *Interdicitur versiones omnes… confectae*, e a primeira, *Interdicuntur*, que concorda com o resto. Há ainda *proscripti*/*proscripta* (art. 4), *damnatas*/*damnatae* (art. 8), *et*/*aut* (art. 10) e a palavra *impune*, que só a primeira tem (2º parágrafo). Hoje no site: a reimpressão, corrigida pela primeira onde aquela erra (*impune*, *Interdicuntur* e uma dúzia de erros de digitalização); art. 1: «Todos os livros que, antes do ano de 1600, os Sumos Pontífices ou os Concílios ecumênicos condenaram, e que não figuram no novo Índice…». O sentido é o mesmo em qualquer caso.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "a reimpressão (a do site), corrigida pela primeira impressão onde aquela erra, como está",
+     "nota": "Fica com o texto que o site e as citações correntes usam, sem os descuidos de nenhuma das duas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "a primeira impressão (ASS 29) em tudo, emendando só o art. 1",
+     "nota": "Mais fiel à publicação original, mas o original ao lado deixaria de coincidir com o do site em várias palavras."
+    }
+   ]
+  },
+  {
+   "id": "ex-professo",
+   "titulo": "*ex professo* (os livros que tratam *ex professo* da religião ou de coisas obscenas): «expressamente», «de propósito» ou deixar em latim?",
+   "ref": "art. 3 («Proíbem-se igualmente os livros dos acatólicos que tratam expressamente da religião…»); também art. 4, 9 e 46",
+   "contexto": "*Ex professo* diz que o livro tem aquilo por assunto, que trata disso diretamente, e não só de passagem (*obiter*, art. 4). É termo técnico da lei: dele depende se um livro está ou não proibido. Hoje no site: «que tratam expressamente da religião» (art. 3), «que não tratam expressamente da religião, mas só de passagem tocam as verdades da fé» (art. 4), «que tratam expressamente de coisas lascivas ou obscenas» (art. 9). Já *data opera* (art. 11 e 21) ficou «de propósito».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«expressamente», como está",
+     "nota": "Palavra corrente, que se opõe bem a «de passagem».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«de propósito» («que tratam de propósito da religião»)",
+     "nota": "É a fórmula clássica em português, mas pode soar como «por querer» e se confunde com *data opera*."
+    },
+    {
+     "id": "c",
+     "texto": "deixar em latim, em itálico («que tratam _ex professo_ da religião»)",
+     "nota": "Exato para quem conhece o termo, mas obscuro para o leitor comum."
+    }
+   ]
+  }
+ ]
+}

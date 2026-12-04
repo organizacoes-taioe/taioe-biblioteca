@@ -340,6 +340,47 @@ DOCS = {
         'Cartas, sentença e decreto', 'Concílio de Éfeso', '22 de junho de 431', 431, 'grego', 'grc',
         'Mansi, Sacrorum conciliorum collectio, t. IV (Florença, 1760), col. 888-892, 1068-1084, 1211-1212 e 1361-1364',
         None, 'https://archive.org/details/sacrorumconcilio0004phil'),
+    'officiorum-ac-munerum': ('Officiorum ac Munerum', 'Sobre a proibição e a censura dos livros',
+        'Constituição apostólica', 'Leão XIII',
+        '25 de janeiro de 1897', 1897, 'latim', 'la', 'ASS 29 (1896-1897), p. 388-400',
+        'https://www.vatican.va/content/leo-xiii/la/apost_constitutions/documents/hf_l-xiii_apc_18970125_officiorum-ac-munerum.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-29-1896-97-ocr.pdf'),
+    'quarto-abeunte-saeculo': ('Quarto Abeunte Saeculo', 'Sobre Cristóvão Colombo', 'Carta encíclica', 'Leão XIII',
+        '16 de julho de 1892', 1892, 'latim', 'la', 'ASS 25 (1892-1893), p. 3-7',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_16071892_quarto-abeunte-saeculo.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-25-1892-93-ocr.pdf'),
+    'longinqua': ('Longinqua', 'Sobre a Igreja Católica nos Estados Unidos', 'Carta encíclica', 'Leão XIII',
+        '6 de janeiro de 1895', 1895, 'latim', 'la', 'ASS 27 (1894-1895), p. 387-399',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_06011895_longinqua.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-27-1894-95-ocr.pdf'),
+    'litteras-a-vobis': ('Litteras a Vobis', 'Sobre o clero e o progresso da fé no Brasil', 'Carta encíclica',
+        'Leão XIII', '2 de julho de 1894', 1894, 'latim', 'la', 'ASS 27 (1894-1895), p. 3-7',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_02071894_litteras-a-vobis.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-27-1894-95-ocr.pdf'),
+    'praestantia-scripturae': ('Praestantia Scripturae', 'Sobre as sentenças da Comissão Bíblica e as censuras contra o modernismo',
+        'Motu proprio', 'São Pio X',
+        '18 de novembro de 1907', 1907, 'latim', 'la', 'ASS 40 (1907), p. 723-726',
+        'https://www.vatican.va/content/pius-x/la/motu_proprio/documents/hf_p-x_motu-proprio_19071118_praestantia-scripturae.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-40-1907-ocr.pdf'),
+    'vehementer-nos': ('Vehementer Nos', 'Sobre a lei francesa de separação entre a Igreja e o Estado', 'Carta encíclica', 'São Pio X',
+        '11 de fevereiro de 1906', 1906, 'latim', 'la', 'ASS 39 (1906), p. 3-16',
+        'https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_11021906_vehementer-nos.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-39-1906-ocr.pdf'),
+    'graves-de-communi-re': ('Graves de Communi Re', 'Sobre a democracia cristã', 'Carta encíclica', 'Leão XIII',
+        '18 de janeiro de 1901', 1901, 'latim', 'la', 'ASS 33 (1900-1901), p. 385-396', None,
+        'https://www.vatican.va/archive/ass/documents/ASS-33-1900-1-ocr.pdf'),
+    'testem-benevolentiae': ('Testem Benevolentiae', 'Sobre o americanismo', 'Carta', 'Leão XIII',
+        '22 de janeiro de 1899', 1899, 'latim', 'la', 'ASS 31 (1898-1899), p. 470-479',
+        'https://www.vatican.va/content/leo-xiii/la/letters/documents/hf_l-xiii_let_18990122_testem-benevolentiae.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-31-1898-99-ocr.pdf'),
+    'praeclara-gratulationis': ('Praeclara Gratulationis Publicae', 'Aos príncipes e povos, sobre a unidade da Igreja',
+        'Carta apostólica', 'Leão XIII', '20 de junho de 1894', 1894, 'latim', 'la', 'ASS 26 (1893-1894), p. 705-717',
+        'https://www.vatican.va/content/leo-xiii/la/apost_letters/documents/hf_l-xiii_apl_18940620_praeclara-gratulationis.html',
+        'https://archive.org/details/actasanctaesedis0026vict_q9p5/page/n708/mode/2up'),
+    'au-milieu-des-sollicitudes': ('Au Milieu des Sollicitudes', 'Aos católicos da França, sobre a Igreja e o Estado',
+        'Carta encíclica', 'Leão XIII', '16 de fevereiro de 1892', 1892, 'francês', 'fr', 'ASS 24 (1891-1892), p. 519-529',
+        'https://www.vatican.va/content/leo-xiii/fr/encyclicals/documents/hf_l-xiii_enc_16021892_au-milieu-des-sollicitudes.html',
+        'https://archive.org/details/actasanctaesedis0024vict/page/n522/mode/2up'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -364,7 +405,7 @@ DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolo
     'simbolo-niceno-constantinopolitano': 'Concílio de Constantinopla I, 381; forma latina do Missal Romano',
     'simbolo-dos-apostolos': 'séc. III (o antigo símbolo romano); forma atual, séc. VIII',
 }
-ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego'}
+ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego', 'fr': 'francês'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
 BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que não estão nas _Acta_ (AAS e ASS)
     'ineffabilis-deus': (
@@ -797,6 +838,15 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
               'seus números que os anatematismos se citam; o resto não é numerado, e por isso não há marca à margem. Os parágrafos '
               'longos de Mansi foram divididos em mais blocos. O decreto sobre a fé é o que as coleções de cânones '
               'contam como cânon 7 de Éfeso.',
+    'officiorum-ac-munerum': 'Os títulos, os capítulos e os 49 artigos dos Decretos gerais são os do próprio documento; '
+                              'a introdução e o fecho não são numerados, e o site do Vaticano não tem o documento em '
+                              'outra língua; por isso não há marca à margem.',
+    'praestantia-scripturae': 'O documento não numera os parágrafos, e o site do Vaticano não o tem em inglês; por isso '
+                               'não há marca à margem.',
+    'testem-benevolentiae': 'A carta não numera os parágrafos, e o site do Vaticano não a tem em outra língua; '
+                             'por isso não há marca à margem.',
+    'praeclara-gratulationis': 'O documento não numera os parágrafos, e o site do Vaticano não o tem em inglês; por '
+                                'isso não há marca à margem.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -1159,6 +1209,68 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
               'fé além da de Niceia: é o decreto que as coleções de cânones contam como cânon 7. Ficaram de fora a '
               'carta de Nestório lida na mesma sessão, os votos e as assinaturas dos bispos, os textos que o '
               'decreto manda anexar (a exposição apresentada por Carísio e os dogmas de Nestório) e os outros cânones, de disciplina.',
+    'officiorum-ac-munerum': 'Constituição apostólica de Leão XIII, de 25 de janeiro de 1897, sobre a proibição e a '
+                              'censura dos livros: o Papa resume a vigilância da Igreja sobre os maus livros, dos '
+                              'primeiros séculos às Regras do Concílio de Trento, e, a pedido de muitos Bispos, '
+                              'ab-roga essas Regras e publica no lugar delas os _Decretos gerais_, mais brandos: os '
+                              'livros proibidos, a licença de lê-los, a denúncia, a censura prévia, os deveres dos '
+                              'editores e livreiros e as penas. Os _Decretos_ vieram à frente do novo Índice dos '
+                              'livros proibidos, publicado em 1900, e valeram até o Código de Direito Canônico de 1917.',
+    'quarto-abeunte-saeculo': 'Carta encíclica de Leão XIII, de 16 de julho de 1892, aos Bispos da Espanha, da Itália '
+                               'e das duas Américas, no quarto centenário da descoberta da América: o Papa louva '
+                               'Cristóvão Colombo e mostra, pelas palavras dele e da rainha Isabel, que o que o moveu '
+                               'acima de tudo foi levar o Evangelho a novas terras; e manda celebrar no dia 12 de '
+                               'outubro, ou no domingo seguinte, uma Missa solene da Santíssima Trindade.',
+    'longinqua': 'Carta encíclica de Leão XIII aos arcebispos e bispos dos Estados Unidos, de 6 de janeiro de 1895, '
+                  'festa da Epifania: o Papa recorda as origens católicas da América e o crescimento da Igreja no '
+                  'país, que atribui também à liberdade que as leis lhe dão, mas adverte que não se deve tomar por '
+                  'modelo a separação, à maneira americana, entre a ordem civil e a religiosa; fala da Universidade '
+                  'Católica de Washington e da legação apostólica que acabava de criar, e dá normas sobre o '
+                  'matrimônio, os deveres cívicos, as associações de operários, a imprensa católica e o apostolado '
+                  'junto dos não católicos, dos índios e dos negros.',
+    'litteras-a-vobis': 'Carta encíclica de Leão XIII aos arcebispos e bispos do Brasil, de 2 de julho de 1894, dois '
+                         'anos depois de criadas a segunda província eclesiástica do país e quatro novas dioceses: o '
+                         'Papa pede a boa formação do clero nos seminários e no Colégio Pio Latino-Americano, em Roma, '
+                         'a reforma das ordens religiosas, o catecismo e as escolas católicas, as associações de '
+                         'leigos e a imprensa católica, e que os católicos escolham bem os seus legisladores, '
+                         'obedecendo à autoridade que governa a República.',
+    'praestantia-scripturae': 'Motu proprio de São Pio X, de 18 de novembro de 1907: o Papa declara que todos estão '
+                               'obrigados em consciência a submeter-se às sentenças da Pontifícia Comissão Bíblica, já '
+                               'dadas ou futuras, como aos decretos doutrinais das Congregações aprovados pelo Papa; '
+                               'confirma o decreto _Lamentabili_ e a encíclica _Pascendi_, com pena de excomunhão contra '
+                               'quem defender os erros que eles condenam; e manda vigiar os mestres dos Seminários e os livros.',
+    'vehementer-nos': 'Carta encíclica de São Pio X, de 11 de fevereiro de 1906, aos Bispos, ao clero e ao povo da '
+                       'França, sobre a lei de separação entre a Igreja e o Estado, de 9 de dezembro de 1905: o Papa '
+                       'mostra que a separação é falsa como princípio, que a lei rompe sem aviso a Concordata de 1801 e '
+                       'contraria a constituição divina da Igreja, a sua liberdade e o seu direito de propriedade, e a '
+                       'condena; aos católicos pede união, firmeza e confiança.',
+    'graves-de-communi-re': 'Carta encíclica de Leão XIII, de 18 de janeiro de 1901, dez anos depois da _Rerum '
+                             'Novarum_, sobre a democracia cristã: o Papa diz o que o nome pode e o que não pode '
+                             'significar entre os católicos (não um partido nem uma forma de governo, mas a ação '
+                             'cristã em favor do povo, sem desprezo das outras classes e em obediência às autoridades '
+                             'legítimas), lembra que a questão social é antes de tudo moral e religiosa, louva as '
+                             'obras de caridade, a esmola e as instituições de previdência, e pede a união dos '
+                             'católicos sob a direção dos Bispos.',
+    'testem-benevolentiae': 'Carta de Leão XIII ao cardeal James Gibbons, arcebispo de Baltimore, de 22 de janeiro de '
+                             '1899, sobre as opiniões a que se deu o nome de «americanismo», nascidas da controvérsia em '
+                             'torno da vida do padre Isaac Hecker: o Papa recusa que, para atrair os que estão '
+                             'separados, a Igreja cale ou abrande pontos da doutrina; lembra que a disciplina se adapta '
+                             'aos tempos, mas pelo juízo da Igreja, não dos particulares; e rejeita que se dispense o '
+                             'magistério externo, que se ponham as virtudes naturais acima das sobrenaturais, que se '
+                             'chamem «passivas» as virtudes evangélicas e que se desprezem os votos religiosos. No fim, '
+                             'louva o que há de bom na nação americana e lembra que a Igreja é uma só, em toda parte.',
+    'praeclara-gratulationis': 'Carta apostólica de Leão XIII, de 20 de junho de 1894, aos príncipes e povos de todo o '
+                                'mundo, no fim do seu jubileu episcopal: o Papa chama à unidade da fé as Igrejas '
+                                'orientais, os povos eslavos e os cristãos separados desde o século XVI; lembra aos '
+                                'católicos que a Igreja é uma sociedade perfeita, livre diante do Estado, e os adverte '
+                                'contra a maçonaria; e descreve os bens que a unidade traria à Igreja, à paz entre as '
+                                'nações, à ordem dos Estados e à evangelização do mundo.',
+    'au-milieu-des-sollicitudes': 'Carta encíclica de Leão XIII, de 16 de fevereiro de 1892, aos católicos da França, '
+                                   'escrita em francês: diante das leis hostis à religião, o Papa pede que deixem de lado '
+                                   'as divergências políticas e aceitem a República como o poder constituído (o chamado '
+                                   '_ralliement_), distinguindo entre os poderes constituídos, que se devem respeitar, '
+                                   'e a legislação, que se deve combater por todos os meios legais quando é contrária à '
+                                   'religião; fala ainda da Concordata e rejeita a separação entre a Igreja e o Estado.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -1166,7 +1278,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -1499,6 +1611,77 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
               'Mansi; pesam duas lições: na sentença, «o impiíssimo Nestório» (à margem de Labbe: «o muito honrado»), e, na '
               'terceira carta, § VII, «o sacrifício incruento» (Bindley e a margem de Mansi: «o culto incruento»). As notas e as '
               'variantes à margem de Mansi ficaram de fora.',
+    'officiorum-ac-munerum': 'O site reproduz o texto como as _Acta_ o reimprimiram no volume seguinte (ASS 30, '
+                              'p. 39-53, com o comentário de J. Pennacchi, cujas notas ficaram de fora), que corrige '
+                              'alguns descuidos da primeira impressão; foi conferido com esta, cuja divisão em '
+                              'parágrafos e cujas assinaturas seguimos. Os erros de digitalização do site (uma dúzia) '
+                              'foram corrigidos pela primeira impressão, de onde voltaram também duas leituras dela: '
+                              '_impune_ («impunemente», que falta na reimpressão) e, no artigo 8, _Interdicuntur_ '
+                              '(«proíbem-se»), onde a reimpressão tem _Interdicitur_. Nenhuma correção muda o sentido.',
+    'quarto-abeunte-saeculo': 'A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros '
+                               'dele; os evidentes (uns vinte) foram corrigidos pela gramática e pela segunda edição, '
+                               'a das _Acta Leonis XIII_ (Desclée, vol. V), que devolveu também uma palavra que faltava '
+                               '(_affirmarat_, «tinha afirmado»). Uma correção é conjectura nossa: Deus «providentíssimo» '
+                               '(_providentissimo_), onde as _Acta_ têm _providentissime_. Nenhuma muda o sentido.',
+    'longinqua': 'A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete alguns erros '
+                  'dele; os evidentes (uma dúzia) foram corrigidos pela gramática e por outra edição da época, a da '
+                  'Desclée (_Allocutiones, epistolae, constitutiones_, vol. VI). As referências, que o site põe entre '
+                  'parênteses no corpo do texto, voltaram a ser notas, como nas _Acta_, numeradas em sequência. Uma '
+                  'correção muda o sentido: no § 6, as leis «sob as quais vive a América» (_vivit_), onde o site e as '
+                  '_Acta_ têm _vovit_ («a que a América fez voto»).',
+    'litteras-a-vobis': 'A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete alguns erros '
+                         'dele; os evidentes (uma dezena) foram corrigidos pelas _Acta_, pela gramática e por outra '
+                         'edição da época, a da Desclée (_Allocutiones, epistolae, constitutiones_, vol. V). As '
+                         'referências, que o site põe entre parênteses no corpo do texto, voltaram a ser notas, como '
+                         'nas _Acta_, numeradas em sequência, e duas referências erradas, também nas _Acta_, foram '
+                         'corrigidas pela Desclée (notas 1 e 2). Uma correção muda o sentido: no § 6, o site intercala '
+                         'quase toda a carta de Leão XIII a Thomas Coconnier sobre a _Revue Thomiste_, que nas _Acta_ '
+                         'vem logo depois desta; aqui o trecho saiu, e a frase segue como nas _Acta_.',
+    'praestantia-scripturae': 'A transcrição do site não vem das _Acta_: moderniza a grafia, perdeu os itálicos e as '
+                               'notas e tem alguns erros. Aqui as palavras, a grafia, os itálicos e as notas são os das '
+                               '_Acta_, conferidos no fac-símile; nenhuma correção muda o sentido.',
+    'vehementer-nos': 'A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros dele; '
+                       'os evidentes (uns vinte) foram corrigidos pelo fac-símile. As referências, que o site põe entre '
+                       'parênteses no corpo do texto, voltaram a ser notas, como nas _Acta_, numeradas em sequência. '
+                       'Duas correções mudam o sentido: no § 14, a religião restituída «com o aplauso» (_plaudentibus_) '
+                       'de todos os homens de bem, onde o site tem _prudentibus_; e no § 15, «enquanto dominar» '
+                       '(_dominabitur_) a paixão de oprimir, onde o site tem _dominantur_.',
+    'graves-de-communi-re': 'Os erros evidentes da leitura do PDF (OCR), umas sessenta palavras, foram corrigidos '
+                             'por outra edição da época, a da Bonne Presse (_Lettres apostoliques de S. S. Léon XIII_, '
+                             'tomo VI, com o latim e o francês), e pela gramática; os parágrafos e os itálicos são os '
+                             'das _Acta_, e as notas, que nelas recomeçam a cada página, vão numeradas em sequência. '
+                             'Algumas correções mudam o sentido: no § 6 e no § 19, «os mais humildes» (_infimorum_), '
+                             'onde o PDF tem _intimorum_; no § 19, «a peste dos males» (_malorum_), onde tem _maiorum_; '
+                             'no § 4, os nomes que «caíram em desuso» (_obsoleverunt_), onde tem _absolverunt_; no § 8, '
+                             '«ajudar» o povo (_adiutandae_), onde tem _adnotandae_; e no § 11, doutrinas que «induzem» '
+                             'a perder o respeito a Deus (_alliciant_), onde tem _adiciant_.',
+    'testem-benevolentiae': 'A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os seus '
+                             'erros; os evidentes (uns trinta) foram corrigidos pelas _Acta_, por outra edição da época, '
+                             'a da Desclée (_Allocutiones, epistolae, constitutiones_, vol. VII), pela gramática e pelos '
+                             'textos citados. As referências, que o site põe entre parênteses no corpo do texto, voltaram '
+                             'a ser notas, como nas _Acta_, numeradas em sequência, e os parágrafos são os das _Acta_; '
+                             'duas referências erradas, também nas _Acta_, foram corrigidas (notas 7 e 20). Nenhuma '
+                             'correção muda o sentido.',
+    'praeclara-gratulationis': 'O texto do site foi conferido com as _Acta_ no fac-símile do Internet Archive (o PDF do '
+                                'site da Santa Sé é só o texto da leitura automática, recomposto). Os erros de '
+                                'digitalização do site, uns quarenta, foram corrigidos pelas _Acta_; alguns mudam o '
+                                'sentido: os «bens» (_bonorum_) que a unidade traria, onde o site tem três vezes '
+                                '«honras» (_honorum_); Cristo «Salvador» (_Servatore_) do gênero humano, onde o site '
+                                'tem _Senatore_; e a juventude «empurrada» (_truditur_) para os perigos da vida '
+                                'militar, onde o site tem «entregue» (_traditur_). As notas, que o site omite ou põe '
+                                'entre parênteses no texto, voltaram a ser as das _Acta_, com o grego das duas '
+                                'citações da liturgia de São Basílio. Num lugar ficou o site: a dignidade e os '
+                                '«ofícios» da Igreja (_munera_), onde as _Acta_ têm, por erro de impressão, _munere_.',
+    'au-milieu-des-sollicitudes': 'O texto do site, de uma edição posterior, foi conferido com as _Acta_ no '
+                                   'fac-símile do Internet Archive (o PDF do site da Santa Sé é só o texto da leitura '
+                                   'automática, recomposto). A grafia moderna do site ficou (_Église_, _État_); as '
+                                   'palavras voltaram a ser as das _Acta_, que o site muda ou omite em uns trinta '
+                                   'lugares; algumas mudam o sentido: no § 24, o que os católicos devem combater, '
+                                   '«estes abusos progressivos da legislação», que o site omite; no § 14, uma forma de '
+                                   'governo que «pode ser preferível» (_peut être_), onde o site tem «talvez '
+                                   'preferível» (_peut-être_). Os parágrafos são os das _Acta_, que o site divide; as '
+                                   'notas, dez, em latim, voltaram a ser as das _Acta_ (o site tem três). A versão '
+                                   'latina que as _Acta_ imprimem depois do texto francês ficou de fora.',
 }
 
 

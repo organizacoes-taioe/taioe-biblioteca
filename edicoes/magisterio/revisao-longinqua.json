@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-longinqua",
+ "rotulo": "Longinqua (Leão XIII, 1895)",
+ "url": "/biblioteca/igreja-catolica/longinqua/",
+ "escolhas": [
+  {
+   "id": "separacao",
+   "titulo": "A frase da separação entre a Igreja e o Estado (*rei civilis reique sacrae distractas esse dissociatasque, more americano, rationes*): «os interesses da ordem civil e os da ordem religiosa», ou o nome corrente, «a Igreja e o Estado»?",
+   "ref": "§ 6",
+   "contexto": "É a frase mais citada da encíclica: o Papa elogia a liberdade que a Igreja tem nos Estados Unidos, mas avisa que não se deve concluir daí que a América seja o modelo da melhor condição da Igreja, nem que seja lícito ou conveniente, em geral, separar à maneira americana as *rationes* (os interesses, os campos) *rei civilis reique sacrae*, «da coisa civil e da coisa sagrada». O latim não diz *Ecclesia* nem *civitas*. Hoje no site: «ou que é, em geral, lícito ou conveniente que estejam separados e desunidos, à maneira americana, os interesses da ordem civil e os da ordem religiosa».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«os interesses da ordem civil e os da ordem religiosa», como está",
+     "nota": "Fiel às palavras do Papa, que fala de esferas e interesses, não de duas instituições; claro para o leitor.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«que o Estado e a Igreja estejam separados e desunidos, à maneira americana»",
+     "nota": "É o nome com que a questão é conhecida, e o leitor a reconhece logo; mas troca as palavras do latim por um nome que ele evita."
+    },
+    {
+     "id": "c",
+     "texto": "«as razões da coisa civil e da coisa sagrada», palavra por palavra",
+     "nota": "O mais literal, mas obscuro em português."
+    }
+   ]
+  },
+  {
+   "id": "legatus",
+   "titulo": "*Legatus*, *legatio*: «Legado» e «legação», como o latim, ou «Delegado Apostólico» e «Delegação Apostólica», o nome oficial do cargo?",
+   "ref": "§§ 7, 11, 12 e 13",
+   "contexto": "Uma das razões da carta é explicar a representação permanente da Santa Sé nos Estados Unidos, criada em 1893 (Francesco Satolli), cujo nome oficial era Delegação Apostólica. O Papa a chama *legatio americana* e *Legatus Apostolicus*, e defende o seu direito de mandar *legati* com uma lei canônica antiga que usa a mesma palavra. Hoje no site: «se a Sé Apostólica constituísse regularmente uma legação americana», «o poder confiado ao Legado», «a legação de que falamos»; e, na citação, «destinar … legados».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Legado» e «legação», como está",
+     "nota": "Segue o latim e guarda o fio do argumento (o Papa sempre mandou legados; este é um deles).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Delegado Apostólico» e «Delegação Apostólica»",
+     "nota": "É o nome do cargo, que o leitor encontra nos livros de história; mas some a ligação com a citação, que continuaria falando em «legados»."
+    }
+   ]
+  }
+ ]
+}

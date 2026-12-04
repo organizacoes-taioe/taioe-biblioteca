@@ -191,6 +191,26 @@ Para uniformizar depois: o Símbolo dentro de `niceia-ii` usa outras palavras qu
 («Filho unigênito de Deus», «Senhor e que dá a vida», «Confesso/Espero»); no Magistério temático, o eixo 4 traduz o
 § 4 do *Tomus* por «nestas baixezas do mundo» (aqui, «regiões ínfimas»).
 
+## Pedidos de 04/12
+
+Os 10 seguintes da reserva, na ordem dela (branch `pedido-praestantia-scripturae`, mesmo método de 03/12, com o brief em
+`/mnt/arquivos/claude-tmp/magisterio-0412/`). Duas decisões de cada. A *Au Milieu des Sollicitudes* é o primeiro em
+francês (`'fr'` em `ADJETIVO`). Na reserva, os próximos são *Sapientiae Christianae* (1890), *Quamquam Pluries* (1889),
+*Supremi Apostolatus Officio* (1883), *Diuturnum Illud* (1881), *Quod Apostolici Muneris* (1878) etc.
+
+| documento | papa | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Praestantia Scripturae* | São Pio X | 1907 | latim | ~0,8 mil | pronto (grafia e notas pelo fac-símile das ASS 40) |
+| *Vehementer Nos* | São Pio X | 1906 | latim | ~3,3 mil | pronto (dois erros do site mudavam o sentido) |
+| *Graves de Communi Re* | Leão XIII | 1901 | latim | ~3,4 mil | pronto (sem latim no site: ASS 33 + Bonne Presse) |
+| *Testem Benevolentiae* | Leão XIII | 1899 | latim | ~2,8 mil | pronto (metade partiu do Magistério temático) |
+| *Officiorum ac Munerum* | Leão XIII | 1897 | latim | ~3,1 mil | pronto (com os _Decreta generalia_, arts. 1-49) |
+| *Longinqua* | Leão XIII | 1895 | latim | ~3,6 mil | pronto |
+| *Litteras a Vobis* (aos bispos do Brasil) | Leão XIII | 1894 | latim | ~1,3 mil | pronto (o site intercala outra carta no § 6: tirada) |
+| *Praeclara Gratulationis Publicae* | Leão XIII | 1894 | latim | ~3,8 mil | pronto (~40 erros do site) |
+| *Quarto Abeunte Saeculo* | Leão XIII | 1892 | latim | ~1,5 mil | pronto |
+| *Au Milieu des Sollicitudes* | Leão XIII | 1892 | francês | ~5,4 mil | pronto (palavras das ASS, grafia do site) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento
@@ -198,6 +218,10 @@ Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere 
 Os concílios gregos pedem o texto do Mansi (o latim on-line é de edição moderna).
 
 ## Armadilhas
+
+- Os `ASS-*-ocr.pdf` do vatican.va não são fac-símiles: são o OCR recomposto em Times, sem imagem, com erros próprios
+  (achado de 04/12). Conferir pelos fac-símiles do Internet Archive (`actasanctaesedis00NN…`). As correções «pelas
+  ASS» dos lotes anteriores (ex.: *Satis Cognitum*) podem ter partido desses erros; vale reconferir.
 
 - O vatican.va responde HTTP 200 a qualquer língua, mesmo sem tradução: conferir o texto da página.
 - O texto do vatican.va vem de OCR das *Acta* e tem erros («f.. r.», «A. A. 5.»): corrigir só o evidente.

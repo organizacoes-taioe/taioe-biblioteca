@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-graves-de-communi-re",
+ "rotulo": "Graves de Communi Re (Leão XIII, 1901)",
+ "url": "/biblioteca/igreja-catolica/graves-de-communi-re/",
+ "escolhas": [
+  {
+   "id": "democratia-socialis",
+   "titulo": "O movimento socialista que o Papa opõe à democracia cristã, *democratia socialis*: «democracia social» ou «social-democracia»?",
+   "ref": "§§ 4-6",
+   "contexto": "O Papa contrapõe os dois nomes: os socialistas propugnam a *democratia socialis*, os católicos falam de *democratia christiana*, e a encíclica mostra que entre as duas «não há comunhão nenhuma». Em português, o partido e o movimento se chamam hoje «social-democracia», palavra que depois passou a designar também o socialismo moderado, longe do que Leão XIII descreve (abolição da propriedade, igualdade dos bens). Hoje no texto: «em oposição àquela que os socialistas propugnam, a _democracia social_» (§ 4); «O que quer a _democracia social_ e o que deve querer a _cristã_» (§ 5).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«democracia social», como está",
+     "nota": "Guarda o paralelo com «democracia cristã» que o texto explora e evita o sentido moderno de «social-democracia».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«social-democracia»",
+     "nota": "É o nome histórico do movimento em português, mas perde o paralelo e pode sugerir o socialismo moderado de hoje."
+    }
+   ]
+  },
+  {
+   "id": "cabecalho",
+   "titulo": "Cabeçalho: como nas _Acta_, sem destinatários nem saudação, ou acrescentar os da edição Bonne Presse?",
+   "ref": "começo da encíclica",
+   "contexto": "O texto oficial das _Acta Sanctae Sedis_ (a nossa base) abre só com «Epistola encyclica Sanctissimi Domini Nostri Leonis divina providentia Papae XIII de democratia christiana» e entra direto no texto. A edição da Bonne Presse (Paris) e a versão inglesa do site do Vaticano trazem os destinatários («aos Patriarcas, Primazes, Arcebispos, Bispos e outros Ordinários dos lugares em paz e comunhão com a Sé Apostólica») e a saudação («Veneráveis Irmãos, saúde e bênção apostólica»). Nas outras encíclicas tiradas das _Acta_ (*Satis Cognitum*, *Annum Sacrum*) ficou o cabeçalho delas, sem acréscimo. Hoje no texto: «CARTA ENCÍCLICA / DE NOSSO SANTÍSSIMO SENHOR LEÃO, PELA DIVINA PROVIDÊNCIA PAPA XIII / _GRAVES DE COMMUNI RE_ / SOBRE A DEMOCRACIA CRISTÃ», e logo o § 1.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "como nas _Acta_, sem destinatários nem saudação, como está",
+     "nota": "Fiel ao texto oficial e igual às outras encíclicas da Biblioteca tiradas das _Acta_.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "acrescentar os destinatários e a saudação, pela Bonne Presse",
+     "nota": "O leitor vê a quem o Papa escreve; mas entra no original um trecho que não está na edição oficial."
+    }
+   ]
+  }
+ ]
+}

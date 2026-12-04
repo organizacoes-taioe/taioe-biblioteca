@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-vehementer-nos",
+ "rotulo": "Vehementer Nos (São Pio X, 1906)",
+ "url": "/biblioteca/igreja-catolica/vehementer-nos/",
+ "escolhas": [
+  {
+   "id": "inaequalis",
+   "titulo": "§ 8, a Igreja como sociedade *inaequalis*: «desigual» ou outra palavra?",
+   "ref": "§ 8",
+   "contexto": "É a frase mais citada da encíclica: «Est igitur haec societas, vi et natura sua, *inaequalis*», com a palavra em itálico nas _Acta_; o texto explica logo que a Igreja tem duas ordens, os pastores e o rebanho, e que só a hierarquia tem o direito de dirigir. A palavra tem peso na história (foi muito citada e discutida até o Vaticano II), e o Magistério temático, que traduz este parágrafo, pôs «desigual». «Hierárquica» diz a ideia sem a dureza, mas é interpretação: troca a palavra do Papa por outra. Hoje no texto: «Esta sociedade é, pois, por sua força e natureza, _desigual_: compreende duas ordens de pessoas, os pastores e o rebanho».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«desigual», como está",
+     "nota": "Literal, com o itálico das _Acta_; é a palavra que se cita e se discute, e a mesma do Magistério temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«hierarquicamente desigual»",
+     "nota": "Explica o sentido no próprio texto, mas acrescenta uma palavra que o latim não tem."
+    },
+    {
+     "id": "c",
+     "texto": "«hierárquica»",
+     "nota": "Mais suave e corrente hoje, mas não é o que o Papa escreveu e esconde a palavra que fez a frase célebre."
+    }
+   ]
+  },
+  {
+   "id": "respublica",
+   "titulo": "*Respublica* (a francesa): «a República» ou «o Estado»?",
+   "ref": "§ 5 a § 13",
+   "contexto": "O latim distingue *civitas* e *res publica* em minúscula (o Estado em geral: «Civitatis rationes a rationibus Ecclesiae segregari oportere… falsissima… sententia est») de *Respublica* com maiúscula, que é a República Francesa («Apostolicam Sedem inter et Rempublicam Gallicam conventio», «Respublica pactionem… rescindit»). As convenções da Biblioteca mandam pôr «Estado» para *res publica*, mas a frase da condenação, no Magistério temático, já diz «a lei sancionada que separa a República Francesa da Igreja». Hoje no texto: «Estado» para *civitas* e *res publica*; «a República» (e «a República Francesa») para *Respublica*, como em «E eis que a República rompe, só por seu arbítrio, um pacto tão solene e legítimo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a República» para a francesa e «Estado» para o resto, como está",
+     "nota": "Segue a maiúscula do latim: o leitor vê quando o Papa fala do princípio geral e quando fala do governo francês.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o Estado» em todo o texto",
+     "nota": "Uniforme e conforme à tabela das convenções, mas apaga a diferença que o latim faz e torna ambíguas frases como «o Estado rompe o pacto»."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-au-milieu-des-sollicitudes",
+ "rotulo": "Au Milieu des Sollicitudes (Leão XIII, 1892)",
+ "url": "/biblioteca/igreja-catolica/au-milieu-des-sollicitudes/",
+ "escolhas": [
+  {
+   "id": "texto-de-base",
+   "titulo": "Texto de base: as palavras das *Acta* ou as do site do Vaticano?",
+   "ref": "§ 24 («combater, por todos os meios legais e honestos, estes abusos progressivos da legislação») e uns trinta outros lugares",
+   "contexto": "O francês do site do Vaticano vem de uma edição posterior às *Acta Sanctae Sedis* (1892): além de modernizar a grafia, muda ou omite umas trinta palavras; no § 24 perde o objeto de «combater» («ces abus progressifs»), no § 14 troca «pode ser preferível» (*peut être*) por «talvez preferível» (*peut-être*), no § 27 tira «dois *outros* pontos». Também divide parágrafos das *Acta* e tem só três das dez notas. Hoje no texto: a grafia do site e as palavras, os parágrafos e as notas das *Acta*, conferidos no fac-símile; a lista está nas notas do tradutor e o resumo na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "As palavras das *Acta*, com a grafia do site, como está",
+     "nota": "As *Acta* são o texto oficial da época e a referência de toda a coleção; é a regra já seguida na *Non abbiamo bisogno*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "O texto do site, como está lá",
+     "nota": "Igual ao que o leitor acha on-line, mas com omissões que mudam o sentido e sem sete das notas."
+    }
+   ]
+  },
+  {
+   "id": "francs",
+   "titulo": "«Le Christ qui aime les Francs»: «o Cristo que ama os francos» ou «os franceses»?",
+   "ref": "§ 30, última frase: «para sustentar a grande causa do *Cristo que ama os francos*»",
+   "contexto": "É o lema antigo da França cristã, tirado do prólogo da Lei Sálica (*Vivat qui Francos diligit Christus*), em itálico nas *Acta* como citação. *Francs* são os francos, o povo de Clóvis; o Papa o aplica aos franceses de 1892. Hoje no texto: «o *Cristo que ama os francos*», em itálico.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o *Cristo que ama os francos*», como está",
+     "nota": "Guarda a citação histórica que o itálico assinala e o eco que o leitor francês ouvia.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o *Cristo que ama os franceses*»",
+     "nota": "Mais imediato, mas apaga a citação e põe na boca do lema uma palavra que ele não tem."
+    }
+   ]
+  }
+ ]
+}

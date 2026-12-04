@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-litteras-a-vobis",
+ "rotulo": "Litteras a Vobis (Leão XIII, 1894)",
+ "url": "/biblioteca/igreja-catolica/litteras-a-vobis/",
+ "escolhas": [
+  {
+   "id": "res-publica",
+   "titulo": "*Res publica*, quando o Papa fala do Brasil de 1894: «República», o regime de 1889, ou «Estado», o termo que usamos nos outros documentos?",
+   "ref": "§§ 4 e 5",
+   "contexto": "A carta é de cinco anos depois da proclamação da República, e o Papa pede aos católicos que votem em homens de religião comprovada e que obedeçam à autoridade que governa o país. Nos nossos documentos, *res publica* vira em geral «Estado». Aqui, porém, ela é o regime brasileiro: o internúncio está *apud reipublicae vestrae Praesides*, e a obediência é devida *supremae auctoritati rem publicam moderanti*. Hoje no site: «Internúncio da Sé Apostólica junto dos Presidentes da vossa República» e «se cada um prestar obediência à autoridade suprema que governa a República»; *civitas* continua «Estado» («ao bem da Igreja e do Estado»).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«República», com maiúscula, como está",
+     "nota": "É o que o Papa diz e o que o leitor brasileiro reconhece; mostra que a obediência pedida é ao novo regime.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Estado», como nos outros documentos",
+     "nota": "Uniforme com a tabela de termos, mas apaga a referência à República de 1889 («Presidentes do vosso Estado» soa estranho)."
+    }
+   ]
+  },
+  {
+   "id": "gymnasia",
+   "titulo": "As escolas onde a doutrina católica não é mencionada (*gymnasia*): «ginásios», «colégios» ou «escolas do Estado»?",
+   "ref": "§ 5",
+   "contexto": "O Papa manda fundar escolas católicas para as crianças, já que a lei o permite, para que não sejam obrigadas *vel haereticorum adire scholas, vel gymnasia celebrare … ubi mentio nulla catholicae disciplinae, nisi forte calumniosa, infertur*. No Brasil de 1894, o ensino público tinha ficado leigo com a República, e «ginásio» era o nome dos estabelecimentos de ensino secundário (o Colégio Pedro II se chamou Ginásio Nacional de 1890 a 1911). Hoje no site: «ou a ir às escolas dos hereges, como acontece, ou a frequentar ginásios onde não se faz nenhuma menção da doutrina católica, a não ser, talvez, para caluniá-la».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ginásios», como está",
+     "nota": "A palavra do latim e a do Brasil da época; o leitor de hoje pode pensar no ginásio de esportes ou no antigo curso ginasial.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«colégios»",
+     "nota": "Claro para o leitor de hoje, sem o equívoco; perde a cor da época."
+    },
+    {
+     "id": "c",
+     "texto": "«escolas do Estado»",
+     "nota": "Diz a quem o Papa visa, mas é interpretação: o latim não fala do Estado."
+    }
+   ]
+  }
+ ]
+}

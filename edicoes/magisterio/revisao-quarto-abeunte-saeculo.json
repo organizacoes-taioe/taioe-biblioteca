@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quarto-abeunte-saeculo",
+ "rotulo": "Quarto Abeunte Saeculo (Leão XIII, 1892)",
+ "url": "/biblioteca/igreja-catolica/quarto-abeunte-saeculo/",
+ "escolhas": [
+  {
+   "id": "providentissimo",
+   "titulo": "§ 8, *grates Deo immortali, providentissime*: corrigir para «Deus providentíssimo» ou manter o advérbio das *Acta*?",
+   "ref": "§ 8, segunda frase («E por isso, assim como outrora, à primeira notícia do feito…»)",
+   "contexto": "As *Acta* (e o site) dizem que, à primeira notícia da descoberta, *grates Deo immortali, providentissime, publice actae sunt, praeeunte Pontifice maximo*. *Providentissime* é advérbio («com suma providência»), que não se liga bem a nada na frase; o esperado é *providentissimo*, concordando com *Deo* («a Deus imortal e providentíssimo»). Na segunda edição (Desclée) a palavra está ilegível; a versão italiana do site lê «a Dio immortale, provvidentissimo». Hoje no site: «se deram publicamente graças a Deus imortal e providentíssimo, indo à frente o Sumo Pontífice».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "corrigir para *providentissimo*: «graças a Deus imortal e providentíssimo», como está",
+     "nota": "Dá o sentido evidente da frase, o mesmo da versão italiana; a correção fica nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "manter *providentissime* no latim e traduzir o advérbio: «se deram graças a Deus imortal, com suma providência, publicamente»",
+     "nota": "Fiel à letra das *Acta*, mas a frase fica estranha em português e em latim."
+    }
+   ]
+  },
+  {
+   "id": "columbus-noster",
+   "titulo": "§ 2, *Columbus noster est*: «Colombo é nosso» ou «Colombo é um dos nossos»?",
+   "ref": "§ 2 («É que Colombo é nosso; pois, se se considerar…»)",
+   "contexto": "É a frase-chave da carta: o Papa reclama Colombo para a Igreja, porque foi a fé católica que o moveu. O latim é curto e forte. Hoje no site: «Mas há, além disso, outra razão, e de todo singular, por que julgamos que devemos recordar esse feito imortal com memória agradecida. É que Colombo é nosso; pois…».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Colombo é nosso», como está",
+     "nota": "Guarda a brevidade e a força do latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Colombo é um dos nossos»",
+     "nota": "Mais natural na conversa, mas tira o peso de posse («pertence à Igreja») que o latim tem."
+    }
+   ]
+  }
+ ]
+}

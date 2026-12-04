@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-testem-benevolentiae",
+ "rotulo": "Testem Benevolentiae (Leão XIII, 1899)",
+ "url": "/biblioteca/igreja-catolica/testem-benevolentiae/",
+ "escolhas": [
+  {
+   "id": "dissidentes",
+   "titulo": "Os não católicos que a carta quer atrair, *qui dissident*, *dissidentes*: «os que estão separados», «os dissidentes» ou «os acatólicos»?",
+   "ref": "parágrafos 3, 4 e 13",
+   "contexto": "A palavra volta em pontos centrais: os americanistas querem omitir doutrinas «para que os que estão separados sejam levados mais facilmente à sabedoria católica»; o Papa responde que quem o fizer «quererá antes separar da Igreja os católicos do que trazer à Igreja os que estão separados»; e no fim fala dos que «estão separados dos católicos mais por ignorância do que por vontade». *Dissidere* é «estar em desacordo, separado»; «dissidentes», em português, soa hoje político. Hoje no texto: sempre «os que estão separados» (com «dos católicos», quando o latim diz *a catholicis*).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«os que estão separados», como está",
+     "nota": "Diz o sentido sem anacronismo e guarda o jogo da frase do parágrafo 4 («separar da Igreja os católicos»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os dissidentes»",
+     "nota": "Mais perto da palavra latina e mais curto, mas hoje lembra a política."
+    },
+    {
+     "id": "c",
+     "texto": "«os acatólicos»",
+     "nota": "Termo técnico da época, claro, mas mais duro e não é a palavra do Papa."
+    }
+   ]
+  },
+  {
+   "id": "statutum",
+   "titulo": "No penúltimo parágrafo, *si statutum vestrarum civitatum* (o site e as _Acta_) ou *si statum* (a edição Desclée)?",
+   "ref": "penúltimo parágrafo: o que o nome «americanismo» pode significar sem censura",
+   "contexto": "O Papa diz que não há razão para rejeitar o nome «americanismo» se com ele se quiserem significar os dotes particulares do povo americano, «item si statutum vestrarum civitatum, si leges moresque quibus utimini». O texto oficial (as _Acta_, e o site, que as copia) tem *statutum*, «o que foi estabelecido», isto é, a constituição dos Estados; a edição Desclée da época tem *statum*, «a situação, a condição» dos Estados. As duas leituras fazem sentido; a diferença é pequena. Hoje no texto: *statutum*, traduzido «e igualmente o ordenamento dos vossos Estados, as leis e os costumes de que usais».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "*statutum*, «o ordenamento dos vossos Estados», como está",
+     "nota": "Segue o texto oficial, e «ordenamento» cabe também no sentido de *statum*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "*statum*, «a condição dos vossos Estados»",
+     "nota": "Segue a Desclée, que pode ter corrigido um erro das _Acta_; mas é emenda sem necessidade evidente."
+    }
+   ]
+  }
+ ]
+}

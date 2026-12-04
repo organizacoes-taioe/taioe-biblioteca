@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-praestantia-scripturae",
+ "rotulo": "Praestantia Scripturae (São Pio X, 1907)",
+ "url": "/biblioteca/igreja-catolica/praestantia-scripturae/",
+ "escolhas": [
+  {
+   "id": "sententiae",
+   "titulo": "As *sententiae* da Comissão Bíblica: «sentenças» ou «decisões»?",
+   "ref": "§ 3 e § 4 (o parágrafo «Quapropter»)",
+   "contexto": "É o termo-chave do documento: o Papa declara que todos estão obrigados em consciência a submeter-se às *sententiae* do Conselho bíblico, «tanto às já emitidas como às que se publicarem daqui em diante». As *sententiae* são as respostas oficiais da Comissão («Utrum… Resp. Negative»), aprovadas pelo Papa. O Magistério temático (eixo 8) traduziu este parágrafo com «sentenças», e partimos dele. «Sentença» guarda a palavra latina e o tom jurídico do texto, mas em português de hoje lembra sobretudo a de um juiz; «decisões» é mais claro, mas mais vago. No mesmo texto *sententia* quer dizer também «opinião» («propor e discutir quaisquer opiniões»), e aí fica «opinião» em qualquer caso. Hoje no texto: «estão obrigados pelo dever de consciência, no que toca às sentenças do Pontifício Conselho para os assuntos bíblicos, tanto as já emitidas como as que se publicarem daqui em diante, a submeter-se a elas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sentenças», como está",
+     "nota": "Literal, com o peso jurídico do latim, e igual ao Magistério temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«decisões»",
+     "nota": "Mais claro para o leitor de hoje, mas perde o paralelo com *sententia* e obriga a mudar o Magistério temático."
+    },
+    {
+     "id": "c",
+     "texto": "«respostas»",
+     "nota": "É o nome que as decisões da Comissão levam na forma (*Responsa*), mas o latim aqui não o usa."
+    }
+   ]
+  },
+  {
+   "id": "consilium",
+   "titulo": "*Pontificale Consilium de re Biblica*: «Pontifício Conselho para os assuntos bíblicos» ou «Pontifícia Comissão Bíblica»?",
+   "ref": "§ 2 a § 4",
+   "contexto": "O documento diz que Leão XIII fundou o *Pontificale Consilium seu Commissionem de re Biblica* («o Pontifício Conselho, ou Comissão, para os assuntos bíblicos») e depois fala sempre do *Consilium*. O órgão é conhecido como «Pontifícia Comissão Bíblica», e é assim que a nossa *Spiritus Paraclitus* traduz o mesmo *Pontificium Consilium de Re Biblica*. O Magistério temático, neste mesmo parágrafo, pôs «Pontifício Conselho para os assuntos bíblicos». Hoje no texto: «fundou o Pontifício Conselho, ou _Comissão_, para os assuntos bíblicos» e, depois, «as sentenças do Pontifício Conselho para os assuntos bíblicos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Pontifício Conselho para os assuntos bíblicos», como está",
+     "nota": "Diz o que o latim diz; o próprio texto avisa, na primeira vez, que o Conselho é a Comissão. Igual ao Magistério temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Pontifícia Comissão Bíblica» em todo o texto",
+     "nota": "O nome conhecido, igual à *Spiritus Paraclitus*; mas troca a palavra que o documento escolheu (*Consilium*) e apaga o «Conselho, ou Comissão»."
+    },
+    {
+     "id": "c",
+     "texto": "«Pontifício Conselho» na primeira vez e «Comissão Bíblica» nas outras",
+     "nota": "Meio-termo, mas faz o mesmo órgão mudar de nome dentro do documento."
+    }
+   ]
+  }
+ ]
+}

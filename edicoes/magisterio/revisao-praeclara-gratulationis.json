@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-praeclara-gratulationis",
+ "rotulo": "Praeclara Gratulationis Publicae (Leão XIII, 1894)",
+ "url": "/biblioteca/igreja-catolica/praeclara-gratulationis/",
+ "escolhas": [
+  {
+   "id": "principes",
+   "titulo": "*Principes*, os destinatários da carta: «príncipes» ou «governantes»?",
+   "ref": "Cabeçalho («A todos os príncipes e povos») e o penúltimo parágrafo («Aos príncipes e aos que governam os Estados pedimos nomeadamente…»)",
+   "contexto": "A carta é dirigida *ad Principes populosque universos*, aos chefes de Estado de 1894, quase todos reis e imperadores; a palavra volta nas «embaixadas dos príncipes» (*Principum legationes*), na Igreja «mãe e conciliadora dos povos e dos príncipes» e em *Principes vero et rectores civitatum*. O guia do Magistério manda «governantes» em geral e «príncipes» quando o texto fala de reis. Hoje no texto: «príncipes» em todos os lugares; onde o latim junta *principes* e *rectores civitatum*, «os príncipes e os que governam os Estados».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«príncipes», como está",
+     "nota": "É a palavra do latim e a do tempo; em 1894 os destinatários eram sobretudo soberanos.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«governantes» («A todos os governantes e povos»)",
+     "nota": "Mais claro para o leitor de hoje, que lê «príncipe» como herdeiro do trono; mas apaga o tom da carta, dirigida a reis."
+    }
+   ]
+  },
+  {
+   "id": "humanitas",
+   "titulo": "*Humanitas* (a obra que a fé leva aos povos): «civilização» ou «humanidade»?",
+   "ref": "Parágrafos sobre os eslavos («a maior parte dos povos da vossa raça ganhou a civilização e a salvação») e sobre a missão da Europa («levar pouco a pouco a todas as terras a civilização cristã dos povos»)",
+   "contexto": "No latim de Leão XIII, *humanitas* é a cultura e a civilização dos povos: *parta… humanitas et salus*, *lumen veritatis humanitatisque*, *christianam gentium humanitatem*, *excultas humanitate gentes*. Traduzir por «humanidade» decalca o latim e confunde com o gênero humano. Hoje no texto: «civilização» (e «povos civilizados»).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«civilização», como está",
+     "nota": "É o sentido do latim do século XIX e o que o leitor entende de imediato.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«cultura» («a cultura cristã dos povos»)",
+     "nota": "Também fiel, mas mais estreita: a carta fala de costumes, leis e salvação, não só de letras e artes."
+    },
+    {
+     "id": "c",
+     "texto": "«humanidade» («a humanidade cristã dos povos»)",
+     "nota": "Guarda a palavra latina, mas soa como «o gênero humano» e torna obscuras as frases."
+    }
+   ]
+  }
+ ]
+}

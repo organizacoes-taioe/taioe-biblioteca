@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-sapientiae-christianae",
+ "rotulo": "Sapientiae Christianae (Leão XIII, 1890)",
+ "url": "/biblioteca/igreja-catolica/sapientiae-christianae/",
+ "escolhas": [
+  {
+   "id": "respublica-christiana",
+   "titulo": "Nos §§ 28, 31 e 37, *christiana respublica* (a Igreja): «república cristã», «comunidade cristã» ou «Estado cristão»?",
+   "ref": "§§ 28, 31 e 37",
+   "contexto": "Para mostrar que a Igreja não é um Estado como os outros, o Papa a chama *christiana respublica*: «A *christiana respublica* distingue-se muitíssimo de todo gênero político de governo. Se tem semelhança e conformação de reino, tem origem, causa e natureza muito diversas dos reinos mortais» (§ 28); e, no § 37, a disposição de obedecer à autoridade deve valer tanto mais «na *christiana respublica*» quanto mais coisas abrange a prudência política do Pontífice. Pelas convenções do Magistério, *respublica* é «Estado», mas aqui o termo designa a própria Igreja, e «Estado cristão» diria o contrário do que o Papa quer dizer. Na tradução está «república cristã», como nos outros documentos do Magistério.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«república cristã», como está",
+     "nota": "Decalque do latim e do uso antigo; é a solução já usada em *Satis cognitum*, *Immensa pastorum* e *Qui pluribus*, e o contexto («sociedade perfeita», «reino») deixa claro que não é uma forma de governo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«comunidade cristã»",
+     "nota": "Mais clara para o leitor de hoje, sem sugerir forma de governo; mas afasta-se do latim e destoa dos outros documentos."
+    },
+    {
+     "id": "c",
+     "texto": "«Estado cristão»",
+     "nota": "Segue a regra geral para *respublica*, mas faz da Igreja um Estado no sentido político, que é justamente o que o parágrafo nega."
+    }
+   ]
+  },
+  {
+   "id": "civitas-cidade",
+   "titulo": "Nos §§ 5 e 11, *civitas*: «cidade» (a natal, a santa, a celeste) ou «Estado» e «pátria»?",
+   "ref": "§ 5 e § 11",
+   "contexto": "O Papa compara o amor da *civitas* em que nascemos com o da Igreja, *civitas sancta Dei viventis* (§ 5), e fala das «duas pátrias», a da natureza e a da *civitas caelestis* (§ 11). Pelas convenções, *civitas* é «Estado» quando é a comunidade política; aqui o jogo é entre a cidade terrena e a cidade de Deus. Hoje no texto: «a cidade em que nascemos», «a cidade santa do Deus vivo», «a cidade celeste».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«cidade», como está",
+     "nota": "Conserva a imagem das duas cidades (a terrena e a de Deus) e a distingue de *respublica*/«Estado» dos demais parágrafos.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Estado» no § 5 e «cidade» só para a Igreja",
+     "nota": "Mais coerente com a tabela das convenções; mas apaga o paralelo entre as duas cidades."
+    }
+   ]
+  }
+ ]
+}

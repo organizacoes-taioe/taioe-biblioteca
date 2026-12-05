@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quod-apostolici-muneris",
+ "rotulo": "Quod Apostolici Muneris (Leão XIII, 1878)",
+ "url": "/biblioteca/igreja-catolica/quod-apostolici-muneris/",
+ "escolhas": [
+  {
+   "id": "rationes",
+   "titulo": "A frase da união entre o reino e a religião (*rationes regni et religionis ita esse coniunctas*): «os interesses do reino e os da religião», ou «o Estado e a religião»?",
+   "ref": "§ 10",
+   "contexto": "O Papa pede aos governantes que recebam a Igreja como mestra e sintam que o que se tira à religião se tira também do dever dos súditos e da majestade do poder. O latim diz «planeque sentiant, rationes regni et religionis ita esse coniunctas, ut quantum de hac detrahitur, tantum de subditorum officio et de imperii maiestate decedat» (*Acta*, p. 378): *regni* e *religionis*, não *Ecclesiae* nem *civitatis*. Hoje no site: «os interesses do reino e os da religião estão de tal modo unidos que, quanto se tira a esta, tanto decai do dever dos súditos e da majestade do poder» (a mesma escolha de *Longinqua*, § 6).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«os interesses do reino e os da religião», como está",
+     "nota": "Fiel às palavras do Papa, que fala de interesses e de campos, não de instituições; coerente com *Longinqua*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o Estado e a religião estão de tal modo unidos»",
+     "nota": "Mais curto e reconhecível; mas troca *regnum* («reino») e *rationes* por um nome que o texto não usa."
+    }
+   ]
+  },
+  {
+   "id": "obstantes",
+   "titulo": "A palavra *obstantes* no pedido aos governantes (*eosque per propriam ipsorum ac reipublicae salutem iterum iterumque precamur, obstantes, ut Ecclesiam, de publica regnorum prosperitate tam egregie meritam, magistram recipiant et audiant*): manter como está impresso, ou emendar para *obtestantes*?",
+   "ref": "§ 10",
+   "contexto": "O impresso das *Acta* (p. 378, conferido na imagem) e o site do Vaticano trazem *obstantes*, logo depois de «iterum iterumque precamur,», que não rege *ut* e quase não faz sentido aqui; o sentido pede *obtestantes* («conjurando», «suplicando»), com uma sílaba a menos no impresso. É a única passagem duvidosa que não se corrigiu. Hoje no site: «rogamos-lhes uma e outra vez, insistindo, que recebam e ouçam como mestra a Igreja».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter *obstantes* no original e traduzir «insistindo», como está",
+     "nota": "Respeita o impresso, que é a nossa base, e não afirma uma emenda que não se pôde conferir em outra edição; a tradução fica sem prejuízo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Emendar para *obtestantes* no original e traduzir «conjurando-os»",
+     "nota": "É a leitura provável, e o original ficaria gramatical; mas é conjetura nossa, sem outra edição à mão."
+    }
+   ]
+  }
+ ]
+}

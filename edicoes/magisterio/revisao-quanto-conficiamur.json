@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-quanto-conficiamur",
+ "rotulo": "Quanto Conficiamur Moerore (Pio IX, 1863)",
+ "url": "/biblioteca/igreja-catolica/quanto-conficiamur/",
+ "escolhas": [
+  {
+   "id": "alumnos",
+   "titulo": "_Religiosarum Familiarum Alumnos_: «os Alunos das Famílias Religiosas» ou «os membros»?",
+   "ref": "parágrafo «Atque utinam Vobis…», sobre a perseguição aos religiosos",
+   "contexto": "O Papa enumera a «perseguição acérrima e contínua contra os sagrados Ministros, contra os _Religiosarum Familiarum Alumnos_ e contra as Virgens consagradas a Deus». _Alumnus_ é, em latim, o criado ou educado numa casa, por extensão o seu membro; em português «aluno» sugere estudante. Hoje no texto: «contra os Alunos das Famílias Religiosas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«os Alunos das Famílias Religiosas», como está",
+     "nota": "Segue a palavra e a imagem das _Famílias Religiosas_ (as ordens); o leitor entende «alunos» como os formados por elas, e fica o jogo latino com _Familiae_.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os membros das Famílias Religiosas»",
+     "nota": "Mais claro para quem lê hoje, mas apaga _alumnus_ e o sentido de quem é criado na casa."
+    },
+    {
+     "id": "c",
+     "texto": "«os filhos das Famílias Religiosas»",
+     "nota": "Aproxima de _Familia_, mas diz mais do que _alumnus_ (que não é _filius_)."
+    }
+   ]
+  },
+  {
+   "id": "reato",
+   "titulo": "_Voluntariae culpae reatum_: «reato de uma culpa voluntária» ou outra palavra?",
+   "ref": "parágrafo «Atque hic…», sobre a ignorância invencível",
+   "contexto": "Deus «não permite de modo algum que seja punido com suplícios eternos quem não tem [_voluntariae culpae reatum non habeat_]». _Reatus_ é o termo técnico da teologia moral (a obrigação de pena que a culpa traz); o _Magistério temático_ traduz «o reato de uma culpa voluntária». Hoje no texto: «quem não tem o reato de uma culpa voluntária».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o reato de uma culpa voluntária», como está",
+     "nota": "Palavra técnica, igual à do _Magistério temático_ (tradução única).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a responsabilidade de uma culpa voluntária»",
+     "nota": "Mais clara para o leitor comum, mas «responsabilidade» não é o termo do latim da teologia e muda de registro."
+    },
+    {
+     "id": "c",
+     "texto": "«a culpa de uma falta voluntária»",
+     "nota": "Simples, mas perde a ideia de _reatus_ (a pena devida) e repete «culpa»."
+    }
+   ]
+  }
+ ]
+}

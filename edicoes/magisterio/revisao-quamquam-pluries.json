@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-quamquam-pluries",
+ "rotulo": "Quamquam Pluries (Leão XIII, 1889)",
+ "url": "/biblioteca/igreja-catolica/quamquam-pluries/",
+ "escolhas": [
+  {
+   "id": "quarentenas",
+   "titulo": "§ 6, *septem annorum totidemque quadragenarum*: «sete anos e outras tantas quarentenas» ou outra forma?",
+   "ref": "§ 6",
+   "contexto": "Ao conceder a indulgência pela oração a São José, o Papa diz «sete anos e outras tantas *quadragenas*». *Quadragena* era a medida de penitência de quarenta dias, usada nas indulgências antigas. A palavra portuguesa «quarentena» existe nesse sentido, mas hoje o leitor a entende como isolamento sanitário. Hoje no texto: «sete anos e outras tantas quarentenas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sete anos e outras tantas quarentenas», como está",
+     "nota": "Mantém o termo técnico das indulgências, que ainda aparece nos manuais; a leitura moderna de «quarentena» fica por conta de quem lê.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sete anos e outras tantas quarentenas (de quarenta dias)»",
+     "nota": "Esclarece, mas é acréscimo ao texto, que as convenções proíbem."
+    },
+    {
+     "id": "c",
+     "texto": "«sete anos e outros tantos períodos de quarenta dias»",
+     "nota": "Claro, mas troca o termo da Igreja por paráfrase e destoa do uso dos outros documentos."
+    }
+   ]
+  },
+  {
+   "id": "oracao",
+   "titulo": "A oração a São José («Ad te, beate Ioseph…»), que a carta manda juntar ao Rosário: entra ou fica de fora?",
+   "ref": "§ 6",
+   "contexto": "No § 6 o Papa decreta que, em outubro, se junte ao Rosário a «oração a São José, cuja fórmula será levada a vós com esta Carta». O site latino da Santa Sé não traz a oração (o inglês a põe depois da assinatura), e as *Acta* a imprimem à parte, com outros atos do mesmo volume. Hoje no texto: só a carta, sem a oração.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Fica de fora, como está",
+     "nota": "O texto de base é o da carta, como o site e as *Acta* (p. 65-69) o dão; a oração é outro texto, de outra página.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Entra depois da assinatura, como bloco à parte",
+     "nota": "Completa o que a carta manda rezar, e é curta; mas exige o latim das *Acta*, de outra página do volume, e uma tradução que não é a da carta."
+    }
+   ]
+  }
+ ]
+}

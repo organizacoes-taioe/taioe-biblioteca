@@ -68,6 +68,8 @@ notas do próprio documento, sem comentários. Os termos se fixam aqui, sem fila
 | παροικία (cânones antigos) | diocese |
 | συνείσακτος | mulher subintroduzida |
 | feriae (liturgia) | férias |
+| respublica christiana | república cristã |
+| Dilecti Filii Nostri ac Venerabiles Fratres | Diletos Filhos Nossos e Veneráveis Irmãos |
 
 Nos documentos antigos que não usam maiúscula no plural do autor (o *Tomus*), «nós» fica em minúscula.
 

@@ -15,7 +15,8 @@ META = {'id': 'immortale-dei',
  'edicao': {'titulo': 'Sobre esta tradução',
             'apresentacao': '**O documento.** Carta encíclica de Leão XIII, de 1º de novembro de 1885. O '
                             'texto de base é o latim oficial, publicado nas _Acta Sanctae Sedis_ (ASS 18 '
-                            '(1885), p. 161 e seguintes), na transcrição do site da Santa Sé.\n'
+                            '(1885), p. 161 e seguintes), na transcrição do site da Santa Sé. Tudo foi '
+                            'conferido com o fac-símile do volume.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá, e as '
@@ -28,6 +29,10 @@ META = {'id': 'immortale-dei',
                         'url': 'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_01111885_immortale-dei.html'},
                        {'nome': 'Acta Sanctae Sedis, ASS 18 (1885), p. 161 e seguintes',
                         'url': 'https://www.vatican.va/archive/ass/documents/ASS-18-1885-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Sanctae Sedis, ASS 18 (1885), p. 161 e seguintes',
+                        'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1885-1886_18',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['immortale-dei.txt'])]

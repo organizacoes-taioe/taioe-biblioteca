@@ -53,12 +53,11 @@ mantê-los no original** (e então a tradução segue igual).
 | *ufficia* | *officia* | § 34, p. 431 |
 | *hac loco* | *hoc loco* | § 35, p. 431 |
 | *adolescentulus* | *adolescentulos* | § 36, p. 432 (objeto de *erudiunt*) |
-| *adiuvent* | *adiuvet* | § 37, p. 432 (sujeito singular: *dominus vineae*) |
+| *adiuvent* | *adiuverit* | § 37, p. 432 (sujeito singular: *dominus vineae*; ASS: *adiuverit*; ver a reconferência de 05/12/2026) |
 | *benignequae* | *benigneque* | § 37, p. 433 |
 
 Não corrigido: *conventícula* (§ 9), com acento, como no vatican.va e no OCR das ASS (não muda nada);
-*Quinimo* (as ASS: *Quin immo*); *sollicita tum siti* (§ 28), que dá sentido assim («então, com sede
-inquieta»). Nota 1: o documento dá *De Civit. Dei* XIV, 17; a frase de Agostinho está no c. 28. Nota 2: a
+*Quinimo* (as ASS: *Quin immo*); *sollicitatum siti* (§ 28; antes lido *sollicita tum*, ver a reconferência de 05/12/2026). Nota 1: o documento dá *De Civit. Dei* XIV, 17; a frase de Agostinho está no c. 28. Nota 2: a
 citação vai até o v. 5 do Sl 82 (Vulgata), e a nota diz 2-4. As duas ficaram como no documento.
 
 ## 2. Termos e escolhas (para a tabela do § 3)
@@ -103,7 +102,7 @@ citação vai até o v. 5 do Sl 82 (Vulgata), e a nota diz 2-4. As duas ficaram 
 - **§ 24, «incerta rerum suarum incolumitatisque sobole».** Os filhos ficam sem segurança quanto aos bens
   e à proteção; **«inveniri urbem facilius sine solo, quam sine Deo»**: «sem Deus», como o latim
   (singular, maiúscula), e «deuses» com minúscula para a *opinio Deorum* dos pagãos.
-- **§ 28, «eumque rerum novarum sollicita tum siti».** «inflamando-o com uma sede inquieta de mudanças».
+- **§ 28, «eumque rerum novarum sollicitatum siti».** *sollicitatum* concorda com *eum* (o povo): «incitaram-no, agitado pela sede de mudanças».
 - **§ 29, «Quod vero ab ipso Deo ius arcessit imperandi».** O sujeito é a Igreja (que faz o direito de
   mandar vir de Deus), não o poder civil.
 - **§ 36, «magistri pietatis».** «os que ensinam a piedade» (catequistas e mestres de religião).
@@ -111,3 +110,22 @@ citação vai até o v. 5 do Sl 82 (Vulgata), e a nota diz 2-4. As duas ficaram 
   **«redeant ad sanitatem devii»**: «que os extraviados voltem ao bom juízo».
 - **«Nos» do papa** com maiúscula; «nossos» minúsculo onde o latim o tem (*maiores nostri*, *communes
   labores nostros*), por não ser o plural majestático.
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive `sim_acta-sanctae-sedis-ephemerides-romanae_1883-1884_16` (microfilme, imagem das
+páginas), p. 417-433 (imagens conferidas), com o OCR do item e o do exemplar Google `actasanctaesedi10popegoog`
+(ASS 16). Comparação por script; cada divergência possível decidida na imagem. As correções das §§ 1a e 1b se
+confirmaram (as leituras corrigidas são as impressas), salvo as quatro abaixo; nenhuma antiga foi desfeita além delas.
+
+Correções (original; tradução só onde indicado):
+- § 13 (p. 422): «ad agendi licentiam *uberior*» → «*liberior*» (tradução já dizia «mais larga liberdade de agir»).
+- § 28 (p. 428): «sollicita tum siti» → «sollicitatum siti» (a leitura antiga era do site; tradução: «inflamando-o com uma
+  sede inquieta de mudanças, incitaram-no ao ataque» → «incitaram-no, agitado pela sede de mudanças, ao ataque»).
+- § 37 (p. 432): «benigne *adiuvet*» → «*adiuverit*» (a correção de 1b partira do OCR recomposto; tradução: «não ajudar
+  benignamente» → «não houver ajudado benignamente»).
+- § 37 (p. 431): «id quod volumus assequantur» → «assequamur» (tradução igual: «para que se alcance»).
+
+Impresso com gralha, mantida a forma certa (decisão para o principal): «pubblicique» (p. 423, § 19), «Nutaralistae»
+(p. 424, § 20). Grafia: o impresso tem «postea quam», «inditione», «Quin immo» (junto/separado), «fraudolentas» e
+«solatioque» (o documento: «posteaquam», «in ditione», «Quinimo», «fraudulentas», «solacioque»).

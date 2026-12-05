@@ -19,11 +19,11 @@ META = {'id': 'comissao-biblica-genesis',
                             '1909, ratificadas no mesmo dia por São Pio X, que mandou publicá-las, sobre o '
                             'caráter histórico dos três primeiros capítulos do Gênesis: oito dúvidas, cada '
                             'uma com a sua resposta. O texto de base é o latim oficial, publicado nas _Acta '
-                            'Apostolicae Sedis_ (AAS 1 (1909), p. 567-569), transcrito do PDF do volume (o '
-                            'site da Santa Sé não tem página com o texto). O texto foi conferido com a '
-                            'edição oficial da Comissão, o _Enchiridion Biblicum_ (Roma, 1927); os dois '
-                            'erros evidentes da leitura do PDF (OCR) foram corrigidos, e nenhum muda o '
-                            'sentido.\n'
+                            'Apostolicae Sedis_ (AAS 1 (1909), p. 567-569), transcrito da versão digital do '
+                            'volume no site da Santa Sé (o site não tem página com o texto). Tudo foi '
+                            'conferido com o fac-símile do volume. O texto foi conferido com a edição '
+                            'oficial da Comissão, o _Enchiridion Biblicum_ (Roma, 1927); os dois erros '
+                            'evidentes da leitura do PDF (OCR) foram corrigidos, e nenhum muda o sentido.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá. As '
@@ -33,6 +33,10 @@ META = {'id': 'comissao-biblica-genesis',
                             'texto latino junto da tradução.',
             'fontes': [{'nome': 'Acta Apostolicae Sedis, AAS 1 (1909), p. 567-569',
                         'url': 'https://www.vatican.va/archive/aas/documents/AAS-01-1909-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Apostolicae Sedis, AAS 1 (1909), p. 567-569',
+                        'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1909-07-15_1_13',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['comissao-biblica-genesis.txt'])]

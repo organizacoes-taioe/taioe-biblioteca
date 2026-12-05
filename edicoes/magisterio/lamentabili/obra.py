@@ -17,9 +17,10 @@ META = {'id': 'lamentabili',
                             'Universal Inquisição), de 3 de julho de 1907, aprovado e confirmado por São Pio '
                             'X no dia seguinte, com as 65 proposições condenadas dos modernistas. O texto de '
                             'base é o latim oficial, publicado nas _Acta Sanctae Sedis_ (ASS 40 (1907), p. '
-                            '470-478), transcrito do PDF do volume (o site da Santa Sé não tem página com o '
-                            'texto). Os erros evidentes da leitura do PDF (OCR) foram corrigidos pela '
-                            'gramática e pelo texto corrente do decreto.\n'
+                            '470-478), transcrito da versão digital do volume no site da Santa Sé (o site '
+                            'não tem página com o texto). Tudo foi conferido com o fac-símile do volume. Os '
+                            'erros evidentes da leitura do PDF (OCR) foram corrigidos pela gramática e pelo '
+                            'texto corrente do decreto.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá. Os '
@@ -31,6 +32,10 @@ META = {'id': 'lamentabili',
                             'texto latino junto da tradução.',
             'fontes': [{'nome': 'Acta Sanctae Sedis, ASS 40 (1907), p. 470-478',
                         'url': 'https://www.vatican.va/archive/ass/documents/ASS-40-1907-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Sanctae Sedis, ASS 40 (1907), p. 470-478',
+                        'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1907_40',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['lamentabili.txt'])]

@@ -168,3 +168,9 @@ Mantidas como o documento as dá.
 ## Ajuste do principal
 
 - Notas 19 e 42: «I Reg.» / «Reg.» XVI, 7 é o 1º livro dos Reis da Vulgata, que nas Bíblias de hoje é 1 Samuel; a tradução dá «1Sm XVI, 7» (com «1Rs» o leitor procuraria no livro errado).
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive, `sim_acta-apostolicae-sedis_1922-12-27_14_18` (AAS 14, p. 673-700, imagem das páginas). Texto comparado palavra a palavra com o OCR do item; as divergências restantes eram erro desse OCR. As 59 notas foram conferidas na imagem (iguais ao impresso).
+- p. 680, «vivunt ibi etiam nunc bellici spiritus» → «etiamnunc» (o impresso tem uma palavra só); a tradução não muda.
+Correções antigas desfeitas: nenhuma («inita» do § 4 confere com o OCR independente do fac-símile).

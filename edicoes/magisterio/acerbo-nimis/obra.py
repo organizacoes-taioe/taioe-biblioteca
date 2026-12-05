@@ -17,12 +17,15 @@ META = {'id': 'acerbo-nimis',
                             'ensino da doutrina cristã: a ignorância religiosa como raiz dos males do tempo '
                             'e o dever dos párocos de ensinar o catecismo às crianças e aos adultos. O texto '
                             'de base é o latim oficial, publicado nas _Acta Sanctae Sedis_ (ASS 37 '
-                            '(1904-1905), p. 613-625), na transcrição do site da Santa Sé. A transcrição do '
-                            'site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros dele; os '
-                            'evidentes (uns vinte e cinco) foram corrigidos pela gramática e pelos textos '
-                            'citados. As referências, que o site põe entre parênteses no corpo do texto, '
-                            'voltaram a ser notas, como nas _Acta_, numeradas em sequência. Nenhuma correção '
-                            'muda o sentido.\n'
+                            '(1904-1905), p. 613-625), na transcrição do site da Santa Sé. Tudo foi '
+                            'conferido com o fac-símile do volume. A transcrição do site vem do mesmo '
+                            'reconhecimento de texto das _Acta_ e repete os erros dele; os evidentes (uns '
+                            'vinte e cinco) foram corrigidos pela gramática e pelos textos citados. As '
+                            'referências, que o site põe entre parênteses no corpo do texto, voltaram a ser '
+                            'notas, como nas _Acta_, numeradas em sequência. Três correções mudam levemente '
+                            'o sentido: no § 14, «sairá» (_egredietur_), onde o site tem _egreditur_; no § '
+                            '15, os «prazeres» obscenos (_voluptatibus_), onde tem _voluntatibus_; e no § '
+                            '21, as «exortações» (_hortationibus_), onde tem _notationibus_.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá, e as '
@@ -35,6 +38,10 @@ META = {'id': 'acerbo-nimis',
                         'url': 'https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_15041905_acerbo-nimis.html'},
                        {'nome': 'Acta Sanctae Sedis, ASS 37 (1904-1905), p. 613-625',
                         'url': 'https://www.vatican.va/archive/ass/documents/ASS-37-1904-5-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Sanctae Sedis, ASS 37 (1904-1905), p. 613-625',
+                        'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1904-1905_37',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['acerbo-nimis.txt'])]

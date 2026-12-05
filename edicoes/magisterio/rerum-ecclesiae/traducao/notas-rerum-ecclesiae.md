@@ -17,9 +17,9 @@ pela gramática, pelo sentido e pela versão inglesa; nada foi conferido em imag
   «incultura» → «incultum»; «quaiitaeque» → «quantaeque»; «munifificentia»; «reclimendis» → «redimendis»;
   «Oui quidem» → «Cui»; «Expopositione»; «persuaden» → «persuaderi»; «propagandes» → «propagandos»;
   «mcompositam» → «incompositam»; «temiinus» → «terminus»; «cmtem circuihant» → «autem circuibant»;
-  «JSTe obliviscatur» → «Ne obliviscantur» (com _missionales_); «constituentis» → «constituistis»; «ant
+  «JSTe obliviscatur» → «Ne obliviscantur» (com _missionales_); «constituentis» → «constitueritis» (era «constituistis»; ver a reconferência); «ant
   … ant» → «aut … aut»; «pro vide» → «provide»; «Due* cti» → «Dilecti»; «demandava» → «demandavit»;
-  «participans» → «participantes» (com _vos omnes_); «adiu- Vare» → «adiuvare»; «xxvin» → «XXVIII».
+  «participans» → «participatis» (era «participantes»; ver a reconferência); «adiu- Vare» → «adiuvare»; «xxvin» → «XXVIII».
 - Sentido: «Clamarne cesses» → «Clama, ne cesses» (Is 58,1); «officium delectare nullus … queat» →
   «detrectare» (a inglesa: «is exempt»); «praeter que omnem exspectationem» → «praeterque» (o _-que_ liga
   a _quam maxime_).
@@ -42,3 +42,15 @@ pela gramática, pelo sentido e pela versão inglesa; nada foi conferido em imag
 - _Cistercienses Reformati de Trappa_: «Cistercienses Reformados da Trapa»; _Cartusiensis Ordo_: «Ordem
   dos Cartuxos»; _opportune importune_: «a tempo e fora de tempo» (2Tm 4,2).
 - A frase de Bento XV (_Maximum illud_) foi traduzida do latim que o documento cita.
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile: Internet Archive `sim_acta-apostolicae-sedis_1926-03-01_18_3` (AAS 18, n. 3, p. 65-83 = imagens n4-n22). Texto do `_djvu.txt` comparado palavra a palavra; cada divergência possivelmente nossa decidida na imagem.
+- Corrigidos no original (o impresso mostra):
+  - § 3: «alteramque» → «alterumque» (concorda com _utrumque_; tradução sem mudança);
+  - § 4: «celebrarent» → «celebrarunt» (tradução sem mudança: «frequentaram»);
+  - § 10: «consentendo» → «consentiendo» (sem mudança);
+  - § 26: «distinctionis» → «disiunctionis» («nenhuma linha de separação», sem mudança);
+  - § 32: «sacerdotii potiantur» → «sacerdotio potiantur» (sem mudança);
+  - § 31: «constituistis» → «constitueritis» (**muda o sentido**; tradução: «estabelecestes a vossa sede» → «tiverdes estabelecido a vossa sede»);
+  - § 34: «participantes» → «participatis» (a tradução já dizia «partilhais»).
+- Correções antigas desfeitas: «constituistis» e «participantes» (partiram do PDF recomposto/da inferência; o impresso traz as formas acima).

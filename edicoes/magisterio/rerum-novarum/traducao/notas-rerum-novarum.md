@@ -156,3 +156,17 @@ fora do itálico no § 3.
   Sabaoth», como no latim.
 - **Notas**: abreviaturas portuguesas dos livros; Santo Tomás como «S. Tomás, II-II, q. …, a. …», com
   os algarismos romanos do autor; São Gregório e o *Contra impugnantes* com o título por extenso.
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile: Archive `sim_acta-sanctae-sedis-ephemerides-romanae_1890-1891_23` (ASS 23, microfilme), p. 641-670 (o texto começa na folha 646). O OCR do Archive foi conferido por script com o original e cada divergência possível foi decidida na imagem.
+- Correções de palavra (antes → depois):
+  - § 1: «denique ingenia» → «idemque ingenia» (tradução: «enfim, ele ocupa» → «e ele ocupa»)
+  - «parcimoniae» → «parsimoniae» (2 vezes); «ad res regendas» → «gerendas»; «Similique modo finis» → «Similisque» (§ 18); «ad officia mutua revocato» → «revocando»; «nisi advocata religione Ecclesiaque, reperiatur» → «reperietur»
+  - «diminutionem» → «deminutionem»; «idemque illud a natura» → «illuc»; «acquirere et parare» → «anquirere»; «huiusque virtute» → «huiusce»
+  - § 42: «Quoad» → «Quod ad»; «Ad eiusmodi vitae» → «At» (tradução: «Diante do espetáculo» → «Mas, diante do espetáculo»)
+  - «infirmos et iniuria vexatos» → «infimos» (tradução: «os fracos e os que sofrem injustiça» → «os mais humildes e os que sofrem injustiça»)
+  - «translatione» → «tralatione»; «in expiatione» → «in expiationem»; «inchoatam» → «incohatam»
+- Grafia, para seguir o impresso (como «caussa»): «pulchritudinem» → «pulcritudinem», «paulatim» → «paullatim», «accommodate/accommodato» → «accomodate/accomodato» (3), «quaesiisse» → «quaesisse», «tanquam» → «tamquam», «reditus» → «redditus», «beneficentiae/-am» → «beneficientiae/-am» (2).
+- Erros evidentes do próprio impresso, mantidos corrigidos: «sustendandae» (impresso) → «sustentandae»; «santifices» → «sanctifices»; «fructum» → «fructuum»; «sit civium coetus» → «si civium coetus»; «tota ex opificibus» → «totas»; «mira vis et institutorum» → «est»; «fundi» → «fundit»; «in caelis» → «in nobis» (2 Cor 4, 17).
+- Mantidos com dúvida (ver relatório): «fenebribus» (impresso: «funebribus»); «fulcietur» (impresso: «fulcitur»); «quod non satis illi sunt» (impresso: «quo»).
+- O endereço («Venerabilibus Fratribus Patriarchis…», «LEO PP. XIII») do site não aparece nas ASS, que começam direto com «Rerum novarum semel…»; fica como no site. E «si quid subitum ingruat, si debilitas afflixerit» (§ 49), que o site tem, falta no impresso das ASS (provável salto de olho entre dois «si quid»); mantido.

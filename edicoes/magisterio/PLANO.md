@@ -219,10 +219,14 @@ Os concílios gregos pedem o texto do Mansi (o latim on-line é de edição mode
 
 ## Armadilhas
 
-- Os `ASS-*-ocr.pdf` do vatican.va não são fac-símiles: são o OCR recomposto em Times, sem imagem, com erros próprios
-  (achado de 04/12). Conferir pelos fac-símiles do Internet Archive (`actasanctaesedis00NN…`). As correções «pelas
-  ASS» dos lotes anteriores (ex.: *Satis Cognitum*) podem ter partido desses erros; vale reconferir.
-
+- Os PDFs `ASS-*-ocr.pdf` e `AAS-*-ocr.pdf` do vatican.va não são fac-símiles: são o OCR do ABBYY recomposto em
+  Times, sem a imagem das páginas, com erros próprios. Fac-símile verdadeiro: o microfilme do Internet Archive
+  (`sim_acta-apostolicae-sedis_<data>_<vol>_<n>`, `sim_acta-sanctae-sedis-ephemerides-romanae_<anos>_<vol>`). Em
+  05/12 os 50 documentos que se apoiavam nesses PDFs foram reconferidos com o microfilme (brief e relatórios em
+  `/mnt/arquivos/claude-tmp/reconf/`, só no desktop; cada um com a seção «Reconferência» nas suas notas): ~150
+  correções, umas 20 mudando o sentido, e a 2ª passada pôs as palavras do impresso onde o texto seguia outra edição
+  (*Mit brennender Sorge*, *Immortale Dei*, *Libertas*). O link de cada fac-símile está em `FACSIMILE` (`obras.py`),
+  e a página «Sobre» mostra os dois (versão digital e fac-símile). Documento novo das _Acta_: conferir já no microfilme.
 - O vatican.va responde HTTP 200 a qualquer língua, mesmo sem tradução: conferir o texto da página.
 - O texto do vatican.va vem de OCR das *Acta* e tem erros («f.. r.», «A. A. 5.»): corrigir só o evidente.
 - O vatican.va às vezes põe parágrafos fora de `<p>`: o extrator os dá como `<solto>` desde 29/10 (a

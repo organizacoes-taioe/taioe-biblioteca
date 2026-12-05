@@ -137,3 +137,7 @@ Mantidas como estão no vatican.va, embora o OCR das AAS leia diferente (o OCR e
 - **Nota 33**, *Matth*. XI, 30: só o vatican.va a tem; nas AAS a citação «Iugum meum suave est…» (§ 20) não
   leva nota (a versão inglesa também não a tem). Ficou, para manter a numeração contínua do
   vatican.va (ver as dúvidas).
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile: Archive `sim_acta-apostolicae-sedis_1925-12-28_17_15` (microfilme das AAS 17, n. 15), p. 593-610 (folhas 4-21). OCR do Archive conferido por script com o original: só restaram letras de OCR; os poucos pontos duvidosos («cum is a Patre», «summo cum sudore») e as 36 notas foram vistos nas imagens e conferem.
+- Nenhuma correção; as correções antigas conferem com o impresso.

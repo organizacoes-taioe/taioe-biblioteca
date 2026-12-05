@@ -124,3 +124,11 @@ Também ficou *nunquam*, *quamplurimae*, *idest*, *Gulielmus*.
 - *perfecta societas* → «sociedade perfeita».
 - *motu proprio, certa scientia* → «de moto próprio, com ciência certa».
 - *a Secretis Status* → «Secretário de Estado»; *S. R. E. Cancellarius* → «Chanceler da Santa Igreja Romana».
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: o *Codex Iuris Canonici* de 1918 (Typis Polyglottis Vaticanis), Internet Archive
+`codex_iuris_canonici_1918-benedicti_papae_xv` (a mesma composição das AAS 9, parte II; o item `sim_` das AAS não traz a
+parte II, e o PDF `aas09ii1917ocr` é só OCR). Comparação palavra a palavra com o OCR independente do item: nenhuma
+divergência real (só ruído de OCR e palavras partidas). Nenhuma correção nova; nenhuma antiga desfeita. A conferência
+anterior, feita nas imagens da edição de 1918, se mantém (incluindo a p. 7 reconstruída e as 4 notas).

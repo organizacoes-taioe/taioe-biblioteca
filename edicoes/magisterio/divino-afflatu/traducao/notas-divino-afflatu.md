@@ -96,3 +96,7 @@ exspectans» (*exspectatis*), «desiderantur» (*desideraretur*, paralelo de *su
 - Notas: «Homil. in Ps. 1» → «Homilia sobre o Salmo 1»; «Enarrat. in Ps. 1» → «Comentário ao Salmo 1»
   (é de Ambrósio, *Explanatio psalmi I*); «Regulae fusius tractatae, interrog. 37» → «Regras desenvolvidas,
   pergunta 37» (as *Regras maiores* de Basílio); «Hebr.» → «_Hb_».
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile: Archive `sim_acta-apostolicae-sedis_1911-12-20_3_17` (microfilme das AAS 3, n. 17), p. 633-638 (folhas 4-9). O texto do Archive, conferido por script com o nosso original (corpo e notas), só diverge em letras de OCR; as poucas dúvidas (nota «In Psalm. 144 n. 1», assinaturas) foram vistas na imagem e conferem.
+- Nenhuma correção; as correções antigas (inclusive _imprimis_) conferem com o impresso.

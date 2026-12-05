@@ -15,7 +15,8 @@ META = {'id': 'humanum-genus',
  'edicao': {'titulo': 'Sobre esta tradução',
             'apresentacao': '**O documento.** Carta encíclica de Leão XIII, de 20 de abril de 1884. O texto '
                             'de base é o latim oficial, publicado nas _Acta Sanctae Sedis_ (ASS 16 '
-                            '(1883-1884), p. 417 e seguintes), na transcrição do site da Santa Sé.\n'
+                            '(1883-1884), p. 417 e seguintes), na transcrição do site da Santa Sé. Tudo foi '
+                            'conferido com o fac-símile do volume.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá, e as '
@@ -28,6 +29,10 @@ META = {'id': 'humanum-genus',
                         'url': 'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_18840420_humanum-genus.html'},
                        {'nome': 'Acta Sanctae Sedis, ASS 16 (1883-1884), p. 417 e seguintes',
                         'url': 'https://www.vatican.va/archive/ass/documents/ASS-16-1883-84-1-576+supplemento-17-96-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Sanctae Sedis, ASS 16 (1883-1884), p. 417 e seguintes',
+                        'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1883-1884_16',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['humanum-genus.txt'])]

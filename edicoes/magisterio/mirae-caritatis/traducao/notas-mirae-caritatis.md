@@ -39,10 +39,10 @@ erros de um ou de outro, e cada correção abaixo foi decidida pelas ASS, pela g
 | *ct abtindantius* | *et abundantius* | § 4, ASS e Jo 10, 10 |
 | *quo … tempore ac modo movent animos* | *moverit* | § 5, ASS (paralelo de *adduxerit*) |
 | *puteali aqua; sitim … cupidae multidudinis* | *aqua, sitim … cupidae multitudinis* | § 5, ASS |
-| *nec excellentius nee salutamus* | *nec salutarius* | § 5, **gramática** (as ASS trazem o mesmo erro, *salutamus*) |
+| *nec excellentius nee salutamus* | *nec salutarius* | § 5, ASS (o impresso lê *salutarius*; o *salutamus* era do OCR recomposto) |
 | *suo impulso urgeant* | *impulsu* | § 6, ASS |
 | *escam dedit amentibus se* | *timentibus se* | § 7, **muda o sentido**: Sl 110 (111), 5 na Vulgata; *amentibus* («aos loucos») está também no OCR das ASS e não faz sentido; decisão no `revisao-mirae-caritatis.json` |
-| *Apostoli : _Proposuit ... instaurare_* | *Apostoli: _Proposuit... instaurare_* | § 7 (o OCR das ASS lê *instaurari*; a Vulgata, Ef 1, 10, *instaurare*) |
+| *Apostoli : _Proposuit ... instaurare_* | *Apostoli: _Proposuit... instaurari_* | § 7, ASS (o impresso lê *instaurari*; a Vulgata, Ef 1, 10, tem *instaurare*; ver a reconferência de 05/12/2026) |
 | *[caritatis]* | *(caritatis)* | § 8, ASS |
 | *nulla cupidatas* | *nulla cupiditas* | § 8, ASS |
 | *propheticum illud:_ Quid … virgines_ (…)? videlicet* | *illud: _Quid … virgines?_[18] videlicet* | § 8, ASS |
@@ -105,3 +105,22 @@ Do OCR das ASS (que tem muitos erros: *cantatis*, *blasphémant*, *maiorum* por 
   «embora a própria seara de males que nele está plantada já traga madura a justa punição».
 - § 6, *recte reputarent et provideant*: a troca de tempo (imperfeito e presente do subjuntivo) está no site e nas
   ASS; ficou, e a tradução usa o imperfeito nos dois verbos.
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive `sim_acta-sanctae-sedis-ephemerides-romanae_1901-1902_34` (microfilme, imagem das
+páginas), p. 641-654 (imagens conferidas), com o OCR do item e o do exemplar `actasanctaesedis0034vict` (ASS 34).
+Comparação por script; cada divergência possível decidida na imagem. As correções da tabela do § 1 se confirmaram
+(são as leituras impressas), salvo as indicadas abaixo; as notas de rodapé conferem com o impresso.
+
+Correções (original; tradução só onde indicado):
+- § 6 (p. 646): «insanabilis hodie cupiditas» → «*insatiabilis*» (a tradução já dizia «insaciável»).
+- § 6 (p. 644): «et provideant ii potissimum» → «*providerent*», paralelo de *reputarent* (a tradução já estava no
+  imperfeito do subjuntivo).
+- § 7 (p. 645): «Proposuit... instaurare omnia» → «*instaurari*», como impresso (tradução: «Propôs... restaurar em Cristo
+  todas as coisas» → «Propôs... que fossem restauradas em Cristo todas as coisas»).
+
+Antigas desfeitas na justificativa: o *timentibus se* do § 7 (Sl 110, 5), que continua certo, **está também no
+impresso** (p. 645): o *amentibus* era só do OCR recomposto das ASS, não da impressão; do mesmo modo *salutarius*
+(§ 5, p. 644) é o impresso, e não correção só pela gramática. A referência *Act.* IV, 52 (p. 649), ao contrário,
+**é** erro do impresso; a nota 31 segue *Act.* IV, 32.

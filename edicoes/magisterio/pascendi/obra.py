@@ -15,7 +15,8 @@ META = {'id': 'pascendi',
  'edicao': {'titulo': 'Sobre esta tradução',
             'apresentacao': '**O documento.** Carta encíclica de São Pio X, de 8 de setembro de 1907. O '
                             'texto de base é o latim oficial, publicado nas _Acta Sanctae Sedis_ (ASS 40 '
-                            '(1907), p. 593 e seguintes), na transcrição do site da Santa Sé.\n'
+                            '(1907), p. 593 e seguintes), na transcrição do site da Santa Sé. Tudo foi '
+                            'conferido com o fac-símile do volume.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá, e as '
@@ -28,6 +29,10 @@ META = {'id': 'pascendi',
                         'url': 'https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_19070908_pascendi-dominici-gregis.html'},
                        {'nome': 'Acta Sanctae Sedis, ASS 40 (1907), p. 593 e seguintes',
                         'url': 'https://www.vatican.va/archive/ass/documents/ASS-40-1907-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Sanctae Sedis, ASS 40 (1907), p. 593 e seguintes',
+                        'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1907_40',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['pascendi.txt'])]

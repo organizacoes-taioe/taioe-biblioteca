@@ -89,3 +89,10 @@
 - Notas: abreviaturas portuguesas; os títulos *de Communione*, *de Eucharistia* (Trento) e *De Sacr.
   Euchar.* (Catecismo Romano) traduzidos; o título italiano da *Istruzione* do Concílio Romano de 1725
   fica em italiano.
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile: AAS 2 (1910), n. 15 (15/8/1910), Internet Archive `sim_acta-apostolicae-sedis_1910-08-15_2_15`, p. 577-583 (folhas 14-20), conferido nas imagens.
+- «complurium exstitit causa maiorum» → «malorum» (impresso; o sentido «males» da tradução já estava certo).
+- «Eiusmodi damna inierunt» → «inferunt» (impresso); tradução: «causaram-nos os que insistem» → «causam os que insistem».
+- Conferem com o impresso: «Poenitentiam», «hominumve», «allati», «MDCCCLI» (1851), «c. 2, § 5» (nota 9), as demais correções antigas e todas as notas.
+- «die xxvi mensis Decembris an. MDCCCCV»: o impresso traz xxvi (erro do próprio impresso; o decreto é de 20/12/1905). Mantida a correção para «xx», como manda a § 1 das CONVENCOES. «saeculo XII» é o impresso.

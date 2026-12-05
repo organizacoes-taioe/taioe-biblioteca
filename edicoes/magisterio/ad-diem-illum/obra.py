@@ -19,13 +19,14 @@ META = {'id': 'ad-diem-illum',
                             'graças, e o dogma como escola de fé, de esperança e de caridade; no fim, o Papa '
                             'concede um jubileu extraordinário. O texto de base é o latim oficial, publicado '
                             'nas _Acta Sanctae Sedis_ (ASS 36 (1903-1904), p. 449-462), na transcrição do '
-                            'site da Santa Sé. A transcrição do site vem do mesmo reconhecimento de texto '
-                            'das _Acta_ e repete os erros dele; os evidentes (uns quinze) foram corrigidos '
-                            'pela gramática e pelos textos citados. As referências, que o site põe entre '
-                            'parênteses no corpo do texto, voltaram a ser notas, como nas _Acta_, numeradas '
-                            'em sequência. Duas correções mudam o sentido: no § 4 e no § 33, «o extremo dos '
-                            'males» e o «dilúvio de males» (_malorum_), onde o site tem _maiorum_; e no § '
-                            '15, não se encontra o Menino senão «com» Maria (_cum_), onde o site tem _eum_.\n'
+                            'site da Santa Sé. Tudo foi conferido com o fac-símile do volume. A transcrição '
+                            'do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros dele; '
+                            'os evidentes (uns quinze) foram corrigidos pela gramática e pelos textos '
+                            'citados. As referências, que o site põe entre parênteses no corpo do texto, '
+                            'voltaram a ser notas, como nas _Acta_, numeradas em sequência. Duas correções '
+                            'mudam o sentido: no § 4 e no § 33, «o extremo dos males» e o «dilúvio de males» '
+                            '(_malorum_), onde o site tem _maiorum_; e no § 15, não se encontra o Menino '
+                            'senão «com» Maria (_cum_), onde o site tem _eum_.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá, e as '
@@ -38,6 +39,10 @@ META = {'id': 'ad-diem-illum',
                         'url': 'https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_02021904_ad-diem-illum-laetissimum.html'},
                        {'nome': 'Acta Sanctae Sedis, ASS 36 (1903-1904), p. 449-462',
                         'url': 'https://www.vatican.va/archive/ass/documents/ASS-36-1903-4-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Sanctae Sedis, ASS 36 (1903-1904), p. 449-462',
+                        'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1903-1904_36',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['ad-diem-illum.txt'])]

@@ -324,3 +324,29 @@ referências, que o vatican.va põe entre parênteses no texto, voltaram a ser n
 1. As duas remissões «Cfr. Acta S. Sedis…» das ASS ficaram de fora (§ 1.1): confirmar.
 2. «1223» na nota 10 (§ 1.5): manter como no impresso ou pôr nota?
 3. Cabeçalho reorganizado pelo modelo da *Mortalium animos* (§ 1.1): confirmar.
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive `sim_acta-sanctae-sedis-ephemerides-romanae_1907_40` (microfilme com imagem das
+páginas), p. 593-650 (imagens conferidas), com o OCR independente do mesmo item e o dos exemplares Google
+`actasanctaesedi17popegoog` e `actasanctaesedi05unkngoog` (ASS 40). Comparação por script com as três leituras; cada
+divergência possível decidida na imagem. As 116 correções da § 1.3 e as lacunas da § 1.2 foram confirmadas pelas
+leituras independentes (nenhuma desfeita).
+
+Correções (original; a tradução só mudou no 4º item):
+- § 9 (p. 600): «Mira quidem» → «Mira *equidem*» (a tradução, «sem dúvida», serve às duas).
+- § 14 (p. 604): «nosse qui velit» → «nosse quis velit» (a tradução já dizia «alguém quiser saber»).
+- § 14 (p. 604): «in priva cuiusque hominis» → «in privata» (tradução igual).
+- § 17 (p. 607): «in se ipso» → «in se *ipse*» (impresso: «ipse», concordando com *homo*; tradução: «o homem não tolera em
+  si mesmo a dualidade» → «o próprio homem não tolera em si a dualidade»).
+- § 22 (p. 613): «praesentium vivat» → «praesentium vivit» (tradução igual: «revive»).
+- § 51 (p. 644): «libros ab quibuscumque damnatos» → «a quibuscumque» (tradução igual).
+- § 30 (p. 621): «aut criticem meram» → «criticen» (acusativo grego, como nas outras ocorrências; tradução igual).
+- § 43 (p. 638): «ephemerides» → «ephemeridas» (como impresso; tradução igual). A citação da *Officiorum* (art. 26,
+  p. 644) segue «ephemerides».
+
+Impresso com gralha, mantida a forma certa (decisão para o principal): «germem» (p. 628, § 35), «quam ob orthodoxorum»
+(p. 637, § 42; o texto do Concílio tem *ab*), «proihibitos» (p. 644, art. 26 citado), «quidquid omni genus» (p. 650, § 57).
+Grafia: o impresso escreve junto «nunquam/numquam» (nos dois sentidos, em todo o texto), «cummaxime», «quamquam»,
+«pessumdat», «usuvenit», «idipsum», «quamprimum», «abhinc», «propemodum», «quaquaversus», «praeterquamquod»,
+«praesetulerunt»; o documento segue a grafia do site. Pontuação: «historicam;» (p. 607), no site «:».

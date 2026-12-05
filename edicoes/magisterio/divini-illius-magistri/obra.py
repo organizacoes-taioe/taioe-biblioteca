@@ -15,7 +15,8 @@ META = {'id': 'divini-illius-magistri',
  'edicao': {'titulo': 'Sobre esta tradução',
             'apresentacao': '**O documento.** Carta encíclica de Pio XI, de 31 de dezembro de 1929. O texto '
                             'de base é o latim oficial, publicado nas _Acta Apostolicae Sedis_ (AAS 22 '
-                            '(1930), p. 49-86), na transcrição do site da Santa Sé.\n'
+                            '(1930), p. 49-86), na transcrição do site da Santa Sé. Tudo foi conferido com o '
+                            'fac-símile do volume.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá, e as '
@@ -28,6 +29,10 @@ META = {'id': 'divini-illius-magistri',
                         'url': 'https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_31121929_divini-illius-magistri.html'},
                        {'nome': 'Acta Apostolicae Sedis, AAS 22 (1930), p. 49-86',
                         'url': 'https://www.vatican.va/archive/aas/documents/AAS-22-1930-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Apostolicae Sedis, AAS 22 (1930), p. 49-86',
+                        'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1930-02-22_22_2',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['divini-illius-magistri.txt'])]

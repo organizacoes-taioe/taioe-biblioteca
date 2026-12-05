@@ -104,3 +104,15 @@ com o latim:
   São Gelásio) traduzidas do latim do documento. «Eucherius» = Santo Euquério de Lião. Os «...» das citações de
   Tertuliano são do documento.
 - O fecho dá a data romana (*decimo octavo kalendas septembris*); na tradução, «15 de agosto», como nos outros documentos.
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile: Archive `sim_acta-sanctae-sedis-ephemerides-romanae_1868_4` (ASS 4, microfilme), Appendix VIII, p. 336-345 (folhas 335-344). OCR do Archive conferido por script com o original; divergências possíveis decididas na imagem; as 34 notas conferidas nas imagens dos rodapés.
+- Correções (as ASS imprimem assim; nenhuma muda o sentido nem a tradução):
+  - § 11: «et cuniculis petitur» → «et in cuniculis petitur»
+  - § 11: «aperte iam et propalam» → «aperte et iam propalam» (antes mantido pela dúvida sobre o OCR; o impresso confirma)
+  - § 13: «esse se contra Christum, quia cum Christo non sunt» → «qui cum Christo non sunt»
+  - § 22: «debilis est et infirma» → «est atque infirma» (idem: o impresso confirma)
+- Mantidos contra o impresso, por erro evidente dele ou por concordarem o site e Bolduque: «quasque» (impresso «quosque»), «ali potius» (impresso «alii»), «regenerationem quamdam» (impresso «generationem quandam»), «putidissimo indifferentismi fonte» (impresso «putidissimi indifferentissimi»), «sibi quis blandiretur» (impresso «si quis»), «altitudinem» (impresso «multitudinem»), «sapientiae ducem» (impresso «sapientiae Deum»), «spectata virtus» (impresso «spectat»), «maxima fiducia» (impresso «maxime»).
+- Notas: o impresso traz «ep. 24» (nota 5, Celestino), «Act. Apost. 19» (nota 23, sem o segundo 19), «cap. 34» (nota 30, Tertuliano) e «B.M.V. 37» (nota 34); ficaram os números do site («ep. 21», «19, 19», «cap. 37», «§ 7»), que são os das obras citadas. Nota 10: o impresso diz «ep. ad Nepot. al. 24» (sem o número da carta); fica «ep. 2 ad Nepot. a. 1, 24».
+- Grafias do impresso não adotadas (o documento segue o site): «charissimi», «caeterum», «quandam», «exolvi», «misteriis».
+- «Hesterni» (§ 18) segue Bolduque; o impresso tem «Externi» (a decisão já registrada se mantém).

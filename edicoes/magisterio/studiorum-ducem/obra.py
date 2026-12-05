@@ -15,9 +15,10 @@ META = {'id': 'studiorum-ducem',
  'edicao': {'titulo': 'Sobre esta tradução',
             'apresentacao': '**O documento.** Carta encíclica de Pio XI, de 29 de junho de 1923. O texto de '
                             'base é o latim oficial, publicado nas _Acta Apostolicae Sedis_ (AAS 15 (1923), '
-                            'p. 309-326), na transcrição do site da Santa Sé. Os erros de digitalização do '
-                            'site (uns setenta) foram corrigidos pelas _Acta_, e por elas se juntaram três '
-                            'parágrafos que o site partia ao meio.\n'
+                            'p. 309-326), na transcrição do site da Santa Sé. Tudo foi conferido com o '
+                            'fac-símile do volume. Os erros de digitalização do site (uns setenta) foram '
+                            'corrigidos pelas _Acta_, e por elas se juntaram três parágrafos que o site '
+                            'partia ao meio.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá, e as '
@@ -31,6 +32,10 @@ META = {'id': 'studiorum-ducem',
                         'url': 'https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19230629_studiorum-ducem.html'},
                        {'nome': 'Acta Apostolicae Sedis, AAS 15 (1923), p. 309-326',
                         'url': 'https://www.vatican.va/archive/aas/documents/AAS-15-1923-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Apostolicae Sedis, AAS 15 (1923), p. 309-326',
+                        'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1923-07-05_15_7',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['studiorum-ducem.txt'])]

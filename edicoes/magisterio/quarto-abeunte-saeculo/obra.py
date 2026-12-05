@@ -39,6 +39,7 @@ META = {'id': 'quarto-abeunte-saeculo',
                         'url': 'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_16071892_quarto-abeunte-saeculo.html'},
                        {'nome': 'Acta Sanctae Sedis, ASS 25 (1892-1893), p. 3-7',
                         'url': 'https://www.vatican.va/archive/ass/documents/ASS-25-1892-93-ocr.pdf',
-                        'nota': 'o texto oficial, em fac-símile'}]}}
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'}]}}
 
 PARTES = [('', '', ['quarto-abeunte-saeculo.txt'])]

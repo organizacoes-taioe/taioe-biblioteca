@@ -70,3 +70,15 @@ Psalmum* 95, n. 5, e não do Tratado 120 sobre João; sem o texto à mão para c
 - Fórmula: *Rex esto*: «Sê Rei»; *ab utroque terrae vertice*: «de um polo ao outro da terra»; *ut brevi fiat unum
   ovile et unus pastor* (Jo 10, 16): «um só rebanho e um só pastor»; *per quod nobis parta salus*: «pelo qual nos
   veio a salvação».
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive `sim_acta-sanctae-sedis-ephemerides-romanae_1898-1899_31` (ASS 31, 1898-1899, microfilme
+com a imagem das páginas), pp. 646-652 (imagem n(p + 3)); comparação palavra a palavra com o `_djvu.txt` do item e
+decisão nas imagens (pp. 648 e 650). Acima, «OCR das ASS» e «também nas ASS» referiam-se ao PDF recomposto do vatican.va.
+
+- § 10 (p. 650): «Certissima incolumitati publicae firmamenta» → «incolumitatis» (genitivo, como no impresso: «as bases
+  da incolumidade pública»; a tradução «alicerces da segurança pública» já estava certa).
+- O impresso traz, sem erro, o que a seção 1 dava como erro «também das ASS»: «quid emerit? Videte», «malorum»
+  (§ 11), «3. p. q. 59. a. 4» (nota 10), «gratificari», «affectione»: eram erros só do site e do PDF recomposto, não
+  das ASS. Nada a mudar, pois o nosso texto já segue o impresso. Nada desfeito; o resto do original e as 13 notas conferem.

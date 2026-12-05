@@ -43,6 +43,7 @@ META = {'id': 'litteras-a-vobis',
                         'url': 'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_02071894_litteras-a-vobis.html'},
                        {'nome': 'Acta Sanctae Sedis, ASS 27 (1894-1895), p. 3-7',
                         'url': 'https://www.vatican.va/archive/ass/documents/ASS-27-1894-95-ocr.pdf',
-                        'nota': 'o texto oficial, em fac-símile'}]}}
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'}]}}
 
 PARTES = [('', '', ['litteras-a-vobis.txt'])]

@@ -267,3 +267,8 @@ mesóclise sem resultado; nenhuma « » restante.
 3. «PIUS PP. XI» no fecho, como pedido, ou «PIO PP. XI», como manda a tabela do CONVENCOES (§ 3) e como está
    no cabeçalho da parte a? Sugestão: uniformizar com o cabeçalho e com os outros documentos do Magistério.
 
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile: Internet Archive `sim_acta-apostolicae-sedis_1931-07-06_23_8` (AAS 23, n. 8, p. 285-312 = imagens n2-n29). Texto do `_djvu.txt` comparado palavra a palavra com o original (sem as marcas).
+- Nenhuma correção de palavra: as divergências foram ruído do OCR (acentos finais, «è» lido como «@», «più» como «pit», números de nota). As três escolhas «pelas AAS» do texto de base («espressa», «delle anime», «ignorazione») e o «II Cor.» das notas 4 e 10 coincidem com o impresso; nenhuma desfeita.
+- Diferenças só de grafia, mantidas como a decisão antiga (grafia do site): o impresso traz _principii_, _formola_, _sacrifizi_, _promove_, _contradizione_, _sovratutto_, _la Azione_, _de'_, _S._ onde o site tem _princìpi_, _formula_, _sacrifici_, _promuove_, _contraddizione_, _soprattutto_, _l'Azione_, _dei_, _San_.

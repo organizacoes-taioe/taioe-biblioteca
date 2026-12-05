@@ -40,6 +40,7 @@ META = {'id': 'vehementer-nos',
                         'url': 'https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_11021906_vehementer-nos.html'},
                        {'nome': 'Acta Sanctae Sedis, ASS 39 (1906), p. 3-16',
                         'url': 'https://www.vatican.va/archive/ass/documents/ASS-39-1906-ocr.pdf',
-                        'nota': 'o texto oficial, em fac-símile'}]}}
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'}]}}
 
 PARTES = [('', '', ['vehementer-nos.txt'])]

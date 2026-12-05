@@ -99,3 +99,17 @@ O *Magistério temático* (`conteudo/eixo-10-moral.md`) já tinha traduzido os �
 - _populari temperatum genere_ (§ 44): «uma constituição de forma popular».
 - § 45, «a não ser que … se disponha de outro modo»: alusão discreta ao _non expedit_ na Itália; sem
   explicação, como no original.
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile: ASS 20 (1887-1888), Internet Archive `sim_acta-sanctae-sedis-ephemerides-romanae_1887_20`, p. 593-613 (folhas 614-634), conferido nas imagens (texto e as 7 notas).
+- § 27: «eademque circumcisis undique difficultatibus» → «circumfusis» (impresso); a tradução («que a cercavam de todos os lados») já correspondia.
+- § 21: «Quae ut recta essent, veram esse oporteret» → «verum» (impresso; tradução inalterada: «fosse verdade»).
+- As ASS imprimem *confligere* (§ 18) e *confligitur* (§ 30): são o texto do impresso, e não correções nossas do site (que tinha *confugere*), portanto a nota acima sobre elas vale como está.
+- Erros do próprio impresso mantidos corrigidos (§ 1 das CONVENCOES): *opporteat*, *virissimum*, *vita extinguit* (→ *vitam*), *arrogari* (→ *arroget*), *Nullus tempus* (→ *Nullum*) e a nota 2 («n. 11» nas ASS, corrigido para 15).
+- Impresso diverge do nosso, mantido (corrigido por outra edição; sem decisão): *ullum quidem Ecclesia respuit … quoad plane* (§ 44; as ASS têm *ullum* e *quoad*; nós, *nullum* e *quod*) e *expeditur* (§ 43; nós, *expetitur*).
+
+## Segunda passada: palavras do impresso (05/12/2026)
+Conferidas na imagem (ASS 20, p. 613, folha n634):
+- § 44: «singula tamen vult, **quod** plane idem natura iubet» → «**quoad** plane idem» (impresso, sentido bom: «na medida em que»). Tradução: «como manda também claramente a natureza» → «na medida em que também a natureza claramente o manda».
+- § 44: o impresso tem «**ullum** quidem Ecclesia respuit»; mantido «nullum» (erro evidente do impresso: a frase diz que a Igreja não rejeita nenhuma forma; «ullum» sem negação inverteria o sentido).
+- § 43: o impresso tem «non illa **expeditur** immodica et vitiosa libertas»; mantido «expetitur» (erro evidente do impresso: *expeditur* não dá sentido; o contexto é «não se busca aquela liberdade imoderada, mas um alívio», *quaeritur*).

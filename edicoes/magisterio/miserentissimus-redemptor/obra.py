@@ -15,9 +15,10 @@ META = {'id': 'miserentissimus-redemptor',
  'edicao': {'titulo': 'Sobre esta tradução',
             'apresentacao': '**O documento.** Carta encíclica de Pio XI, de 8 de maio de 1928. O texto de '
                             'base é o latim oficial, publicado nas _Acta Apostolicae Sedis_ (AAS 20 (1928), '
-                            'p. 165-179), na transcrição do site da Santa Sé. Os erros de digitalização do '
-                            'site (uns oitenta) foram corrigidos pelas _Acta_, e também cinco referências '
-                            'bíblicas erradas das notas.\n'
+                            'p. 165-179), na transcrição do site da Santa Sé. Tudo foi conferido com o '
+                            'fac-símile do volume. Os erros de digitalização do site (uns oitenta) foram '
+                            'corrigidos pelas _Acta_, e também cinco referências bíblicas erradas das '
+                            'notas.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá, e as '
@@ -30,6 +31,10 @@ META = {'id': 'miserentissimus-redemptor',
                         'url': 'https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19280508_miserentissimus-redemptor.html'},
                        {'nome': 'Acta Apostolicae Sedis, AAS 20 (1928), p. 165-179',
                         'url': 'https://www.vatican.va/archive/aas/documents/AAS-20-1928-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Apostolicae Sedis, AAS 20 (1928), p. 165-179',
+                        'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1928-06-01_20_6',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['miserentissimus-redemptor.txt'])]

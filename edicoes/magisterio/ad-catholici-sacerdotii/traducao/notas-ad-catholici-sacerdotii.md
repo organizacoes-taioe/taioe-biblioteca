@@ -41,7 +41,7 @@ Lista completa das trocas feitas no texto do vatican.va (antes → depois):
 - «Borrorvaeus» → «Borromaeus»
 - «falli vescia» → «falli nescia»
 - «illuminai» → «illuminat»
-- «praepediretur» → «praepediatur»
+- «praepediretur» → «praepediatur» (desfeita em 05/12/2026: o impresso tem «praepediretur»)
 - «immoralemque» → «immortalemque»
 - «coércendam» → «coercendam»
 - «ìnvalescat» → «invalescat»
@@ -468,3 +468,19 @@ Lido com cuidado; o texto faz sentido de ponta a ponta, salvo um ponto:
 3. § 91, _Sacra Congregatio catholicis ritibus tuendis_: se se quiser marcar a perífrase, “a Sagrada Congregação
    encarregada dos ritos católicos”. Sugestão: “Sagrada Congregação dos Ritos”, o nome usual.
 
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile usado: Internet Archive, `sim_acta-apostolicae-sedis_1936-01-02_28_1` (AAS 28, n. 1, microfilme com imagem das
+páginas), p. 5-53 (inclusive a p. 35, que faltava no PDF recomposto). Corpo comparado por script com o OCR independente do
+item; as 171 notas, uma a uma, nas imagens.
+
+Correções (original; a tradução só onde dito):
+- § 24: «praepediatur!» → «praepediretur!» (impresso; a troca antiga partiu do OCR recomposto; sentido: não; tradução: sem mudança, «fosse impedido» já seguia o imperfeito).
+- Nota [53]: «ad 3» → «ad 2^m^» (impresso: Suppl., q. 36, a. 1, ad 2m; sentido: sim, para a referência; tradução: «ad 3» → «ad 2»).
+- Nota [137]: «2^a^ 2^ae^ … ad 3^ae^» → «2^a^-2^ae^ … ad 3^m^» (impresso; tradução: sem mudança).
+- Notas [2], [6]-[10]: «d.» → «d. d.» (o impresso tem «d. d.» nas cinco encíclicas e nos decretos); [7] ganhou o «Litt.» que faltava; vírgulas que não são do impresso saíram.
+- Notas [138] e [139]: «Dec.» → «dec.» (como no impresso).
+
+Mantido contra o impresso, de propósito (erros de impressão, já anotados): «quemadmodum» (§ 62; impresso «quemadomodum»),
+«catholicorum» (§ 63; impresso «catholioorum»); nota [72] «I Tim IV, 7» (impresso «IV, 8», como na [73]); nota [153] «Mt XIX, 21»
+(impresso «XIV, 21»). As outras referências corrigidas da lista acima (notas [3], [15], [37], [117], [131], [136], [156], [161]) conferem com o impresso.

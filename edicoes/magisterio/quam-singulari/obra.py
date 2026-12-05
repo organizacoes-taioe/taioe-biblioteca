@@ -16,13 +16,13 @@ META = {'id': 'quam-singulari',
             'apresentacao': '**O documento.** Decreto da Sagrada Congregação da Disciplina dos Sacramentos, '
                             'de 8 de agosto de 1910, aprovado por São Pio X, sobre a idade da primeira '
                             'confissão e da primeira comunhão. O texto de base é o latim oficial, publicado '
-                            'nas _Acta Apostolicae Sedis_ (AAS 2 (1910), p. 577-583), transcrito do PDF do '
-                            'volume (o site da Santa Sé não tem página com o texto). Os erros evidentes da '
-                            'leitura do PDF (OCR), uns quinze, foram corrigidos pela gramática e pelos '
-                            'textos citados; as notas, que nas _Acta_ recomeçam a cada página, vão numeradas '
-                            'em sequência. Num caso a correção muda o sentido: a data do decreto _Sacra '
-                            'Tridentina Synodus_, que o PDF dá como 26 de dezembro de 1905, é 20 de '
-                            'dezembro.\n'
+                            'nas _Acta Apostolicae Sedis_ (AAS 2 (1910), p. 577-583), transcrito da versão '
+                            'digital do volume no site da Santa Sé (o site não tem página com o texto). Tudo '
+                            'foi conferido com o fac-símile do volume. Os erros evidentes da leitura do PDF '
+                            '(OCR), uns quinze, foram corrigidos pela gramática e pelos textos citados; as '
+                            'notas, que nas _Acta_ recomeçam a cada página, vão numeradas em sequência. Num '
+                            'caso a correção muda o sentido: a data do decreto _Sacra Tridentina Synodus_, '
+                            'que o PDF dá como 26 de dezembro de 1905, é 20 de dezembro.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá, e as '
@@ -34,6 +34,10 @@ META = {'id': 'quam-singulari',
                             'texto latino junto da tradução.',
             'fontes': [{'nome': 'Acta Apostolicae Sedis, AAS 2 (1910), p. 577-583',
                         'url': 'https://www.vatican.va/archive/aas/documents/AAS-02-1910-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Apostolicae Sedis, AAS 2 (1910), p. 577-583',
+                        'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1910-08-15_2_15',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['quam-singulari.txt'])]

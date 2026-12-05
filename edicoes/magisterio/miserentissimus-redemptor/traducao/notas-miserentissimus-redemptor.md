@@ -50,3 +50,14 @@ abrangem dois parágrafos latinos cada).
   oitava»; _Angelicus_: «o Doutor Angélico»; _increatus Amor_: «Amor incriado».
 - _chirographum decreti_ (Cl 2,14): «o escrito do decreto».
 - Leão XIII, _Annum Sacrum_, e Santo Agostinho: traduzidos do latim do documento.
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive `sim_acta-apostolicae-sedis_1928-06-01_20_6` (AAS 20, n. 6, microfilme com imagem das
+páginas), p. 165-179 (a imagem da página p é a `n` = p − 161). Comparação palavra a palavra com o OCR independente
+do item; as 55 notas conferidas nas imagens (cada página impressa recomeça a numeração).
+
+- Nenhuma correção nova; nenhuma antiga desfeita. Todas as correções acima coincidem com o impresso.
+- Impresso e mantido: «iuventutis christiane educandae», «impiorum» (§ 5), notas 1 («XXVIII, 30» impresso; 20 é
+  correção nossa), 5 («Gen., II, 14» impresso; IX), 12 («Is., V, 3; IV, 5» impresso) e 53 («Ps. 19, 10» impresso):
+  as quatro últimas ficam como corrigidas acima, por razão de conteúdo (não por leitura do impresso).

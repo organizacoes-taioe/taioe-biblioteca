@@ -89,3 +89,21 @@ assumir, sem prévia licença dos Ordinários, a direção de jornais ou de folh
   (*religio* = escrúpulo de consciência).
 - Art. 30, *Penes quos potestas sit… ex iis liquet, quae supra (n. 7) statuta sunt*: «Quem tem o poder… vê-se pelo
   que acima (n. 7) se estabeleceu». O «(n. 7)» e o «(n. 5)» do art. 8 são do próprio texto.
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símiles (Internet Archive, microfilme com imagem das páginas): ASS 29, `sim_acta-sanctae-sedis-ephemerides-romanae_1896-1897_29`,
+p. 388-400, e a reimpressão, ASS 30, `sim_acta-sanctae-sedis-ephemerides-romanae_1897-1898_30`, p. 39-53; com o OCR dos
+dois itens e o dos exemplares `actasanctaesedis0029vict` e `actasanctaesedis0030vari`. Comparação por script com as
+quatro leituras; imagens conferidas onde as duas impressões diferem. Nenhuma palavra do original estava errada: cada
+palavra tem apoio numa das duas impressões (nenhuma correção).
+
+Esclarecimentos sobre a § 1 (as leituras acima estão certas, mas as justificativas partiam do OCR recomposto):
+- Os «erros de digitalização do site» (*servatur*, *Wielen*, *no vari*, *neri*, *denuncian tium* etc.) são do texto do
+  site e não da impressão da ASS 30, que traz as mesmas formas certas da ASS 29 (*intemperantia*, *novari*, *fieri*,
+  *profitebantur,* sem ponto antes de *Episcoporum* na ASS 30, que o original põe como na ASS 29).
+- Art. 8, *Interdicuntur*: é também a leitura **impressa** da ASS 30 (p. 45); a reimpressão não tem *Interdicitur*.
+- *impune serperent* (2º parágrafo) é de fato só da ASS 29 (p. 389); a ASS 30 (p. 40) não tem *impune*.
+- Onde a ASS 30 imprime outra forma, o original segue a ASS 30, salvo *Wiclefi* (ASS 29; a ASS 30 imprime *Wicleffi*),
+  e o fecho: a ASS 29 imprime «omnipotentis» e «VIII Kal. Februarias», e o original traz «Omnipotentis» e «Kalendas»,
+  como a ASS 30.

@@ -33,8 +33,7 @@
 - «admistranda» → «administranda» (§ 11); «sapientissimis Pontifex» → «sapientissimus» (§ 12);
   «díceres» → «diceres» (§ 12).
 - Isaías 55, 10 (§ 14): «inebriai» → «inebriat»; «dat semen ser enti, ei panem» → «dat semen serenti,
-  et panem» (Vulgata). Mantido «egreditur», que as ASS e o site trazem (a Vulgata tem «egredietur»;
-  não é erro evidente da leitura).
+  et panem» (Vulgata). (A leitura «egreditur» do PDF foi corrigida em 05/12/2026 para «egredietur», que é o impresso e a Vulgata.)
 - «in eum? (Ioan. IX, 36)»: ASS «in eum f ,» → «in eum?» (§ 15).
 - «pène» → «pene»; «oersólvi» → «persolvi» (ASS; o site já corrige); «scrir bebat» → «scribebat» (§ 16).
 - «institutum (Constit. Etsi minime, 13) vigeat» → vírgula depois da chamada (§ 17).
@@ -46,7 +45,7 @@
   «Moral. 1. xvir» → «Moral. l. XVII»; «Malach. rr» → «II»; «Matth, xviir» → «XVIII».
 - Não corrigido: «Nolimus porro, ne…» (§ 26; esperava-se «Nolumus»; o sentido é o mesmo);
   «quo quis rudiores nactus sit auditores… accommodent» (§ 26; plural depois de «quis»);
-  «obscoenis voluntatibus» (§ 15; «desejos obscenos»); «id aetatis» (§ 16, «nesta época»).
+  «id aetatis» (§ 16, «nesta época»).
 - Itálicos: os do site, mais dois que as ASS têm e o site perdeu: «in parabolis ad turbas et sine
   parabolis non loquebatur eis» e a frase de São Gregório (§ 25).
 
@@ -81,3 +80,11 @@
 - III, «ut sancte sancta primum de altari libent»: «que, pela primeira vez, recebam santamente do altar as
   coisas santas» (a primeira comunhão, sem nomeá-la, como o latim).
 - § 9, o Pontifical: «sint providi cooperatores ordinis nostri…» em terceira pessoa, como no latim.
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile: ASS 37 (1904-1905), Internet Archive `sim_acta-sanctae-sedis-ephemerides-romanae_1904-1905_37`, p. 613-625 (folhas 620-632), conferido nas imagens (texto e as 29 notas).
+- § 21: «praeceptionibus et notationibus adulescentulos et adulescentulas» → «hortationibus adolescentulos et adolescentulas» (impresso); tradução: «ensinamentos e avisos» → «ensinamentos e exortações».
+- § 15: «obscoenis voluntatibus» → «voluptatibus» (impresso); tradução: «desejos obscenos» → «prazeres obscenos».
+- § 14: «quod egreditur» → «egredietur» (impresso; Vulgata); tradução: «que sai» → «que sairá».
+- Erro do próprio impresso mantido corrigido: nota 6 («Ps. IV, 6» → 7). Conferem as demais correções antigas e as 29 notas (a nota 5, «Ib., 15 ss.», é mesmo a nota 3 da página).
+- Impresso diverge, mantido como está (não é erro evidente): *Nolimus*, *quo quis rudiores nactus sit*, *id aetatis*.

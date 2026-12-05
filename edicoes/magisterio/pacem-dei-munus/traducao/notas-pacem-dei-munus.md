@@ -165,3 +165,20 @@ Mantido como está nas duas fontes: o *nos* minúsculo em «urget nos ut» (§ 3
 - *consociatio* (dos Estados, dos povos) → «associação».
 - *foedus* (entre nações) → «aliança»; *pacis foedera* → «tratados de paz».
 - *civilis principatus* (da Sé Apostólica) → «principado civil», com minúscula.
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive `sim_acta-apostolicae-sedis_1920-06-01_12_6` (AAS 12, n. 6, microfilme com imagem das
+páginas), p. 209-218 (a imagem da página p é a `n` = p − 209). Comparação por script com o OCR independente do item;
+divergências e as 24 notas decididas nas imagens. (A nota acima, de que o texto do site «vem do mesmo OCR das AAS»,
+vale para o PDF recomposto; o fac-símile mostra erros que ele e o site tinham em comum.)
+
+- § 2 (p. 210): *aditum iamiamque patefacere* → *aditum ianuamque patefacere* (impresso). Muda o sentido.
+  Tradução: «abrir sem demora aos homens … o acesso a uma paz» → «abrir aos homens … o acesso e a porta de uma paz».
+- § 6 (p. 211): *Bene autem monitis exsequebantur* → *obsequebantur* (impresso). Tradução: «cumpriam fielmente os
+  avisos» → «obedeciam fielmente aos avisos» (sentido quase igual).
+- § 16 (p. 215): *excultorum gentium* → *excultarum gentium* (impresso; concorda com *gentium*). Tradução inalterada.
+- § 17 (p. 216): *cum libera potestate, sui territorii* → *sua territorii* (impresso). Tradução inalterada.
+- Mantidas, embora o impresso difira (correções gramaticais já listadas acima): § 13 *indicent* (impresso *indicant*)
+  e *Eccelesia* (nota 21, erro tipográfico impresso). Nota 14 e 21: o impresso não põe «Cf. AUGUSTINUS» na 14 nem «lib.».
+- Datas e as 24 notas: conferidas, iguais ao impresso (*XXIII maii*, p. 218).

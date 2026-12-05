@@ -16,9 +16,10 @@ META = {'id': 'lacrimabili-statu',
             'apresentacao': '**O documento.** Carta encíclica de São Pio X aos arcebispos e bispos da '
                             'América Latina, de 7 de junho de 1912, sobre a condição dos índios. O texto de '
                             'base é o latim oficial, publicado nas _Acta Apostolicae Sedis_ (AAS 4 (1912), '
-                            'p. 521-525), transcrito do PDF do volume (o site da Santa Sé não tem página com '
-                            'o texto). Os erros evidentes da leitura do PDF (OCR), uma dúzia, foram '
-                            'corrigidos pela gramática; nenhum muda o sentido.\n'
+                            'p. 521-525), transcrito da versão digital do volume no site da Santa Sé (o site '
+                            'não tem página com o texto). Tudo foi conferido com o fac-símile do volume. Os '
+                            'erros evidentes da leitura do PDF (OCR), uma dúzia, foram corrigidos pela '
+                            'gramática; nenhum muda o sentido.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá. A '
@@ -29,6 +30,10 @@ META = {'id': 'lacrimabili-statu',
                             'texto latino junto da tradução.',
             'fontes': [{'nome': 'Acta Apostolicae Sedis, AAS 4 (1912), p. 521-525',
                         'url': 'https://www.vatican.va/archive/aas/documents/AAS-04-1912-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Apostolicae Sedis, AAS 4 (1912), p. 521-525',
+                        'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1912-08-16_4_15',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['lacrimabili-statu.txt'])]

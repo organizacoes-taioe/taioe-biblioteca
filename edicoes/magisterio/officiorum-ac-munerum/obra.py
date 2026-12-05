@@ -22,15 +22,15 @@ META = {'id': 'officiorum-ac-munerum',
                             'penas. Os _Decretos_ vieram à frente do novo Índice dos livros proibidos, '
                             'publicado em 1900, e valeram até o Código de Direito Canônico de 1917. O texto '
                             'de base é o latim oficial, publicado nas _Acta Sanctae Sedis_ (ASS 29 '
-                            '(1896-1897), p. 388-400), na transcrição do site da Santa Sé. O site reproduz o '
-                            'texto como as _Acta_ o reimprimiram no volume seguinte (ASS 30, p. 39-53, com o '
-                            'comentário de J. Pennacchi, cujas notas ficaram de fora), que corrige alguns '
-                            'descuidos da primeira impressão; foi conferido com esta, cuja divisão em '
-                            'parágrafos e cujas assinaturas seguimos. Os erros de digitalização do site (uma '
-                            'dúzia) foram corrigidos pela primeira impressão, de onde voltaram também duas '
-                            'leituras dela: _impune_ («impunemente», que falta na reimpressão) e, no artigo '
-                            '8, _Interdicuntur_ («proíbem-se»), onde a reimpressão tem _Interdicitur_. '
-                            'Nenhuma correção muda o sentido.\n'
+                            '(1896-1897), p. 388-400), na transcrição do site da Santa Sé. Tudo foi '
+                            'conferido com o fac-símile do volume. O site reproduz o texto como as _Acta_ o '
+                            'reimprimiram no volume seguinte (ASS 30, p. 39-53, com o comentário de J. '
+                            'Pennacchi, cujas notas ficaram de fora), que corrige alguns descuidos da '
+                            'primeira impressão; foi conferido com esta, cuja divisão em parágrafos e cujas '
+                            'assinaturas seguimos. Os erros de digitalização do site (uma dúzia) foram '
+                            'corrigidos pelas _Acta_, e voltou também uma leitura só da primeira impressão: '
+                            '_impune_ («impunemente», que falta na reimpressão). Nenhuma correção muda o '
+                            'sentido.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá. Os '
@@ -44,6 +44,10 @@ META = {'id': 'officiorum-ac-munerum',
                         'url': 'https://www.vatican.va/content/leo-xiii/la/apost_constitutions/documents/hf_l-xiii_apc_18970125_officiorum-ac-munerum.html'},
                        {'nome': 'Acta Sanctae Sedis, ASS 29 (1896-1897), p. 388-400',
                         'url': 'https://www.vatican.va/archive/ass/documents/ASS-29-1896-97-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Sanctae Sedis, ASS 29 (1896-1897), p. 388-400',
+                        'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1896-1897_29',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['officiorum-ac-munerum.txt'])]

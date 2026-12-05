@@ -15,10 +15,10 @@ META = {'id': 'casti-connubii',
  'edicao': {'titulo': 'Sobre esta tradução',
             'apresentacao': '**O documento.** Carta encíclica de Pio XI, de 31 de dezembro de 1930. O texto '
                             'de base é o latim oficial, publicado nas _Acta Apostolicae Sedis_ (AAS 22 '
-                            '(1930), p. 539-592), na transcrição do site da Santa Sé. Os erros de '
-                            'digitalização do site (mais de sessenta) foram corrigidos pelas _Acta_, cuja '
-                            'divisão em parágrafos seguimos; também por elas se acertaram as chamadas de '
-                            'nota que o site trocava.\n'
+                            '(1930), p. 539-592), na transcrição do site da Santa Sé. Tudo foi conferido com '
+                            'o fac-símile do volume. Os erros de digitalização do site (mais de sessenta) '
+                            'foram corrigidos pelas _Acta_, cuja divisão em parágrafos seguimos; também por '
+                            'elas se acertaram as chamadas de nota que o site trocava.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá, e as '
@@ -31,6 +31,10 @@ META = {'id': 'casti-connubii',
                         'url': 'https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19301231_casti-connubii.html'},
                        {'nome': 'Acta Apostolicae Sedis, AAS 22 (1930), p. 539-592',
                         'url': 'https://www.vatican.va/archive/aas/documents/AAS-22-1930-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Apostolicae Sedis, AAS 22 (1930), p. 539-592',
+                        'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1930-12-31_22_13',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['casti-connubii.txt'])]

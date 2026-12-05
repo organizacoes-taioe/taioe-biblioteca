@@ -45,3 +45,10 @@ referência dos outros documentos). Parágrafos pelas AAS: o site partia em trê
   do latim do documento. Títulos das obras de Santo Tomás nas notas em português (_Suma contra os
   gentios_, _Questões quodlibetais_, _Questões disputadas sobre a verdade_, _Comentário à Ética_).
 - Na oração, o «tu» latino vai em «vós», como no Miserentissimus Redemptor.
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive `sim_acta-apostolicae-sedis_1923-07-05_15_7` (AAS 15, n. 7, microfilme com a imagem), p. 309-326.
+Texto e notas comparados, por script, com o OCR independente do Archive; as divergências restantes são todas erro desse
+OCR (a arroba no lugar de «a», letras coladas, numerais romanos), e as notas 1-6, que o OCR lê mal, foram conferidas na imagem.
+Nenhuma correção nova; nenhuma correção antiga desfeita: todas as da lista acima conferem com o impresso.

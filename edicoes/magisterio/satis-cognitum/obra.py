@@ -20,14 +20,13 @@ META = {'id': 'satis-cognitum',
                             'sucessores, os Romanos Pontífices, a quem estão sujeitos os bispos, cada um e '
                             'todos juntos. No fim, o Papa chama à unidade os cristãos separados e todos os '
                             'que creem em Deus. O texto de base é o latim oficial, publicado nas _Acta '
-                            'Sanctae Sedis_ (ASS 28 (1895-1896), p. 708-739), transcrito do PDF do volume (o '
-                            'site da Santa Sé não tem página com o texto). Os erros evidentes da leitura do '
-                            'PDF (OCR), mais de cem, foram corrigidos pela gramática e pelos textos citados; '
-                            'os parágrafos e os itálicos são os das _Acta_, e as notas, que nelas recomeçam '
-                            'a cada página, vão numeradas em sequência. Uma correção é conjectura nossa: no '
-                            '§ 10, os bens imortais «mais excelentes» (_praestabiliora_) que as coisas '
-                            'perecíveis, onde o PDF tem _praestabilem_, que não concorda com nada; e duas '
-                            'referências erradas das notas foram corrigidas (notas 30 e 42).\n'
+                            'Sanctae Sedis_ (ASS 28 (1895-1896), p. 708-739), transcrito da versão digital '
+                            'do volume no site da Santa Sé (o site não tem página com o texto). Tudo foi '
+                            'conferido com o fac-símile do volume. Os erros evidentes da leitura do PDF '
+                            '(OCR), mais de cem, foram corrigidos pela gramática e pelos textos citados; os '
+                            'parágrafos e os itálicos são os das _Acta_, e as notas, que nelas recomeçam a '
+                            'cada página, vão numeradas em sequência. Duas referências erradas das notas '
+                            'foram corrigidas (notas 30 e 42).\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá, e as '
@@ -38,6 +37,10 @@ META = {'id': 'satis-cognitum',
                             'texto latino junto da tradução.',
             'fontes': [{'nome': 'Acta Sanctae Sedis, ASS 28 (1895-1896), p. 708-739',
                         'url': 'https://www.vatican.va/archive/ass/documents/ASS-28-1895-96-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Sanctae Sedis, ASS 28 (1895-1896), p. 708-739',
+                        'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1895-1896_28',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['satis-cognitum.txt'])]

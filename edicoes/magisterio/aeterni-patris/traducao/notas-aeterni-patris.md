@@ -94,9 +94,8 @@ Pelas *Acta Leonis* (AL), pela gramática e pelos textos citados.
 | *scriptio*; *interponile*; *celestium* | *scriptioni*; *interponite*; *caelestium* | AL |
 | itálicos quebrados (§§ 2, 4, 10, 17, 23) | acertados pelas ASS | a citação de Beza vai inteira em itálico |
 
-**Ficaram as ASS** onde as *Acta Leonis* divergem mas as duas leituras servem: *progignit* (AL *progignet*), *scholae
-Alexandriae* (AL *Alexandrinae*), *scripta* (AL *scripto*), *Hic quidem* (AL *Ille*), *et testimonium non inane* (AL
-*sed*), *adiecerunt* (AL *adiecerint*), *ineptiis* (AL *ineptis*), *Coimbricensem* (AL *Conimbricensem*). Também
+**Ficaram as ASS** onde as *Acta Leonis* divergem mas as duas leituras servem: *scripta* (AL *scripto*), *et testimonium non inane* (AL
+*sed*), *ineptiis* (AL *ineptis*), *Coimbricensem* (AL *Conimbricensem*). Também
 ficaram, por estarem nas duas, *vigilati labores* e *communia cepta*.
 
 ## 2. Trechos já traduzidos e coerência com outras obras
@@ -129,3 +128,13 @@ ficaram, por estarem nas duas, *vigilati labores* e *communia cepta*.
 - *plenoque ore … ut idem ipse fatetur* (§ 11): «como ele mesmo o confessa abertamente».
 - Escritura como o documento a cita (Vulgata): *Deus scientiarum* (1Sm II, 3, na Vulgata *I Reg.*), *non improperat*
   («não censura»).
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile usado: Internet Archive, `sim_acta-sanctae-sedis-ephemerides-romanae_1879_12` (ASS 12; as p. 97-115 são as folhas 96-114 do item). O texto do site/PDF recomposto foi comparado palavra a palavra com o OCR independente do item; o resto é ruído do OCR. As correções antigas «AL» conferem com o impresso das ASS (inclusive famulari, invictamque, utilitatemque).
+- Correções pelo impresso das ASS (a seção «Ficaram as ASS» acima estava errada nestes quatro, que o PDF recomposto trazia diferente):
+  - § 4 (p. 98): *progignit* → *progignet*; tradução «produz» → «produzirá».
+  - § 14 (p. 106): *scholae Alexandriae* → *scholae Alexandrinae*; tradução «escola de Alexandria» → «escola alexandrina».
+  - § 17 (p. 108): *Hic quidem ingenio docilis* → *Ille quidem*; tradução inalterada.
+  - § 25 (p. 112): *adiecerunt* → *adiecerint*; tradução inalterada.
+- Não alterados (impresso das ASS com erro evidente; fica a correção pelas AL): *Praedecessoris* (p. 109), *Venerabile Fratres* (p. 112).
+- Dúvida: nota 8, citação de Inocêncio VI: as ASS imprimem «qui eam tenuerint, inveniatur»; mantido *inveniantur* (AL).

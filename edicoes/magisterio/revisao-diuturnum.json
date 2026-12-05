@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-diuturnum",
+ "rotulo": "Diuturnum Illud (Leão XIII, 1881)",
+ "url": "/biblioteca/igreja-catolica/diuturnum/",
+ "escolhas": [
+  {
+   "id": "potestas",
+   "titulo": "Em todo o texto, *potestas* (Rm 13 incluído): «poder» ou «potestade»?",
+   "ref": "§ 9-14",
+   "contexto": "A encíclica gira em torno de *potestas* (o poder que vem de Deus, e não é senão de Deus). No trecho de São Paulo, a Vulgata diz «omnis anima potestatibus sublimioribus subdita sit: non est enim potestas nisi a Deo». O *Magistério temático*, que traduziu este trecho, tem «potestades»; o resto do texto, e a tabela das convenções, pedem «poder». Hoje no texto: «aos poderes superiores… não há poder senão de Deus».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«poder», como está",
+     "nota": "Uma palavra só para a *potestas* do Papa e para a de Paulo, de modo que o leitor veja que é a mesma doutrina; é a tradução corrente do trecho.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«potestade», como no Magistério temático",
+     "nota": "Decalque do latim, de sabor antigo, que combina com «potestades superiores» de algumas traduções da Vulgata; mas fica estranho no resto do texto, e hoje soa só a «potestades» dos coros angélicos."
+    },
+    {
+     "id": "c",
+     "texto": "«poder» no texto do Papa e «potestade» só na citação de Rm 13",
+     "nota": "Guarda a cor da citação, mas desfaz o fio que liga a prova de Paulo à tese do Papa."
+    }
+   ]
+  },
+  {
+   "id": "principes",
+   "titulo": "No texto do Papa, *princeps*, *principes*: «governante(s)» ou «príncipe(s)»?",
+   "ref": "§ 1-28",
+   "contexto": "O Papa fala de quem exerce o poder em qualquer forma de governo, e logo de imperadores, reis e governos republicanos (§ 7: «o governo de um só ou de vários»). *Princeps* é o termo geral; «príncipe» hoje lembra primeiro o filho do rei, e o *Magistério temático* usa «príncipe». Nas citações da Escritura e dos Padres (Pr 8, 15; Tt 3, 1) fica «príncipes», como diz o texto citado. Hoje no texto: «governante(s)» na fala do Papa.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«governante(s)», como está",
+     "nota": "Diz o que o Papa quer dizer (qualquer que exerça o poder, rei ou outro) e é o termo fixado nas convenções; «príncipes» fica só nas citações.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«príncipe(s)», como no Magistério temático",
+     "nota": "Fiel à palavra do latim e à linguagem da época; mas, repetida dezenas de vezes, suscita o sentido de «filho do rei» e não serve para o governo de vários."
+    }
+   ]
+  }
+ ]
+}

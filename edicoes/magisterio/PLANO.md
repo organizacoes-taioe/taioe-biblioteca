@@ -211,6 +211,26 @@ francês (`'fr'` em `ADJETIVO`). Na reserva, os próximos são *Sapientiae Chris
 | *Quarto Abeunte Saeculo* | Leão XIII | 1892 | latim | ~1,5 mil | pronto |
 | *Au Milieu des Sollicitudes* | Leão XIII | 1892 | francês | ~5,4 mil | pronto (palavras das ASS, grafia do site) |
 
+## Pedidos de 05/12
+
+Os 10 seguintes da reserva (branch `pedido-sapientiae-christianae`, brief em `/mnt/arquivos/claude-tmp/magisterio-0512/`),
+os primeiros conferidos só no fac-símile verdadeiro (Internet Archive), com a entrada em `FACSIMILE`, e com uma releitura
+inteira de cada tradução por outro agente. Duas decisões de cada. Na reserva, os próximos são *Ex Quo Singulari* (1742),
+*In Eminenti* (1738), *Cum Occasione* (1653), *Quo Primum* e *Regnans in Excelsis* (1570) e as sessões de Trento.
+
+| documento | papa | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Sapientiae Christianae* | Leão XIII | 1890 | latim | ~6,5 mil | pronto (~40 erros do site) |
+| *Quamquam Pluries* | Leão XIII | 1889 | latim | ~1,6 mil | pronto (sem a oração a São José, impressa à parte) |
+| *Supremi Apostolatus Officio* | Leão XIII | 1883 | latim | ~1,9 mil | pronto (sem latim no site: das imagens das ASS 16) |
+| *Diuturnum Illud* | Leão XIII | 1881 | latim | ~3,9 mil | pronto |
+| *Quod Apostolici Muneris* | Leão XIII | 1878 | latim | ~2,9 mil | pronto (notas e parágrafos das ASS) |
+| *Tuas Libenter* | Pio IX | 1863 | latim | ~2,1 mil | pronto (_Pii IX Acta_ I/3; três emendas pela ed. de 1865) |
+| *Quanto Conficiamur Moerore* | Pio IX | 1863 | latim | ~2,7 mil | pronto (_Pii IX Acta_ I/3) |
+| *Singulari Nos* | Gregório XVI | 1834 | latim | ~1,3 mil | pronto (_Acta Gregorii XVI_ I) |
+| *Providas Romanorum* | Bento XIV | 1751 | latim | ~2,1 mil | pronto (_Bullarium_ III, Veneza; com a *In Eminenti* dentro) |
+| *Quod Aliquantum* | Pio VI | 1791 | latim | ~14 mil | pronto (impressão de 1791, BSB; 117 notas) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

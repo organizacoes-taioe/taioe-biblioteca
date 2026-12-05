@@ -381,6 +381,44 @@ DOCS = {
         'Carta encíclica', 'Leão XIII', '16 de fevereiro de 1892', 1892, 'francês', 'fr', 'ASS 24 (1891-1892), p. 519-529',
         'https://www.vatican.va/content/leo-xiii/fr/encyclicals/documents/hf_l-xiii_enc_16021892_au-milieu-des-sollicitudes.html',
         'https://archive.org/details/actasanctaesedis0024vict/page/n522/mode/2up'),
+    'sapientiae-christianae': ('Sapientiae Christianae', 'Sobre os principais deveres dos cidadãos cristãos', 'Carta encíclica',
+        'Leão XIII', '10 de janeiro de 1890', 1890, 'latim', 'la', 'ASS 22 (1889-1890), p. 385-405',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_10011890_sapientiae-christianae.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-22-1889-90-ocr.pdf'),
+    'quamquam-pluries': ('Quamquam Pluries', 'Sobre a devoção a São José', 'Carta encíclica', 'Leão XIII',
+        '15 de agosto de 1889', 1889, 'latim', 'la', 'ASS 22 (1889-1890), p. 65-69',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_15081889_quamquam-pluries.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-22-1889-90-ocr.pdf'),
+    'supremi-apostolatus-officio': ('Supremi Apostolatus Officio', 'Sobre o Rosário', 'Carta encíclica', 'Leão XIII',
+        '1º de setembro de 1883', 1883, 'latim', 'la', 'ASS 16 (1883-1884), p. 143-148',
+        None,
+        'https://www.vatican.va/archive/ass/documents/ASS-16-1883-84-1-576+supplemento-17-96-ocr.pdf'),
+    'diuturnum': ('Diuturnum Illud', 'Sobre a origem do poder civil', 'Carta encíclica', 'Leão XIII',
+        '29 de junho de 1881', 1881, 'latim', 'la', 'ASS 14 (1881), p. 3-14',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_29061881_diuturnum.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-14-1881-ocr.pdf'),
+    'quod-apostolici-muneris': ('Quod Apostolici Muneris', 'Sobre o socialismo, o comunismo e o niilismo', 'Carta encíclica',
+        'Leão XIII', '28 de dezembro de 1878', 1878, 'latim', 'la', 'ASS 11 (1878), p. 372-379',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_28121878_quod-apostolici-muneris.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-11-1878-ocr.pdf'),
+    'tuas-libenter': ('Tuas Libenter', 'Sobre a teologia e o magistério da Igreja', 'Carta', 'Pio IX',
+        '21 de dezembro de 1863', 1863, 'latim', 'la', 'Pii IX Pontificis Maximi Acta, pars I, vol. 3, p. 636-645',
+        'https://www.vatican.va/content/pius-ix/la/documents/epistola-tuas-libenter-21-decembris-1863.html',
+        'https://archive.org/details/piiixpontificis00ixgoog'),
+    'quanto-conficiamur': ('Quanto Conficiamur Moerore', 'Sobre os males da Igreja na Itália e o indiferentismo',
+        'Carta encíclica', 'Pio IX', '10 de agosto de 1863', 1863, 'latim', 'la',
+        'Pii IX Pontificis Maximi Acta, pars I, vol. 3, p. 609-621', None,
+        'https://archive.org/details/piiixpontificis00ixgoog'),
+    'singulari-nos': ('Singulari Nos', 'Contra os erros de Lamennais', 'Carta encíclica', 'Gregório XVI',
+        '25 de junho de 1834', 1834, 'latim', 'la', 'vol. 1 (1901), n. CCCLI, p. 433-434', None,
+        'https://archive.org/details/actagregoriipapa0001vinc'),
+    'providas-romanorum': ('Providas Romanorum', 'Sobre a maçonaria', 'Constituição apostólica', 'Bento XIV',
+        '18 de março de 1751', 1751, 'latim', 'la', 'Bullarium, t. III (Veneza, 1754), const. XLVII, p. 214-216', None,
+        'https://archive.org/details/bub_gb_utWTk6mywSIC'),
+    'quod-aliquantum': ('Quod Aliquantum', 'Sobre a Constituição Civil do Clero', 'Breve', 'Pio VI',
+        '10 de março de 1791', 1791, 'latim', 'la',
+        'Breve Summi Pontificis Pii VI. ad E. S. R. Eccles. Cardinalem de la Rochefoucault…, s. l., 1791', None,
+        'https://archive.org/details/10543872bsb'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -726,6 +764,62 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
           'url': 'https://archive.org/details/gri_33125010892988', 'nota': 'a edição usada na conferência da sentença'},
          {'nome': 'W. Bright, The Canons of the First Four General Councils (Oxford, 1880)',
           'url': 'https://archive.org/details/canonsoffirstfou00oxfouoft', 'nota': 'a edição usada na conferência do decreto'}]),
+    'supremi-apostolatus-officio': (
+        'O texto de base é o latim oficial, publicado nas _Acta Sanctae Sedis_ (vol. 16, 1883-1884, p. 143-148), '
+        'transcrito das imagens das páginas impressas (o site da Santa Sé não tem o texto latino, só o inglês e o '
+        'italiano). ',
+        [{'nome': 'Acta Sanctae Sedis, vol. 16 (1883-1884), p. 143-148',
+          'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1883-1884_16',
+          'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Acta Sanctae Sedis, vol. 16 (1883-1884), p. 143-148',
+          'url': 'https://www.vatican.va/archive/ass/documents/ASS-16-1883-84-1-576+supplemento-17-96-ocr.pdf',
+          'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a imagem das páginas)'}]),
+    'tuas-libenter': (
+        'O texto de base é o latim dos _Pii IX Pontificis Maximi Acta_ (parte I, vol. 3, Roma, p. 636-645), '
+        'transcrito das imagens do volume e conferido com o texto latino do site da Santa Sé, com as _Acta Sanctae '
+        'Sedis_ (vol. 8, 1874-1875) e com a edição romana de 1865 (_Acta SS. D. N. Pii PP. IX_). ',
+        [{'nome': 'Pii IX Pontificis Maximi Acta, pars I, vol. 3, p. 636-645',
+          'url': 'https://archive.org/details/piiixpontificis00ixgoog', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Site da Santa Sé, texto em latim',
+          'url': 'https://www.vatican.va/content/pius-ix/la/documents/epistola-tuas-libenter-21-decembris-1863.html',
+          'nota': 'o texto do Denzinger, usado na conferência'},
+         {'nome': 'Acta Sanctae Sedis, vol. 8 (1874-1875), p. 436-442',
+          'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1874-1875_8',
+          'nota': 'a carta reimpressa, em fac-símile'},
+         {'nome': 'Acta SS. D. N. Pii PP. IX ex quibus excerptus est Syllabus (Roma, 1865), p. 242-248',
+          'url': 'https://archive.org/details/actassdnpiippixe00romeuoft',
+          'nota': 'a edição usada na conferência'}]),
+    'quanto-conficiamur': (
+        'O texto de base é o latim dos _Pii IX Pontificis Maximi Acta_ (parte I, vol. 3, Roma, p. 609-621), '
+        'transcrito das imagens do volume (o site da Santa Sé só tem a encíclica em italiano) e conferido com a '
+        'edição romana de 1865 (_Acta SS. D. N. Pii PP. IX_). ',
+        [{'nome': 'Pii IX Pontificis Maximi Acta, pars I, vol. 3, p. 609-621',
+          'url': 'https://archive.org/details/piiixpontificis00ixgoog', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Acta SS. D. N. Pii PP. IX ex quibus excerptus est Syllabus (Roma, 1865), p. 226-235',
+          'url': 'https://archive.org/details/actassdnpiippixe00romeuoft', 'nota': 'a edição usada na conferência'},
+         {'nome': 'Wikisource latina, «Quanto conficiamur»',
+          'url': 'https://la.wikisource.org/wiki/Quanto_conficiamur', 'nota': 'o texto do mesmo volume, transcrito'}]),
+    'singulari-nos': (
+        'O texto de base é o latim das _Acta Gregorii Papae XVI_ (vol. 1, Roma, 1901, n. CCCLI, p. 433-434), '
+        'transcrito das imagens do volume (o site da Santa Sé só tem a tradução italiana). ',
+        [{'nome': 'Acta Gregorii Papae XVI, vol. 1 (Roma, 1901), n. CCCLI, p. 433-434',
+          'url': 'https://archive.org/details/actagregoriipapa0001vinc', 'nota': 'o texto de base, em fac-símile'}]),
+    'providas-romanorum': (
+        'O texto de base é o latim do _Bullarium_ de Bento XIV (t. III, Veneza, 1754, const. XLVII, p. 214-216), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido com a reimpressão de Prato '
+        '(_Opera omnia_, t. 17, 1846, p. 285-288). ',
+        [{'nome': 'Bullarium de Bento XIV, t. III (Veneza, 1754), const. XLVII, p. 214-216',
+          'url': 'https://archive.org/details/bub_gb_utWTk6mywSIC', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarium de Bento XIV, t. III (Prato, 1846), const. XLVII, p. 285-288',
+          'url': 'https://archive.org/details/benedictixivdela0003unse', 'nota': 'a edição usada na conferência'}]),
+    'quod-aliquantum': (
+        'O texto de base é a impressão de 1791 do breve (sem indicação de local, no exemplar da Biblioteca Estatal da '
+        'Baviera, em Munique), transcrita das imagens do volume e conferida com a _Collection générale des brefs et '
+        'instructions_ de Pio VI (t. I, Paris, 1798, p. 105 e seguintes); o site da Santa Sé não tem o texto. ',
+        [{'nome': 'Breve Summi Pontificis Pii VI. ad E. S. R. Eccles. Cardinalem de la Rochefoucault… (s. l., 1791)',
+          'url': 'https://archive.org/details/10543872bsb', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Collection générale des brefs et instructions de Pie VI, t. I (Paris, 1798), p. 105 e seguintes',
+          'url': 'https://archive.org/details/bub_gb_hX4omQ__z_AC', 'nota': 'a edição usada na conferência'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -847,6 +941,19 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                              'por isso não há marca à margem.',
     'praeclara-gratulationis': 'O documento não numera os parágrafos, e o site do Vaticano não o tem em inglês; por '
                                 'isso não há marca à margem.',
+    'tuas-libenter': 'A carta é um só parágrafo, e o site do Vaticano não a tem em inglês; por isso não há marca à '
+                      'margem.',
+    'quanto-conficiamur': 'A carta não numera os parágrafos, e o site do Vaticano só a tem em italiano; por isso '
+                           'não há marca à margem. As notas, que o impresso recomeça a cada página, vão numeradas '
+                           'em sequência.',
+    'singulari-nos': 'O documento não numera os parágrafos, e o site do Vaticano não o tem em inglês, cuja '
+                      'numeração seguimos nos outros documentos; por isso não há marca à margem.',
+    'providas-romanorum': 'Os números à margem (1 a 11) são os dos parágrafos no _Bullarium_ de Bento XIV; o primeiro '
+                           'parágrafo não tem número. A bula _In eminenti_ de Clemente XII, que o Papa transcreve, é '
+                           'toda o § 2.',
+    'quod-aliquantum': 'O breve não numera os parágrafos, e o site do Vaticano não o tem em inglês, cuja numeração '
+                        'seguimos nos outros documentos; por isso não há marca à margem. As 117 notas de referência '
+                        'vão numeradas em sequência.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -1271,6 +1378,77 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                                    '_ralliement_), distinguindo entre os poderes constituídos, que se devem respeitar, '
                                    'e a legislação, que se deve combater por todos os meios legais quando é contrária à '
                                    'religião; fala ainda da Concordata e rejeita a separação entre a Igreja e o Estado.',
+    'sapientiae-christianae': 'Carta encíclica de Leão XIII, de 10 de janeiro de 1890, sobre os principais deveres dos '
+                               'cidadãos cristãos: o Papa mostra que a vida e as instituições dos povos precisam voltar '
+                               'aos preceitos da sabedoria cristã e que o amor da Igreja deve ter a primazia sobre o amor '
+                               'da pátria; trata da profissão pública da fé, da união dos ânimos e da obediência ao '
+                               'Romano Pontífice e aos Bispos, das relações entre a Igreja e o Estado, da prudência que '
+                               'convém aos católicos na vida pública (nem a covardia, nem a imprudência) e da caridade, e '
+                               'termina exortando os pais à educação cristã dos filhos.',
+    'quamquam-pluries': 'Carta encíclica de Leão XIII, de 15 de agosto de 1889, sobre a devoção a São José: diante '
+                         'dos males do tempo, o Papa manda rezar o Rosário durante todo o mês de outubro e pede que '
+                         'se implore também o castíssimo Esposo da Virgem, e mostra por que São José é o padroeiro '
+                         'da Igreja (esposo de Maria e pai, como se julgava, de Jesus; guarda da família de Nazaré; '
+                         'figura do antigo José no Egito), modelo dos pais de família, dos esposos, das virgens e '
+                         'sobretudo dos operários e dos pobres. Manda juntar ao Rosário, em outubro, a oração a São '
+                         'José, com indulgência, e recomenda o mês de março e a festa de 19 de março.',
+    'supremi-apostolatus-officio': 'Carta encíclica de Leão XIII aos patriarcas, primazes, arcebispos e bispos do orbe '
+                                    'católico, de 1º de setembro de 1883, a primeira das encíclicas do Papa sobre o '
+                                    'Rosário: pede a Maria, nas tribulações da Igreja, o auxílio que os Pontífices e os '
+                                    'fiéis sempre buscaram nela, recorda as vitórias atribuídas ao Rosário (contra os '
+                                    'albigenses, em Lepanto, em Temesvar e em Corfu) e manda que todo o mês de outubro '
+                                    'seja dedicado a ele, com o Rosário rezado em público nas igrejas e as indulgências '
+                                    'que concede.',
+    'diuturnum': 'Carta encíclica de Leão XIII, de 29 de junho de 1881, sobre a origem do poder civil, escrita '
+                  'quando as sedições crescem e os governantes da Europa sofrem atentados: o Papa mostra que o '
+                  'poder vem de Deus, seja qual for o modo de escolher quem o exerce, e não do consenso ou do pacto '
+                  'do povo; que por isso se obedece por consciência, e não só por medo, até o ponto em que se manda '
+                  'o que repugna à lei de Deus; e que a Igreja, que sempre ensinou essa doutrina, é a melhor '
+                  'defesa dos governantes e dos povos. Condena, de passagem, as doutrinas surgidas da Reforma e do '
+                  'século XVIII, de que nasceram o comunismo, o socialismo e o niilismo.',
+    'quod-apostolici-muneris': 'Carta encíclica de Leão XIII aos patriarcas, primazes, arcebispos e bispos do orbe '
+                                'católico, de 28 de dezembro de 1878, a primeira do Papa sobre o socialismo: denuncia a '
+                                'seita dos socialistas, comunistas e niilistas, que quer derrubar a sociedade civil, a '
+                                'família e a propriedade, e mostra a origem desses erros; expõe a doutrina da Igreja '
+                                'sobre a autoridade, a família, a propriedade e o cuidado dos pobres, como remédio; e '
+                                'pede aos bispos que a ensinem e que favoreçam as associações de operários.',
+    'tuas-libenter': 'Carta de Pio IX a Gregório, arcebispo de Munique e Frisinga, de 21 de dezembro de 1863, sobre o '
+                      'Congresso de teólogos e doutos católicos da Alemanha reunido em Munique em setembro: o Papa '
+                      'estranha que se convoque, sem a autoridade da Igreja, uma assembleia sobre a doutrina, '
+                      'recorda a condenação de escritores alemães e a falsa opinião contra a escola e os grandes '
+                      'Doutores, louva o Congresso por rejeitar a distinção entre o filósofo e a filosofia e ensina '
+                      'que a submissão devida à Igreja não se limita aos dogmas definidos, mas alcança o magistério '
+                      'ordinário, as decisões das Congregações pontifícias e o que os teólogos católicos têm por '
+                      'certo.',
+    'quanto-conficiamur': 'Carta encíclica de Pio IX aos cardeais, arcebispos e bispos da Itália, de 10 de agosto de '
+                           '1863: o Papa lamenta a guerra movida à Igreja pelo Governo Subalpino e louva os bispos '
+                           'perseguidos, o clero fiel, as virgens consagradas e os povos; repreende o erro dos que '
+                           'julgam que também se salva quem vive fora da fé (ensina que a ignorância invencível não '
+                           'é punida, mas que fora da Igreja ninguém se salva); condena o amor desenfreado das '
+                           'riquezas e as sociedades de clérigos rebeldes; e pede aos bispos que ensinem o povo e '
+                           'que se reze pela Igreja.',
+    'singulari-nos': 'Carta encíclica de Gregório XVI a todos os bispos, de 25 de junho de 1834, contra os erros de '
+                      'Lamennais. O Papa recorda que, depois da _Mirari vos_ (1832), o sacerdote francês prometera '
+                      'seguir a doutrina ali ensinada, e que logo publicou o livro _Paroles d\'un croyant_. Por '
+                      'ele, diz a carta, a palavra de Deus é torcida para soltar os povos da obediência aos '
+                      'príncipes e provocar sedições; o Papa condena o livro como falso, escandaloso e errôneo, '
+                      'pede aos bispos que combatam a sua difusão, e termina rogando a Deus que o autor volte à Igreja.',
+    'providas-romanorum': 'Constituição apostólica de Bento XIV a todos os fiéis, de 18 de março de 1751, sobre a '
+                           'maçonaria. O Papa transcreve a bula _In eminenti_, de Clemente XII (1738), que condenou '
+                           'as sociedades chamadas _de’ Liberi Muratori_ ou _des Francs Macons_ e proibiu aos fiéis, sob '
+                           'pena de excomunhão, entrar nelas; responde aos que diziam que a pena não valia, por falta '
+                           'da confirmação do sucessor; confirma a bula; dá cinco razões da condenação (a mistura de '
+                           'religiões, o segredo, o juramento, a oposição às leis civis e canônicas, a má fama) e '
+                           'invoca o auxílio dos príncipes.',
+    'quod-aliquantum': 'Breve de Pio VI, de 10 de março de 1791, ao cardeal de La Rochefoucauld, ao arcebispo de Aix e '
+                        'aos demais bispos deputados da Assembleia Nacional francesa, em resposta à carta que lhe '
+                        'enviaram em 10 de outubro de 1790. O Papa examina a Constituição Civil do Clero e os decretos '
+                        'em que se apoia: a liberdade e a igualdade postas como direito natural, a abolição do primado '
+                        'pontifício, a supressão e a nova divisão das dioceses, a eleição dos bispos pelo povo, os '
+                        'vigários que tiram a jurisdição ao bispo, a tomada dos bens da Igreja, a supressão das ordens '
+                        'religiosas e dos votos solenes e o juramento exigido ao clero. Cada ponto vem apoiado em '
+                        'Padres, concílios e papas; no fim, exorta os bispos à concórdia e à firmeza e lhes pede que '
+                        'digam o que se poderia fazer para a conciliação dos ânimos.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -1278,7 +1456,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -1679,6 +1857,51 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                                    'preferível» (_peut-être_). Os parágrafos são os das _Acta_, que o site divide; as '
                                    'notas, dez, em latim, voltaram a ser as das _Acta_ (o site tem três). A versão '
                                    'latina que as _Acta_ imprimem depois do texto francês ficou de fora.',
+    'sapientiae-christianae': 'A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros '
+                               'dele; os evidentes (uns quarenta, quase todos de letra) foram corrigidos pela imagem da '
+                               'página impressa das _Acta_ (Internet Archive). As referências, que o site põe entre '
+                               'parênteses no corpo do texto, voltaram a ser notas, como nas _Acta_, numeradas em '
+                               'sequência. Algumas correções mudam o sentido: no § 40, _variam_ e _consectarentur_ (o site '
+                               'tem _vanam_ e _consecrentur_); no § 39, _convellant_ (o site tem _convenant_); no § 28, '
+                               '_flexibus_ (o site tem _nexibus_); no § 17, _coagmentare_ (o site tem _coagmentat_); no § 33, '
+                               '_improbitati_ (o site tem _improbitas_); no § 14, _evellere_ (o site tem _evehere_); e, nas '
+                               'referências, Lc XVII, 5 (o site tem XVIII), Mt VI, 33 (VII), 2Pd II (n) e Lc IX, 26 (2-6).',
+    'quamquam-pluries': 'A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete poucos erros '
+                         'dele; os evidentes (dois de palavra e uma vírgula) foram corrigidos pelo fac-símile: _prosperus_ e '
+                         '_nobilitari_ onde o site tem _prosperas_ e _nobilitar_, e uma vírgula a mais depois de _adiunctam_ (§ 3). Um erro '
+                         'do próprio impresso foi emendado: _cor dubitetur_ por _cur dubitetur_ (§ 2). O texto não tem '
+                         'notas. A oração a São José, que a carta manda juntar ao Rosário e que as _Acta_ imprimem à '
+                         'parte, não faz parte do texto.',
+    'diuturnum': 'A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros dele; os '
+                  'evidentes (uns vinte de palavra) foram corrigidos pelo fac-símile e pela gramática. As referências, '
+                  'que o site põe entre parênteses no corpo do texto, voltaram a ser notas, como nas _Acta_, numeradas '
+                  'em sequência. Algumas correções mudam o sentido: «da sociedade civil dos _homens_» (_hominum_, não _nominum_), «o melhor modo de _afastá-los_» (_eorum propulsandorum_, não _coram_), «a força de _tantos_ males» (_tantorum_, não _fautorum_), São Gregório Magno «_confessamos_ ter sido dado» (_fatemur_, não _fatentur_), os cristãos que «_obedecem_» às leis e as «_superam_» (_obsequuntur_, _superant_; o site tem _obsequantur_, _supersunt_) e a audácia das seitas que «_crescesse_» (_invalesceret_). Nas referências, o Tratado de Santo Agostinho sobre '
+                  'João é o n. 5 (o site dá 6) e a Carta aos Efésios é III, 15 (o site dá II).',
+    'quod-apostolici-muneris': 'A transcrição do site vem do reconhecimento de texto das _Acta_ e traz alguns erros, que '
+                                'foram corrigidos pela imagem da página impressa: «arrancar pela raiz» (_evellitur_), '
+                                'onde o site tem _evehitur_, e uns dez erros de letra. Quatro são gralhas do próprio '
+                                'impresso (_occultornm_, _Eccclesia_, _ses_ por _sed_, _contilit_ por _contulit_), '
+                                'corrigidas. No § 10 ficou _obstantes_, como no impresso, embora o sentido pedisse '
+                                '_obtestantes_. As referências, que o site põe entre parênteses no corpo do texto, voltaram '
+                                'a ser notas, como nas _Acta_, numeradas em sequência.',
+    'tuas-libenter': 'A leitura digital das imagens (uns cento e vinte erros) foi corrigida palavra a palavra. Três '
+                      'pontos do impresso de 1863 foram emendados pela edição romana de 1865 e pelo site da Santa Sé: '
+                      '_adversentur_ (o impresso tem _adversetur_), _rationis et fidei lumine_ (sem o _et_) e '
+                      '_noverit_ (onde tem _notaverit_). Duas variantes das mesmas edições não entram: _ac '
+                      'defenderent_ (o impresso tem _et defenderent_) e _ad proferendas ac docendas doctrinas_ (o '
+                      'impresso tem _ad docendas doctrinas_).',
+    'quanto-conficiamur': 'A leitura digital das imagens (uns cem erros, quase todos numa página escura) foi '
+                           'corrigida pela comparação com a edição romana de 1865 e pelas imagens. O único ponto '
+                           'duvidoso no volume de 1863, a palavra borrada _artes, conatus_ («empresas»), lê-se com '
+                           'clareza na edição de 1865. As notas vão em sequência.',
+    'singulari-nos': 'O texto foi lido na imagem das páginas e comparado com o OCR do volume; não houve erro do '
+                      'impresso a corrigir.',
+    'providas-romanorum': 'Uma letra caída no impresso foi restituída (_Sodalitia_ por _Sodalita_, no § 7, como nas '
+                           'Pandectas e na edição de Prato); nenhum erro muda o sentido.',
+    'quod-aliquantum': 'Onze erros evidentes de impressão foram corrigidos (por exemplo, _episopis_ por _episcopis_, '
+                        '_praeces_ por _preces_, _statuta_ por _stulta_ no Eclesiastes, como na Vulgata, e _qui eum_ por '
+                        '_qui cum_), e as aspas de fecho que faltavam em cinco lugares foram postas; nenhum muda o '
+                        'sentido. As notas, que na impressão recomeçam a cada página, vão numeradas em sequência.',
 }
 
 
@@ -1735,6 +1958,16 @@ FACSIMILE = {
     'studiorum-ducem': 'https://archive.org/details/sim_acta-apostolicae-sedis_1923-07-05_15_7',
     'tra-le-sollecitudini': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1903-1904_36',
     'ubi-arcano': 'https://archive.org/details/sim_acta-apostolicae-sedis_1922-12-27_14_18',
+    'sapientiae-christianae': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1889-1890_22',
+    'quamquam-pluries': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1889-1890_22',
+    'supremi-apostolatus-officio': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1883-1884_16',
+    'diuturnum': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1881_14',
+    'quod-apostolici-muneris': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1878_11',
+    'tuas-libenter': 'https://archive.org/details/piiixpontificis00ixgoog',
+    'quanto-conficiamur': 'https://archive.org/details/piiixpontificis00ixgoog',
+    'singulari-nos': 'https://archive.org/details/actagregoriipapa0001vinc',
+    'providas-romanorum': 'https://archive.org/details/bub_gb_utWTk6mywSIC',
+    'quod-aliquantum': 'https://archive.org/details/10543872bsb',
 }
 
 

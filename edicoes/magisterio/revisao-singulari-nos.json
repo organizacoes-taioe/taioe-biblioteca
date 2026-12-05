@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-singulari-nos",
+ "rotulo": "Singulari Nos (1834)",
+ "url": "/biblioteca/igreja-catolica/singulari-nos/",
+ "escolhas": [
+  {
+   "id": "coisa-sagrada-civil",
+   "titulo": "«a coisa sagrada e a civil» (e «a coisa pública e a sagrada») ou «a Igreja e o Estado»?",
+   "ref": "«contra a coisa sagrada e a civil […] para ruína da coisa sagrada e da pública» (_adversus rem et sacram et civilem_; _in sacrae et publicae rei perniciem_)",
+   "contexto": "O latim junta, como na Mirari vos, a _res sacra_ e a _res civilis_ (ou _publica_): o que diz respeito à religião e o que diz respeito à comunidade política. A tabela das convenções traduz _res publica_ por «Estado», mas aqui o adjetivo acompanha _res_ e o texto não fala da instituição. Hoje no texto: «coisa sagrada e civil», «a coisa pública e a sagrada».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a coisa sagrada e a civil», como está",
+     "nota": "Fiel ao latim e à Mirari vos já publicada; soa um pouco estranho em português, mas não decide por «Igreja e Estado» o que o papa não disse.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a ordem religiosa e a civil» (ou «a Igreja e o Estado»)",
+     "nota": "Mais claro para o leitor de hoje, mas interpreta; e as duas encíclicas deixariam de falar do mesmo modo."
+    }
+   ]
+  },
+  {
+   "id": "in-imperiis",
+   "titulo": "«sedições nos Estados» ou «nos impérios»?",
+   "ref": "«para provocar, fomentar e robustecer sedições nos Estados, tumultos e rebeliões» (_ad seditiones in imperiis_)",
+   "contexto": "_Imperium_ aqui é o mando de cada governante, o domínio que ele exerce; não há imperadores em vista. A tabela traduz _imperium_ por «poder ou mando, conforme o caso». Hoje no texto: «nos Estados».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«nos Estados», como está",
+     "nota": "Diz o que o papa quer dizer, a revolta contra os governos de todos os países, e combina com «os príncipes» do resto da carta.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«nos domínios» ou «nos impérios»",
+     "nota": "Mais próximo da palavra latina, mas «impérios» sugere os grandes Estados apenas, e «domínios» soa vago."
+    }
+   ]
+  }
+ ]
+}

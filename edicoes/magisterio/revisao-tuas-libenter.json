@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-tuas-libenter",
+ "rotulo": "Tuas Libenter (Pio IX, 1863)",
+ "url": "/biblioteca/igreja-catolica/tuas-libenter/",
+ "escolhas": [
+  {
+   "id": "docendas",
+   "titulo": "Dois lugares em que a edição romana de 1865 e o site da Santa Sé destoam do impresso de 1863: qual edição seguir?",
+   "ref": "período «Sed in hac sublimi…» e período «Summo enim animi Nostri dolore…»",
+   "contexto": "O impresso de 1863 (as _Acta_ de Pio IX, vol. 3, e as _Acta Sanctae Sedis_ 8, que concordam) tem _vindicarent, et defenderent_ e _inducti fuere ad docendas doctrinas dissentientes_. A edição romana de 1865 e o site da Santa Sé (o texto do Denzinger) têm _vindicarent ac defenderent_ (o mesmo sentido) e _inducti fuere ad proferendas ac docendas doctrinas dissentientes_ («a proferir e ensinar»). Hoje no texto, pelo impresso de 1863: «foram levados, contra a sua vontade, como confiamos, a ensinar doutrinas discordantes do verdadeiro sentido…».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "o impresso de 1863: «a ensinar doutrinas discordantes», como está",
+     "nota": "É o texto das duas edições mais antigas, que se reforçam; a diferença de 1865 é um acréscimo sem mudança de doutrina.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "a edição de 1865 e o site: «a proferir e ensinar doutrinas discordantes»",
+     "nota": "É a leitura que o Denzinger e quem cita a carta hoje trazem; só acrescenta «proferir» (falar), ao lado de «ensinar»."
+    }
+   ]
+  },
+  {
+   "id": "emendas-1865",
+   "titulo": "Três erros do impresso de 1863 (_adversetur_, falta do _et_, _notaverit_): emendar pela edição de 1865 ou deixar como está?",
+   "ref": "período «Quamvis enim naturales illae disciplinae…» e período «Hoc sane modo catholici viri…»",
+   "contexto": "No impresso de 1863 (e nas _Acta Sanctae Sedis_ 8): _ad ea proferenda, quae plus minusve adversetur_ (o sujeito é _quae_, plural); _postquam illas rationis fidei lumine notaverit_ (sem o _et_, e _notaverit_, «tiver notado»). A edição de 1865 e o site trazem _adversentur_ e _rationis et fidei lumine noverit_ («tiver conhecido pela luz da razão e da fé»). Hoje no texto: _adversentur_ e _rationis et fidei lumine noverit_, e na tradução «depois de as conhecer pela luz da razão e da fé».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "emendar pelo texto de 1865 e do site, como está",
+     "nota": "As três leituras do impresso destoam da gramática e do sentido (uma _quae_ plural com verbo singular; um genitivo solto), e as duas outras edições concordam entre si.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "manter o impresso de 1863 e traduzi-lo ao pé da letra",
+     "nota": "Guarda o que os dois impressos mais antigos dizem; mas _rationis fidei lumine_ não se constrói em latim, e a tradução teria de forçar «a luz da razão da fé»."
+    }
+   ]
+  }
+ ]
+}

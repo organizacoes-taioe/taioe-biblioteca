@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-supremi-apostolatus-officio",
+ "rotulo": "Supremi Apostolatus Officio (Leão XIII, 1883)",
+ "url": "/biblioteca/igreja-catolica/supremi-apostolatus-officio/",
+ "escolhas": [
+  {
+   "id": "sequestra",
+   "titulo": "A palavra *sequestra* (Maria, *pacis nostrae apud Deum sequestra*): «medianeira», «mediadora» ou «intercessora»?",
+   "ref": "§ 1",
+   "contexto": "O Papa invoca Maria como *sequestra* da nossa paz junto de Deus e *administra* das graças celestes. *Sequester* é, em latim, o terceiro de confiança que guarda e entrega o que duas partes disputam; Maria é a que reconcilia o homem com Deus. No § 8 o texto diz outra palavra (*deprecatrix*, «intercessora»). Hoje no site: «medianeira da nossa paz junto de Deus e dispensadora das graças celestes».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«medianeira», como está",
+     "nota": "É o título tradicional em português (medianeira de todas as graças) e traduz o ofício do *sequester*; o leitor o reconhece.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«mediadora»",
+     "nota": "Mais corrente, mas sem a ressonância do título tradicional; no mais, equivale."
+    },
+    {
+     "id": "c",
+     "texto": "«intercessora»",
+     "nota": "É a palavra do § 8, e aqui perderia a diferença entre as duas; o *sequester* faz mais do que pedir."
+    }
+   ]
+  },
+  {
+   "id": "libaverint",
+   "titulo": "A condição da indulgência dos dez Rosários (*expiatis rite animis, sacra de altari libaverint*): «provado do altar as coisas sagradas», ou «comungado»?",
+   "ref": "§ 9",
+   "contexto": "Para ganhar a remissão das penas, quem reza o Rosário ao menos dez vezes no mês deve, depois de purificada a alma, *sacra de altari libare*: provar ou tomar as coisas sagradas do altar. É a comunhão (a segunda indulgência, a plenária, diz *ad Christi mensam accesserint*, «se aproximarem da mesa de Cristo»), mas o latim não a nomeia. Hoje no site: «devidamente expiadas as almas, tiverem provado do altar as coisas sagradas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«tiverem provado do altar as coisas sagradas», como está",
+     "nota": "Fiel às palavras do Papa, que usa uma expressão de oferta e de partilha (*libare*), e deixa ao leitor reconhecer a comunhão.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«tiverem comungado»",
+     "nota": "É o sentido, e o leitor o entende de pronto; mas troca uma expressão do Papa pelo nome técnico, que ele não usou nesta frase."
+    }
+   ]
+  }
+ ]
+}

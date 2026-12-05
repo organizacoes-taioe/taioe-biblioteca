@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quod-aliquantum",
+ "rotulo": "Quod aliquantum (Pio VI, 1791)",
+ "url": "/biblioteca/igreja-catolica/quod-aliquantum/",
+ "escolhas": [
+  {
+   "id": "vigenti",
+   "titulo": "A congregação a que o Papa submete os artigos do rei: «de vinte cardeais» (*vigenti* lido como *viginti*) ou «então em funcionamento»?",
+   "ref": "«examini subjecturos vigenti cardinalium congregationi» (a resposta do Papa ao pedido de Luís XVI de aprovar cinco artigos da assembleia)",
+   "contexto": "A impressão de base traz *vigenti*; a coleção de Paris de 1798, conferida aqui, traz *viginti* («vinte»). O sentido mais provável é o de uma congregação de vinte cardeais para os assuntos da França, e *vigenti* valeria como variante de *viginti*; mas a forma também seria o particípio *vigens* («em vigor, existente»), que não diria quantos eram. Hoje no texto: «à congregação de vinte cardeais», sem emendar o original, com a leitura explicada nas notas do tradutor.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de vinte cardeais», como está",
+     "nota": "Segue a edição de 1798 e dá ao leitor um dado preciso; o original fica como a impressão o traz.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«então em funcionamento», sem dizer o número",
+     "nota": "Fiel à letra de *vigenti* como particípio, mas deixa de fora o dado que a edição de Paris dá."
+    }
+   ]
+  },
+  {
+   "id": "nequaquam-despiciat",
+   "titulo": "Na citação de São Gregório Magno a Constantina, «nequaquam me pietas vestra despiciat» é um desejo («que não me despreze») ou uma condição («se não me desprezar»)?",
+   "ref": "«si hac in causâ nequaquam me pietas vestra despiciat, quia et si peccata Gregorii (nunc Pii) tanta sunt…» (o Papa pede aos bispos o que Gregório pediu à imperatriz contra o título de «bispo universal»)",
+   "contexto": "O latim traz o subjuntivo *despiciat* com *nequaquam* e um *si* inicial, que tanto pode introduzir um voto («Oxalá…») quanto uma condição («se… não me desprezar»). O sentido muda a força do pedido: no voto, Gregório (e Pio VI) rogam que a piedade da imperatriz não os despreze nesta causa, e o *quia* seguinte dá o motivo; na condição, o pedido fica suspenso numa hipótese. Hoje no texto: o voto, «Que nesta causa a vossa piedade de modo nenhum me despreze, pois…».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Que nesta causa a vossa piedade de modo nenhum me despreze, pois…», como está",
+     "nota": "Lê o *si* como voto e acompanha o tom de súplica do trecho («rogo»); o *quia* explica por que o pedido é justo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Se nesta causa a vossa piedade de modo algum me desprezar, pois…»",
+     "nota": "Fiel à forma de condição de *si*, mas a frase fica sem conclusão e o *quia* sem apoio."
+    }
+   ]
+  }
+ ]
+}

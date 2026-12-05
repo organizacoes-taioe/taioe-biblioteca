@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-providas-romanorum",
+ "rotulo": "Providas Romanorum (1751)",
+ "url": "/biblioteca/igreja-catolica/providas-romanorum/",
+ "escolhas": [
+  {
+   "id": "nomes-maconaria",
+   "titulo": "Os nomes «de’ Liberi Muratori» e «des Francs Macons»: deixar como impresso ou passar a «maçons»?",
+   "ref": "«vulgo de’ Liberi Muratori, seu des Francs Macons»; «sociedades… chamadas de’ Liberi Muratori ou des Francs Macons»",
+   "contexto": "Clemente XII e Bento XIV dão o nome da seita em italiano e em francês, como se dizia na época, e o Bullarium o imprime em itálico, sem cedilha (_Macons_). O _Humanum genus_ da Biblioteca já diz «maçons». Hoje no texto: os dois nomes ficam como no impresso, em itálico (§ 1; sem itálico no título e dentro da bula, como no original).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter os dois nomes como no impresso, em itálico",
+     "nota": "Fiel ao documento, que cita os nomes estrangeiros como nomes; o leitor vê o que se dizia em 1738 e 1751 e não se perde a ligação com o original ao lado.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Traduzir por «os maçons» (ou «francomaçons»)",
+     "nota": "Mais claro e igual ao _Humanum genus_, mas apaga a particularidade do texto (o nome vem de fora, em duas línguas) e a expressão «seu des Francs Macons» perderia o sentido."
+    }
+   ]
+  },
+  {
+   "id": "bula-dentro-do-par2",
+   "titulo": "A bula In eminenti dentro da Providas: toda no § 2, ou numerada à parte?",
+   "ref": "«§. 2. In eminenti Apostolatus Specula… Datum Romae… Pontificatus Nostri Anno Octavo» (cinco parágrafos de Clemente XII)",
+   "contexto": "O Bullarium numera a Providas de § 1 a § 11 e dá a bula de Clemente XII, em itálico, inteira sob o § 2, sem numeração própria. As citações correntes da Providas seguem essa numeração. Hoje no texto: a bula é o § 2, com os seus 11 blocos (cabeçalho, 5 parágrafos, a ameaça, a data), em redondo; só os §§ 1 a 11 de Bento XIV levam marca.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Toda no § 2, como no Bullarium",
+     "nota": "Mantém a numeração que se cita (§ 3 a § 11 são de Bento XIV); a bula se lê como uma citação inteira, e o original ao lado a mostra em itálico.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Numerar à parte os parágrafos da bula (por exemplo, 2.1 a 2.5)",
+     "nota": "Ajuda a achar um trecho da In eminenti, mas inventa uma numeração que o texto não tem e que ninguém cita."
+    }
+   ]
+  }
+ ]
+}

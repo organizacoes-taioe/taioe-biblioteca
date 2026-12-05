@@ -57,16 +57,14 @@ Ficam aqui para quem quiser conferir com o texto oficial: § 2 «Episkopates» (
 «liebevollen»); § 11 «von einem Ende der Welt zum anderen» (AAS «bis zum andern»); § 13 «Einer» (AAS
 «einer»); § 14 «seinsgemäß» (AAS «seinsmässig»); § 15 «in die Grenze» (AAS «Grenzen»); § 16
 «beachtet und befolgt» (AAS «geachtet»); § 17 «angrifflüsternes» (AAS «angriffslüsternes»); § 19
-«Verheißungen» (AAS «Verheissung»), «über alle **Fehde** und Sünde» (o PDF lê «Fehle», as faltas; não
-pude ver a imagem), «ihre Augen» (AAS «ihr Auge»), «in dem Neuen Bunde» (AAS «im»); § 22 «den Balken»
+«Verheißungen» (AAS «Verheissung»), «ihre Augen» (AAS «ihr Auge»), «in dem Neuen Bunde» (AAS «im»); § 22 «den Balken»
 (AAS «dem»), «in deren Händen» (AAS «Hände»), «Vorstellung» (AAS «Vorstellungen»); § 35 «Grundlagen
 des Rechtslebens» (AAS «Grundlegung»); § 41 «allein» em outro lugar; § 43 «ihre unsterbliche Seele»
 (AAS «ihrer unsterblichen Seele»), «Siegeskranz» (AAS «Siegerkranz»), «begleiten» (AAS
 «begleiteten»); § 44 «haßverzehrten» (AAS «hassverzerrten»: deformado, e não consumido, pelo ódio),
 «Die apostolische Liebe» (AAS «Diese»), «Sünde an der Wohlfahrt» (AAS «an der wahren Wohlfahrt»);
-§ 45 «liebgewordener» (AAS «liebgewonnener»), «bemüht waren» (AAS «war»); § 47 «ein feierliches
-Abkommen der Kirche ihnen» (AAS «der Kirche und ihnen»); § 48 «Kinderseele» (AAS «Kindesseele»),
-«geliebte katholische **Christen**» (AAS «**Eltern**»), «vergeßt es nicht» (AAS «vergesst eines
+§ 45 «liebgewordener» (AAS «liebgewonnener»), «bemüht waren» (AAS «war»); § 48 «Kinderseele» (AAS «Kindesseele»),
+«vergeßt es nicht» (AAS «vergesst eines
 nicht»); § 51 «Verinnerlichung durch Buße» (AAS «und Buße»), «das sind Wir gewiß» (AAS «des»).
 Diferenças só de grafia (Ä/Ae, maiúscula do pronome, hífen, «Knien/Knieen») não se listam.
 
@@ -151,3 +149,36 @@ Escolhas que pesam:
 - Citações bíblicas traduzidas do alemão do documento (Sl na numeração da Vulgata, como ele: 13,1;
   42,4); nas notas, as abreviaturas portuguesas (3Jo, 2Pd, Sb, Is, Hb, Tt, At, Gl, Cl…), «Vgl.» →
   «Cf.», «Cicero de officiis» → «Cícero, _De officiis_».
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile: Internet Archive `sim_acta-apostolicae-sedis_1937-04-10_29_5` (AAS 29, n. 5, p. 145-167 = imagens n4-n26; texto alemão, que é o oficial). `_djvu.txt` comparado palavra a palavra (esqueleto de consoantes, para ignorar o ruído de ä/ö/ü do OCR) e as divergências possivelmente nossas decididas na imagem (pp. 151, 164 e 165 vistas).
+- As correções antigas (§§ 35, 9, 10, 22, 34, 49 e nota 1) coincidem com o impresso; nenhuma desfeita.
+- Variantes do site que o impresso mostra de outro modo e que eram só «variantes não corrigidas», agora corrigidas por serem erro do site:
+  - § 19: «Fehde» → «Fehle» (impresso, p. 151; tradução: «sobre toda contenda e todo pecado» → «sobre toda falta e todo pecado»; o sentido muda);
+  - § 48: «geliebte katholische Christen» → «geliebte katholische Eltern» (p. 165; tradução: «amados cristãos católicos» → «amados pais católicos»; o sentido muda);
+  - § 47: «Abkommen der Kirche ihnen» → «Abkommen der Kirche und ihnen» (p. 164; tradução: «um acordo solene da Igreja lhes tinha garantido» → «um acordo solene entre a Igreja e eles tinha garantido»).
+- As outras variantes da lista acima ficam como estão (o site traz outra lição, também possível; decisão à parte).
+
+## Segunda passada: palavras do impresso (05/12/2026)
+Todas as variantes «site × impresso» da lista do § 2 («Variantes não corrigidas») e as que a comparação palavra a palavra com o `_djvu.txt` do AAS acrescentou foram conferidas na imagem (pp. 145, 148-151, 153-154, 156-158, 161-166 de `sim_acta-apostolicae-sedis_1937-04-10_29_5`). Regra: palavra → vale o impresso; grafia (ß/ss, Rechtschreibung) fica a do site. Adotadas 36 no original; mudaram a tradução 10.
+- § 8: «liebevoll Besuch» → «liebevollen» (p. 148); «so wenden Wir Uns an Euch» → «Uns **heute** an Euch» (tradução: «assim Nós Nos dirigimos» → «assim hoje Nós Nos dirigimos»).
+- § 11: «zum anderen» → «bis zum andern» (tradução igual: «de uma extremidade do mundo à outra»).
+- § 14: «seinsgemäß» → «seinsmäßig» (p. 149; tradução igual).
+- § 15: «in die Grenze» → «Grenzen» (tradução já em plural: «nos limites»).
+- § 16: «beachtet» → «geachtet» (tradução: «observados e cumpridos» → «respeitados e cumpridos»).
+- § 17: «angrifflüsternes» → «angriffslüsternes» (p. 150; erro de grafia do site, sem efeito).
+- § 19: «die Verheißungen» → «die Verheißung» (tradução: «das promessas de Deus» → «da promessa de Deus»); «ihre Augen» → «ihr Auge»; «in dem Neuen Bunde» → «im» (p. 151; tradução igual).
+- § 22: «über den Splitter» → «über dem Splitter»; «in deren Händen» → «in deren Hände» (p. 153; tradução igual).
+- § 22: «alle Vorstellung» → «alle Vorstellungen» (p. 154; tradução igual: «toda imaginação»).
+- § 28: «Glauben ist das sichere» → «Glaube ist»; «gegen das andere auszuspielen» → «ausspielen» (p. 156; tradução igual).
+- § 29: «Grundwahrheiten des christlichen Glaubens» → «Grundwahrheiten christlichen Glaubens» (p. 157).
+- § 32: «im Geiste des Evangeliums» → «im Geist»; «jüngste Gegenwart herein» → «hinein»; § 42: «bis in die Gegenwart herein» → «hinein» (pp. 157, 161); § 33: «uns der Vater erwiesen hat» → «der Vater uns erwiesen hat» (tradução igual).
+- § 34: «die Sittenlehre und sittliche Ordnung» → «und die sittliche Ordnung» (p. 158, texto corrido; o título da seção não muda).
+- § 35 (p. 159): «Grundlagen» → «Grundlegung».
+- § 41: «Trost findet allein» → «Trost allein findet» (p. 161).
+- § 43: «ihre unsterbliche Seele» → «ihrer unsterblichen Seele»; «begleiten» → «begleiteten» (tradução: «acompanham» → «acompanharam»); «Siegeskranz» → «Siegerkranz» (tradução: «coroa da vitória» → «coroa do vencedor») (p. 162).
+- §§ 44-45: «haßverzehrten» → «haßverzerrten» (tradução: «consumido pelo ódio» → «deformado pelo ódio»); «Die apostolische Liebe» → «Diese» (tradução: «O amor apostólico» → «Este amor apostólico»); «Sünde an der Wohlfahrt» → «an der wahren Wohlfahrt» (tradução: «contra o bem do vosso povo» → «contra o verdadeiro bem»); «liebgewordener» → «liebgewonnener»; «bemüht waren» → «bemüht war» (concorda com «Ueberzahl»); «denen zweifellos» → «dem» (pp. 163-164; tradução igual nesses três).
+- § 48: «an ihre Statt» → «an ihrer Statt»; «Kinderseele» → «Kindesseele»; «vergeßt es nicht» → «vergeßt eines nicht» (tradução: «não vos esqueçais: do vínculo» → «não vos esqueçais de uma coisa: do vínculo») (pp. 164-165).
+- § 51: «durch Buße» → «und Buße» (tradução: «interiorização pela penitência» → «interiorização e a penitência»); «das sind Wir gewiß» → «des» (tradução já «disto estamos certos»); «aus dem Herzen» → «aus den Herzen» (tradução: «do coração» → «dos corações») (p. 166).
+- **Mantidas**, por serem grafia ou variação do próprio impresso: «Episkopates» (§ 2; o impresso traz «Episkopats» na p. 145 e «Episkopates» na p. 148, § 8), «Einer/einer» (§ 13), «Rechtes/Rechts» (§ 8), «zurzeit/zur Zeit», «an Stelle/anstelle», «Knien/Knieen», «in demselben/dem selben».
+- **Erro do próprio impresso, não seguido**: p. 156, «wachsames **Ange**» (§ 31 aprox., o nosso texto tem «Auge») segue «Auge»; p. 164, «Abkommen» borrado, lido «Abkommen».

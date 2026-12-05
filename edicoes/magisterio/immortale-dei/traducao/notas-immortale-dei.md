@@ -183,3 +183,20 @@ da Marietti:
    sentido. Se preferir, corrigir também o original pela Marietti.
 3. As referências viraram notas (como nas ASS); se preferir o texto do vatican.va ao pé da letra,
    elas voltariam a ser parênteses no texto.
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive `sim_acta-sanctae-sedis-ephemerides-romanae_1885-1886_18` (ASS 18, volume com a imagem das páginas), p. 161-180.
+Texto comparado, por script, com o OCR independente do Archive; as divergências restantes são ruído desse OCR, mais as variantes já
+registradas acima, que a imagem confirma como impressas nas ASS (*autem*, *cur*, *aeque*, *XIV*, e o que fica como no vatican.va).
+Uma correção, sem mudar o sentido da tradução:
+- § 20 (ASS p. 168, citação de Santo Agostinho): «non ad explendam libidinem, sed propagandam prolem» → «sed **ad** propagandam prolem» (o *ad* que faltava; a tradução já dizia «para propagar a prole»).
+Conferidos na imagem e certos: *hominem* (p. 164), *legitimaque* (p. 169, impresso *legitimâque*), *vigebat* (p. 170). Nenhuma correção antiga desfeita.
+
+## Segunda passada: palavras do impresso (05/12/2026)
+As quatro variantes «vatican.va/Marietti × impresso das ASS» foram vistas de novo na imagem (ASS 18, pp. 174 e 177, itens `sim_acta-sanctae-sedis-ephemerides-romanae_1885-1886_18`); o resto do texto foi recomparado com o OCR do Archive e não deu nenhuma outra variante de palavra (só grafia, «caussa(s)» nas ASS contra «causa» do site, mantida).
+- § 43 (p. 177): «Potest **tamen** aut in privatis» → «Potest **autem**» (impresso). Tradução inalterada: «A ação, por outro lado, pode exercer-se…» já traduzia o *autem*.
+- § 36 (p. 174): «neque caussa iusta nascitur, **ut** Ecclesiam quisquam criminetur» → «**cur** Ecclesiam…» (impresso). Tradução: «motivo justo para que alguém acuse a Igreja» → «motivo justo pelo qual alguém acuse a Igreja».
+- **Mantidas, por erro evidente do próprio impresso** (a imagem mostra o erro, não o texto do site):
+  - § 36 (p. 174): «plus **aeque** restrictam» no impresso; mantido «aequo» (*plus aequo*, «mais do que o justo»; «aeque» não faz sentido com «plus»).
+  - § 23 (p. 170): «saeculo **XIV**» no impresso; mantido XVI (a Reforma; decisão de 26/10, já registrada no § 4 acima).

@@ -29,3 +29,19 @@ versão inglesa do site (§ 2-33; o primeiro não leva número). 69 blocos, 37 n
 - appellationes (§ 24, os rótulos «integrista», «modernista»): «apelativos»; apposita: «qualificativos».
 - «Christianus mihi nomen, catholicus cognomen»: «Cristão é o meu nome, católico o meu sobrenome».
 - Inácio (nota 33) e Cipriano (nota 36): títulos em português.
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive, `sim_acta-apostolicae-sedis_1914-11-18_6_18` (AAS 6, n. 18, p. 565-581, imagem das páginas). Comparação palavra a palavra, divergências decididas na imagem; as 37 notas também conferidas na imagem.
+Correções (a tradução já seguia o sentido certo, só «imortalidade» mudou):
+- § 3: *sollicitare* → *sollicitaret*.
+- § 3: *videns* → *videris* («Num, quos ita videris alteros alteris infestos»).
+- § 3: *munitis utrimque copiis* → *infinitis utrimque copiis*.
+- § 5: *iniurioso contendere* → *iniuriose*.
+- § 9: *Alteram dicimus* → *Alteram diximus* (o impresso; vale também para a «correção pela inglesa» antiga).
+- § 13: *quam uti in corpore* → *quam ut in corpore*.
+- § 14: *omnium maiorum est cupiditas* → *omnium malorum* (a tradução já dizia «males»).
+- § 19: *virtutis ac immortalitatis* → *virtutis ac firmitatis* (muda o sentido; tradução «da força e da imortalidade divinas» → «da força e da firmeza divinas»). A conjectura *immortalitatis* estava errada; fica desfeita.
+- § 21: *optati fructus exsistant* → *exsistent*.
+- § 28: *qui tam misere officium deserant* → *deserunt*.
+Mantida: nota 25, *Hebr.* XIII, **13** no impresso; seguimos corrigindo para 14 (o versículo citado é 13,14), como já estava.

@@ -67,3 +67,27 @@ SACRORUM ANTISTITUM; pontuação e espaços («ad. Ordinarios», «in. externa»
 | bibliopola, librarius | livreiro |
 | novissima | novíssimos |
 | ephemerides, commentaria, diaria | jornais, revistas |
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive `sim_acta-apostolicae-sedis_1910-09-09_2_17` (AAS 2, n. 17, microfilme com a imagem
+das páginas), pp. 655-680; comparação palavra a palavra com o `_djvu.txt` do item e decisão nas imagens. Acima,
+«as AAS» e «o PDF» valem como esse fac-símile; o PDF do vatican.va, recomposto, não serve de prova.
+
+Correções no original (todas conferidas na imagem; nenhuma muda a tradução, que já seguia o sentido certo):
+- p. 655: «si perfectis iterum» → «si perlectis iterum» (a tradução já dizia «depois de ler de novo»).
+- p. 658: «leviterque tradantur» → «leviterque tractantur» (citação de Leão XIII).
+- p. 669: «cum adlectis definitionibus» → «cum adiectis definitionibus» (traduzido «acrescentadas»); e, no n. V da
+  lista, «Adiecti concionibus habendis» → «Adlecti concionibus habendis» (traduzido «os designados»): as duas palavras
+  estavam trocadas.
+- p. 662: «si editionem non probant» → «non probarit».
+- p. 670: «errorem affirmandum» → «errorem affirmantium» (traduzido «dos que afirmam»); «_sub conscientiae_» →
+  «_subconscientiae_» (uma palavra só no impresso; a tradução «subconsciência» fica).
+- p. 678: «concurrant auditum, verba placentia» → «concurrant audituri verba placentia» (sem vírgula).
+- Desfeitas: p. 676 «in ostensione spiritus» volta a «in ostentione spiritus» (assim no impresso, ainda que a
+  Vulgata diga «ostensione»; a tradução «manifestação» não muda); nota 17: o impresso traz «Praeser. c. 28.»
+  (erro tipográfico das AAS para «Praescr.»); voltou a «Praeser.», e a tradução da nota («_De praescriptione_»)
+  fica, por ser a obra de Tertuliano.
+- Confere: as demais correções da lista acima (plus, ficto, malorum clamoribus posthabitis, «Reliquias antiquas»,
+  «praedicator malus», «praesertim si» etc.) e o resto das notas.
+- Revisão do integrador (05/12): ficam corrigidos os dois erros evidentes do próprio impresso que a reconferência tinha restituído: *ostentione* → *ostensione* (p. 676) e, na nota 17, «Praeser.» → «Praescr.».

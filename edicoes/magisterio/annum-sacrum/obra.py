@@ -20,14 +20,14 @@ META = {'id': 'annum-sacrum',
                             'fim vem a fórmula da consagração, que o Papa mandou recitar na igreja principal '
                             'de cada cidade e de cada vila. O texto de base é o latim oficial, publicado nas '
                             '_Acta Sanctae Sedis_ (ASS 31 (1898-1899), p. 646-652), na transcrição do site '
-                            'da Santa Sé. A transcrição do site vem do mesmo reconhecimento de texto das '
-                            '_Acta_ e repete os erros dele; os evidentes (uma dezena) foram corrigidos pela '
-                            'gramática e pelos textos citados. As referências, que o site põe entre '
-                            'parênteses no corpo do texto, voltaram a ser notas, como nas _Acta_, numeradas '
-                            'em sequência. A fórmula da consagração, que o site não traz, vem das _Acta_. '
-                            'Uma correção muda o sentido: no § 11, a «massa de males» (_malorum_), onde o '
-                            'site tem _maiorum_; e uma referência errada, também nas _Acta_, foi corrigida '
-                            '(nota 10).\n'
+                            'da Santa Sé. Tudo foi conferido com o fac-símile do volume. A transcrição do '
+                            'site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros dele; os '
+                            'evidentes (uma dezena) foram corrigidos pela gramática e pelos textos citados. '
+                            'As referências, que o site põe entre parênteses no corpo do texto, voltaram a '
+                            'ser notas, como nas _Acta_, numeradas em sequência. A fórmula da consagração, '
+                            'que o site não traz, vem das _Acta_. Uma correção muda o sentido: no § 11, a '
+                            '«massa de males» (_malorum_), onde o site tem _maiorum_; e uma referência '
+                            'errada, também nas _Acta_, foi corrigida (nota 10).\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá, e as '
@@ -40,6 +40,10 @@ META = {'id': 'annum-sacrum',
                         'url': 'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_25051899_annum-sacrum.html'},
                        {'nome': 'Acta Sanctae Sedis, ASS 31 (1898-1899), p. 646-652',
                         'url': 'https://www.vatican.va/archive/ass/documents/ASS-31-1898-99-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Sanctae Sedis, ASS 31 (1898-1899), p. 646-652',
+                        'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1898-1899_31',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['annum-sacrum.txt'])]

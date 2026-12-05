@@ -15,7 +15,8 @@ META = {'id': 'rerum-novarum',
  'edicao': {'titulo': 'Sobre esta tradução',
             'apresentacao': '**O documento.** Carta encíclica de Leão XIII, de 15 de maio de 1891. O texto '
                             'de base é o latim oficial, publicado nas _Acta Sanctae Sedis_ (ASS 23 '
-                            '(1890-1891), p. 641-670), na transcrição do site da Santa Sé.\n'
+                            '(1890-1891), p. 641-670), na transcrição do site da Santa Sé. Tudo foi '
+                            'conferido com o fac-símile do volume.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá, e as '
@@ -28,6 +29,10 @@ META = {'id': 'rerum-novarum',
                         'url': 'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html'},
                        {'nome': 'Acta Sanctae Sedis, ASS 23 (1890-1891), p. 641-670',
                         'url': 'https://www.vatican.va/archive/ass/documents/ASS-23-1890-91-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Sanctae Sedis, ASS 23 (1890-1891), p. 641-670',
+                        'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1890-1891_23',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['rerum-novarum.txt'])]

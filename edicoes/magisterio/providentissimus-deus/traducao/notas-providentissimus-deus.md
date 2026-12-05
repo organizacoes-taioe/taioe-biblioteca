@@ -126,3 +126,10 @@ Onde o site e as ASS divergem sem erro evidente, ficou o site: grafias (*tanquam
   falar comum daqueles tempos».
 - § 19, *non ex eo omnes aeque sententiae tuendae sunt*: «não se segue que se devam defender
   igualmente todas as sentenças».
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile: Archive `sim_acta-sanctae-sedis-ephemerides-romanae_1893-1894_26` (ASS 26, microfilme), p. 269-292 (folhas 270-293). OCR do Archive conferido por script com o original; divergências possíveis decididas na imagem; as 63 notas conferidas uma a uma nas imagens dos rodapés (todas conferem; a nota 63 é «Ps. XVIII, 2» no impresso, erro evidente, e fica CXVIII).
+- Correções de palavra (nenhuma muda o sentido nem a tradução): «impertire placet» → «placeat»; «conferment sedulo» → «conforment»; «convertant» → «convertat»; «deligere» → «diligere»; «exstat» → «extat»; «exstitit» → «extitit» (2).
+- Grafia, para seguir o impresso: «tanquam» → «tamquam» (2), «mythos» → «mithos», «Timotheum» → «Thimotheum», «pulchre» → «pulcre», «sollerti» → «solerti» (só em «legitima et solerti», § 3x; os outros são «sollertia»).
+- Erros evidentes do impresso, mantidos corrigidos: «nativitatis» → «navitatis», «terminus» → «terminos», «presidiis» → «praesidiis», «accerrima» → «acerrima», «Eclesiae» → «Ecclesiae», «sane philosophiae» → «sanae», «26-17» → «16-17» (nota 6).
+- Não achei nenhuma correção antiga «pelas Acta» que o impresso desminta.

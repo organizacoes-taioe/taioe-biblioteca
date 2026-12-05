@@ -55,3 +55,7 @@
 - 52: *iamiam adventurum erat* → «estava para chegar já».
 - 59: *adaptatum vel adaptandum* → «adaptado ou a adaptar-se».
 - 63: *ethica evangelica* → «a moral do Evangelho» (não «ética evangélica», que soaria técnico).
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile: Internet Archive `sim_acta-sanctae-sedis-ephemerides-romanae_1907_40` (imagem das páginas; ASS 40, p. 470-478 = imagens n471-n479). Texto do `_djvu.txt` comparado palavra a palavra com o original; divergências decididas pela imagem (p. 474 conferida).
+- Nenhuma correção: as divergências eram só ruído do OCR do Archive. As correções antigas (gravissimos, reiicere, probabilitatum, usurpatum, datas e algarismos romanos) coincidem com o impresso; nenhuma desfeita.

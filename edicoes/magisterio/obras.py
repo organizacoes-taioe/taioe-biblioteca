@@ -185,7 +185,7 @@ DOCS = {
         'https://www.vatican.va/archive/hist_councils/i-vatican-council/documents/vat-i_const_18700718_pastor-aeternus_la.html',
         'https://www.vatican.va/archive/ass/documents/ASS-06-1870-71-ocr.pdf'),
     'dei-filius': ('Dei Filius', 'Constituição dogmática sobre a fé católica', 'Constituição dogmática',
-        'Concílio Vaticano I', '24 de abril de 1870', 1870, 'latim', 'la', 'ASS 5 (1869-1870), p. 481-493',
+        'Concílio Vaticano I', '24 de abril de 1870', 1870, 'latim', 'la', 'ASS 5 (1869-1870), p. 460-471',
         'https://www.vatican.va/archive/hist_councils/i-vatican-council/documents/vat-i_const_18700424_dei-filius_la.html',
         'https://www.vatican.va/archive/ass/documents/ASS-05-1869-70-ocr.pdf'),
     'quanta-cura': ('Quanta Cura', 'Sobre os principais erros do nosso tempo, com o Syllabus', 'Carta encíclica',
@@ -1304,8 +1304,8 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ubi-arcano': ('Os erros de digitalização do site (uns quarenta) foram corrigidos pelas _Acta_, cuja divisão em '
                    'parágrafos seguimos. Num deles a palavra muda o sentido: no § 4, os negócios «que encontramos já '
                    'iniciados» (_inita_), onde o site tem _finita_ («terminados»).'),
-    'ad-beatissimi': ('Os erros evidentes de digitalização do site (uns quarenta) foram corrigidos. Num caso, no '
-                      '§ 19, a palavra estragada foi lida como _immortalitatis_ («imortalidade»), conjectura nossa.'),
+    'ad-beatissimi': ('Os erros evidentes de digitalização do site (uns quarenta) foram corrigidos. Num caso, no § 19, a '
+                      'palavra estragada foi lida como _firmitatis_ («firmeza»), como nas _Acta_.'),
     'sacrorum-antistitum': ('Os erros evidentes de digitalização (uns trinta) foram corrigidos, e as chamadas de '
                             'nota que o site perdia ou trocava voltaram ao lugar das _Acta_.'),
     'pacem-dei-munus': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros '
@@ -1324,7 +1324,7 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                                     'citados. Três mudam o sentido: no § 1, Cristo «morrendo» (_moriendo_) no altar da '
                                     'Cruz, onde o site tem _monendo_; no § 3, as causas destes «males» (_malorum_), onde '
                                     'tem _maiorum_; e no § 10, «entre as verdades reveladas» (_revelatis_), onde tem _revelatio_.'),
-    'sacra-tridentina-synodus': ('Os erros evidentes da leitura do PDF (OCR) e um da impressão foram corrigidos pelo '
+    'sacra-tridentina-synodus': ('Os erros evidentes da leitura do PDF (OCR) foram corrigidos pelo '
                                  'fac-símile e pela reimpressão oficial nas _Acta Apostolicae Sedis_ (AAS 2 (1910), '
                                  'p. 894-898); nenhum muda o sentido.'),
     'e-supremi': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros '
@@ -1332,47 +1332,48 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                   'junta vários parágrafos num só e perdeu muitos itálicos; aqui os parágrafos e os itálicos são '
                   'os das _Acta_, e as notas, numeradas em sequência. Uma correção muda o sentido: no § 5, os '
                   '«males» (_malorum_) que se esperam no fim dos tempos, onde o site tem _maiorum_.'),
-    'acerbo-nimis': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros '
-                     'dele; os evidentes (uns vinte e cinco) foram corrigidos pela gramática e pelos textos citados. '
-                     'As referências, que o site põe entre parênteses no corpo do texto, voltaram a ser notas, '
-                     'como nas _Acta_, numeradas em sequência. Nenhuma correção muda o sentido.'),
+    'acerbo-nimis': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros dele; os '
+                     'evidentes (uns vinte e cinco) foram corrigidos pela gramática e pelos textos citados. As '
+                     'referências, que o site põe entre parênteses no corpo do texto, voltaram a ser notas, como nas '
+                     '_Acta_, numeradas em sequência. Três correções mudam levemente o sentido: no § 14, «sairá» '
+                     '(_egredietur_), onde o site tem _egreditur_; no § 15, os «prazeres» obscenos (_voluptatibus_), onde '
+                     'tem _voluntatibus_; e no § 21, as «exortações» (_hortationibus_), onde tem _notationibus_.'),
     'ad-diem-illum': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros '
                       'dele; os evidentes (uns quinze) foram corrigidos pela gramática e pelos textos citados. As '
                       'referências, que o site põe entre parênteses no corpo do texto, voltaram a ser notas, como nas '
                       '_Acta_, numeradas em sequência. Duas correções mudam o sentido: no § 4 e no § 33, «o extremo dos '
                       'males» e o «dilúvio de males» (_malorum_), onde o site tem _maiorum_; e no § 15, não se encontra '
                       'o Menino senão «com» Maria (_cum_), onde o site tem _eum_.'),
-    'mirae-caritatis': ('A transcrição do site e o reconhecimento de texto das _Acta_ têm erros diferentes; os do '
-                        'site (uns quarenta) foram corrigidos pelas _Acta_, pela gramática e pelos textos citados. O '
-                        'site junta quase todo o documento num só parágrafo e põe as referências entre parênteses no '
-                        'corpo do texto, perdendo algumas; aqui os parágrafos são os das _Acta_, e as referências '
-                        'voltaram a ser notas, numeradas em sequência. Uma correção muda o sentido: no § 7, o Senhor '
-                        '«deu alimento aos que o temem» (_timentibus_, como no Salmo), onde o site e as _Acta_ têm '
-                        '_amentibus_ («aos loucos»); e uma referência errada, também nas _Acta_, foi corrigida (nota 31).'),
+    'mirae-caritatis': ('A transcrição do site e o reconhecimento de texto das _Acta_ têm erros diferentes; os do site (uns '
+                        'quarenta) foram corrigidos pelas _Acta_, pela gramática e pelos textos citados. O site junta quase '
+                        'todo o documento num só parágrafo e põe as referências entre parênteses no corpo do texto, perdendo '
+                        'algumas; aqui os parágrafos são os das _Acta_, e as referências voltaram a ser notas, numeradas em '
+                        'sequência. Duas correções mudam o sentido: no § 7, o Senhor «deu alimento aos que o temem» '
+                        '(_timentibus_, como no Salmo e nas _Acta_), onde o site tem _amentibus_ («aos loucos»); no § 7, a '
+                        'leitura das _Acta_ é _instaurari_, e a tradução diz que «fossem restauradas em Cristo todas as '
+                        'coisas»; e uma referência errada, também nas _Acta_, foi corrigida (nota 31).'),
     'annum-sacrum': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros dele; '
                      'os evidentes (uma dezena) foram corrigidos pela gramática e pelos textos citados. As referências, '
                      'que o site põe entre parênteses no corpo do texto, voltaram a ser notas, como nas _Acta_, '
                      'numeradas em sequência. A fórmula da consagração, que o site não traz, vem das _Acta_. Uma '
                      'correção muda o sentido: no § 11, a «massa de males» (_malorum_), onde o site tem _maiorum_; e '
                      'uma referência errada, também nas _Acta_, foi corrigida (nota 10).'),
-    'divinum-illud-munus': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete muitos erros '
-                            'dele; os evidentes (uns trinta) foram corrigidos pelas _Acta_, pela gramática e pelos textos '
-                            'citados. As referências, que o site põe entre parênteses no corpo do texto, voltaram a ser '
-                            'notas, como nas _Acta_, numeradas em sequência, e os parágrafos são os das _Acta_. Uma '
-                            'correção muda o sentido: no § 2, São Basílio fala do «grande Deus e Salvador nosso Jesus '
-                            'Cristo» (_Servatore_), onde o site e as _Acta_ têm _Senatore_; e duas referências erradas, '
-                            'também nas _Acta_, foram corrigidas (notas 2 e 41).'),
+    'divinum-illud-munus': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete muitos erros dele; os '
+                            'evidentes (uns trinta) foram corrigidos pelas _Acta_, pela gramática e pelos textos citados. As '
+                            'referências, que o site põe entre parênteses no corpo do texto, voltaram a ser notas, como nas '
+                            '_Acta_, numeradas em sequência, e os parágrafos são os das _Acta_. Duas correções mudam o sentido: '
+                            'no § 11, «esforcemo-nos» (_enitamur_), onde o site tem _enitantur_; e no § 2, São Basílio fala do '
+                            '«grande Deus e Salvador nosso Jesus Cristo» (_Servatore_), onde o site e as _Acta_ têm _Senatore_; e '
+                            'duas referências erradas, também nas _Acta_, foram corrigidas (notas 2 e 41).'),
     'apostolicae-curae': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete alguns erros '
                           'dele; os evidentes (uns vinte) foram corrigidos pelas _Acta_ e pela gramática. As '
                           'referências, que o site põe entre parênteses no corpo do texto, voltaram a ser notas, como '
                           'nas _Acta_, e os parágrafos são os das _Acta_; as assinaturas dos cardeais, que o site não '
                           'traz, vêm delas. Nenhuma correção muda o sentido.'),
-    'satis-cognitum': ('Os erros evidentes da leitura do PDF (OCR), mais de cem, foram corrigidos pela '
-                       'gramática e pelos textos citados; os parágrafos e os itálicos são os das _Acta_, e as notas, que '
-                       'nelas recomeçam a cada página, vão numeradas em sequência. Uma correção é conjectura nossa: no '
-                       '§ 10, os bens imortais «mais excelentes» (_praestabiliora_) que as coisas perecíveis, onde o '
-                       'PDF tem _praestabilem_, que não concorda com nada; e duas referências erradas das notas foram '
-                       'corrigidas (notas 30 e 42).'),
+    'satis-cognitum': ('Os erros evidentes da leitura do PDF (OCR), mais de cem, foram corrigidos pela gramática e pelos '
+                       'textos citados; os parágrafos e os itálicos são os das _Acta_, e as notas, que nelas recomeçam a '
+                       'cada página, vão numeradas em sequência. Duas referências erradas das notas foram corrigidas (notas '
+                       '30 e 42).'),
     'providentissimus-deus': ('Os erros de digitalização do site (uns cinquenta) foram corrigidos pelas _Acta_, cuja '
                               'divisão em parágrafos seguimos; no § 14, o site repetia uma frase inteira e perdia a '
                               'palavra _aeque_ («igualmente»). As referências, que o site põe entre parênteses no corpo do texto, voltaram a ser '
@@ -1380,15 +1381,14 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                               '_Acta_, foi corrigida (nota 63: o Salmo CXVIII, não o XVIII).'),
     'lacrimabili-statu': ('Os erros evidentes da leitura do PDF (OCR), uma dúzia, foram corrigidos pela gramática; '
                           'nenhum muda o sentido.'),
-    'libertas': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros dele; '
-                 'os evidentes (uns quarenta de palavra e uns quinze de pontuação) foram corrigidos pela gramática e por outra edição das '
-                 'cartas de Leão XIII. '
-                 'As referências, que o site põe entre parênteses no corpo do texto, voltaram a ser notas, como '
-                 'nas _Acta_, numeradas em sequência. Três correções mudam o sentido: no § 44, a Igreja não '
-                 'rejeita «nenhuma» (_nullum_) forma de governo, onde o site tem _ullum_; e no § 18 e no § 30, '
-                 '«entrar em conflito» (_confligere_, _confligitur_), onde o site tem _confugere_ e _confugitur_ '
-                 '(«refugiar-se»). Na nota 2, a referência a Santo Agostinho, que as _Acta_ dão como n. 11, '
-                 'foi corrigida para n. 15.'),
+    'libertas': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros dele; os '
+                 'evidentes (uns quarenta de palavra e uns quinze de pontuação) foram corrigidos pela gramática e por '
+                 'outra edição das cartas de Leão XIII. As referências, que o site põe entre parênteses no corpo do '
+                 'texto, voltaram a ser notas, como nas _Acta_, numeradas em sequência. Três correções mudam o '
+                 'sentido: no § 18 e no § 30, «entrar em conflito» (_confligere_, _confligitur_), onde o site tem '
+                 '_confugere_ e _confugitur_ («refugiar-se»); e no § 44, a Igreja não rejeita «nenhuma» (_nullum_) '
+                 'forma de governo, onde o site e as _Acta_ têm _ullum_, erro evidente do impresso. Na nota 2, a '
+                 'referência a Santo Agostinho, que as _Acta_ dão como n. 11, foi corrigida para n. 15.'),
     'in-plurimis': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os seus erros '
                     '(uns cinquenta), que foram corrigidos por outra edição da época, a da Desclée (_Allocutiones, '
                     'epistolae, constitutiones_, vol. III), pela gramática e pelos textos citados. Duas correções '
@@ -1411,16 +1411,14 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                        'que pode «servir» (_famulari_) às doutrinas celestes, onde o OCR lia _familiari_; no § 5, a '
                        '«invicta» (_invictamque_) estabilidade da Igreja, onde lia _incidamque_; e no § 4, «proveito e '
                        'utilidade» (_utilitatemque_) da doutrina revelada, onde lia _unitatemque_.'),
-    'pastor-aeternus': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros '
-                        'dele; os evidentes (uns quinze, quase todos nas notas) foram corrigidos pela gramática e pela '
-                        'edição das atas do Concílio (_Acta et decreta sacrosancti et oecumenici Concilii Vaticani_, '
-                        'Friburgo, 1871, p. 181-187), de onde vêm também o título completo e a data no fim, que o site '
-                        'e as _Acta_ não trazem. No capítulo III, o site repetia o fim do cânon anterior. As '
-                        'referências, que o site põe entre parênteses no corpo do texto, voltaram a ser notas, como '
-                        'nas _Acta_, numeradas em sequência. Uma correção muda o sentido: no proêmio, os fiéis '
-                        '«unidos» (_continerentur_) pelo vínculo da fé e da caridade, onde o site e as _Acta_ têm '
-                        '_contuerentur_ («contemplassem»); e uma referência errada foi corrigida (nota 7: a carta XI '
-                        'de Santo Ambrósio, não a XL).'),
+    'pastor-aeternus': ('A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros dele; os '
+                        'evidentes (uns quinze, quase todos nas notas) foram corrigidos pela gramática e pela edição das atas '
+                        'do Concílio (_Acta et decreta sacrosancti et oecumenici Concilii Vaticani_, Friburgo, 1871, p. '
+                        '181-187), de onde vêm também o título completo e a data no fim, que o site e as _Acta_ não trazem. '
+                        'No capítulo III, o site repetia o fim do cânon anterior. As referências, que o site põe entre '
+                        'parênteses no corpo do texto, voltaram a ser notas, como nas _Acta_, numeradas em sequência. Uma '
+                        'correção muda o sentido: no proêmio, os fiéis «unidos» (_continerentur_) pelo vínculo da fé e da '
+                        'caridade, onde o site tem _contuerentur_ («contemplassem»).'),
     'dei-filius': ('A transcrição do site vem do reconhecimento de texto das _Acta_ e repete os erros dele; os '
                    'evidentes (uns vinte) foram corrigidos pela gramática e pelo texto corrente da constituição. '
                    'As referências, que o site põe entre parênteses no texto, voltaram a ser notas, como nas '
@@ -1611,13 +1609,12 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
               'Mansi; pesam duas lições: na sentença, «o impiíssimo Nestório» (à margem de Labbe: «o muito honrado»), e, na '
               'terceira carta, § VII, «o sacrifício incruento» (Bindley e a margem de Mansi: «o culto incruento»). As notas e as '
               'variantes à margem de Mansi ficaram de fora.',
-    'officiorum-ac-munerum': 'O site reproduz o texto como as _Acta_ o reimprimiram no volume seguinte (ASS 30, '
-                              'p. 39-53, com o comentário de J. Pennacchi, cujas notas ficaram de fora), que corrige '
-                              'alguns descuidos da primeira impressão; foi conferido com esta, cuja divisão em '
-                              'parágrafos e cujas assinaturas seguimos. Os erros de digitalização do site (uma dúzia) '
-                              'foram corrigidos pela primeira impressão, de onde voltaram também duas leituras dela: '
-                              '_impune_ («impunemente», que falta na reimpressão) e, no artigo 8, _Interdicuntur_ '
-                              '(«proíbem-se»), onde a reimpressão tem _Interdicitur_. Nenhuma correção muda o sentido.',
+    'officiorum-ac-munerum': ('O site reproduz o texto como as _Acta_ o reimprimiram no volume seguinte (ASS 30, p. 39-53, com o '
+                              'comentário de J. Pennacchi, cujas notas ficaram de fora), que corrige alguns descuidos da primeira '
+                              'impressão; foi conferido com esta, cuja divisão em parágrafos e cujas assinaturas seguimos. Os erros '
+                              'de digitalização do site (uma dúzia) foram corrigidos pelas _Acta_, e voltou também uma leitura só '
+                              'da primeira impressão: _impune_ («impunemente», que falta na reimpressão). Nenhuma correção muda o '
+                              'sentido.'),
     'quarto-abeunte-saeculo': 'A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros '
                                'dele; os evidentes (uns vinte) foram corrigidos pela gramática e pela segunda edição, '
                                'a das _Acta Leonis XIII_ (Desclée, vol. V), que devolveu também uma palavra que faltava '
@@ -1685,6 +1682,62 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
 }
 
 
+# id: o fac-símile verdadeiro das _Acta_ (imagem das páginas), achado na reconferência de 05/12/2026; os PDFs
+# «-ocr» do site da Santa Sé são texto recomposto, sem imagem
+FACSIMILE = {
+    'acerbo-nimis': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1904-1905_37',
+    'ad-beatissimi': 'https://archive.org/details/sim_acta-apostolicae-sedis_1914-11-18_6_18',
+    'ad-catholici-sacerdotii': 'https://archive.org/details/sim_acta-apostolicae-sedis_1936-01-02_28_1',
+    'ad-diem-illum': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1903-1904_36',
+    'aeterni-patris': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1879_12',
+    'annum-sacrum': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1898-1899_31',
+    'apostolicae-curae': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1896-1897_29',
+    'arcanum': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1879_12',
+    'casti-connubii': 'https://archive.org/details/sim_acta-apostolicae-sedis_1930-12-31_22_13',
+    'comissao-biblica-genesis': 'https://archive.org/details/sim_acta-apostolicae-sedis_1909-07-15_1_13',
+    'dei-filius': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1869-1870_5',
+    'divini-cultus': 'https://archive.org/details/sim_acta-apostolicae-sedis_1929-02-06_21_2',
+    'divini-illius-magistri': 'https://archive.org/details/sim_acta-apostolicae-sedis_1930-02-22_22_2',
+    'divini-redemptoris': 'https://archive.org/details/sim_acta-apostolicae-sedis_1937-03-31_29_4',
+    'divino-afflatu': 'https://archive.org/details/sim_acta-apostolicae-sedis_1911-12-20_3_17',
+    'divinum-illud-munus': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1896-1897_29',
+    'e-supremi': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1903-1904_36',
+    'humani-generis-redemptionem': 'https://archive.org/details/sim_acta-apostolicae-sedis_1917-07-02_9_7',
+    'humanum-genus': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1883-1884_16',
+    'immortale-dei': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1885-1886_18',
+    'in-plurimis': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1887_20',
+    'lacrimabili-statu': 'https://archive.org/details/sim_acta-apostolicae-sedis_1912-08-16_4_15',
+    'lamentabili': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1907_40',
+    'libertas': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1887_20',
+    'maximum-illud': 'https://archive.org/details/sim_acta-apostolicae-sedis_1919-12-01_11_13',
+    'mirae-caritatis': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1901-1902_34',
+    'mirari-vos': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1868_4',
+    'miserentissimus-redemptor': 'https://archive.org/details/sim_acta-apostolicae-sedis_1928-06-01_20_6',
+    'mit-brennender-sorge': 'https://archive.org/details/sim_acta-apostolicae-sedis_1937-04-10_29_5',
+    'mortalium-animos': 'https://archive.org/details/sim_acta-apostolicae-sedis_1928-01-10_20_1',
+    'non-abbiamo-bisogno': 'https://archive.org/details/sim_acta-apostolicae-sedis_1931-07-06_23_8',
+    'officiorum-ac-munerum': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1896-1897_29',
+    'pacem-dei-munus': 'https://archive.org/details/sim_acta-apostolicae-sedis_1920-06-01_12_6',
+    'pascendi': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1907_40',
+    'pastor-aeternus': 'https://archive.org/details/actasanctaesedis0006vari',
+    'providentissima-mater-ecclesia': 'https://archive.org/details/codex_iuris_canonici_1918-benedicti_papae_xv',
+    'providentissimus-deus': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1893-1894_26',
+    'quadragesimo-anno': 'https://archive.org/details/sim_acta-apostolicae-sedis_1931-06-01_23_6',
+    'quam-singulari': 'https://archive.org/details/sim_acta-apostolicae-sedis_1910-08-15_2_15',
+    'quanta-cura': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1867_3',
+    'quas-primas': 'https://archive.org/details/sim_acta-apostolicae-sedis_1925-12-28_17_15',
+    'rerum-ecclesiae': 'https://archive.org/details/sim_acta-apostolicae-sedis_1926-03-01_18_3',
+    'rerum-novarum': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1890-1891_23',
+    'sacra-tridentina-synodus': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1905-1906_38',
+    'sacrorum-antistitum': 'https://archive.org/details/sim_acta-apostolicae-sedis_1910-09-09_2_17',
+    'satis-cognitum': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1895-1896_28',
+    'spiritus-paraclitus': 'https://archive.org/details/sim_acta-apostolicae-sedis_1920-09-15_12_10',
+    'studiorum-ducem': 'https://archive.org/details/sim_acta-apostolicae-sedis_1923-07-05_15_7',
+    'tra-le-sollecitudini': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1903-1904_36',
+    'ubi-arcano': 'https://archive.org/details/sim_acta-apostolicae-sedis_1922-12-27_14_18',
+}
+
+
 def meta(doc):
     tit, sub, tipo, papa, data, ano, lingua, cod, citacao, url, pdf = DOCS[doc]
     numeracao = NUMERACAO.get(doc, 'A pequena marca à margem dá a numeração dos parágrafos mais usada nas '
@@ -1696,9 +1749,14 @@ def meta(doc):
         acta = ACTA[citacao[:3]]
         base = (f'O texto de base é o {lingua} oficial, publicado nas {acta} ({citacao}), ' + (
                 'na transcrição do site da Santa Sé. ' if url else
-                'transcrito do PDF do volume (o site da Santa Sé não tem página com o texto). '))
+                'transcrito da versão digital do volume no site da Santa Sé (o site não tem página com o texto). ') + (
+                'Tudo foi conferido com o fac-símile do volume. ' if doc in FACSIMILE else ''))
         fontes = [{'nome': f'Site da Santa Sé, texto em {lingua}', 'url': url}] * bool(url) + [
-                  {'nome': f'{acta.strip("_")}, {citacao}', 'url': pdf, 'nota': 'o texto oficial, em fac-símile'}]
+                  {'nome': f'{acta.strip("_")}, {citacao}', 'url': pdf,
+                   'nota': 'o texto oficial, em fac-símile' if 'archive.org' in pdf else
+                           'o texto oficial, em versão digital (o texto relido por máquina, sem a imagem das páginas)'}] + [
+                  {'nome': f'{acta.strip("_")}, {citacao}', 'url': FACSIMILE[doc], 'nota': 'o texto oficial, em fac-símile'}
+                  for _ in [1] if doc in FACSIMILE]
     texto = f'**O documento.** {abertura} ' + base + CORRECOES.get(doc, '')
     return {
         'id': doc, 'autor': 'igreja-catolica', 'titulo': tit, 'subtitulo': sub,

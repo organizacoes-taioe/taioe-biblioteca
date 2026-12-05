@@ -19,15 +19,17 @@ META = {'id': 'mirae-caritatis',
                             'como Sacramento e como Sacrifício; no fim, o Papa pede que se restabeleça a '
                             'comunhão frequente. O texto de base é o latim oficial, publicado nas _Acta '
                             'Sanctae Sedis_ (ASS 34 (1901-1902), p. 641-654), na transcrição do site da '
-                            'Santa Sé. A transcrição do site e o reconhecimento de texto das _Acta_ têm '
-                            'erros diferentes; os do site (uns quarenta) foram corrigidos pelas _Acta_, pela '
-                            'gramática e pelos textos citados. O site junta quase todo o documento num só '
-                            'parágrafo e põe as referências entre parênteses no corpo do texto, perdendo '
-                            'algumas; aqui os parágrafos são os das _Acta_, e as referências voltaram a ser '
-                            'notas, numeradas em sequência. Uma correção muda o sentido: no § 7, o Senhor '
-                            '«deu alimento aos que o temem» (_timentibus_, como no Salmo), onde o site e as '
-                            '_Acta_ têm _amentibus_ («aos loucos»); e uma referência errada, também nas '
-                            '_Acta_, foi corrigida (nota 31).\n'
+                            'Santa Sé. Tudo foi conferido com o fac-símile do volume. A transcrição do site '
+                            'e o reconhecimento de texto das _Acta_ têm erros diferentes; os do site (uns '
+                            'quarenta) foram corrigidos pelas _Acta_, pela gramática e pelos textos citados. '
+                            'O site junta quase todo o documento num só parágrafo e põe as referências entre '
+                            'parênteses no corpo do texto, perdendo algumas; aqui os parágrafos são os das '
+                            '_Acta_, e as referências voltaram a ser notas, numeradas em sequência. Duas '
+                            'correções mudam o sentido: no § 7, o Senhor «deu alimento aos que o temem» '
+                            '(_timentibus_, como no Salmo e nas _Acta_), onde o site tem _amentibus_ («aos '
+                            'loucos»); no § 7, a leitura das _Acta_ é _instaurari_, e a tradução diz que '
+                            '«fossem restauradas em Cristo todas as coisas»; e uma referência errada, também '
+                            'nas _Acta_, foi corrigida (nota 31).\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá, e as '
@@ -40,6 +42,10 @@ META = {'id': 'mirae-caritatis',
                         'url': 'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_28051902_mirae-caritatis.html'},
                        {'nome': 'Acta Sanctae Sedis, ASS 34 (1901-1902), p. 641-654',
                         'url': 'https://www.vatican.va/archive/ass/documents/ASS-34-1901-2-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Sanctae Sedis, ASS 34 (1901-1902), p. 641-654',
+                        'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1901-1902_34',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['mirae-caritatis.txt'])]

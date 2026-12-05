@@ -81,3 +81,13 @@
 - § 13, «malesuada… verecundia»: «uma vergonha má conselheira» (o respeito humano).
 - § 15, «Non enim volentis opus neque currentis…» (Rm 9, 16, com *opus* acrescentado pelo Papa): «não é
   obra de quem quer, nem de quem corre…».
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive `sim_acta-sanctae-sedis-ephemerides-romanae_1903-1904_36` (ASS 36, volume com a imagem das páginas), p. 129-139.
+Texto e notas comparados, por script, com o OCR independente do Archive; as divergências restantes são ruído desse OCR (letras trocadas,
+chamadas de nota coladas). Decididos na imagem: *malorum* (§ 5; confere), *rugitus a gemitu* (§ 1), *consecrarit* (§ 2), *fucatis*, *omittentes*,
+*frangeret*; notas [24]-[27] (*Philipp.* I, 21; *Ephes.* IV, 13; *Gal.* IV, 19) conferem com o impresso.
+Nenhuma correção nova e nenhuma antiga desfeita. Duas observações, mantidas como estão:
+- § 11: o impresso das ASS tem *delicies habetote* (não *delicias*); mantida a correção gramatical *delicias* (o italiano: «le delizie»).
+- Nota [2]: o impresso diz *Ps.* LXXII, **26** (confirmado na imagem); mantido 27, o versículo da Vulgata (já registrado acima).

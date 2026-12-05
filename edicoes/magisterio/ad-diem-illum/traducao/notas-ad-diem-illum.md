@@ -46,9 +46,9 @@
   «De Virginib., 1. 2» → «l. 2» (*liber*).
 - Restituído o travessão das ASS antes de «Iam quid spe bona» (§ 2), que o site perdeu.
 - Itálicos: os do site, com os espaços trocados de lugar acertados («ut_ novo» → «ut _novo»).
-- Não corrigido: «_Quodcumque dixerit nobis facite_» (§ 17): a Vulgata (Jo 2, 5) tem *vobis*, mas
-  o site e as ASS trazem *nobis*, e o Papa aplica a frase a nós («eadem nobis loquitur»). Traduzido
-  como está: «Fazei tudo o que ele nos disser».
+- «_Quodcumque dixerit nobis facite_» (§ 17): o site traz *nobis*, mas o impresso das ASS tem *vobis*,
+  como a Vulgata (Jo 2, 5); corrigido na reconferência de 05/12/2026 (a leitura *nobis* era do OCR
+  recomposto). Traduzido «Fazei tudo o que ele vos disser».
 
 ## Termos
 | original | tradução |
@@ -77,3 +77,12 @@
   duas palavras em aposto, como no texto do Papa («a virgindade, a vida de Maria»).
 - § 30, a cláusula longa das faculdades dos confessores: dividida em duas frases («o qual possa
   validamente… absolver…»; «Possa também comutar…»), com a ordem das matérias do latim.
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile usado: Internet Archive, `sim_acta-sanctae-sedis-ephemerides-romanae_1903-1904_36` (ASS 36, microfilme com imagem
+das páginas), p. 449-462. Corpo comparado por script com o OCR independente do item; as divergências possíveis e as 43 notas, nas imagens.
+- § 17: «Quodcumque dixerit nobis facite» → «vobis» (impresso e Vulgata; a nota acima, que dizia o contrário das ASS, estava errada; tradução: «nos disser» → «vos disser»; sentido da citação: sim, de pessoa).
+- Nota [21]: «Serm. X, a. 5, c. 3» → «a. 3, c. 3» (os dois algarismos do impresso são o mesmo «3» de cara chata; tradução: «a. 5» → «a. 3»).
+- Mantido contra o impresso, de propósito: «pubblica» → «publica» (§ 31; o impresso tem «pubblica»). As demais correções da seção «Correções no original» (malorum, cum Maria, tribuemus, inirent, Defecit, arcus, es, Maria) coincidem com o impresso.
+

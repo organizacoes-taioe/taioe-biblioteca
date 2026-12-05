@@ -15,10 +15,11 @@ META = {'id': 'rerum-ecclesiae',
  'edicao': {'titulo': 'Sobre esta tradução',
             'apresentacao': '**O documento.** Carta encíclica de Pio XI, de 28 de fevereiro de 1926. O texto '
                             'de base é o latim oficial, publicado nas _Acta Apostolicae Sedis_ (AAS 18 '
-                            '(1926), p. 65-83), transcrito do PDF do volume (o site da Santa Sé não tem '
-                            'página com o texto). Os erros evidentes da leitura do PDF (OCR) foram '
-                            'corrigidos pela gramática, pelo sentido e pela versão inglesa do site; as '
-                            'notas, que nas _Acta_ recomeçam a cada página, vão numeradas em sequência.\n'
+                            '(1926), p. 65-83), transcrito da versão digital do volume no site da Santa Sé '
+                            '(o site não tem página com o texto). Tudo foi conferido com o fac-símile do '
+                            'volume. Os erros evidentes da leitura do PDF (OCR) foram corrigidos pela '
+                            'gramática, pelo sentido e pela versão inglesa do site; as notas, que nas _Acta_ '
+                            'recomeçam a cada página, vão numeradas em sequência.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá, e as '
@@ -29,6 +30,10 @@ META = {'id': 'rerum-ecclesiae',
                             'texto latino junto da tradução.',
             'fontes': [{'nome': 'Acta Apostolicae Sedis, AAS 18 (1926), p. 65-83',
                         'url': 'https://www.vatican.va/archive/aas/documents/AAS-18-1926-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Apostolicae Sedis, AAS 18 (1926), p. 65-83',
+                        'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1926-03-01_18_3',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['rerum-ecclesiae.txt'])]

@@ -15,7 +15,8 @@ META = {'id': 'divini-redemptoris',
  'edicao': {'titulo': 'Sobre esta tradução',
             'apresentacao': '**O documento.** Carta encíclica de Pio XI, de 19 de março de 1937. O texto de '
                             'base é o latim oficial, publicado nas _Acta Apostolicae Sedis_ (AAS 29 (1937), '
-                            'p. 65-106), na transcrição do site da Santa Sé.\n'
+                            'p. 65-106), na transcrição do site da Santa Sé. Tudo foi conferido com o '
+                            'fac-símile do volume.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá, e as '
@@ -28,6 +29,10 @@ META = {'id': 'divini-redemptoris',
                         'url': 'https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19370319_divini-redemptoris.html'},
                        {'nome': 'Acta Apostolicae Sedis, AAS 29 (1937), p. 65-106',
                         'url': 'https://www.vatican.va/archive/aas/documents/AAS-29-1937-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Apostolicae Sedis, AAS 29 (1937), p. 65-106',
+                        'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1937-03-31_29_4',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['divini-redemptoris.txt'])]

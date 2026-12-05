@@ -84,3 +84,7 @@ chamadas «(1)» viraram `[1]` (convenção, não erro).
 - **Notas.** Citações da Escritura com a numeração que o documento dá (romanos); a nota 23 cita *Ef* IV, 15
   como o documento, embora a passagem do corpo «compacto e conexo» seja IV, 16. «Epist.» → «Carta»;
   «seq.» → «s.».
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive, `sim_acta-apostolicae-sedis_1928-01-10_20_1` (AAS 20, n. 1, p. 5-16, imagem das páginas). Comparado palavra a palavra; as divergências eram só erro do OCR do Archive (conferido na imagem o «et regno et domui», que o OCR perdia). As 30 notas conferidas na imagem. Nenhuma correção nova; nenhuma correção antiga desfeita.

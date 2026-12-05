@@ -133,3 +133,10 @@ Ecclesiae*. Na tradução, dois-pontos entre os destinatários e o tema, que o l
   o singular abstrato segue «Estado».
 - *Indi* (da América) → «índios»; *indigenae* → «indígenas».
 - *sacrae missiones; missionales* → «sagradas missões; missionários».
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile usado: Internet Archive, `sim_acta-apostolicae-sedis_1912-08-16_4_15` (AAS 4, n. 15, microfilme com imagem das
+páginas), p. 521-525; comparado por script, palavra a palavra, com o texto do OCR independente do item (feito sobre as imagens).
+Nenhuma divergência nossa: as doze correções da seção 1 e as leituras mantidas (*solum, primi*; *tempori*; *imo*, *unquam*,
+*eamdem*…) coincidem com o impresso. Nenhuma correção nova; nenhuma antiga desfeita.

@@ -15,10 +15,11 @@ META = {'id': 'non-abbiamo-bisogno',
  'edicao': {'titulo': 'Sobre esta tradução',
             'apresentacao': '**O documento.** Carta encíclica de Pio XI, de 29 de junho de 1931. O texto de '
                             'base é o italiano oficial, publicado nas _Acta Apostolicae Sedis_ (AAS 23 '
-                            '(1931), p. 285-312), na transcrição do site da Santa Sé. O site moderniza a '
-                            'grafia das _Acta_ (por exemplo, _perché_ por _perchè_), e ela ficou; onde ele '
-                            'muda uma palavra, seguimos as _Acta_. Uma referência bíblica errada, também nas '
-                            '_Acta_, foi corrigida (nota 4).\n'
+                            '(1931), p. 285-312), na transcrição do site da Santa Sé. Tudo foi conferido com '
+                            'o fac-símile do volume. O site moderniza a grafia das _Acta_ (por exemplo, '
+                            '_perché_ por _perchè_), e ela ficou; onde ele muda uma palavra, seguimos as '
+                            '_Acta_. Uma referência bíblica errada, também nas _Acta_, foi corrigida (nota '
+                            '4).\n'
                             '\n'
                             '**A tradução.** Nossa, feita do italiano, em português do Brasil. As citações '
                             'da Escritura e de outros documentos foram traduzidas como o documento as dá, e '
@@ -31,6 +32,10 @@ META = {'id': 'non-abbiamo-bisogno',
                         'url': 'https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_19310629_non-abbiamo-bisogno.html'},
                        {'nome': 'Acta Apostolicae Sedis, AAS 23 (1931), p. 285-312',
                         'url': 'https://www.vatican.va/archive/aas/documents/AAS-23-1931-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Apostolicae Sedis, AAS 23 (1931), p. 285-312',
+                        'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1931-07-06_23_8',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['non-abbiamo-bisogno.txt'])]

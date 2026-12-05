@@ -101,3 +101,9 @@ Também:
   aprovação do sagrado Concílio»; no título vai «Constituição dogmática» e, na apresentação, que Pio IX a promulgou.
 - Se a decisão «principalitas» ficar com a forma do temático, a *Satis cognitum* § 13 da Biblioteca deve mudar junto;
   se ficar com a recomendada, avisar o temático (eixo 8, caps. 2-3) para trocar «mais poderosa principalidade».
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive, `actasanctaesedis0006vari` (*Acta Sanctae Sedis* 6, 1870-71, digitalização do livro; p. 40-47 = imagens 46-53, `…/page/n46` a `n53`). Comparado palavra a palavra com o OCR do volume; divergências decididas na imagem; as 13 notas conferidas.
+- Cap. IV: *ea tenenda definierunt* → *definiverunt*, como imprimem as ASS (a anotação acima, de que as ASS tinham *definierunt*, vinha do PDF recomposto; as ASS e a edição de 1871 concordam). Sentido igual; tradução sem mudança.
+- Mantidas: *continerentur* (proêmio, confere); *coalescerent* no cap. II (as ASS imprimem *coalesceret*, erro evidente do próprio impresso, corrigido pela edição de 1871); *singuli singulos* no cap. III e a nota 7 com *ep. XI* (as ASS imprimem XI; o «XL» era do OCR recomposto, não do impresso).

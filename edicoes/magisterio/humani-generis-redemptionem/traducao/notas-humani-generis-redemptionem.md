@@ -171,3 +171,17 @@ Mantido como está nas duas fontes:
 - *praedicatio* → «pregação»; *sacri oratores* → «oradores sagrados»; *concionatores* → «pregadores».
 - *verbum Dei* (a pregação) → «palavra de Deus», com minúscula; *ministerium verbi* → «ministério da palavra».
 - *praedicandi potestas* (e semelhantes faculdades canônicas) → «faculdade de pregar».
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive `sim_acta-apostolicae-sedis_1917-07-02_9_7` (AAS 9, n. 7, microfilme com a imagem das
+páginas), pp. 305-317 (imagem n(p − 305)); comparação palavra a palavra com o `_djvu.txt` do item e decisão nas
+imagens (pp. 306, 315, 316). Acima, «OCR das AAS» e «sem a imagem da página» referiam-se ao PDF recomposto do
+vatican.va.
+
+Correções no original (nenhuma muda a tradução, que já estava certa):
+- § 3 (p. 306): «tanta occurrat copia» → «tanta occurret copia».
+- § 19 (p. 315): «inde probantur oratoris virtus» → «inde probabitur oratoris virtus» (a tradução já dizia «o que prova a
+  virtude e a habilidade do orador»).
+- Confere com o impresso todo o resto: as correções da tabela da seção 1 (moriendo, malorum, revelatis etc.) e as notas
+  (1Cor 1, 22-23 na nota 33 incluída); nenhuma desfeita.

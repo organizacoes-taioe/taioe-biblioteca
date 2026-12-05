@@ -21,15 +21,16 @@ META = {'id': 'quanta-cura',
                             'condenados em atos anteriores do Papa, em dez seções, cada um com a referência '
                             'ao ato de onde vem. O texto de base é o latim oficial, publicado nas _Acta '
                             'Sanctae Sedis_ (ASS 3 (1867), p. 160-176), na transcrição do site da Santa Sé. '
-                            'As _Acta_ trazem a encíclica só até o pedido de orações, e o _Syllabus_ '
-                            'inteiro; o resto da encíclica foi conferido com duas edições latinas de 1865 e '
-                            '1869. Os erros de digitação do site (uns cinquenta) foram corrigidos, e o '
-                            '_Syllabus_, que o site dá pelo texto do Denzinger, voltou ao das _Acta_. '
-                            'Algumas correções mudam o sentido: na encíclica, tirar «aos cidadãos e à '
-                            'Igreja» (_civibus et Ecclesiae_) a faculdade de dar esmolas, onde o site tem '
-                            '«aos cidadãos da Igreja»; no _Syllabus_, a nota inteira depois da proposição '
-                            'LXXVI, que o site resume, e a fonte da proposição LXXX, a alocução _Iamdudum '
-                            'cernimus_, de 18 de março de 1861 (o site dá outra).\n'
+                            'Tudo foi conferido com o fac-símile do volume. As _Acta_ trazem a encíclica só '
+                            'até o pedido de orações, e o _Syllabus_ inteiro; o resto da encíclica foi '
+                            'conferido com duas edições latinas de 1865 e 1869. Os erros de digitação do '
+                            'site (uns cinquenta) foram corrigidos, e o _Syllabus_, que o site dá pelo texto '
+                            'do Denzinger, voltou ao das _Acta_. Algumas correções mudam o sentido: na '
+                            'encíclica, tirar «aos cidadãos e à Igreja» (_civibus et Ecclesiae_) a faculdade '
+                            'de dar esmolas, onde o site tem «aos cidadãos da Igreja»; no _Syllabus_, a nota '
+                            'inteira depois da proposição LXXVI, que o site resume, e a fonte da proposição '
+                            'LXXX, a alocução _Iamdudum cernimus_, de 18 de março de 1861 (o site dá '
+                            'outra).\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá, e as '
@@ -44,6 +45,10 @@ META = {'id': 'quanta-cura',
                         'url': 'https://www.vatican.va/content/pius-ix/la/documents/encyclica-quanta-cura-8-decembris-1864.html'},
                        {'nome': 'Acta Sanctae Sedis, ASS 3 (1867), p. 160-176',
                         'url': 'https://www.vatican.va/archive/ass/documents/ASS-03-1867-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Sanctae Sedis, ASS 3 (1867), p. 160-176',
+                        'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1867_3',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['quanta-cura.txt'])]

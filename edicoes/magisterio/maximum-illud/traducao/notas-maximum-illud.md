@@ -143,3 +143,8 @@ ficou a ordem do vatican.va.
 - § 41, *ad ipsius complexum*: o abraço do Senhor, cuja voz acaba de ser citada («ao seu abraço»).
 - Aspas: as citações, que o latim marca com itálico, vão entre “aspas” na tradução, como no modelo;
   o itálico ficou para os nomes das Obras e associações.
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile usado: Internet Archive, `sim_acta-apostolicae-sedis_1919-12-01_11_13` (AAS 11, n. 13; as p. 440-455 são as folhas 4-19 do item). Texto e notas comparados palavra a palavra com o OCR independente do item; o resto das divergências é ruído do OCR (as correções antigas pelas AAS conferem).
+- Correção (cabeçalho, p. 440): «EPISTULA APOSTOLICA» → «EPISTOLA APOSTOLICA» (é o impresso das AAS; o site traz «Epistula»). Tradução inalterada.
+- Não alterado: o título «Maximum Illud» em linha própria (as AAS não o imprimem).

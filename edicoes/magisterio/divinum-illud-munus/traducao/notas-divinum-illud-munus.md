@@ -42,7 +42,7 @@ foi decidida pelas ASS, pela gramática ou pelo texto citado.
 | *deprecatur, consolator, praeceptor* | *deprecator* | § 1, gramática: três substantivos em aposição (também nas ASS) |
 | *(Iob. XXXI, 13)* | *Iob* XXVI, 13 (nota 2) | **referência errada também nas ASS**: *Spiritus eius ornavit caelos* é Jó 26, 13 |
 | *alioqui vos* | *alloqui vos* | § 2, gramática (também nas ASS): «falar-vos» |
-| *humani exitus adveniantem diem* | *advenientem* | § 2, gramática |
+| *humani exitus adveniantem diem* | *adventantem* | § 2, OCR do site; o impresso tem *adventantem* (reconferência de 05/12/2026) |
 | *a magno Deo et Senatore nostro* | *Servatore* | § 2, **muda o sentido** (também nas ASS): Basílio diz «grande Deus e Salvador nosso» (Tt 2, 13); o Papa usa *Servator* no mesmo parágrafo; decisão no `revisao-divinum-illud-munus.json` |
 | *ut unum, Deum in Trinitate* | *ut unum Deum* | § 3, pontuação (símbolo *Quicumque*) |
 | *sunt omina* | *omnia* | § 3, Rm 11, 36 (também nas ASS) |
@@ -69,7 +69,7 @@ Erros só do OCR das ASS, não do site (nada a corrigir): *Saneto*, *Sie*, *n. 5
 a correlação com *tanti* pede).
 
 **Ficou como está:** *per Unigenum suum* (§ 8: assim no site e nas ASS; traduzido «Unigênito»); *tum caelestium
-donorum copiam nobis conciliari largiorem* (§ 10: o infinitivo pede um verbo que não há; entendi «nos alcançará»);
+donorum copiam nobis conciliabit largiorem* (§ 10: o PDF tinha *conciliari*; o impresso tem *conciliabit*, «nos alcançará»);
 *In Matth. hom. I* (nota 25), sem conferir.
 
 ## 2. Termos e escolhas
@@ -89,3 +89,13 @@ donorum copiam nobis conciliari largiorem* (§ 10: o infinitivo pede um verbo qu
   quadragenae*: «sete anos e sete quarentenas».
 - *Sponsa eius immaculata* (§ 14, Maria): «a sua Esposa imaculada».
 - *Veni pater pauperum...* (§ 11, a sequência *Veni, Sancte Spiritus*): traduzido em prosa, como o Papa a cita.
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile: ASS 29 (1896-1897), Internet Archive `sim_acta-sanctae-sedis-ephemerides-romanae_1896-1897_29`, p. 644-658 (folhas 649-663), conferido nas imagens (texto e as 61 notas).
+- § 2: «advenientem» → «adventantem» (impresso; tradução inalterada: «aproximar-se o dia»).
+- § 10: «nobis conciliari largiorem» → «conciliabit» (impresso; tradução «nos alcançará» já correspondia).
+- § 11: «acriter enitantur» → «enitamur» (impresso; tradução: «os fiéis se esforçarão» → «esforcemo-nos»).
+- § 10: «a Paulo pronunciata» → «praenunciata» (impresso; tradução inalterada: «anunciados»).
+- § 13: «ante Pentecostem» → «ante Pentecosten» (impresso; tradução inalterada).
+- Erros do próprio impresso mantidos corrigidos: nota 2 («Iob. XXXI» → XXVI), nota 41 («Ioann. III, 7» → 6), nota 52 («I-II, q. XXXVIII» → XXVIII, S. Th. I-II q. 28 a. 2). Conferem as demais correções antigas (*Servatore*, *alloqui*, *datus*, *refertos*, *disperdet* etc.).
+- Grafia do impresso não seguida: *sollertiaeque* (nós, *solertiaeque*) e *peracepta* (nós, *peraccepta*).

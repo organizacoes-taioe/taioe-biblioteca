@@ -60,3 +60,9 @@
   Padres e da própria Igreja».
 - Os nomes dos dois consultores-secretários na forma deles: Fulcran Vigouroux (sulpiciano francês) e Laurent
   Janssens (beneditino belga), como na *Auctorem fidei* («Felice Castellacci»).
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile: Archive `sim_acta-apostolicae-sedis_1909-07-15_1_13` (microfilme das AAS 1, n. 13), p. 567-569 (folhas 26-28). O OCR do Archive conferido por script com o nosso original: só sobraram duas divergências nossas, decididas na imagem.
+- Título da seção: «COMMISSIO DE RE BIBLICA» → «COMMISSIO PONTIFICIA DE RE BIBLICA» (o impresso traz _Pontificia_; a tradução do título, «Comissão Bíblica», fica).
+- Dúvida VIII: _yôm_ → _Yôm_ (o impresso tem maiúscula; sem efeito na tradução).
+- «Rmis» (p. 569) confere com o impresso. Nenhuma correção antiga desfeita.

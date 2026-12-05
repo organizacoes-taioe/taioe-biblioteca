@@ -44,6 +44,7 @@ META = {'id': 'testem-benevolentiae',
                         'url': 'https://www.vatican.va/content/leo-xiii/la/letters/documents/hf_l-xiii_let_18990122_testem-benevolentiae.html'},
                        {'nome': 'Acta Sanctae Sedis, ASS 31 (1898-1899), p. 470-479',
                         'url': 'https://www.vatican.va/archive/ass/documents/ASS-31-1898-99-ocr.pdf',
-                        'nota': 'o texto oficial, em fac-símile'}]}}
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'}]}}
 
 PARTES = [('', '', ['testem-benevolentiae.txt'])]

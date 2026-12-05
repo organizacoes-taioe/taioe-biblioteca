@@ -147,3 +147,20 @@ argumentos humanos» (*humanis persuasionibus disceptare*) no lugar de «discuti
 2Pd 2, 19 e Jd 13 (parágrafo 1); Ef 6, 17 e Sl 143, 15 (*Itaque hisce*); Hb 4, 16, Ap 5, 9 e Cl 1, 10 (*Sed si
 semper*); Sl 88, 34 e Mt 7, 7-8 (na citação de São Cipriano); Sl 44, 10 (Maria, «com vestes de ouro e ornada
 de variedade»); Jd 4 («negar o Soberano»).
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive `sim_acta-sanctae-sedis-ephemerides-romanae_1867_3` (ASS 3, microfilme com imagem
+das páginas), p. 160-176 (a imagem da página p é a `n` = p − 1). Comparação palavra a palavra com o OCR independente
+do item; divergências e títulos decididos nas imagens (p. 168, 170, 174). A parte da encíclica que as *Acta* não trazem
+continua conferida só pelas edições de 1865 e 1869.
+
+- Todas as correções «pelas *Acta*» das duas tabelas acima coincidem com o OCR do fac-símile (inclusive as que
+  mudam o sentido: *civibus et Ecclesiae*, o N. B. depois da LXXVI e a fonte da LXXX, *Iamdudum cernimus, 18 Mart.
+  1861*, impresso na p. 176); nenhuma desfeita.
+- LVII (p. 174): *scientia, itemque civiles leges* → *scientia, item civiles leges* (impresso «item»). Tradução
+  inalterada («e também as leis civis»).
+- Ficam como no site, embora o impresso difira: IV, *rationis vi* (as *Acta* imprimem *rationi*, erro tipográfico);
+  LII, *noncupanda* (*nuncupanda*); LIII, *reditus* (*redditus*); referências ao Arcebispo de Frisinga repetidas por
+  extenso (as *Acta* põem «ad eumdem»); a carta *Nostis et Nobiscum* (as *Acta* imprimem *Noscitis*, p. 170, nos três
+  lugares); *Singulari quadam* (as *Acta*, p. 168, *Singulari quadam perfusi*, só na rubrica da proposição VIII).

@@ -67,3 +67,8 @@
 | falsi nominis scientia | a falsamente chamada ciência |
 | anathema sit | seja anátema |
 | canones | cânones |
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile usado: Internet Archive, `sim_acta-sanctae-sedis-ephemerides-romanae_1869-1870_5` (ASS 5). Neste fac-símile a constituição está nas **p. 460-471** impressas (folhas 460-471 do item), não nas p. 481-493 que as notas e o `obras.py` citam (essas eram as páginas do PDF recomposto do vatican.va, que não é fac-símile; a afirmação «a página do PDF = página impressa» está errada). A citação deve ser «ASS 5 (1869-1870), p. 460-471».
+- Texto comparado palavra a palavra com o OCR independente do item; o resto é ruído. Correções (grafia, pelo impresso): *unquam* → *umquam* (cap. I, proêmio) e *nunquam* → *numquam* (cap. IV); o impresso usa sempre *umquam*/*numquam*. Tradução inalterada.
+- Correções antigas conferidas: «altior» → «altioris» (cap. IV) e «idem eandem» → «fidem eandem» (cap. III) são erros **da impressão** das ASS (vistos na imagem, p. 468 e p. 466), não só do OCR; ficam corrigidos como estão (texto corrente da constituição). «divinitus evehi» (cân. II,3) é o que as ASS imprimem (o «evelli» era erro do site). As demais conferem.

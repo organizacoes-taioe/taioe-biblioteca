@@ -52,7 +52,7 @@ transcrição para conferir):
 | *obtintati*; *impietatis eu*; *praecipiti^*; *quamquam ullis* | *obtinuit?*; *est*; *praecipitis*; *vilis* | § 9, Agostinho, *De util. cred.* 17, 35 |
 | *velut incorporan*; *itemque e a* | *incorporari*; *ea* | § 9 |
 | *ingenio ve*; *baptizantes eos..:.* | *ingeniove*; *eos...* | § 10 |
-| *rebusque caducis immortalia sunt praestabilem bona* | *praestabiliora* | § 10: *praestabilem* não concorda com nada; o comparativo pede *praestabiliora* (conjectura nossa) |
+| *rebusque caducis immortalia sunt praestabilem bona* | *praestabiliora* | § 10: *praestabilem* não concorda com nada; o comparativo pede *praestabiliora* (o impresso tem *praestabiliora*: não é conjectura; conferido em 05/12/2026) |
 | *pr otes tor*; *praeeidendae* | *protestor*; *praecidendae* | § 10 |
 | *unum caput et imus pastor*; *venis sacerdos*; *dispensarci* | *unus pastor*; *verus*; *dispensaret* | § 11, S. Tomás |
 | *f undaret*; *quemfundaturus* | *fundaret*; *quem fundaturus* | § 11 |
@@ -83,7 +83,7 @@ CCCXXXVI. 46/47»), que o OCR pôs no fim de duas notas.
 **Não se mexeu** no que pode ser das ASS: *quae modum naturae transibunt* (§ 2, futuro estranho, mas possível);
 *sed reddere in eius successores* (§ 13; traduzido «passar aos seus sucessores»); *omnibus anteferetur* (§ 12,
 Ambrósio); *recessurum?* (§ 8, Jerônimo; na tradução, ponto final); *Comment. in Matth. XXXI* (§ 9, Hilário: o lugar
-é o c. 13); *Epist. XLVIII, ad Cornelium, n. 5* (§ 13; a inglesa dá n. 3); *Cum successore piscatoris… loquor
+é o c. 13); *Epist. XLVIII, ad Cornelium, n. 3* (nota 98; corrigido em 05/12/2026 pelo impresso); *Cum successore piscatoris… loquor
 Beatitudini tuae* (§ 13, Jerônimo: na tradução, ponto depois de *loquor*, como em Jerônimo).
 
 ## 2. Trechos já traduzidos (Magistério temático)
@@ -125,3 +125,11 @@ obtido» agora tem original (§ 9 desta edição).
 - *Actio* (dos concílios, nas notas): «Sessão».
 - Mesóclise evitada: *Si autem abiero, mittam eum* → «eu o enviarei»; *tibi dabo claves* → «Eu te darei»;
   *remittuntur eis* → «ficam-lhes perdoados».
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile: ASS 28 (1895-1896), Internet Archive `sim_acta-sanctae-sedis-ephemerides-romanae_1895-1896_28`, p. 708-739 (folhas 711-742), conferido nas imagens (texto e todas as 132 notas).
+- Texto: nenhuma divergência nossa. A «conjectura» *praestabiliora* (§ 10) é o que o impresso traz; as demais correções antigas conferem.
+- Nota 75: «ad Semproniam» → «ad Sempronium» (impresso); tradução: «a Semproniano» → «a Semprônio».
+- Nota 88: «n. 1» → «n. 4» (impresso; tradução idem).
+- Nota 98: «n. 5» → «n. 3» (impresso; tradução idem; concorda com a versão inglesa).
+- Nota 42: o impresso traz «Ioan. XIX, 16-17» (erro dele; é Jo 14, 16-17): mantida a correção «XIV», como manda a § 1 das CONVENCOES. Nota 30 («20-21-23») e nota 58 («XXXI», como impresso) conferem.

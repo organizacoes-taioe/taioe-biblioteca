@@ -69,3 +69,20 @@ _Gloria Patri_, _Tantum ergo_, _Genitori_) ficam em latim, em itálico.
 - n. 23: «sua umile ancella»: «sua humilde serva».
 - Fecho: «Dado no Nosso Palácio Apostólico do Vaticano… no ano primeiro do Nosso Pontificado»;
   assinatura «PIO PP. X», pela tabela.
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile usado: Internet Archive, `sim_acta-sanctae-sedis-ephemerides-romanae_1903-1904_36` (ASS 36, microfilme com imagem das
+páginas), p. 329-339. Corpo comparado por script com o OCR independente do item; cada palavra diferente do nosso texto foi decidida na imagem.
+O texto do vatican.va (nossa base) difere do impresso das ASS em umas trinta formas e em oito palavras; as formas continuam como estão (regra acima: ASS «ufficio»,
+«si accosti», «principi», «pe' versetti», «Pierluigi», «s'insinuano», «Caeremoniale», «S. Sede», «possedono», «istile», «convezionalismo»[erro de impressão]…). As oito palavras seguem o impresso:
+- § 1: «sia per funesto influsso» → «sia pel funesto influsso» (tradução: sem mudança, «pelo funesto influxo»).
+- § 1: «ammessa al servigio» → «ammessa a servigio» (tradução: sem mudança).
+- § 10: «della Messa e dell'officiatura» → «o» (tradução: «da Missa e do ofício» → «da Missa ou do ofício»).
+- § 10: «ha loro dato» → «data» (concorda com *forma*; tradução: sem mudança).
+- § 14: «non si ammettano» → «ammettono» (tradução: «não se admitam» → «não se admitem»).
+- § 16: «non mai opprimerlo» → «reprimerlo» (tradução: «oprimi-lo» → «reprimi-lo»).
+- § 21: «in tali occasioni» → «in tale occasione» (tradução: «nessas ocasiões» → «nessa ocasião»).
+- § 24: «nelle loro diocesi» → «nella loro diocesi» (tradução: «nas suas dioceses» → «na sua diocese»).
+As correções da tabela acima (del, officiatura, di, soltanto, superiori, collegiate, o fecho) coincidem com o impresso; «da questa soltanto» (ASS) segue como decidido.
+

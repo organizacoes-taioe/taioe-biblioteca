@@ -15,7 +15,8 @@ META = {'id': 'maximum-illud',
  'edicao': {'titulo': 'Sobre esta tradução',
             'apresentacao': '**O documento.** Carta apostólica de Bento XV, de 30 de novembro de 1919. O '
                             'texto de base é o latim oficial, publicado nas _Acta Apostolicae Sedis_ (AAS 11 '
-                            '(1919), p. 440-455), na transcrição do site da Santa Sé.\n'
+                            '(1919), p. 440-455), na transcrição do site da Santa Sé. Tudo foi conferido com '
+                            'o fac-símile do volume.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá, e as '
@@ -28,6 +29,10 @@ META = {'id': 'maximum-illud',
                         'url': 'https://www.vatican.va/content/benedict-xv/la/apost_letters/documents/hf_ben-xv_apl_19191130_maximum-illud.html'},
                        {'nome': 'Acta Apostolicae Sedis, AAS 11 (1919), p. 440-455',
                         'url': 'https://www.vatican.va/archive/aas/documents/AAS-11-1919-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Apostolicae Sedis, AAS 11 (1919), p. 440-455',
+                        'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1919-12-01_11_13',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['maximum-illud.txt'])]

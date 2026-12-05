@@ -128,3 +128,11 @@ Nenhuma correção muda o sentido. Onde o OCR das AAS erra e o site acerta, fico
 - *actuosa participatio, actuose participare* → «participação ativa, participar ativamente».
 - *capellae musicorum* → «capelas musicais»; *chorale officium* → «ofício coral».
 - *Loco Plumbi* → «Lugar do selo de chumbo»; *Reg. in Cancellaria Apostolica* → «Registrada na Chancelaria Apostólica».
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive `sim_acta-apostolicae-sedis_1929-02-06_21_2` (AAS 21, n. 2, microfilme com a imagem), p. 33-41.
+O PDF do vatican.va é só o OCR recomposto; aqui o texto foi comparado, por script, com o OCR independente do Archive, e
+as divergências possíveis (*a maioribus*, *solum*, *iusta*, *excusationes*, ordem dos signatários) foram decididas na imagem.
+Nenhuma correção nova; nenhuma correção antiga desfeita: todas as da tabela acima conferem com o impresso
+(inclusive *solum*, que a imagem mostra, contra o *solam* do OCR).

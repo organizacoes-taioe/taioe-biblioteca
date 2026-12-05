@@ -17,11 +17,11 @@ META = {'id': 'sacra-tridentina-synodus',
                             'de 1905, aprovado por São Pio X, sobre a comunhão frequente e cotidiana: basta, '
                             'para comungar todos os dias, estar em estado de graça e aproximar-se com '
                             'intenção reta. O texto de base é o latim oficial, publicado nas _Acta Sanctae '
-                            'Sedis_ (ASS 38 (1905-1906), p. 400-406), transcrito do PDF do volume (o site da '
-                            'Santa Sé não tem página com o texto). Os erros evidentes da leitura do PDF '
-                            '(OCR) e um da impressão foram corrigidos pelo fac-símile e pela reimpressão '
-                            'oficial nas _Acta Apostolicae Sedis_ (AAS 2 (1910), p. 894-898); nenhum muda o '
-                            'sentido.\n'
+                            'Sedis_ (ASS 38 (1905-1906), p. 400-406), transcrito da versão digital do volume '
+                            'no site da Santa Sé (o site não tem página com o texto). Tudo foi conferido com '
+                            'o fac-símile do volume. Os erros evidentes da leitura do PDF (OCR) foram '
+                            'corrigidos pelo fac-símile e pela reimpressão oficial nas _Acta Apostolicae '
+                            'Sedis_ (AAS 2 (1910), p. 894-898); nenhum muda o sentido.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá. O '
@@ -34,6 +34,10 @@ META = {'id': 'sacra-tridentina-synodus',
                             'texto latino junto da tradução.',
             'fontes': [{'nome': 'Acta Sanctae Sedis, ASS 38 (1905-1906), p. 400-406',
                         'url': 'https://www.vatican.va/archive/ass/documents/ASS-38-1905-6-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Sanctae Sedis, ASS 38 (1905-1906), p. 400-406',
+                        'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1905-1906_38',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['sacra-tridentina-synodus.txt'])]

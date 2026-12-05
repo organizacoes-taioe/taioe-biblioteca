@@ -64,7 +64,7 @@ Erros só do OCR das ASS, não do site (nada a corrigir): *perscriptio* (= *pers
 (= *Anglicanos*), *eaeremonialem*, *supersedeo* (= *supersedere*), *Deus paeis*, *can. 5* (= 3, Trento XXII, cân. 3,
 *nudam commemorationem sacrificii in cruce peracti*).
 
-**Ficou como está:** *quod Supremo, vocatur* (§ 2; assim nas ASS, com a vírgula); *nihil certe confecerat* (§ 5,
+**Ficou como está:** *nihil certe confecerat* (§ 5,
 indicativo, assim nas ASS); *Norwicensi* e *Norwiciensem* (§§ 4 e 5, as duas formas nas ASS); *observationis
 Ordinalis interpretes* (§ 10, assim nas ASS; entendi «que interpretam o Ordinal segundo o seu uso», em oposição aos
 *qui nove ipsum interpretantes*; não conferi outra edição).
@@ -98,3 +98,12 @@ Ordinalis interpretes* (§ 10, assim nas ASS; entendi «que interpretam o Ordina
 - *haurient aquas in gaudio de fontibus Salvatoris* (Is 12, 3, sem referência no documento): «tirarão com alegria as
   águas das fontes do Salvador»; *Deus pacis, Deus totius consolationis* (Rm 15, 33; 2Cor 1, 3): «o Deus da paz, o
   Deus de toda consolação». Sem nota, como no original.
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile: Internet Archive `sim_acta-sanctae-sedis-ephemerides-romanae_1896-1897_29` (ASS 29, p. 193-203 = imagens n194-n204). `_djvu.txt` comparado palavra a palavra; as divergências possivelmente nossas decididas na imagem (pp. 193, 194, 197, 198 e 201).
+- Corrigidos no original (o impresso mostra):
+  - § 2: «quod _Supremo_, vocatur» → «quod _Suprema_ vocatur» (a «vírgula» e o «Supremo» eram do PDF recomposto; tradução sem mudança, que já uniformiza em «o _Supremo_»);
+  - § 1: «universe litteris» → «universe literis» (grafia do impresso nesse ponto; o «uteris» do site era leitura errada de «literis»; tradução sem mudança);
+  - § 10: «spe vana attingunt» → «spe vana affingunt» (**muda o sentido**; tradução: «buscam com vã esperança para as Ordens… um valor» → «atribuem com vã esperança às Ordens… um valor»).
+- Conferidos e iguais ao impresso: «dici» (§ 5), «dubitarit» (§ 7), «administram» (§ 13), «consulere» (§ 5), «XVII» (§ 8), «parte(m) essentialem». Mantidos como erros evidentes do próprio impresso: «obiciunt» (impresso «obiciiunt»), «Polum» (impresso «Polo»).
+- Correção antiga desfeita: «Supremo,» (vírgula e terminação).

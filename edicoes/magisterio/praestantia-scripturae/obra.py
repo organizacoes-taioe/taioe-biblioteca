@@ -36,6 +36,7 @@ META = {'id': 'praestantia-scripturae',
                         'url': 'https://www.vatican.va/content/pius-x/la/motu_proprio/documents/hf_p-x_motu-proprio_19071118_praestantia-scripturae.html'},
                        {'nome': 'Acta Sanctae Sedis, ASS 40 (1907), p. 723-726',
                         'url': 'https://www.vatican.va/archive/ass/documents/ASS-40-1907-ocr.pdf',
-                        'nota': 'o texto oficial, em fac-símile'}]}}
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'}]}}
 
 PARTES = [('', '', ['praestantia-scripturae.txt'])]

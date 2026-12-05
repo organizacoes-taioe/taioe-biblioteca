@@ -15,8 +15,9 @@ META = {'id': 'quas-primas',
  'edicao': {'titulo': 'Sobre esta tradução',
             'apresentacao': '**O documento.** Carta encíclica de Pio XI, de 11 de dezembro de 1925. O texto '
                             'de base é o latim oficial, publicado nas _Acta Apostolicae Sedis_ (AAS 17 '
-                            '(1925), p. 593-610), na transcrição do site da Santa Sé. Os erros de '
-                            'digitalização do site foram corrigidos pelas _Acta_.\n'
+                            '(1925), p. 593-610), na transcrição do site da Santa Sé. Tudo foi conferido com '
+                            'o fac-símile do volume. Os erros de digitalização do site foram corrigidos '
+                            'pelas _Acta_.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá, e as '
@@ -29,6 +30,10 @@ META = {'id': 'quas-primas',
                         'url': 'https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_11121925_quas-primas.html'},
                        {'nome': 'Acta Apostolicae Sedis, AAS 17 (1925), p. 593-610',
                         'url': 'https://www.vatican.va/archive/aas/documents/AAS-17-1925-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Apostolicae Sedis, AAS 17 (1925), p. 593-610',
+                        'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1925-12-28_17_15',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['quas-primas.txt'])]

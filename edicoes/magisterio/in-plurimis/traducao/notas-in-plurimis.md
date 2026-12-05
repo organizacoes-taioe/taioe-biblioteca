@@ -103,3 +103,19 @@ nota queria dizer. *Ad Phil.* nas notas 18, 20 e 21 é a carta a Filêmon («Fm�
 - *spem … ad auctus rei civilis reique sacrae in futurum laetandos*: «a esperança de futuros progressos, dignos de
   alegria, da vida civil e da religião».
 - *ut Caesarem poeta ille … induxerit*: Lucano, *Farsália* V, 343.
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive `sim_acta-sanctae-sedis-ephemerides-romanae_1887_20` (ASS 20, 1887-1888, microfilme com
+a imagem das páginas), pp. 545-559 (páginas do impresso = imagens n566 a n580 do item); comparação palavra a palavra
+com o `_djvu.txt` do item e decisão nas imagens (pp. 545, 547, 549, 553, 556). Onde acima se lê «ASS»/«OCR das ASS»,
+o PDF do vatican.va era o recomposto; o impresso é este.
+
+Nenhuma correção nova, nenhuma antiga desfeita: o texto e as 27 notas conferem com o impresso. Confirmado na imagem:
+- p. 545: o impresso traz «ut modo non recusarit» (falta o primeiro «non», erro do próprio impresso); mantida a
+  correção «ut non modo non recusarit» (Desclée), com a ressalva de que não é erro de leitura.
+- p. 547: o impresso traz «pleraeque gentes adnimadvertere possumus… vitas necisque»; mantida a correção
+  («peraeque… animadvertere… vitae», Justiniano, *Inst.* I, 8, 1), que é de erro do impresso, não do OCR.
+- p. 549: «subditos» (e «exercendum», lido com ressalva: a imagem é pouco nítida).
+- p. 553: nota 23 «c. 16» e nota 24 «c. 55», a data «MCIIC».
+- p. 556: «belluam», «horrore» (corrigido para «horrere»), «solitos», «factam» (como no nosso texto).

@@ -15,9 +15,9 @@ META = {'id': 'spiritus-paraclitus',
  'edicao': {'titulo': 'Sobre esta tradução',
             'apresentacao': '**O documento.** Carta encíclica de Bento XV, de 15 de setembro de 1920. O '
                             'texto de base é o latim oficial, publicado nas _Acta Apostolicae Sedis_ (AAS 12 '
-                            '(1920), p. 385-422), na transcrição do site da Santa Sé. Os erros de '
-                            'digitalização do site (uns setenta no texto e trinta nas notas) foram '
-                            'corrigidos pelas _Acta_.\n'
+                            '(1920), p. 385-422), na transcrição do site da Santa Sé. Tudo foi conferido com '
+                            'o fac-símile do volume. Os erros de digitalização do site (uns setenta no texto '
+                            'e trinta nas notas) foram corrigidos pelas _Acta_.\n'
                             '\n'
                             '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
                             'Escritura e de outros documentos foram traduzidas como o documento as dá, e as '
@@ -30,6 +30,10 @@ META = {'id': 'spiritus-paraclitus',
                         'url': 'https://www.vatican.va/content/benedict-xv/la/encyclicals/documents/hf_ben-xv_enc_15091920_spiritus-paraclitus.html'},
                        {'nome': 'Acta Apostolicae Sedis, AAS 12 (1920), p. 385-422',
                         'url': 'https://www.vatican.va/archive/aas/documents/AAS-12-1920-ocr.pdf',
+                        'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a '
+                                'imagem das páginas)'},
+                       {'nome': 'Acta Apostolicae Sedis, AAS 12 (1920), p. 385-422',
+                        'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1920-09-15_12_10',
                         'nota': 'o texto oficial, em fac-símile'}]}}
 
 PARTES = [('', '', ['spiritus-paraclitus.txt'])]

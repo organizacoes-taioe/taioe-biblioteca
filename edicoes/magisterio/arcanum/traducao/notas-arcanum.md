@@ -116,3 +116,20 @@ quaest. 3» (é a *Causa* 30 de Graciano) e «epist. 79 ad Ocean.» (hoje carta 
   grande» para «sacramento grande».
 - O § 34 do inglês fala também de «Alphonsus of Leon» contra Celestino III e Inocêncio III; o latim (site e ASS) não
   o tem, e não acrescentei.
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile usado: Internet Archive, `sim_acta-sanctae-sedis-ephemerides-romanae_1879_12` (ASS 12, microfilme com imagem das
+páginas), p. 385-402. Corpo comparado por script com o OCR independente do item; as divergências possíveis e as 54 notas,
+nas imagens. O texto do vatican.va repetia cinco erros do OCR recomposto, agora desfeitos pelo impresso:
+- § 29 («cum libidini virorum inservierunt») → «inservierint» (sentido: não; tradução: sem mudança, «depois de terem servido» já o traduzia).
+- § 19: «nec temere affirmare potuerant» → «potuerunt» (sem mudança na tradução, «puderam afirmar»).
+- § 25: «salutaria experiantur» → «experiamur» (a tradução passa de «nos sejam tanto mais úteis e salutares» a «as experimentemos tanto mais úteis e salutares»).
+- § 27: «notio praestantissimi» → «praestantissima» (tradução sem mudança).
+- § 45 (fecho): «Petrum et Paullum obsecramus» → «obsecremus» (paralelo de «imploremus»; tradução: «suplicamos» → «supliquemos»).
+- Nota [26]: «cap. 1 de cognat. legali» → «cap. 1 cognat. legali» (como no impresso); nota [50]: «alloc. habita» → «alloc. habit.».
+
+Mantido contra o impresso, de propósito (erros de impressão que a tabela da seção 2 já corrige; o impresso tem: § 6 «plus non liceret», § 19 «Testamur»,
+§ 27 «accidit», § 34 «humanitatis», § 37 «consocietur», nota [24] «Interfectares», nota [29] «sess. XXXIV»). A correção «plus una» do § 6
+continua apoiada só na edição Desclée e no sentido: o impresso das ASS não traz «una» e traz «non».
+

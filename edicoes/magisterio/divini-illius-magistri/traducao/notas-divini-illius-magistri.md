@@ -281,3 +281,10 @@ Observações:
 - § 99, «ingenuae puellae»: «jovens donzelas».
 - § 101, Agostinho, «pueriliter pueros, fortiter iuvenes, quiete senes»: «as crianças como
   crianças, os jovens com força, os velhos com calma».
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive `sim_acta-apostolicae-sedis_1930-02-22_22_2` (AAS 22, n. 2, microfilme com a imagem das páginas), a partir da p. 49 (o texto comparado por script com o OCR independente do Archive; as divergências possíveis decididas na imagem).
+Uma correção, que muda o sentido:
+- § 49 (AAS p. 65): «qua nationalismus quidem, cum immoderatus…» → «nationalismus quidam»; tradução: «um nacionalismo tão imoderado…» → «um certo nacionalismo, tão imoderado…».
+Todas as correções antigas do OCR (tabela acima) conferem com o impresso; nenhuma desfeita.

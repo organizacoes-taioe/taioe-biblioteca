@@ -67,3 +67,8 @@
 - «id quasi merces aut praemium sit»: o *id* é o receber o sacramento; traduzido «para que a Comunhão
   seja, para os que a recebem, como que recompensa…».
 - Norma 7, «quorum alumni altaris inhiant servitio»: «cujos alunos anseiam pelo serviço do altar».
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile usado: Internet Archive, `sim_acta-sanctae-sedis-ephemerides-romanae_1905-1906_38` (imagens das páginas das ASS 38; as p. 400-406 são as folhas 404-410 do item). Texto do original comparado palavra a palavra com o OCR independente do item; as divergências restantes são todas ruído do OCR do Archive.
+- Nenhuma correção ao texto. Conferidas nas imagens: «accurrebant» (p. 401), «Serm. 57», «Sess. 13, cap. 2», «Act., II, 42» e «Sess. 22, cap. 6»; todas conferem com o original.
+- Correção da nota antiga: o fac-símile impresso traz «accurrebant» (não «accurabant»); o «accurabant» era do PDF recomposto do vatican.va. Portanto não houve erro de impressão a corrigir nesse ponto; o texto do original já estava certo.

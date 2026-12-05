@@ -155,3 +155,7 @@ vêm de fato de IV, 11, 4.
   para itálico, sem aspas; as citações vão entre “aspas”, como nos outros documentos.
 - Citações em pedaços com inciso (*« quasi vero », scribit, « rogandus fuerit…»*; *« mitis » est « et
   humilis corde »*) foram às vezes juntadas numa só aspa, quando o inciso cabia melhor fora.
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive, `sim_acta-apostolicae-sedis_1920-09-15_12_10` (AAS 12, p. 385-422, imagem das páginas). Comparado palavra a palavra com o texto e as notas do original; as poucas divergências eram erro do OCR do Archive (conferidas as de sentido na imagem, p. 400 e 408). Nenhuma correção nova; nenhuma correção antiga desfeita (as marcadas «AAS» coincidem com o impresso).

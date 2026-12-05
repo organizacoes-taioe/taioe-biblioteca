@@ -11,7 +11,7 @@ latinos coincidem um a um com os 148 da versão inglesa; o 1.º, sem número lá
 - Títulos de seção (`## `): os números «I», «II», «III» das três partes, centrados nas AAS, e os títulos
   curtos que nas AAS ficam à margem (no PDF de OCR a margem saiu cortada; no vatican.va vêm entre os
   parágrafos). Mantidos todos, com as correções evidentes da lista abaixo.
-- O título «Neutra sine altera quidquam efficit» corta no vatican.va a frase «Quod sane respexit Leo XIII
+- O título «Neutra sine altera quidquam efficere valet» (assim nas AAS; o vatican.va tinha «efficit») corta no vatican.va a frase «Quod sane respexit Leo XIII
   scribens: / « Non res sine opera… »». Foi posto antes de «Quod sane respexit», e a frase ficou
   inteira num bloco próprio, sem `{§}` (continua o § 53).
 - «VENERABILES FRATRES, DILECTE FILI»: assim no vatican.va e nas AAS (p. 177). O singular é estranho,
@@ -121,3 +121,15 @@ novarum _»» ([16]); «Rerum uovarum»; «Singulari quodam» → «quadam» ([2
 - § 137: «faber… et fabri filius» → «artesão… filho de um artesão».
 - Citações da Escritura (Ef IV, 16; 2Ts III, 10; Fl II; Mt; Rm XII, 5; 1Cor XII, 26; Cl III, 14; Ap V,
   13) traduzidas do latim do próprio documento.
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive `sim_acta-apostolicae-sedis_1931-06-01_23_6` (AAS 23, n. 6, microfilme com imagem
+das páginas), p. 177-228. Comparação palavra a palavra com o OCR independente do item, e imagens conferidas.
+
+- Todas as correções antigas da seção 2 coincidem com o impresso; nenhuma desfeita.
+- Título à margem do § 53 (p. 195): «Neutra sine altera quidquam efficit» → «Neutra sine altera quidquam efficere valet»
+  (o impresso diz «efficere valet»). Tradução: «Nenhum dos dois produz coisa alguma sem o outro» → «Nenhum dos
+  dois pode produzir coisa alguma sem o outro».
+- «oecononomicam» (§ 19, p. 183) e «efforescet» (§ 83, p. 204) estão assim no impresso: mantidos.
+- As 81 notas (referências) conferidas com o OCR do fac-símile e, nas duvidosas (p. 195, 204, 217-218), com a imagem: sem diferença.

@@ -147,3 +147,17 @@ vere humana» (§ 7) e os demais casos seguem a tabela («Estado»).
 - Notas: datas por extenso («9 de novembro de 1846»); «M. T. Cic.» → «M. T. Cícero»; títulos em
   itálico, livros bíblicos com as abreviaturas portuguesas, sem itálico, como no modelo.
 - Aspas «…» do original → “…”; reticências das citações mantidas.
+
+## Reconferência com o fac-símile (05/12/2026)
+
+Fac-símile: Internet Archive `sim_acta-apostolicae-sedis_1937-03-31_29_4` (AAS 29, n. 4, microfilme com a
+imagem das páginas), pp. 65-107; comparação palavra a palavra com o `_djvu.txt` do item e decisão nas
+imagens (pp. 84-86). Acima, onde se lê «PDF do vatican.va» e «imagem da página», entenda-se este fac-símile.
+
+- § 38 (p. 85): «finita ab se consilia» → «inita ab se consilia» (impresso: «inita»; «finita» era erro do site).
+  Tradução inalterada («os planos e os propósitos que tinham traçado»).
+- § 42 (p. 86): grafia «solatio» → «solacio», como no impresso (e como «solacii/solacia» no resto do texto).
+- Antigas desfeitas: nenhuma das correções da seção 1 era contrariada pelo fac-símile; as seis «variantes das AAS»
+  (pollicitationum/sollicitationum, trudant/tradant, animadverterint, artificum sodalicia, exitiis, conformaverit)
+  eram erro do PDF recomposto: o impresso traz a lição do vatican.va, que é a do nosso texto. Também «facere»
+  (p. 90) confere. Nada a mudar no original nem na tradução.

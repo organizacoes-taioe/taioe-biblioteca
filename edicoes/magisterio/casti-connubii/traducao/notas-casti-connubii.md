@@ -188,3 +188,9 @@ Leituras do vatican.va mantidas contra o OCR das AAS (o OCR erra aí): «indocti
   impressa (AAS 22, p. 566).
 - § 113, «genuino Ecclesiae Catholicae sensu»: o OCR das AAS lê «germino», que pode ser «germano»;
   o sentido é o mesmo («genuíno»). Ficou o vatican.va.
+
+## Reconferência com o fac-símile (05/12/2026)
+- Fac-símile usado: Internet Archive, `sim_acta-apostolicae-sedis_1930-12-31_22_13` (AAS 22, n. 13; as p. 539-592 são as folhas 13-66 do item). Texto e notas comparados palavra a palavra com o OCR independente do item; o resto das divergências é ruído do OCR (as correções antigas «pelas Acta» conferem todas).
+- Conferidas nas imagens: «I Cor., VII, 3», «Cod. iur. can., c. 1324», «Summ. theolog., 2ª 2ae, q. 108 a. 4 ad 2m», «S. Offic., 22 Nov. 1922», «non eadem perfectissimaque mensura».
+- Correção (cabeçalho, p. 539): «VENERABILIBUS FRATRIBUS PATRIARCHIS, PRIMATIBUS, ARCHIEPISCOPIS, EPISCOPIS ALIISQUE LOCORUM ORDINARIIS PACEM ET COMMUNIONEM CUM APOSTOLICA SEDE HABENTIBUS» → «AD VENERABILES FRATRES PATRIARCHAS, PRIMATES, ARCHIEPISCOPOS, EPISCOPOS ALIOSQUE LOCORUM ORDINARIOS, PACEM ET COMMUNIONEM CUM APOSTOLICA SEDE HABENTES» (é o impresso das AAS; o site traz a forma em dativo). Tradução inalterada.
+- Não alterado: o título «Casti Connubii» (linha própria, que as AAS não imprimem, mas que dá nome ao documento) e «p. 290» (impresso «pag.», normalizado).

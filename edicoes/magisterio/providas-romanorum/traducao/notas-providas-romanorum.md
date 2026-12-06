@@ -51,3 +51,5 @@ sucessor, dá as cinco razões da condenação e invoca o braço dos príncipes.
   sequência «embora… tenhamos dado… e se alguma opinião contrária… poderíamos desprezá-la».
 - As citações de Minúcio Félix (*Octavius*), de Carlos Magno (*Capitularia*, tít. I, cap. 2) e de Trento (Sessão XXV, cap. 20, *De
   reformatione*) são as do documento; nenhuma referência foi acrescentada.
+
+- Bula transcrita (§ 2), final: o *Bullarium* de Bento XIV (t. III, p. 215, lido na imagem) traz *Nulli ergo hominum liceat*, sem *omnino*; por isso a tradução diz «a ninguém seja lícito» (antes, «a ninguém, em absoluto»). No § 11, que traz *omnino*, «em absoluto» fica.

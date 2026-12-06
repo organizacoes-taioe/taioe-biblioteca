@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-in-eminenti",
+ "rotulo": "In eminenti apostolatus specula (Clemente XII, 1738)",
+ "url": "/biblioteca/igreja-catolica/in-eminenti/",
+ "escolhas": [
+  {
+   "id": "inire",
+   "titulo": "*Inire* (§ 3): «entrar nas sociedades» ou «formá-las, fundá-las»?",
+   "ref": "§ 3 («audeat vel praesumat praedictas Societates… inire, vel propagare, confovere…»)",
+   "contexto": "*Inire societatem* quer dizer tanto contrair (entrar numa sociedade) quanto formar (constituí-la). Logo adiante o texto proíbe «inscrever-se, agregar-se, tomar parte» (*adscribi, aggregari, interesse*), o que pareceria já cobrir o ingresso e sugere que *inire* é o ato de fundá-las. Hoje no texto: «entrar nas ditas sociedades».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«entrar nas ditas sociedades», como está",
+     "nota": "Sentido corrente de *inire societatem* e o mais amplo; a repetição com *adscribi* seria reforço do mesmo ato.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«formar as ditas sociedades» (fundá-las)",
+     "nota": "Evita a repetição com *adscribi*, mas restringe o verbo ao fundador e deixa o ingresso só para a expressão seguinte."
+    }
+   ]
+  },
+  {
+   "id": "vehementer-suspectos",
+   "titulo": "*Tanquam de haeresi vehementer suspectos* (§ 4): «veementemente suspeitos de heresia» ou outra expressão?",
+   "ref": "§ 4 («eosque tanquam de haeresi vehementer suspectos condignis poenis puniant»)",
+   "contexto": "*Vehementer suspectus de haeresi* é termo técnico do direito canônico e da Inquisição: grau de suspeita, intermediário entre leve e violento, que não equivale a condenar o réu como herege. Hoje no texto: «como veementemente suspeitos de heresia».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«veementemente suspeitos de heresia», como está",
+     "nota": "Calca o termo técnico (suspeita veemente) que o direito canônico distingue da heresia provada.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«fortemente suspeitos de heresia»",
+     "nota": "Mais corrente, mas apaga a graduação técnica da suspeita."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-trento-sessao-24",
+ "rotulo": "Sessão XXIV: o sacramento do Matrimônio e o decreto Tametsi (Concílio de Trento, 1563)",
+ "url": "/biblioteca/igreja-catolica/trento-sessao-24/",
+ "escolhas": [
+  {
+   "id": "sacramentum-ef",
+   "titulo": "Doutrina, § 3, Ef 5,32: *Sacramentum hoc magnum est*: «sacramento» ou «mistério»?",
+   "ref": "«Este sacramento é grande; digo-o, porém, em Cristo e na Igreja»",
+   "contexto": "O Concílio cita a Vulgata para provar que o matrimônio é um dos sacramentos, e o argumento depende da palavra latina *sacramentum* (o grego tem *mystērion*, «mistério»). A regra das Convenções é traduzir a citação como o documento a dá, sem copiar Bíblia portuguesa; mas, em Leão Magno, as Convenções vertem *sacramentum* por «mistério». Hoje no texto: «sacramento».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sacramento», como está",
+     "nota": "Guarda a palavra de que o Concílio tira a prova (o matrimônio é «sacramento»); é também a que a tradição católica usa neste versículo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«mistério»",
+     "nota": "Diz o grego e o sentido original do versículo, mas o leitor perde a ligação com o que o Concílio quer provar."
+    },
+    {
+     "id": "c",
+     "texto": "«sacramento (mistério)», com explicação entre parênteses",
+     "nota": "Ajuda o leitor, mas é glosa que o original não tem, contra a regra de não acrescentar."
+    }
+   ]
+  },
+  {
+   "id": "titulo-tametsi",
+   "titulo": "*Tametsi*: manter o título do capítulo da edição de 1834?",
+   "ref": "cap. I: «Renova-se a forma, prescrita no Concílio de Latrão, para contrair solenemente o matrimônio; quanto aos proclamas, o bispo pode dispensar. Quem contrai de outro modo […] nada faz»",
+   "contexto": "Esse sumário vem da edição de 1834 (a oficial de 1564 só diz «Caput I»), como os títulos dos capítulos das outras Sessões. Mas aqui o sumário diz que «o bispo» pode dispensar dos proclamas, e o texto diz «o próprio Ordinário» (que nem sempre é o bispo) e fala em dispensar *os anúncios*, não dispensar do matrimônio. Hoje no texto: o sumário da edição de 1834, inteiro.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "manter o sumário, como está",
+     "nota": "É o que as edições impressas trazem sob o capítulo; a divergência «bispo»/«Ordinário» é do editor, e o texto traduzido é o do Concílio, sem retoque.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "só «Capítulo I», como a edição de 1564",
+     "nota": "Fica só o que o Concílio escreveu; mas o capítulo é longo e sem o sumário o leitor perde o fio."
+    },
+    {
+     "id": "c",
+     "texto": "sumário com «o Ordinário» no lugar de «o bispo»",
+     "nota": "Corrige a imprecisão, mas muda o texto da edição; contra a regra de não acrescentar nem emendar sem prova."
+    }
+   ]
+  }
+ ]
+}

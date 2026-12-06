@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-cum-occasione",
+ "rotulo": "Cum Occasione (Inocêncio X, 1653)",
+ "url": "/biblioteca/igreja-catolica/cum-occasione/",
+ "escolhas": [
+  {
+   "id": "contumeliosa",
+   "titulo": "Quinta proposição: _contumeliosa_ como «afrontosa», «contumeliosa» ou «ultrajante»?",
+   "ref": "a censura da proposição V",
+   "contexto": "A quinta proposição, entendida no sentido de que Cristo morreu só pelos predestinados, é declarada _impiam, blasphemam, contumeliosam, divinae pietati derogantem, et haereticam_. O _Magistério temático_ traduz «ímpia, blasfema, afrontosa, derrogatória da piedade divina e herética»; a nossa _Unigenitus_ traduz _contumeliosas_ por «afrontosas», e a _Auctorem Fidei_ traduz _contumeliosa_ por «ultrajante». Hoje no texto: «ímpia, blasfema, afrontosa, derrogatória da piedade divina e herética».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«afrontosa», como está",
+     "nota": "Igual ao temático e à _Unigenitus_: o mesmo termo latino, a mesma palavra.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ultrajante»",
+     "nota": "Como na _Auctorem Fidei_; mais corrente em português, mas dois termos para o mesmo adjetivo."
+    },
+    {
+     "id": "c",
+     "texto": "«contumeliosa»",
+     "nota": "Calco do latim; o leitor comum não conhece a palavra."
+    }
+   ]
+  },
+  {
+   "id": "liberdade-necessidade",
+   "titulo": "Proposição III: «liberdade da necessidade» e «liberdade da coação», ou outra forma?",
+   "ref": "proposição III",
+   "contexto": "_Libertas a necessitate_ é a liberdade de escolha (não ser determinado a uma só coisa, poder fazer ou não fazer); _libertas a coactione_ é só não ser forçado de fora. Jansênio dava ao homem decaído a segunda e negava-lhe a primeira. O _Magistério temático_ traduziu «liberdade da necessidade» e «liberdade da coação». Hoje no texto: «não se requer no homem a liberdade da necessidade, mas basta a liberdade da coação».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«liberdade da necessidade» e «liberdade da coação», como está",
+     "nota": "Mantém a fórmula latina, que é a que se cita, e iguala o _Magistério temático_; o sentido se explica no comentário, não no texto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«isenção de necessidade» e «isenção de coação»",
+     "nota": "Mais clara para quem não conhece a escola, mas se afasta do latim e de todas as citações em português."
+    }
+   ]
+  }
+ ]
+}

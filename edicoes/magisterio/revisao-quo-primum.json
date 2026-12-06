@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quo-primum",
+ "rotulo": "Quo Primum (São Pio V, 1570)",
+ "url": "/biblioteca/igreja-catolica/quo-primum/",
+ "escolhas": [
+  {
+   "id": "clausula-final",
+   "titulo": "A cláusula final («Nulli ergo omnino hominum liceat…»): pôr por inteiro, como no Missal de 1570, ou parar onde o Bullarium para?",
+   "ref": "o penúltimo parágrafo",
+   "contexto": "O _Bullarium_ de Turim, nossa base, termina a bula com «Nulli ergo etc.», como é costume nas coleções. O _Missale Romanum_ de 1570 imprime a cláusula inteira (proibição de infringir a bula e ameaça da indignação de Deus e dos apóstolos Pedro e Paulo), que é a que se cita desde então. Hoje no texto: a cláusula por inteiro, tomada do Missal, com a origem dita na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Por inteiro, do Missal, como está",
+     "nota": "A bula tal como a Igreja a publicou no Missal; a única parte que não vem do Bullarium é dita na apresentação.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Só «Nulli ergo etc.», como o Bullarium",
+     "nota": "Fica só com o texto de uma fonte, mas deixa de fora a frase mais conhecida do fim da bula."
+    }
+   ]
+  },
+  {
+   "id": "intra-ultra-montes",
+   "titulo": "«aquém dos montes» e «além dos montes» (o latim), ou «aquém dos Alpes» e «além dos Alpes»?",
+   "ref": "o parágrafo dos prazos: «qui vero intra montes, post tres; et qui ultra montes incolunt, post sex menses»",
+   "contexto": "A bula dá prazos para começar a usar o Missal: um mês na Cúria Romana, três meses «intra montes» e seis «ultra montes». O latim diz só «montes»; os comentadores entendem os Alpes (a Itália, de um lado; os países transalpinos, de outro). Hoje no texto: «os que vivem aquém dos montes, passados três; e os que vivem além dos montes, passados seis meses».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«aquém dos montes» e «além dos montes», como está",
+     "nota": "Fiel ao que o papa escreveu; o leitor entende pelo contexto, e a nota explica que são os Alpes.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«aquém dos Alpes» e «além dos Alpes»",
+     "nota": "Mais claro, mas é interpretação, e o latim não nomeia os Alpes."
+    }
+   ]
+  }
+ ]
+}

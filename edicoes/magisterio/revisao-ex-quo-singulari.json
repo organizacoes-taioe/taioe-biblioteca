@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-ex-quo-singulari",
+ "rotulo": "Ex Quo Singulari (Bento XIV, 1742)",
+ "url": "/biblioteca/igreja-catolica/ex-quo-singulari/",
+ "escolhas": [
+  {
+   "id": "nomes-de-deus",
+   "titulo": "Os nomes chineses de Deus nas respostas de 1704 (§ 10): como dar em português *Tien Chù*, *Tien*, *Xang Tì* e a inscrição *King Tien*?",
+   "ref": "§ 10 (respostas de 1704, 1º e 2º parágrafos)",
+   "contexto": "Clemente XI admite *Tien Chù* («Senhor do Céu») para significar o verdadeiro Deus e rejeita *Tien* («Céu») e *Xang Tì* («Supremo Imperador»), além da inscrição *King Tien* («Venera o Céu») nas igrejas. O texto latino dá a transcrição e, ao lado, a glosa latina (*Coeli Dominus*, *Coelum*, *Supremus Imperator*, *Coelum colito*). Hoje a tradução mantém a transcrição do impresso em itálico (_Tien Chù_, _Tien_, _Xang Tì_, _King Tien_) e traduz só as glosas: «Senhor do Céu», «Céu», «Supremo Imperador», «Venera o Céu». Está em jogo se o leitor vê a grafia do impresso (de 1742, não a pinyin atual: Tianzhu, Tian, Shangdi, Jingtian) e se a glosa fica ao lado do nome.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Transcrição do impresso em itálico, mais a glosa traduzida, como está",
+     "nota": "Fiel ao texto: o Papa dá o nome e a glosa; a grafia antiga não se atualiza e a leitura segue a do documento.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Transcrição do impresso, mais a pinyin atual entre colchetes na primeira vez (_Tien Chù_ [Tianzhu])",
+     "nota": "Ajuda quem quer achar o termo hoje, mas acrescenta ao documento uma palavra que ele não tem."
+    },
+    {
+     "id": "c",
+     "texto": "Só as glosas em português («Senhor do Céu», «Céu», «Supremo Imperador»), sem os nomes chineses",
+     "nota": "Mais leve de ler, mas perde exatamente o ponto da controvérsia, que é qual palavra chinesa se usa."
+    }
+   ]
+  },
+  {
+   "id": "cultus-civilis",
+   "titulo": "3ª Permissão e § 10: *Confucii Cultus ille, qui civilis est* e *ritus civiles*: «culto civil» ou «veneração civil»; e *cultus* em *cultus religiosus*, «culto» ou «honra»?",
+   "ref": "§ 10 (respostas de 1704, «cultu religioso, sed civili ac politico»); 3ª Permissão (§ 15)",
+   "contexto": "Todo o debate é se as honras a Confúcio e aos mortos são *cultus civilis et politicus* (permitido pelos jesuítas) ou *superstitio* (proibido). *Cultus* cobre em latim da simples honra ao culto de adoração; o próprio texto opõe *cultu non religioso, sed civili ac politico* e depois fala, na 3ª Permissão, do *Confucii Cultus ille qui civilis est*, que Bento XIV condena de todo (§ 22 a § 24). Hoje: «culto não religioso, mas apenas civil e político» e «aquele Culto de Confúcio que é civil», com maiúscula.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«culto» em todos os casos (civil, religioso, político), como está",
+     "nota": "Mantém a palavra única do latim e a oposição do texto; o leitor vê que a controvérsia é justamente sobre o que esse «culto» significa.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«honra(s)» ou «veneração» para o civil, «culto» só para o religioso",
+     "nota": "Acompanha o sentido que os defensores davam («honras civis»), mas decide a favor deles a questão que o Papa julga, e apaga o *cultus* do texto."
+    },
+    {
+     "id": "c",
+     "texto": "«culto» sempre, mas com minúscula na 3ª Permissão",
+     "nota": "Tira o ar de título que a maiúscula dá, mas o impresso a traz (*Cultus*), como em *Ritus* e *Ceremoniae*."
+    }
+   ]
+  }
+ ]
+}

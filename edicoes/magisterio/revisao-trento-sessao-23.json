@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-trento-sessao-23",
+ "rotulo": "Sessão XXIII: o sacramento da Ordem (Concílio de Trento, 1563)",
+ "url": "/biblioteca/igreja-catolica/trento-sessao-23/",
+ "escolhas": [
+  {
+   "id": "resuscites",
+   "titulo": "Cap. III, *ut resuscites gratiam Dei* (2Tm 1,6): «reavives» ou «ressuscites»?",
+   "ref": "cap. III: «Exorto-te a que reavives a graça de Deus que está em ti pela imposição das minhas mãos»",
+   "contexto": "O Concílio cita a Vulgata para provar que a ordenação confere graça, e a regra das Convenções é traduzir a citação como o documento a dá, sem copiar Bíblia portuguesa. *Resuscitare* é «reanimar, reavivar» (o grego *anazōpyrein* é «reavivar o fogo»), mas a palavra latina é a mesma da ressurreição. Hoje no texto: «reavives».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«reavives», como está",
+     "nota": "Diz o sentido do latim e do grego em português corrente.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ressuscites» («que ressuscites a graça de Deus»)",
+     "nota": "Cola-se à palavra latina, mas soa estranho: a graça não morreu."
+    },
+    {
+     "id": "c",
+     "texto": "«avives» («que avives a graça de Deus»)",
+     "nota": "Mais curto e igualmente fiel, mas perde o prefixo *re-* do latim, que indica retomar o que já se tem."
+    }
+   ]
+  },
+  {
+   "id": "ministrandi",
+   "titulo": "Cap. I, *potestatem … consecrandi, offerendi et ministrandi corpus et sanguinem eius*: «ministrar» ou «distribuir»?",
+   "ref": "cap. I: «o poder de consagrar, de oferecer e de ministrar o seu corpo e o seu sangue»",
+   "contexto": "São os três poderes do sacerdote em relação à Eucaristia. *Ministrare* é «dar, servir», aqui sobretudo dar a comunhão (a Sessão XIII fala de *ministrare*). O Magistério temático tem «ministrar». Hoje no texto: «ministrar».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ministrar», como está",
+     "nota": "Mantém a palavra do latim e a sequência consagrar, oferecer, ministrar; o leitor entende «dar» pelo contexto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«distribuir»",
+     "nota": "Mais claro para o leitor de hoje, mas estreita o sentido: *ministrare* diz também o serviço do altar."
+    },
+    {
+     "id": "c",
+     "texto": "«administrar»",
+     "nota": "Dá a ideia de sacramento «administrado», mas «administrar o corpo» não se diz em português."
+    }
+   ]
+  }
+ ]
+}

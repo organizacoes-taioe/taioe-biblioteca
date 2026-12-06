@@ -1,0 +1,46 @@
+{
+ "id": "magisterio-regnans-in-excelsis",
+ "rotulo": "Regnans in excelsis (São Pio V, 1570)",
+ "url": "/biblioteca/igreja-catolica/regnans-in-excelsis/",
+ "escolhas": [
+  {
+   "id": "adhaerentes",
+   "titulo": "*Eique adhaerentes in praedictis*: «os que a ela aderem nas coisas ditas» ou «incorreram, pelo que ficou dito»?",
+   "ref": "§ 3 («eique adhaerentes in praedictis anathematis sententiam incurrisse»)",
+   "contexto": "O *in praedictis* pode qualificar *adhaerentes* (quem adere a Isabel nas coisas acima ditas: o cisma e a heresia) ou *incurrisse* (incorreram na sentença, pelo que foi dito). A gramática e a lógica da bula favorecem a primeira: o Papa não excomunga todo súdito inglês, só quem adere à sua conduta herética. Hoje no texto: «os que a ela aderem nas coisas ditas, incorreram na sentença de anátema».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«os que a ela aderem nas coisas ditas», como está",
+     "nota": "O anátema atinge quem a segue nos atos acima descritos, não qualquer súdito.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os que a ela aderem, incorreram, pelo que ficou dito, na sentença»",
+     "nota": "Lê *in praedictis* como motivo da sentença; deixa a adesão sem limite e alarga o alcance do anátema."
+    }
+   ]
+  },
+  {
+   "id": "animadvertere",
+   "titulo": "*In unam animadvertere*: «proceder contra uma mulher» ou «castigar uma só»?",
+   "ref": "§ 3 («dolorem lenire non possumus quod adducamur in unam animadvertere, cuius maiores de republica christiana tantopere meruere»)",
+   "contexto": "*Animadvertere in* é o verbo do castigo: o Papa lamenta ser levado a punir uma pessoa só, descendente de quem serviu à república cristã. *Unam* é feminino (Isabel), mas o que pesa é «uma só». Hoje no texto: «proceder contra uma mulher».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«proceder contra uma mulher», como está",
+     "nota": "Natural em português; guarda o gênero do latim, mas perde o «uma só» e deixa o castigo mais fraco.",
+     "recomendada": false
+    },
+    {
+     "id": "b",
+     "texto": "«castigar uma só pessoa»",
+     "nota": "Guarda o sentido de punição e o *unam* («uma só»), embora o latim não diga *personam*.",
+     "recomendada": true
+    }
+   ]
+  }
+ ]
+}

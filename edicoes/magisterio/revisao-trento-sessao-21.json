@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-trento-sessao-21",
+ "rotulo": "Sessão XXI: a comunhão sob as duas espécies e a das crianças (Concílio de Trento, 1562)",
+ "url": "/biblioteca/igreja-catolica/trento-sessao-21/",
+ "escolhas": [
+  {
+   "id": "conficientes",
+   "titulo": "Cap. I e cân. II, *clericos non conficientes*: «que não celebram» ou «que não consagram»?",
+   "ref": "cap. I: «os leigos e os clérigos que não celebram»; cân. II: «aos clérigos que não celebram»",
+   "contexto": "*Conficere* é «realizar, completar» e, na linguagem eucarística, «consagrar», isto é, confeccionar o sacramento. Os clérigos *non conficientes* são os que não estão celebrando a Missa. A Sessão XXII e o Magistério temático dizem «que não celebram»; «consagram» é mais exato ao verbo, mas faria pensar em quem consagra de ofício. Hoje no texto: «que não celebram».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«que não celebram», como está",
+     "nota": "Corresponde ao uso da Igreja e ao parágrafo final do próprio decreto (*celebrantes*).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«que não consagram»",
+     "nota": "Mais próximo de *conficere*, mas menos usual para o leitor de hoje."
+    },
+    {
+     "id": "c",
+     "texto": "«que não confeccionam o sacramento»",
+     "nota": "Literal, mas pouco usual em português."
+    }
+   ]
+  },
+  {
+   "id": "duos-articulos",
+   "titulo": "Último parágrafo, *Duos vero articulos*: entra ou fica de fora?",
+   "ref": "fim da doutrina: «Quanto aos dois artigos já antes propostos, mas ainda não examinados […] este mesmo santo Concílio os reserva para outro tempo»",
+   "contexto": "Depois dos quatro cânones, as edições trazem um parágrafo em que o Concílio reserva para outra ocasião duas perguntas sobre o cálice aos leigos (se se deve negá-lo sempre; se, e sob que condições, concedê-lo). Não é doutrina nem cânone, mas fecha a decisão sob o mesmo título, e o decreto sobre o cálice vem à parte, na Sessão XXII. O Magistério temático o deixa de fora. Hoje no texto: entra.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "entra, como está",
+     "nota": "O leitor vê como o Concílio fechou a questão; é o que a edição dá sob o mesmo título.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "fica de fora, como no Magistério temático",
+     "nota": "Só a doutrina e os cânones, como nas outras sessões."
+    }
+   ]
+  }
+ ]
+}

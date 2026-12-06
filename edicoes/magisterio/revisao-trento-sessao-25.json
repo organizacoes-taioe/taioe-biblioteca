@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-trento-sessao-25",
+ "rotulo": "Sessão XXV: o purgatório, os santos, as imagens e as indulgências (Concílio de Trento, 1563)",
+ "url": "/biblioteca/igreja-catolica/trento-sessao-25/",
+ "escolhas": [
+  {
+   "id": "o-que-entra",
+   "titulo": "Da Sessão XXV, entram só os três decretos de doutrina, ou também os sobre os alimentos e o índice dos livros?",
+   "ref": "da continuação de 4/12: «Da escolha dos alimentos, dos jejuns e dos dias de festa»; «Do índice dos livros, do catecismo, do breviário e do missal»",
+   "contexto": "A sessão tem ainda um decreto de reforma dos regulares e das monjas (21 capítulos), que fica de fora como em todas as sessões. Depois das indulgências vêm, na continuação, curtas exortações disciplinares: guardar os jejuns e as festas, entregar ao Papa o trabalho sobre o índice, o catecismo, o breviário e o missal, o lugar dos embaixadores, a recepção dos decretos e o encerramento. Nenhuma ensina doutrina. Hoje no texto: só o purgatório, os santos e as imagens, e as indulgências.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "só os três decretos de doutrina, como está",
+     "nota": "Segue o critério das Sessões IV, VI, XIII e XXII: só a doutrina e os decretos doutrinais; o que sobra é disciplina ou procedimento.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "acrescentar os decretos sobre os alimentos e os jejuns e sobre o índice, o catecismo, o breviário e o missal",
+     "nota": "Dá a sessão completa menos a reforma, e o leitor vê de onde vieram o Índice, o Catecismo Romano e o Missal de Pio V; mas é matéria de governo, não de fé."
+    },
+    {
+     "id": "c",
+     "texto": "acrescentar também o decreto final sobre a recepção dos decretos e o encerramento do Concílio",
+     "nota": "Fecha o Concílio com as palavras dele e pede a confirmação do Papa; mas é ata, não ensino."
+    }
+   ]
+  },
+  {
+   "id": "pravos-quaestus",
+   "titulo": "Indulgências, *pravos quaestus omnes … omnino abolendos*: «lucros depravados», «ganhos ilícitos» ou «lucros torpes»?",
+   "ref": "«se abolam inteiramente todos os lucros depravados que se buscam para consegui-las»",
+   "contexto": "É o único ponto do decreto em que o Concílio nomeia o abuso que provocou a Reforma. *Pravus* é «torto, perverso», mais forte que «ilícito» e diferente de *turpis* («torpe»), que o decreto do purgatório usa em *turpe lucrum*; *quaestus* é o ganho de quem faz negócio com alguma coisa. Hoje no texto: «lucros depravados», e «lucro torpe» no purgatório e nas imagens.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«lucros depravados», como está",
+     "nota": "Guarda a diferença entre *pravus* e *turpis* e o peso moral da palavra latina.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ganhos ilícitos»",
+     "nota": "Soa mais natural, mas lê como infração de lei, e não como perversão do fim."
+    },
+    {
+     "id": "c",
+     "texto": "«lucros torpes», como no purgatório",
+     "nota": "Uniformiza o texto, mas apaga a diferença entre as duas palavras latinas."
+    }
+   ]
+  }
+ ]
+}

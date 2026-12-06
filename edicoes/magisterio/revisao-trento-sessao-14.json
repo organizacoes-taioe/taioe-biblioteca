@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-trento-sessao-14",
+ "rotulo": "Sessão XIV: a penitência e a extrema-unção (Concílio de Trento, 1551)",
+ "url": "/biblioteca/igreja-catolica/trento-sessao-14/",
+ "escolhas": [
+  {
+   "id": "summis-sacerdotibus",
+   "titulo": "Cap. VII, *a summis duntaxat sacerdotibus*: «sumos sacerdotes» ou «sumos pontífices»?",
+   "ref": "cap. VII: «certos crimes mais atrozes e mais graves não fossem absolvidos por quaisquer sacerdotes, mas só pelos sumos sacerdotes; por isso os Sumos Pontífices […] puderam com razão reservar ao seu juízo particular algumas causas»",
+   "contexto": "*Summi sacerdotes* designa aqui quem tem a plenitude do sacerdócio, isto é, o Papa e os bispos (o texto passa logo aos *Pontifices maximi* e, em seguida, aos *episcopi*). «Sumos sacerdotes» é literal, mas o leitor pode pensar no sumo sacerdote do Antigo Testamento. O Magistério temático diz «sumos sacerdotes». Hoje no texto: «sumos sacerdotes».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sumos sacerdotes», como está",
+     "nota": "Literal; o contexto (Sumos Pontífices e bispos, logo adiante) mostra a quem se refere.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sacerdotes de grau supremo»",
+     "nota": "Evita a lembrança do Antigo Testamento, mas se afasta da palavra."
+    },
+    {
+     "id": "c",
+     "texto": "«sumos sacerdotes (os bispos e o Papa)», com esclarecimento entre parênteses",
+     "nota": "Claro, mas acrescenta ao texto o que ele não diz."
+    }
+   ]
+  },
+  {
+   "id": "figmentum",
+   "titulo": "Cap. I, *cognovit figmentum nostrum* (Sl 102,14), e *figmentum humanum* (extrema-unção): «barro» e «invenção»?",
+   "ref": "cap. I: «Deus, rico em misericórdia, conhece o barro de que somos feitos»; cap. III e cân. I da extrema-unção: «invenção humana»",
+   "contexto": "*Figmentum* é a coisa modelada (do verbo *fingere*, como o oleiro). No salmo é o homem feito de barro; nos textos sobre a extrema-unção é o que o homem inventa. O Magistério temático usa «barro de que somos feitos» e «invenção humana» (uma vez, «ficção»); no cân. XV da penitência, *fictionem* fica «ficção». Hoje no texto: «barro de que somos feitos» e «invenção humana».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«barro de que somos feitos» (cap. I) e «invenção humana» (extrema-unção), como está",
+     "nota": "Cada ocorrência pelo sentido do lugar: o salmo, a criatura; os hereges, a invenção.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a nossa formação» (cap. I) e «ficção humana» (extrema-unção)",
+     "nota": "Mais colado à palavra; «ficção» é pouco claro no segundo caso."
+    },
+    {
+     "id": "c",
+     "texto": "«a nossa natureza frágil» (cap. I) e «invenção humana»",
+     "nota": "Explica o salmo em vez de traduzi-lo; acrescenta «frágil», que o latim não tem."
+    }
+   ]
+  }
+ ]
+}

@@ -231,6 +231,30 @@ inteira de cada tradução por outro agente. Duas decisões de cada. Na reserva,
 | *Providas Romanorum* | Bento XIV | 1751 | latim | ~2,1 mil | pronto (_Bullarium_ III, Veneza; com a *In Eminenti* dentro) |
 | *Quod Aliquantum* | Pio VI | 1791 | latim | ~14 mil | pronto (impressão de 1791, BSB; 117 notas) |
 
+## Pedidos de 05/12 (2º lote)
+
+Os 10 seguintes da reserva (branch `pedido-ex-quo-singulari`, brief em `/mnt/arquivos/claude-tmp/magisterio-0512b/`),
+mesmo método do 1º lote do dia (fac-símile, releitura inteira por um segundo agente). Trento: só doutrina, cânones e
+decretos doutrinais, sem os de reforma (na XXIV entra o *Tametsi*). Na reserva, os próximos são *Apostolici Regiminis*
+(Latrão V), *Cum Praeexcelsa* (Sisto IV), *Exultate Deo* (Florença), *Fidei Catholicae* (Vienne) e a profissão de fé de
+Miguel Paleólogo (Lyon II).
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Ex Quo Singulari* | Bento XIV | 1742 | latim | ~8,4 mil | pronto (com a *Ex Illa Die* de Clemente XI dentro) |
+| *In Eminenti* | Clemente XII | 1738 | latim | ~0,9 mil | pronto (_Bullarium_ de Luxemburgo; partiu da `providas-romanorum`) |
+| *Cum Occasione* | Inocêncio X | 1653 | latim | ~0,7 mil | pronto (_Bullarium_ de Turim XV + Cocquelines) |
+| *Quo Primum* | São Pio V | 1570 | latim | ~1,2 mil | pronto (Turim VII; a cláusula final do Missal de Veneza de 1570) |
+| *Regnans in Excelsis* | São Pio V | 1570 | latim | ~0,8 mil | pronto (Turim VII + Cocquelines) |
+| Trento, Sessão XXV | Concílio de Trento | 1563 | latim | ~1,3 mil | pronto (purgatório, santos e imagens, indulgências) |
+| Trento, Sessão XXIV | Concílio de Trento | 1563 | latim | ~1,5 mil | pronto (matrimônio e *Tametsi*) |
+| Trento, Sessão XXIII | Concílio de Trento | 1563 | latim | ~1,1 mil | pronto (Ordem) |
+| Trento, Sessão XXI | Concílio de Trento | 1562 | latim | ~1,0 mil | pronto (comunhão sob as duas espécies) |
+| Trento, Sessão XIV | Concílio de Trento | 1551 | latim | ~4,4 mil | pronto (Penitência e Extrema-Unção) |
+
+A decisão da XXIV sobre Ef 5,32 (*sacramentum*: «sacramento» ou «mistério») é a mesma da *Casti Connubii* § 80: a
+resposta vale para as duas.
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

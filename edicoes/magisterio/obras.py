@@ -419,6 +419,43 @@ DOCS = {
         '10 de março de 1791', 1791, 'latim', 'la',
         'Breve Summi Pontificis Pii VI. ad E. S. R. Eccles. Cardinalem de la Rochefoucault…, s. l., 1791', None,
         'https://archive.org/details/10543872bsb'),
+    'trento-sessao-14': ('Concílio de Trento, Sessão XIV', 'Sobre os sacramentos da penitência e da extrema-unção',
+        'Decretos', 'Concílio de Trento', '25 de novembro de 1551', 1551, 'latim', 'la',
+        'Canones et decreta (Roma, 1834; Leipzig, 1854), p. 70-85', None,
+        'https://archive.org/details/canonesetdecreta0000coun'),
+    'trento-sessao-21': ('Concílio de Trento, Sessão XXI', 'Sobre a comunhão sob as duas espécies e a das crianças',
+        'Decretos', 'Concílio de Trento', '16 de julho de 1562', 1562, 'latim', 'la',
+        'Canones et decreta (Roma, 1834; Leipzig, 1854), p. 107-110', None,
+        'https://archive.org/details/canonesetdecreta0000coun'),
+    'trento-sessao-23': ('Concílio de Trento, Sessão XXIII', 'Sobre o sacramento da Ordem',
+        'Decretos', 'Concílio de Trento', '15 de julho de 1563', 1563, 'latim', 'la',
+        'Canones et decreta (Roma, 1834; Leipzig, 1854), p. 129-132', None,
+        'https://archive.org/details/canonesetdecreta0000coun'),
+    'trento-sessao-24': ('Concílio de Trento, Sessão XXIV', 'Sobre o sacramento do Matrimônio e o decreto Tametsi',
+        'Decretos', 'Concílio de Trento', '11 de novembro de 1563', 1563, 'latim', 'la',
+        'Canones et decreta (Roma, 1834; Leipzig, 1854), p. 145-150', None,
+        'https://archive.org/details/canonesetdecreta0000coun'),
+    'trento-sessao-25': ('Concílio de Trento, Sessão XXV', 'Sobre o purgatório, os santos, as imagens e as indulgências',
+        'Decretos', 'Concílio de Trento', '3 e 4 de dezembro de 1563', 1563, 'latim', 'la',
+        'Canones et decreta (Roma, 1834; Leipzig, 1854), p. 173-176 e 204-205', None,
+        'https://archive.org/details/canonesetdecreta0000coun'),
+    'in-eminenti': ('In Eminenti Apostolatus Specula', 'Sobre a maçonaria', 'Constituição apostólica', 'Clemente XII',
+        '28 de abril de 1738', 1738, 'latim', 'la', 'Bullarium Romanum, t. XIV (Roma, 1744), const. CCXXIX, p. 236-237', None,
+        'https://archive.org/details/A210103'),
+    'cum-occasione': ('Cum Occasione', 'Condenação das cinco proposições de Jansênio', 'Constituição apostólica',
+        'Inocêncio X', '31 de maio de 1653', 1653, 'latim', 'la',
+        'Bullarium Romanum, t. XV (Turim, 1868), const. CLXVII, p. 720-721', None,
+        'https://archive.org/details/bullarumdiplomat15cath'),
+    'quo-primum': ('Quo Primum', 'Promulgação do Missal Romano', 'Bula', 'São Pio V', '14 de julho de 1570', 1570,
+        'latim', 'la', 'Bullarium Romanum, t. VII (Turim, 1862), const. CLXVI, p. 839-841', None,
+        'https://archive.org/details/bullarumdiplomat07cath'),
+    'regnans-in-excelsis': ('Regnans in Excelsis', 'Contra Isabel I da Inglaterra', 'Bula', 'Pio V',
+        '25 de fevereiro de 1570', 1570, 'latim', 'la',
+        'Bullarum… Taurinensis editio, t. VII (Turim, 1862), const. CLV, p. 810-811', None,
+        'https://archive.org/details/bullarumdiplomat0007vari_t2g0'),
+    'ex-quo-singulari': ('Ex Quo Singulari', 'Sobre os ritos chineses', 'Constituição apostólica', 'Bento XIV',
+        '11 de julho de 1742', 1742, 'latim', 'la', 'Bullarium, t. I (Veneza, 1754), const. LIX, p. 114-124', None,
+        'https://archive.org/details/bub_gb_tcu6AnCfsqsC'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -437,6 +474,13 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'comissao-biblica-genesis': 'De charactere historico trium priorum capitum Geneseos',
     'constantinopla-i': 'Ἡ ἐν Κωνσταντινουπόλει Σύνοδος',
     'efeso': 'Ἡ ἐν Ἐφέσῳ Σύνοδος',
+    'trento-sessao-14': 'Concilium Tridentinum, Sessio XIV',
+    'trento-sessao-21': 'Concilium Tridentinum, Sessio XXI',
+    'trento-sessao-23': 'Concilium Tridentinum, Sessio XXIII',
+    'trento-sessao-24': 'Concilium Tridentinum, Sessio XXIV',
+    'trento-sessao-25': 'Concilium Tridentinum, Sessio XXV',
+    'in-eminenti': 'In eminenti apostolatus specula',
+    'regnans-in-excelsis': 'Regnans in excelsis',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
@@ -820,6 +864,94 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
           'url': 'https://archive.org/details/10543872bsb', 'nota': 'o texto de base, em fac-símile'},
          {'nome': 'Collection générale des brefs et instructions de Pie VI, t. I (Paris, 1798), p. 105 e seguintes',
           'url': 'https://archive.org/details/bub_gb_hX4omQ__z_AC', 'nota': 'a edição usada na conferência'}]),
+    'trento-sessao-14': (
+        'O texto de base é o latim dos _Canones et decreta_ do Concílio na edição romana de 1834 (Propaganda '
+        'Fide), reimpressa em Leipzig (Tauchnitz, 1854, p. 70-85), a mesma que Richter reproduz (1853), '
+        'lida nas imagens de dois exemplares da impressão e conferida, onde os dois divergiam, na imagem da '
+        'página; os títulos dos capítulos são os da edição de 1834 (a de 1564 só os numera). ',
+        [{'nome': 'Canones et decreta sacrosancti oecumenici Concilii Tridentini (Leipzig, Tauchnitz, 1854), p. 70-85',
+          'url': 'https://archive.org/details/canonesetdecreta0000coun', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Canones et decreta sacrosancti oecumenici Concilii Tridentini (Leipzig, Tauchnitz, 1854), outro exemplar',
+          'url': 'https://archive.org/details/conciliitridenti0000unse', 'nota': 'segundo exemplar da mesma impressão, usado na conferência'}]),
+    'trento-sessao-21': (
+        'O texto de base é o latim dos _Canones et decreta_ do Concílio na edição romana de 1834 (Propaganda '
+        'Fide), reimpressa em Leipzig (Tauchnitz, 1854, p. 107-110), a mesma que Richter reproduz (1853), '
+        'lida nas imagens de dois exemplares da impressão e conferida, onde os dois divergiam, na imagem da '
+        'página; os títulos dos capítulos são os da edição de 1834 (a de 1564 só os numera). ',
+        [{'nome': 'Canones et decreta sacrosancti oecumenici Concilii Tridentini (Leipzig, Tauchnitz, 1854), p. 107-110',
+          'url': 'https://archive.org/details/canonesetdecreta0000coun', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Canones et decreta sacrosancti oecumenici Concilii Tridentini (Leipzig, Tauchnitz, 1854), outro exemplar',
+          'url': 'https://archive.org/details/conciliitridenti0000unse', 'nota': 'segundo exemplar da mesma impressão, usado na conferência'}]),
+    'trento-sessao-23': (
+        'O texto de base é o latim dos _Canones et decreta_ do Concílio na edição romana de 1834 (Propaganda '
+        'Fide), reimpressa em Leipzig (Tauchnitz, 1854, p. 129-132), conferido com a edição oficial de 1564 '
+        '(Roma, Paulo Manúcio, p. 153-157); os títulos dos capítulos são os da edição de 1834 (a de 1564 só os numera). ',
+        [{'nome': 'Canones et decreta sacrosancti oecumenici Concilii Tridentini (Leipzig, Tauchnitz, 1854), p. 129-132',
+          'url': 'https://archive.org/details/canonesetdecreta0000coun', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Canones, et decreta sacrosancti oecumenici, et generalis Concilii Tridentini (Roma, 1564), p. 153-157',
+          'url': 'https://archive.org/details/bub_gb_r8JnbonCTFwC', 'nota': 'a edição oficial, usada na conferência'}]),
+    'trento-sessao-24': (
+        'O texto de base é o latim dos _Canones et decreta_ do Concílio na edição romana de 1834 (Propaganda '
+        'Fide), reimpressa em Leipzig (Tauchnitz, 1854, p. 145-150), conferido com a edição oficial de 1564 '
+        '(Roma, Paulo Manúcio, p. 171-176); o título do capítulo do _Tametsi_ é o da edição de 1834 (a de 1564 só o numera). ',
+        [{'nome': 'Canones et decreta sacrosancti oecumenici Concilii Tridentini (Leipzig, Tauchnitz, 1854), p. 145-150',
+          'url': 'https://archive.org/details/canonesetdecreta0000coun', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Canones, et decreta sacrosancti oecumenici, et generalis Concilii Tridentini (Roma, 1564), p. 171-176',
+          'url': 'https://archive.org/details/bub_gb_r8JnbonCTFwC', 'nota': 'a edição oficial, usada na conferência'}]),
+    'trento-sessao-25': (
+        'O texto de base é o latim dos _Canones et decreta_ do Concílio na edição romana de 1834 (Propaganda '
+        'Fide), reimpressa em Leipzig (Tauchnitz, 1854, p. 173-176 e 204-205), a mesma que Richter reproduz (1853), '
+        'conferido com a edição oficial de 1564 (Roma, Paulo Manúcio, p. 201-204 e 233-234); os títulos dos '
+        'decretos são os das edições. ',
+        [{'nome': 'Canones et decreta sacrosancti oecumenici Concilii Tridentini (Leipzig, Tauchnitz, 1854), p. 173-176 e 204-205',
+          'url': 'https://archive.org/details/canonesetdecreta0000coun', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Canones, et decreta sacrosancti oecumenici, et generalis Concilii Tridentini (Roma, 1564), p. 201-204 e 233-234',
+          'url': 'https://archive.org/details/bub_gb_r8JnbonCTFwC', 'nota': 'a edição oficial, usada na conferência'}]),
+    'in-eminenti': (
+        'O texto de base é o latim do _Bullarium Romanum_ (edição de Luxemburgo, t. XIV, Roma, 1744, const. CCXXIX, '
+        'p. 236-237), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e comparado com a transcrição '
+        'que o próprio Bento XIV faz da bula na _Providas Romanorum_ (_Bullarium_ de Bento XIV, t. III, Veneza, 1754, '
+        'p. 214). ',
+        [{'nome': 'Bullarium Romanum, t. XIV (Roma, 1744), const. CCXXIX, p. 236-237',
+          'url': 'https://archive.org/details/A210103', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarium de Bento XIV, t. III (Veneza, 1754), const. XLVII, § 2, p. 214',
+          'url': 'https://archive.org/details/bub_gb_utWTk6mywSIC', 'nota': 'a transcrição de Bento XIV, usada na conferência'}]),
+    'cum-occasione': (
+        'O texto de base é o latim do _Bullarium Romanum_ (edição de Turim, t. XV, 1868, const. CLXVII de '
+        'Inocêncio X, p. 720-721), lido nas imagens do volume (o site da Santa Sé não tem o texto) e conferido com '
+        'o _Bullarium_ de Cocquelines (t. VI, parte III, Roma, 1760, p. 248-249). ',
+        [{'nome': 'Bullarium Romanum, t. XV (Turim, 1868), const. CLXVII, p. 720-721',
+          'url': 'https://archive.org/details/bullarumdiplomat15cath', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarum privilegiorum ac diplomatum Romanorum pontificum amplissima collectio, de C. Cocquelines, '
+                  't. VI, parte III (Roma, 1760), const. CLXVII, p. 248-249',
+          'url': 'https://archive.org/details/bub_gb_AYZ3DvKqEcsC', 'nota': 'a edição usada na conferência'}]),
+    'quo-primum': (
+        'O texto de base é o latim do _Bullarium Romanum_ (edição de Turim, t. VII, 1862, const. CLXVI de São Pio V, '
+        'p. 839-841), lido nas imagens do volume (o site da Santa Sé não tem o texto). O _Bullarium_ abrevia a '
+        'cláusula final («Nulli ergo etc.»); ela foi tomada da bula como vem impressa no começo do _Missale '
+        'Romanum_ de 1570 (Veneza), que se leu na imagem. ',
+        [{'nome': 'Bullarium Romanum, t. VII (Turim, 1862), const. CLXVI, p. 839-841',
+          'url': 'https://archive.org/details/bullarumdiplomat07cath', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Missale Romanum ex decreto sacrosancti concilii Tridentini restitutum, Pii V iussu editum '
+                  '(Veneza, 1570), a bula no começo do volume',
+          'url': 'https://archive.org/details/bub_gb_adC-aRGza70C',
+          'nota': 'a bula impressa no Missal, usada para a cláusula final e na conferência'}]),
+    'regnans-in-excelsis': (
+        'O texto de base é o latim do _Bullarum diplomatum et privilegiorum_, edição de Turim (t. VII, 1862, const. CLV, '
+        'p. 810-811), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido com o _Bullarum_ de '
+        'Cocquelines (t. IV, parte III, Roma, 1746, const. CXXXVIII, p. 98-99). ',
+        [{'nome': 'Bullarum… Taurinensis editio, t. VII (Turim, 1862), const. CLV, p. 810-811',
+          'url': 'https://archive.org/details/bullarumdiplomat0007vari_t2g0', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarum… (Cocquelines), t. IV, parte III (Roma, 1746), const. CXXXVIII, p. 98-99',
+          'url': 'https://archive.org/details/bub_gb_WBoVRnMtpxIC', 'nota': 'a edição usada na conferência'}]),
+    'ex-quo-singulari': (
+        'O texto de base é o latim do _Bullarium_ de Bento XIV (t. I, Veneza, 1754, const. LIX, p. 114-124), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido, por script, com a edição '
+        'de Veneza de 1777. ',
+        [{'nome': 'Bullarium de Bento XIV, t. I (Veneza, 1754), const. LIX, p. 114-124',
+          'url': 'https://archive.org/details/bub_gb_tcu6AnCfsqsC', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarium de Bento XIV, t. I (Veneza, 1777), «editio recentior auctior et emendatior»',
+          'url': 'https://archive.org/details/bub_gb_mBUX_AGi_ggC', 'nota': 'a edição usada na conferência'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -954,6 +1086,25 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quod-aliquantum': 'O breve não numera os parágrafos, e o site do Vaticano não o tem em inglês, cuja numeração '
                         'seguimos nos outros documentos; por isso não há marca à margem. As 117 notas de referência '
                         'vão numeradas em sequência.',
+    'trento-sessao-14': 'Os capítulos (I a IX da penitência e I a III da extrema-unção) e os cânones (I a XV da penitência e I a IV da extrema-unção) são os do próprio documento, e é por eles que '
+                         'se cita; por isso não há marca à margem.',
+    'trento-sessao-21': 'Os capítulos (I a IV) e os cânones (I a IV) são os do próprio documento, e é por eles que '
+                         'se cita; por isso não há marca à margem.',
+    'trento-sessao-23': 'Os capítulos (I a IV) e os cânones (I a VIII) são os do próprio documento, e é por eles que '
+                         'se cita; por isso não há marca à margem.',
+    'trento-sessao-24': 'Os cânones (I a XII) e o capítulo do decreto de reforma são os do próprio documento, e é por '
+                         'eles que se cita; por isso não há marca à margem.',
+    'trento-sessao-25': 'Os decretos não têm capítulos nem cânones numerados, e por isso não há marca à margem.',
+    'in-eminenti': 'Os números à margem (1 a 6) são os dos parágrafos no _Bullarium_ de Clemente XII; o proêmio não tem número.',
+    'cum-occasione': 'Os números das cinco proposições (I a V) são os do próprio documento; o resto do texto não é '
+                      'numerado, e por isso não há marca à margem.',
+    'quo-primum': 'O documento não numera os parágrafos, e o site da Santa Sé não o tem em inglês, cuja numeração '
+                   'seguimos nos outros documentos; por isso não há marca à margem.',
+    'regnans-in-excelsis': 'Os números à margem (1 a 6) são os dos parágrafos no próprio _Bullarium_; o exórdio não tem número.',
+    'ex-quo-singulari': 'Os números à margem (1 a 30) são os dos parágrafos no _Bullarium_ de Bento XIV; o primeiro '
+                         'parágrafo não tem número. A constituição _Ex illa die_ de Clemente XI, que o Papa transcreve, '
+                         'está toda no § 10 e não tem numeração própria; as cartas e os breves transcritos '
+                         'dentro dela e nos §§ 15 e 19 também não.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -1449,6 +1600,71 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                         'religiosas e dos votos solenes e o juramento exigido ao clero. Cada ponto vem apoiado em '
                         'Padres, concílios e papas; no fim, exorta os bispos à concórdia e à firmeza e lhes pede que '
                         'digam o que se poderia fazer para a conciliação dos ânimos.',
+    'trento-sessao-14': 'Doutrina e cânones da Sessão XIV do Concílio de Trento, celebrada em 25 de novembro de 1551, no pontificado de Júlio III, sobre os sacramentos da penitência e da extrema-unção. A penitência é o sacramento instituído por Cristo para os que caem depois do batismo; ensina-se a sua diferença do batismo, as suas partes (contrição, confissão e satisfação), a confissão íntegra dos pecados mortais com as circunstâncias, o ministro e a absolvição, a reserva dos casos e a necessidade e o valor da satisfação; segue-se a extrema-unção, com a sua instituição em Tg 5,14-15, o seu efeito, o seu ministro e o tempo de dá-la. Terminam quinze cânones sobre a penitência e quatro sobre a extrema-unção, com anátema. Fica de fora o decreto de reforma da mesma sessão.',
+    'trento-sessao-21': 'Doutrina e cânones da Sessão XXI do Concílio de Trento, celebrada em 16 de julho de 1562, no pontificado de Pio IV, sobre a comunhão sob as duas espécies e a das crianças. Nenhum preceito divino obriga os leigos e os clérigos que não celebram a receber as duas espécies; a Igreja tem poder, salva a substância dos sacramentos, de mudar o seu uso, e aprovou a comunhão sob uma só espécie; sob qualquer delas se recebe Cristo todo e íntegro; e as crianças sem uso da razão não estão obrigadas à comunhão. Seguem quatro cânones com anátema e o parágrafo em que o Concílio reserva para outro tempo dois artigos sobre o uso do cálice. Fica de fora o decreto de reforma da mesma sessão.',
+    'trento-sessao-23': 'Doutrina e cânones da Sessão XXIII do Concílio de Trento, celebrada em 15 de julho de 1563, '
+                         'no pontificado de Pio IV, sobre o sacramento da Ordem. Contra os que só reconheciam o '
+                         'ministério da pregação, o Concílio ensina que há na Nova Lei um sacerdócio visível, com o '
+                         'poder de consagrar e de perdoar os pecados; que há sete ordens; que a Ordem é verdadeiro '
+                         'sacramento, que dá a graça e imprime caráter; e que a hierarquia, com os bispos postos pelo '
+                         'Espírito Santo no lugar dos Apóstolos, é de instituição divina e não depende do consentimento '
+                         'do povo nem do poder civil. Seguem oito cânones com anátema. Fica de fora o decreto de '
+                         'reforma da mesma sessão.',
+    'trento-sessao-24': 'Doutrina, cânones e o decreto _Tametsi_ da Sessão XXIV do Concílio de Trento, celebrada em 11 '
+                         'de novembro de 1563, no pontificado de Pio IV, sobre o sacramento do Matrimônio. A doutrina '
+                         'ensina a unidade e a indissolubilidade do vínculo, desde Adão e por palavra de Cristo, e que '
+                         'a graça que o aperfeiçoa foi merecida por Cristo, de modo que o matrimônio se conta entre os '
+                         'sacramentos da Nova Lei. Seguem doze cânones com anátema, sobre o sacramento, a poligamia, os '
+                         'impedimentos, a dissolução do vínculo, a separação, o celibato e a virgindade, e a competência '
+                         'da Igreja. O _Tametsi_, primeiro capítulo do decreto de reforma do matrimônio, manda que o '
+                         'matrimônio se contraia diante do pároco e de duas ou três testemunhas, depois de anunciado '
+                         'na igreja, sob pena de nulidade. Ficam de fora os outros capítulos desse decreto e o decreto '
+                         'geral de reforma da sessão.',
+    'trento-sessao-25': 'Três decretos da Sessão XXV, a última do Concílio de Trento, celebrada em 3 e 4 de dezembro '
+                         'de 1563, no pontificado de Pio IV. O decreto sobre o purgatório manda ensinar que há '
+                         'purgatório e que as almas ali detidas são ajudadas pelos sufrágios dos fiéis, sobretudo '
+                         'pelo sacrifício do altar, e tirar da pregação as questões sutis, as incertas e o lucro '
+                         'torpe. O decreto sobre os santos ensina a invocação dos santos, a veneração das relíquias '
+                         'e as imagens, cuja honra se refere aos protótipos, e manda corrigir os abusos. O decreto '
+                         'sobre as indulgências, da continuação da sessão, afirma o poder que Cristo deu à Igreja '
+                         'de conferi-las e manda abolir os lucros ilícitos. Ficam de fora o decreto de reforma dos '
+                         'regulares e das monjas e, da continuação, os decretos sobre os alimentos e os jejuns, '
+                         'sobre o índice dos livros, o catecismo, o breviário e o missal, e os que encerram o '
+                         'Concílio.',
+    'in-eminenti': 'Constituição apostólica de Clemente XII a todos os fiéis, de 28 de abril de 1738, a primeira '
+    'condenação da maçonaria: o Papa condena e proíbe as sociedades chamadas _de liberi Muratori_ ou _Francs Massons_, '
+    'pelos danos que trazem ao Estado e às almas e pelo segredo e juramento que exigem; manda, sob pena de excomunhão '
+    'reservada à Sé Apostólica, que nenhum fiel entre nelas, as favoreça ou nelas tome parte, e manda aos bispos e aos '
+    'inquisidores que procedam contra os transgressores.',
+    'cum-occasione': 'Constituição apostólica de Inocêncio X, de 31 de maio de 1653, que declara e define cinco '
+                      'proposições tiradas do _Augustinus_, de Cornélio Jansênio, bispo de Ypres, livro que dera '
+                      'origem a uma grande controvérsia, sobretudo na França; numerosos bispos franceses haviam '
+                      'pedido ao Papa uma sentença. Ele as examina com cardeais e teólogos e as condena: a primeira (preceitos '
+                      'impossíveis aos justos) como temerária, ímpia, blasfema, condenada com anátema e herética; a '
+                      'segunda (à graça interior nunca se resiste) e a terceira (basta a liberdade da coação) como '
+                      'heréticas; a quarta (o erro dos semipelagianos) como falsa e herética; e a quinta (Cristo '
+                      'não teria morrido por todos) como falsa, temerária e escandalosa, e como herética se '
+                      'entendida no sentido de que Cristo morreu só pelos predestinados. Proíbe pensar, ensinar '
+                      'ou pregar de outro modo e declara que não aprova as outras opiniões do livro.',
+    'quo-primum': 'Bula de São Pio V, de 14 de julho de 1570, que promulga o Missal Romano reformado por decreto do '
+                   'concílio de Trento. O Papa conta como mandou editar o catecismo e o breviário e, por fim, o '
+                   'missal, restituído por homens doutos à norma dos santos Padres; manda que se use em toda a '
+                   'Igreja, em lugar de todos os outros, salvo os que tenham mais de duzentos anos de uso ou a '
+                   'aprovação da Sé Apostólica; proíbe acrescentar, tirar ou mudar coisa alguma no missal e '
+                   'declara que ninguém será obrigado a deixá-lo; e regula a sua impressão, que só se faz com '
+                   'licença e conferida com o exemplar de Roma.',
+    'regnans-in-excelsis': 'Bula de São Pio V, de 25 de fevereiro de 1570, contra Isabel I, rainha da Inglaterra: o Papa '
+    'lembra que ela usurpou o governo da Igreja no reino, repôs a heresia e perseguiu os católicos; declara-a herética e '
+    'excomungada, priva-a do pretenso direito ao reino e absolve os súditos do juramento de fidelidade, proibindo-os de '
+    'lhe obedecer sob pena do mesmo anátema.',
+    'ex-quo-singulari': 'Constituição apostólica de Bento XIV, de 11 de julho de 1742, sobre os ritos chineses. O Papa '
+                         'conta a longa controvérsia entre os missionários da China sobre as cerimônias em honra de '
+                         'Confúcio e dos antepassados e sobre o nome de Deus em chinês, e transcreve a constituição '
+                         '_Ex illa die_ de Clemente XI (1715), que as proibiu e mandou os missionários jurar '
+                         'obediência a ela; reprova e anula as oito Permissões que o legado Mezzabarba publicou em '
+                         '1721 para suavizar a proibição, confirma a constituição de Clemente XI, manda que ninguém use '
+                         'as Permissões nem as interprete de outro modo, e prescreve nova fórmula do juramento, que todos '
+                         'os missionários, religiosos ou seculares, devem prestar.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -1456,7 +1672,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -1902,6 +2118,36 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                         '_praeces_ por _preces_, _statuta_ por _stulta_ no Eclesiastes, como na Vulgata, e _qui eum_ por '
                         '_qui cum_), e as aspas de fecho que faltavam em cinco lugares foram postas; nenhum muda o '
                         'sentido. As notas, que na impressão recomeçam a cada página, vão numeradas em sequência.',
+    'trento-sessao-14': 'O texto de 1834 segue sem alteração de sentido: só se corrigiram erros evidentes de impressão ou de leitura (por exemplo, _lesus_ por _Iesus_). A edição romana de 1564 usa _cum_ onde a de 1834 tem _quum_ (grafia), e ficou a de 1834; no cân. X da penitência, 1564 traz _alligaveritis_ onde 1834 tem _ligaveritis_ (mesmo sentido). As referências que a edição de 1834 põe no pé da página são do editor e ficaram de fora.',
+    'trento-sessao-21': 'O texto de 1834 segue sem alteração de sentido: só se corrigiram erros evidentes de impressão ou de leitura. A edição romana de 1564 usa _cum_ onde a de 1834 tem _quum_ (grafia), e ficou a de 1834; no último parágrafo, 1564 acrescenta _hos_ («hos nondum tamen excussos»), que 1834 não tem, sem efeito no sentido. As referências que a edição de 1834 põe no pé da página são do editor e ficaram de fora.',
+    'trento-sessao-23': 'Nada no texto de base precisou de correção além de erros de digitalização; as duas edições '
+                         'não divergem em nenhuma palavra. As referências que a edição de 1834 põe no pé da página são '
+                         'do editor e ficaram de fora.',
+    'trento-sessao-24': 'Nada no texto de base precisou de correção além de erros de digitalização; as duas edições '
+                         'só divergem em grafia (_quum_ e _cum_, _tanquam_ e _tamquam_, _idcirco_ e _iccirco_) e, no _Tametsi_, '
+                         'em duas palavras que não mudam o sentido (_damnandi sint_ em 1564, _sunt_ em 1834; _illorum Parochiae '
+                         'licentia_ em 1564, _parochi_ em 1834, erro evidente). As '
+                         'referências que a edição de 1834 põe no pé da página são do editor e ficaram de fora.',
+    'trento-sessao-25': 'Um erro de impressão de 1834 foi corrigido (_ve!_ por _vel_, no decreto do purgatório). '
+                         'Onde as duas edições divergem, ficou a de 1834, sem mudança de sentido, salvo duas '
+                         'variantes que a de 1564 lê de outro modo: _qui solus noster redemptor_ (1564: _et qui '
+                         'solus_) e _deferantur_ (1564: _deferatur_). As referências que a edição de 1834 põe no '
+                         'pé da página são do editor e ficaram de fora.',
+    'in-eminenti': 'Nenhum erro evidente do impresso foi corrigido. As diferenças entre o _Bullarium_ de Clemente XII '
+    'e a transcrição de Bento XIV na _Providas Romanorum_ são de grafia e de abreviação (por exemplo, _die noctuque_ e _diu, '
+    'noctuque_), e nenhuma muda a doutrina.',
+    'cum-occasione': 'Na proposição IV, a edição de Roma de Cocquelines traz _quod valent_, erro de impressão que '
+                      'a de Turim assinala; seguimos Turim, _quod vellent_. As duas edições coincidem em tudo mais, '
+                      'salvo a grafia; no exame, Turim tem _ferventius_ e Cocquelines _ferventibus_, e seguimos '
+                      'Turim. Nenhuma correção muda o sentido.',
+    'quo-primum': 'Não há erro de impressão que mude o sentido. O _Bullarium_ de Turim abrevia, no trecho sobre os impressores, «S. R. E.», '
+                   '«apostol.», «partib.», «nob.» e «commiss.»; essas palavras foram postas por extenso, como no '
+                   'Missal de 1570. A cláusula final vem do Missal.',
+    'regnans-in-excelsis': 'Nenhum erro evidente do impresso foi corrigido. A única diferença entre as duas edições '
+    'conferidas é a intitulação, que a de Turim abrevia («Pius Papa V») e a de Cocquelines dá por inteiro («Pius Episcopus servus '
+    'servorum Dei»); seguimos esta.',
+    'ex-quo-singulari': 'Um erro evidente de impressão foi corrigido (_seluso_ por _secluso_, «excluído», na 1ª '
+                         'Permissão); nenhum muda o sentido. A grafia é a do impresso (por exemplo, _pronuntiatum_).',
 }
 
 
@@ -1968,6 +2214,16 @@ FACSIMILE = {
     'singulari-nos': 'https://archive.org/details/actagregoriipapa0001vinc',
     'providas-romanorum': 'https://archive.org/details/bub_gb_utWTk6mywSIC',
     'quod-aliquantum': 'https://archive.org/details/10543872bsb',
+    'trento-sessao-14': 'https://archive.org/details/canonesetdecreta0000coun',
+    'trento-sessao-21': 'https://archive.org/details/canonesetdecreta0000coun',
+    'trento-sessao-23': 'https://archive.org/details/bub_gb_r8JnbonCTFwC',
+    'trento-sessao-24': 'https://archive.org/details/bub_gb_r8JnbonCTFwC',
+    'trento-sessao-25': 'https://archive.org/details/canonesetdecreta0000coun',
+    'in-eminenti': 'https://archive.org/details/A210103',
+    'cum-occasione': 'https://archive.org/details/bullarumdiplomat15cath',
+    'quo-primum': 'https://archive.org/details/bullarumdiplomat07cath',
+    'regnans-in-excelsis': 'https://archive.org/details/bullarumdiplomat0007vari_t2g0',
+    'ex-quo-singulari': 'https://archive.org/details/bub_gb_tcu6AnCfsqsC',
 }
 
 

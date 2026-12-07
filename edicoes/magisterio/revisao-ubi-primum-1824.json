@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-ubi-primum-1824",
+ "rotulo": "Ubi primum (Leão XII, 1824)",
+ "url": "/biblioteca/igreja-catolica/ubi-primum-1824/",
+ "escolhas": [
+  {
+   "id": "tolerantismum",
+   "titulo": "*Tollerantismum*, a palavra dos adversários: «tolerantismo» (neologismo) ou «tolerância»?",
+   "ref": "Parágrafo «At, quorsum haec?»: «tollerantismum (sic enim ajunt) seu indifferentismum»",
+   "contexto": "O Papa descreve uma seita que professa e exalta «tollerantismum (sic enim ajunt) seu indifferentismum», não só nas coisas civis, mas na religião. A palavra é um ismo recente, posto entre parênteses como termo dos adversários (*sic enim ajunt*); mais adiante, a mesma ideia volta como *tollerantia*. Hoje no texto: «tolerantismo (assim lhe chamam)», e «tolerância» quando o texto passa a *tollerantia*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«tolerantismo», como está",
+     "nota": "Guarda a distinção do latim entre o ismo condenado e a tolerância civil que o Papa deixa de lado («de quo non est Nobis sermo»), e o ar de palavra citada.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«tolerância»",
+     "nota": "Mais natural em português, mas confunde o erro condenado com a tolerância civil, de que o Papa expressamente não trata."
+    }
+   ]
+  },
+  {
+   "id": "serpentes",
+   "titulo": "*Supernaturalem revelationem serpentes*: «que minam sorrateiramente» ou «que se arrastam contra»?",
+   "ref": "Parágrafo «Verum; Oh altitudo…»: «Ecclesiae suae inimicos supernaturalem revelationem serpentes tradidisse videtur in reprobum sensum»",
+   "contexto": "*Serpentes* é o particípio de *serpere*, «rastejar»; com o acusativo *revelationem*, o sentido é o de quem avança às ocultas contra a revelação, para miná-la. A versão italiana do site do Vaticano diz «os detratores da Revelação sobrenatural». Hoje no texto: «os inimigos da sua Igreja, que minam sorrateiramente a revelação sobrenatural».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«que minam sorrateiramente a revelação sobrenatural», como está",
+     "nota": "Traduz a imagem do rastejar (a serpente) e o ataque à revelação, em frase corrente.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«que rastejam contra a revelação sobrenatural»",
+     "nota": "Mais perto da letra, mas a imagem soa estranha em português."
+    },
+    {
+     "id": "c",
+     "texto": "«detratores da revelação sobrenatural»",
+     "nota": "Claro, mas perde a imagem e o jogo com o mistério de iniquidade do período seguinte."
+    }
+   ]
+  }
+ ]
+}

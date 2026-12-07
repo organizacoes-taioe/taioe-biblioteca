@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-iam-vos-omnes",
+ "rotulo": "Iam vos omnes (Pio IX, 1868)",
+ "url": "/biblioteca/igreja-catolica/iam-vos-omnes/",
+ "escolhas": [
+  {
+   "id": "sociedades-religiosas",
+   "titulo": "Os grupos separados: «sociedades religiosas» ou «comunidades religiosas»?",
+   "ref": "o segundo parágrafo: «variae, et inter se discrepantes religiosae societates seiunctae a catholica Ecclesia»",
+   "contexto": "A carta nega que qualquer delas, ou todas juntas, seja a Igreja una e católica, ou parte dela. O latim diz sempre _societates_ (e _communiones et sectas_ quando fala dos cismas que nascem das divergências). «Sociedades» é a palavra do original e a do _Magistério temático_; «comunidades» é o uso de hoje, mas traria um tom que o texto de 1868 não tem. Hoje no texto: «sociedades religiosas», «comunhões e seitas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sociedades religiosas», como está",
+     "nota": "Segue o latim (_societates_) e o _Magistério temático_; não suaviza nem agrava.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«comunidades religiosas»",
+     "nota": "Soa mais atual, mas _communitas_ não é a palavra da carta, e _communio_ aparece no mesmo trecho com outro sentido."
+    }
+   ]
+  },
+  {
+   "id": "ovile",
+   "titulo": "O fim da carta: «um só aprisco e um só pastor» ou «um só redil»?",
+   "ref": "o último parágrafo: «ut ad unicum Christi ovile redire festinent … nisi fiat unum ovile, et unus pastor» (Jo 10,16)",
+   "contexto": "O Papa fecha a carta com a imagem do aprisco, a palavra da Vulgata em Jo 10,16 (_unum ovile et unus pastor_). Em português a Escritura diz «um só rebanho e um só pastor» ou «um só redil»; «aprisco» é mais antigo e mais fiel a _ovile_ (o lugar onde as ovelhas se recolhem). Hoje no texto: «aprisco», nas duas vezes.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«aprisco», como está",
+     "nota": "Traduz _ovile_ ao pé da letra (o curral das ovelhas) e conserva a imagem do «voltar» ao lugar de onde saíram.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«redil»",
+     "nota": "Mais comum nas Bíblias em português; a mesma imagem, com palavra mais corrente."
+    },
+    {
+     "id": "c",
+     "texto": "«rebanho»",
+     "nota": "É a leitura de muitas Bíblias, mas _grex_ é outra palavra, e a carta quer o lugar, não o conjunto das ovelhas."
+    }
+   ]
+  }
+ ]
+}

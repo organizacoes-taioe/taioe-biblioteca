@@ -4,21 +4,21 @@
  "url": "/biblioteca/igreja-catolica/constantinopla-iv/",
  "escolhas": [
   {
-   "id": "terminus",
-   "titulo": "O «Terminus» (a definição de fé do Concílio): entra nesta edição ou fica para depois?",
-   "ref": "Mansi XVI, col. 179–189: a definição de fé lida depois dos cânones (confissão de fé, anátemas e o caso de Fócio, com o Símbolo)",
-   "contexto": "O Concílio de 869–870 deixou duas peças: os vinte e sete cânones e a definição de fé (*horos*, «Terminus»), que vem depois deles na mesma ação. A tradição cita sobretudo os cânones (DH 650–664), e a versão de Anastácio os dá completos. Hoje no texto: só os cânones, e o «Terminus» (col. 179–189) ficou de fora, dito nas notas e na abertura.",
+   "id": "terminus-focio",
+   "titulo": "Terminus, col. 183: Fócio «aquiescente» ou «não aquiescente» aos remédios da disciplina?",
+   "ref": "«…et acquiescentem remedia medicinalis disciplinae suscipere ad adulterii vulneris sanitatem… etiam penitus interfecit»",
+   "contexto": "Mansi imprime *acquiescentem* («que aquiescia em receber os remédios… matou-o de todo»), e anota à margem «forte, et non acquiescentem» (leitura de Hardouin). O sentido pede a negação: Fócio recusou os remédios da disciplina e por isso o papa Nicolau o feriu com o anátema. Hoje no texto: «que não aquiescia» (*et non acquiescentem*), emenda registrada nas notas.",
    "opcoes": [
     {
      "id": "a",
-     "texto": "só os cânones, por ora, como está",
-     "nota": "O texto fica fechado e conferido nas imagens; o Terminus pode vir como outro documento.",
+     "texto": "emendar: «que não aquiescia em receber os remédios»",
+     "nota": "Segue a margem de Mansi e o contexto (Fócio recusou a correção).",
      "recomendada": true
     },
     {
      "id": "b",
-     "texto": "acrescentar o Terminus numa próxima rodada",
-     "nota": "A edição ganha a definição de fé inteira, mas a tradução e a conferência de mais 10 colunas ficam para depois."
+     "texto": "manter o impresso: «que aquiescia em receber os remédios»",
+     "nota": "Fiel à letra de Mansi, mas a frase fica contraditória: quem aceita o remédio não é morto."
     }
    ]
   },

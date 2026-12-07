@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-comma-joanino-1897",
+ "rotulo": "Santo Ofício: o comma joanino (1897)",
+ "url": "/biblioteca/igreja-catolica/comma-joanino-1897/",
+ "escolhas": [
+  {
+   "id": "tuto",
+   "titulo": "«tuto negari»: «com segurança» ou «sem perigo»?",
+   "ref": "«Utrum tuto negari, aut saltem in dubium revocari possit esse authenticum textum S. Ioannis»",
+   "contexto": "O advérbio é o termo de segurança das respostas do Santo Ofício: não pergunta se é provável ou lícito do ponto de vista crítico, e sim se se pode fazê-lo sem risco para a fé. «Com segurança» tem a mesma ambiguidade do latim, entre segurança de verdade e segurança de consciência. Hoje no texto: «Se se pode com segurança negar, ou ao menos pôr em dúvida».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«com segurança», como está",
+     "nota": "Literal e com a mesma amplitude do latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sem perigo»",
+     "nota": "Acentua o risco para a fé, mas é mais restrito que «tuto» e se afasta do uso corrente na doutrina."
+    }
+   ]
+  },
+  {
+   "id": "authenticum",
+   "titulo": "«esse authenticum textum»: «autêntico» ou «genuíno»?",
+   "ref": "«esse authenticum textum S. Ioannis, in epistola prima, capo V, vers. 7»",
+   "contexto": "O decreto não diz «inspirado» nem «canônico», e sim «authenticum»: no uso da época, o que tem autoridade e pertence ao texto sagrado, sem que o decreto diga se é da mão de João ou se está nos manuscritos antigos. «Genuíno» sugeriria que o decreto afirma a autoria joanina do versículo. Hoje no texto: «autêntico».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«autêntico», como está",
+     "nota": "Mantém o termo do decreto, com a sua amplitude; a explicação fica nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«genuíno»",
+     "nota": "Mais claro para o leitor de hoje, mas dá ao decreto um sentido crítico (autoria) que o latim não traz."
+    }
+   ]
+  }
+ ]
+}

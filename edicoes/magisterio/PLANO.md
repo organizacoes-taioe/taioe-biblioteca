@@ -398,6 +398,25 @@ lote (reserva no `../../../anexos/sugestoes-pesquisa.md`).
 | O espiritismo | Santo Ofício | 1917 | latim | ~0,2 mil | pronto (AAS 9) |
 | O teosofismo | Santo Ofício | 1919 | latim | ~0,1 mil | pronto (AAS 11) |
 
+## Pedidos de 07/12 (lote 11)
+
+Branch `pedido-vineam-domini`, brief em `/mnt/arquivos/claude-tmp/magisterio-0712i/`. Também entrou em
+`constantinopla-iv` o «Terminus» (a definição de fé, Mansi XVI col. 179–184; as col. 185–189 são aclamações e assinaturas).
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Fórmula de união e fala de Flaviano | Sínodo de Constantinopla | 22/11/448 | grego | ~0,5 mil | pronto (Mansi 6 + Schwartz, ACO II 1,1) |
+| *Sollicitudo omnium Ecclesiarum* | Alexandre VII | 1661 | latim | ~1,5 mil | pronto (*Bullarium* de Turim 16) |
+| *Vineam Domini Sabaoth* | Clemente XI | 1705 | latim | ~1,4 mil | pronto (*Bullarium* de Turim 21) |
+| *Nuper ad nos* | Bento XIV | 1743 | latim | ~2,9 mil | pronto (*Bullarium* de Bento XIV, 1754) |
+| *Super soliditate petrae* | Pio VI | 1786 | latim | ~3,5 mil | pronto (*Bullarii Romani continuatio* 7, 1845) |
+| *Ubi primum* | Leão XII | 1824 | latim | ~2,6 mil | pronto (*Bullarii Romani continuatio* 8) |
+| *Traditi humilitati* | Pio VIII | 1829 | latim | ~2,2 mil | pronto (*Bullarii Romani continuatio* 9) |
+| *Inter praecipuas* | Gregório XVI | 1844 | latim | ~2,5 mil | pronto (*Acta Gregorii XVI* 3) |
+| *Arcano divinae providentiae* | Pio IX | 1868 | latim | ~0,8 mil | pronto (ASS 4) |
+| *Iam vos omnes* | Pio IX | 1868 | latim | ~1,1 mil | pronto (ASS 4) |
+| *Comma* joanino | Santo Ofício | 12/1/1897 | latim | ~0,2 mil | pronto (ASS 29) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

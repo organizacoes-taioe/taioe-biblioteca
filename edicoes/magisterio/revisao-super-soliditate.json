@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-super-soliditate",
+ "rotulo": "Pio VI, breve «Super soliditate petrae» (1786)",
+ "url": "/biblioteca/igreja-catolica/super-soliditate/",
+ "escolhas": [
+  {
+   "id": "meri-directorii",
+   "titulo": "§ 15: «_meri directorii, ut vocant_», o termo de Eybel: «mero “diretório”» ou «mera função diretiva»?",
+   "ref": "«uma autoridade muito mais excelente do que a que se contém nos limites de um mero “diretório”, como dizem, ou na função de exortar, advertir e suprir»",
+   "contexto": "O Papa cita com «ut vocant» uma palavra do círculo de Eybel e dos febronianos: o primado como mero _directorium_, isto é, um poder só de orientar e exortar, sem jurisdição própria sobre as dioceses. Em português «diretório» soa a regulamento ou a órgão de partido, e «função diretiva» perde o ar de termo de escola citado de outrem. Hoje no texto: «diretório» entre aspas, com «como dizem».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«mero “diretório”, como dizem», como está",
+     "nota": "Mantém o termo técnico como o latim o cita, deixando claro que é palavra alheia.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«mera função diretiva, como dizem»",
+     "nota": "Mais claro para quem não conhece o termo, mas já interpreta o que Eybel entendia e apaga a citação."
+    }
+   ]
+  },
+  {
+   "id": "consortium-potentiae",
+   "titulo": "§ 16: «_potentiae consortium_», de Leão Magno: «participação no poder» ou «partilha de poder»?",
+   "ref": "«esta grande e admirável participação no poder, concedida por divina dignação à cátedra de Pedro»",
+   "contexto": "O Papa responde a Eybel, para quem o poder está igualmente em todo bispo. _Consortium_ (de Leão, sermão sobre Pedro) é a associação dos outros ao poder de Pedro, que o possui por inteiro. «Partilha» pode ser lido como divisão em partes iguais, justamente o que se nega; «comunhão» ou «participação» dizem melhor que os bispos tomam parte no que é de Pedro. Hoje no texto: «participação no poder».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«participação no poder», como está",
+     "nota": "Marca que o poder é de Pedro e os outros tomam parte nele; evita a ideia de divisão igual.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«partilha de poder»",
+     "nota": "Mais próximo do uso corrente, mas pode ser lido como repartição entre iguais."
+    },
+    {
+     "id": "c",
+     "texto": "«comunhão de poder»",
+     "nota": "Literal e de sabor antigo, mas pouco usual em português."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-flaviano-448",
+ "rotulo": "Sínodo de Constantinopla (448): Flaviano e Eutiques",
+ "url": "/biblioteca/igreja-catolica/flaviano-448/",
+ "escolhas": [
+  {
+   "id": "ek-duo-physeon",
+   "titulo": "«ἐκ δύο φύσεων»: «de duas naturezas» ou «a partir de duas naturezas»?",
+   "ref": "Flaviano: «Dize, pois, se confessas a união feita de duas naturezas.» Eutiques: «Sim, de duas naturezas.»",
+   "contexto": "É a pergunta com que Flaviano cerca Eutiques, e a resposta dele é a fórmula que Calcedônia supera: «de duas naturezas» (antes da união) admite que depois só haja uma, e o Concílio definiu «em duas naturezas». A mesma preposição ἐκ está em Calcedônia, na lição de Mansi que ali ficou emendada. Aqui nada se emenda. Hoje no texto: «a união feita de duas naturezas» e «Sim, de duas naturezas», a mesma palavra de Calcedônia, para o leitor ver a ponte.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de duas naturezas», como está",
+     "nota": "Fiel ao ἐκ e igual à lição de Mansi em Calcedônia; o leitor reconhece a fórmula que o Concílio depois superou.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a partir de duas naturezas»",
+     "nota": "Deixa mais claro que se trata de origem, e não de composição presente, mas afasta o texto da forma tradicional da fórmula."
+    }
+   ]
+  },
+  {
+   "id": "naon",
+   "titulo": "Fórmula de união: «o templo tomado dela» ou «o homem tomado dela»?",
+   "ref": "«uniu a si o templo tomado dela» (τὸν ἐξ αὐτῆς ληφθέντα ναόν)",
+   "contexto": "Mansi imprime ναόν («templo») e traz ἄνθρωπον («homem») à margem; na edição de Schwartz, ναόν está nos códices B e O, e ἄνθρωπον, nos códices M, P e S. As duas leituras dizem que o Verbo uniu a si o que tomou da Virgem; «templo» é a imagem de Cirilo (Jo 2,19-21) e é a que a edição de Schwartz imprime. Hoje no texto: «templo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«templo», como está",
+     "nota": "O texto de Mansi e de Schwartz, a imagem de Cirilo; a lição «homem» fica dita nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«homem», a lição da margem de Mansi",
+     "nota": "Mais direta, mas é a lição de menos códices e deixa a imagem do templo, característica de Cirilo."
+    }
+   ]
+  }
+ ]
+}

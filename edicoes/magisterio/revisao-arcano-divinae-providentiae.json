@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-arcano-divinae-providentiae",
+ "rotulo": "Arcano divinae providentiae (Pio IX, 1868)",
+ "url": "/biblioteca/igreja-catolica/arcano-divinae-providentiae/",
+ "escolhas": [
+  {
+   "id": "leis-dilecao",
+   "titulo": "«As leis da antiga dileção»: leis, ou os vínculos e normas do amor de outrora?",
+   "ref": "o terceiro parágrafo: «ut dilectionis antiquae legibus renovatis»",
+   "contexto": "_Leges dilectionis_ não é expressão técnica: pode ser o próprio direito da comunhão antiga (normas de relação entre as Igrejas) ou, em sentido figurado, os laços do amor fraterno. «Dileção» é o termo fixo das CONVENCOES. Hoje no texto: «renovadas as leis da antiga dileção».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«as leis da antiga dileção», como está",
+     "nota": "Fica rente ao latim e deixa ao leitor a ambiguidade entre norma e laço.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os laços da antiga dileção»",
+     "nota": "Lê só o sentido figurado e apaga a palavra «leis»."
+    }
+   ]
+  },
+  {
+   "id": "pax-dono",
+   "titulo": "«A paz dos Padres, aquele dom de Cristo»: a paz é o dom, ou o dom é outra coisa?",
+   "ref": "o terceiro parágrafo: «Patrum pace, caelesti illo ac salutari Christi dono quod tempore exaruit, ad vigorem item revocata»",
+   "contexto": "O latim traz _pace_, _dono_ e _revocata_ (feminino). _Revocata_ só concorda com _pace_, e _caelesti … dono_ fica em aposto: a paz dos Padres é «aquele dom celeste e salutar de Cristo», que murchou com o tempo e agora se quer restituído. A outra leitura faria do dom algo à parte (_dono … revocato_ seria o esperado). Hoje no texto: «e a paz dos Padres, aquele dom celeste e salutar de Cristo, que com o tempo murchou, igualmente restituída ao seu vigor».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "a paz é o dom de Cristo, em aposto, como está",
+     "nota": "É a leitura que a concordância do latim exige (_revocata_ com _pace_).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "a paz e o dom, duas coisas: «restabelecida a paz dos Padres e restituído o dom celeste de Cristo»",
+     "nota": "Mais fácil de ler, mas muda a gramática e acrescenta uma segunda coisa que o texto não nomeia."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-sollicitudo-omnium-ecclesiarum",
+ "rotulo": "Sollicitudo omnium Ecclesiarum (Alexandre VII, 1661)",
+ "url": "/biblioteca/igreja-catolica/sollicitudo-omnium-ecclesiarum/",
+ "escolhas": [
+  {
+   "id": "quam-concilio",
+   "titulo": "§ 1: o que o Concílio de Trento «renovou»: a recomendação ou as constituições de Sisto IV?",
+   "ref": "§ 1 («post editas a Sixto Papa IV … in eius commendationem apostolicas constitutiones, quam sacrum Concilium Tridentinum innovavit»)",
+   "contexto": "O relativo _quam_ está no singular feminino, e _constitutiones_ está no plural: ele só pode apontar para _commendationem_. Mas o sentido histórico é que Trento (sessão V) mandou observar as constituições de Sisto IV; o Concílio, aliás, não fala de «recomendação». Hoje no texto: «depois das constituições apostólicas que Sisto IV … publicou para a recomendar, recomendação que o sagrado Concílio de Trento renovou e mandou observar».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«recomendação que o Concílio renovou», como está",
+     "nota": "Segue a gramática do impresso (_quam_ concorda com _commendationem_) sem emendar nada; o leitor entende a recomendação contida nas constituições.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«constituições, que o Concílio de Trento renovou», lendo _quas_",
+     "nota": "Diz o que Trento fez de fato, mas pressupõe um _quam_ trocado por _quas_ que nenhuma das edições consultadas assinala."
+    }
+   ]
+  },
+  {
+   "id": "definibilitas",
+   "titulo": "§ 5: *definibilitatis eius examinandae*: «examinar se ela pode ser definida» ou «examinar a sua definibilidade»?",
+   "ref": "§ 5 («etiam definibilitatis eius examinandae»)",
+   "contexto": "_Definibilitas_ é o termo escolástico para a questão de se a doutrina pode ser definida como dogma, e o Papa proíbe usá-la como pretexto para discutir a sentença. A frase foi traduzida do mesmo modo na _Ineffabilis Deus_ (tradução única). Hoje no texto: «mesmo o de examinar se ela pode ser definida».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«examinar se ela pode ser definida», como está",
+     "nota": "Português corrente, igual ao da _Ineffabilis Deus_.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«examinar a sua definibilidade»",
+     "nota": "Mais próximo do termo técnico do latim, mas um neologismo de leitura pesada para o leitor comum."
+    }
+   ]
+  }
+ ]
+}

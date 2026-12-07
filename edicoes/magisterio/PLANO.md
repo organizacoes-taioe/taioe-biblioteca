@@ -297,6 +297,23 @@ Biblioteca não tinha. Branch `pedido-cartago-418`, brief em `/mnt/arquivos/clau
 O *Magistério temático* traduziu o Toledo XI e o *Tomus Damasi* do texto crítico do DH, que difere das edições antigas
 («com os santos anjos e os homens» × *cum sanctis omnibus*; «é herege» × *anathema sit*): não é erro de lá.
 
+## Pedidos de 07/12 (lote 5)
+
+Da «Reserva 2». Branch `pedido-toledo-i`, brief em `/mnt/arquivos/claude-tmp/magisterio-0712c/`; mesmo método.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Regra de fé e anátemas | Concílio de Toledo I | 400 | latim | ~0,9 mil | pronto (Mansi 3, redação longa de 447, + Hahn 1842) |
+| Anatematismos contra Orígenes | Sínodo de Constantinopla | 543 | grego | ~0,6 mil | pronto (Mansi 9) |
+| Capítulos sobre a predestinação | Sínodo de Quiercy | 853 | latim | ~0,4 mil | pronto (Sirmond 1629 + Hincmar + Denzinger 1900) |
+| Cânones sobre a predestinação (I–VI) | Sínodo de Valence | 855 | latim | ~1,7 mil | pronto (Sirmond 1629 + Denzinger 1900) |
+| Cânones (I–XXVII) | Concílio de Constantinopla IV | 870 | latim (Anastácio) | ~7 mil | pronto (Mansi 16); o «Terminus» (definição, col. 179–189) ficou para outra rodada |
+| *Eximiam tuam* | Pio IX | 1857 | latim | ~1,2 mil | pronto (*Acta* 1865 + Ratisbona) |
+| *Gravissimas inter* | Pio IX | 1862 | latim | ~1,9 mil | pronto (*Acta* 1865 + *Pii IX Acta* + ASS 8) |
+| *Inscrutabili Dei consilio* | Leão XIII | 1878 | latim | ~2,8 mil | pronto (ASS 10) |
+| *Post obitum* | Santo Ofício | 1887 | latim | ~1,7 mil | pronto (ASS 20 + Denzinger 1900 e 1911) |
+| *Lux veritatis* | Pio XI | 1931 | latim | ~6,6 mil | pronto (AAS 23, fac-símile) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1,0 +1,484 @@
+{
+ "obra": "post-obitum",
+ "palavras": [
+  {
+   "lema": "póstumo",
+   "formas": [
+    "póstumos"
+   ],
+   "classe": "adjetivo",
+   "def": "publicado depois da morte do autor",
+   "exemplo": "Estes extraíram, sobretudo dos livros póstumos dele, não poucas proposições que pareciam pouco con",
+   "capitulo": 1
+  },
+  {
+   "lema": "consoante",
+   "formas": [
+    "consoantes"
+   ],
+   "classe": "adjetivo",
+   "def": "que está de acordo, conforme",
+   "exemplo": "poucas proposições que pareciam pouco consoantes com a verdade católica, e as submeteram ao juízo",
+   "capitulo": 1
+  },
+  {
+   "lema": "proscrever",
+   "formas": [
+    "proscritas",
+    "proscreve"
+   ],
+   "classe": "verbo",
+   "def": "banir; condenar uma doutrina como proibida",
+   "exemplo": "proposições seguintes devem ser reprovadas e proscritas no sentido próprio do Autor, e por este decreto g",
+   "capitulo": 1
+  },
+  {
+   "lema": "intelecto",
+   "formas": [
+    "intelecto"
+   ],
+   "classe": "substantivo masculino",
+   "def": "faculdade de conhecer e compreender; a mente",
+   "exemplo": "criadas manifesta-se imediatamente ao intelecto humano algo de divino em si mesmo, isto é, algo qu",
+   "capitulo": 1
+  },
+  {
+   "lema": "atualidade",
+   "formas": [
+    "atualidade"
+   ],
+   "classe": "substantivo feminino",
+   "def": "no sistema de Rosmini, o ser em ato, realidade plena; e não o tempo presente",
+   "exemplo": "sentido figurado, mas próprio. — É uma atualidade não distinta do restante da atualidade divina. IV",
+   "capitulo": 1
+  },
+  {
+   "lema": "indeterminado",
+   "formas": [
+    "indeterminado"
+   ],
+   "classe": "adjetivo",
+   "def": "sem nenhuma determinação nem limite; o ser em geral, que a mente vê em tudo, antes de ser este ou aquele ente",
+   "exemplo": "restante da atualidade divina. IV. O ser indeterminado, que sem dúvida é conhecido de todas as inteli",
+   "capitulo": 1
+  },
+  {
+   "lema": "intuir",
+   "formas": [
+    "intui",
+    "intuído"
+   ],
+   "classe": "verbo",
+   "def": "ver diretamente com a mente, sem raciocínio",
+   "exemplo": "na natureza. V. O ser que o homem intui há de ser algo de um ente necessário e eterno, causa c",
+   "capitulo": 1
+  },
+  {
+   "lema": "ente",
+   "formas": [
+    "ente",
+    "entes"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aquilo que existe, coisa ou ser determinado, distinto do ser em geral",
+   "exemplo": "o homem intui há de ser algo de um ente necessário e eterno, causa criadora de todos os entes c",
+   "capitulo": 1
+  },
+  {
+   "lema": "contingente",
+   "formas": [
+    "contingentes"
+   ],
+   "classe": "adjetivo",
+   "def": "que existe, mas poderia não existir; não necessário",
+   "exemplo": "eterno, causa criadora de todos os entes contingentes, que os determina e os faz finitos: e este é De",
+   "capitulo": 1
+  },
+  {
+   "lema": "prescindir",
+   "formas": [
+    "prescinde"
+   ],
+   "classe": "verbo",
+   "def": "deixar de lado, considerar à parte, sem levar em conta",
+   "exemplo": "finitos: e este é Deus. VI. No ser que prescinde das criaturas e de Deus, que é o ser indeterminado",
+   "capitulo": 1
+  },
+  {
+   "lema": "intuição",
+   "formas": [
+    "intuição"
+   ],
+   "classe": "substantivo feminino",
+   "def": "visão direta e imediata de algo pela mente, sem raciocínio",
+   "exemplo": "essência. VII. O ser indeterminado da intuição, o ser inicial, é algo do Verbo, que a mente do Pai",
+   "capitulo": 1
+  },
+  {
+   "lema": "inicial",
+   "formas": [
+    "inicial"
+   ],
+   "classe": "adjetivo",
+   "def": "ser inicial: o ser em geral, sem forma nem limite, elemento primeiro de todo ente",
+   "exemplo": "ser indeterminado da intuição, o ser inicial, é algo do Verbo, que a mente do Pai distingue do Ve",
+   "capitulo": 1
+  },
+  {
+   "lema": "termo",
+   "formas": [
+    "termo",
+    "termos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "para Rosmini, aquilo em que o ser ou um ato termina e se limita; o ponto de chegada e limite",
+   "exemplo": "resultam de dois elementos, isto é, do termo real finito e do ser inicial, que a esse termo confere",
+   "capitulo": 1
+  },
+  {
+   "lema": "real",
+   "formas": [
+    "real",
+    "reais"
+   ],
+   "classe": "substantivo masculino",
+   "def": "o que existe de fato, a coisa concreta e sentida, em oposição ao ideal, que só a mente vê",
+   "exemplo": "de dois elementos, isto é, do termo real finito e do ser inicial, que a esse termo confere a for",
+   "capitulo": 1
+  },
+  {
+   "lema": "cognoscível",
+   "formas": [
+    "cognoscíveis"
+   ],
+   "classe": "adjetivo",
+   "def": "que pode ser conhecido",
+   "exemplo": "inicial é o início tanto das coisas cognoscíveis como das subsistentes: é igualmente o início de",
+   "capitulo": 1
+  },
+  {
+   "lema": "subsistente",
+   "formas": [
+    "subsistente",
+    "subsistentes"
+   ],
+   "classe": "adjetivo",
+   "def": "que existe por si mesmo, como realidade própria",
+   "exemplo": "tanto das coisas cognoscíveis como das subsistentes: é igualmente o início de Deus, tal como por nó",
+   "capitulo": 1
+  },
+  {
+   "lema": "virtual",
+   "formas": [
+    "virtual"
+   ],
+   "classe": "adjetivo",
+   "def": "para Rosmini, ser virtual: o ser sem limites, que contém em potência todos os entes; e não o que é só aparente",
+   "exemplo": "concebido, e das criaturas. X. O ser virtual e sem limites é a primeira e simplicíssima de todas",
+   "capitulo": 1
+  },
+  {
+   "lema": "quididade",
+   "formas": [
+    "quididade"
+   ],
+   "classe": "substantivo feminino",
+   "def": "o que uma coisa é; sua essência",
+   "exemplo": "que se dividam em pensamento. XI. A quididade (aquilo que a coisa é) do ente finito não se const",
+   "capitulo": 1
+  },
+  {
+   "lema": "atuar",
+   "formas": [
+    "atua"
+   ],
+   "classe": "verbo",
+   "def": "para Rosmini, pôr em ato, dar realidade a",
+   "exemplo": "essência de todo ente real. O ser que atua as naturezas finitas, a elas unido, está cortado de Deu",
+   "capitulo": 1
+  },
+  {
+   "lema": "abstração",
+   "formas": [
+    "abstração"
+   ],
+   "classe": "substantivo feminino",
+   "def": "ato de separar mentalmente um elemento, como o ser, do resto da coisa",
+   "exemplo": "antes se tem unidade de ser. XIV. Pela abstração divina produz-se o ser inicial, primeiro elemento",
+   "capitulo": 1
+  },
+  {
+   "lema": "subjetivo",
+   "formas": [
+    "subjetiva"
+   ],
+   "classe": "adjetivo",
+   "def": "relativo ao sujeito; que existe em si, como alguém que sente e age",
+   "exemplo": "reais, faz que existam os entes finitos subjetiva e realmente. XVII. Deus, ao criar, faz uma só cois",
+   "capitulo": 1
+  },
+  {
+   "lema": "bilateral",
+   "formas": [
+    "bilateral"
+   ],
+   "classe": "adjetivo",
+   "def": "liberdade bilateral: poder de escolher entre dois lados opostos, o bem e o mal",
+   "exemplo": "imperfeitos deixa íntegra a liberdade bilateral. XIX. O Verbo é aquela matéria invisível da qual,",
+   "capitulo": 1
+  },
+  {
+   "lema": "repugnar",
+   "formas": [
+    "repugna"
+   ],
+   "classe": "verbo",
+   "def": "ser contrário, incompatível; não repugna: não é contraditório",
+   "exemplo": "todas as coisas do universo. XX. Não repugna que a alma se multiplique por geração; de modo que s",
+   "capitulo": 1
+  },
+  {
+   "lema": "sensitivo",
+   "formas": [
+    "sensitivo"
+   ],
+   "classe": "adjetivo",
+   "def": "que sente; princípio sensitivo: princípio vital da sensação, próprio dos animais",
+   "exemplo": "procede do imperfeito, isto é, do grau sensitivo, ao perfeito, isto é, ao grau intelectivo. XXI. To",
+   "capitulo": 1
+  },
+  {
+   "lema": "intelectivo",
+   "formas": [
+    "intelectivo"
+   ],
+   "classe": "adjetivo",
+   "def": "capaz de entender, próprio da inteligência",
+   "exemplo": "sensitivo, ao perfeito, isto é, ao grau intelectivo. XXI. Tornando-se o ser intuível ao princípio se",
+   "capitulo": 1
+  },
+  {
+   "lema": "intuível",
+   "formas": [
+    "intuível"
+   ],
+   "classe": "adjetivo",
+   "def": "que pode ser visto diretamente pela mente",
+   "exemplo": "intelectivo. XXI. Tornando-se o ser intuível ao princípio sensitivo, por este só contato, por es",
+   "capitulo": 1
+  },
+  {
+   "lema": "senciente",
+   "formas": [
+    "senciente"
+   ],
+   "classe": "adjetivo",
+   "def": "que sente, capaz de sensação",
+   "exemplo": "união, aquele princípio, antes somente senciente, agora ao mesmo tempo inteligente, eleva-se a um e",
+   "capitulo": 1
+  },
+  {
+   "lema": "sempiterno",
+   "formas": [
+    "sempiterno"
+   ],
+   "classe": "adjetivo",
+   "def": "que dura para sempre, eterno",
+   "exemplo": "estado de trevas perpétuas e de sono sempiterno. XXIV. A forma substancial do corpo é antes efeit",
+   "capitulo": 1
+  },
+  {
+   "lema": "imanente",
+   "formas": [
+    "imanente"
+   ],
+   "classe": "adjetivo",
+   "def": "que permanece dentro do próprio sujeito, sem passar a outro",
+   "exemplo": "consiste propriamente numa percepção imanente, pela qual o sujeito que intui a ideia afirma o sen",
+   "capitulo": 1
+  },
+  {
+   "lema": "especulativo",
+   "formas": [
+    "especulativos"
+   ],
+   "classe": "adjetivo",
+   "def": "que procede só pelo raciocínio, sem recorrer à experiência",
+   "exemplo": "demonstrada por argumentos meramente especulativos, negativos, é certo, e indiretos, mas de tal m",
+   "capitulo": 1
+  },
+  {
+   "lema": "teosófico",
+   "formas": [
+    "teosófica"
+   ],
+   "classe": "adjetivo",
+   "def": "relativo ao conhecimento filosófico de Deus e das coisas divinas",
+   "exemplo": "pois, se ela fosse negada, a doutrina teosófica da pura razão não só ficaria incompleta, mas, abun",
+   "capitulo": 1
+  },
+  {
+   "lema": "subjetividade",
+   "formas": [
+    "subjetividade"
+   ],
+   "classe": "substantivo feminino",
+   "def": "a forma do ser enquanto sujeito, que sente e age em si mesmo",
+   "exemplo": "formas supremas do ser , a saber, subjetividade, objetividade, santidade, ou seja, realidade,",
+   "capitulo": 1
+  },
+  {
+   "lema": "objetivo",
+   "formas": [
+    "objetivo",
+    "objetividade"
+   ],
+   "classe": "adjetivo",
+   "def": "relativo ao objeto; o ser enquanto conhecido, diante da mente",
+   "exemplo": "supremas do ser , a saber, subjetividade, objetividade, santidade, ou seja, realidade, idealidade, mor",
+   "capitulo": 1
+  },
+  {
+   "lema": "ideal",
+   "formas": [
+    "ideal",
+    "idealidade"
+   ],
+   "classe": "adjetivo",
+   "def": "que existe como ideia, visto pela mente, e não como coisa real por si",
+   "exemplo": "objetividade, santidade, ou seja, realidade, idealidade, moralidade, se transferidas ao ser absoluto, não",
+   "capitulo": 1
+  },
+  {
+   "lema": "caráter",
+   "formas": [
+    "caráter"
+   ],
+   "classe": "substantivo masculino",
+   "def": "marca espiritual que o batismo imprime na alma",
+   "exemplo": "XXVIII. Na doutrina cristã, o Verbo, caráter e face de Deus, imprime-se no ânimo daqueles que com",
+   "capitulo": 1
+  },
+  {
+   "lema": "transubstanciação",
+   "formas": [
+    "transubstanciação",
+    "transubstanciam"
+   ],
+   "classe": "substantivo feminino",
+   "def": "mudança de toda a substância do pão e do vinho na do corpo e sangue de Cristo",
+   "exemplo": "mesmo modo como o pão e o vinho se transubstanciam verdadeiramente em nossa carne e nosso sangu",
+   "capitulo": 1
+  },
+  {
+   "lema": "concomitância",
+   "formas": [
+    "concomitância"
+   ],
+   "classe": "substantivo feminino",
+   "def": "presença conjunta: onde está uma parte de Cristo na eucaristia, estão as outras, por inseparáveis",
+   "exemplo": "restante do corpo de Cristo está aí por concomitância . XXXII. Visto que quem não come a carne do Fi",
+   "capitulo": 1
+  },
+  {
+   "lema": "ministrar",
+   "formas": [
+    "ministrado"
+   ],
+   "classe": "verbo",
+   "def": "dar, fornecer",
+   "exemplo": "comeram o corpo e o sangue de Cristo é ministrado este alimento celeste na vida futura, no próprio",
+   "capitulo": 1
+  },
+  {
+   "lema": "espécie",
+   "formas": [
+    "espécies"
+   ],
+   "classe": "substantivo feminino",
+   "def": "aparência sensível (sabor, cor, forma) do pão e do vinho, que permanece depois da consagração",
+   "exemplo": "infernos, comunicar-se a si mesmo sob as espécies de pão e de vinho, para os tornar aptos à visão de",
+   "capitulo": 1
+  },
+  {
+   "lema": "escriturístico",
+   "formas": [
+    "escriturístico"
+   ],
+   "classe": "adjetivo",
+   "def": "da Sagrada Escritura, bíblico",
+   "exemplo": "apropriado parece o modo de dizer escriturístico, de que Deus cobre ou não imputa certos pecad",
+   "capitulo": 1
+  },
+  {
+   "lema": "imputar",
+   "formas": [
+    "imputa"
+   ],
+   "classe": "verbo",
+   "def": "atribuir a alguém a culpa de algo",
+   "exemplo": "escriturístico, de que Deus cobre ou não imputa certos pecados. — Segundo o Salmista, há diferença en",
+   "capitulo": 1
+  },
+  {
+   "lema": "remitir",
+   "formas": [
+    "remitidas"
+   ],
+   "classe": "verbo",
+   "def": "perdoar",
+   "exemplo": "diferença entre as iniquidades que são remitidas e os pecados que são cobertos: aquelas, ao que par",
+   "capitulo": 1
+  },
+  {
+   "lema": "atual",
+   "formas": [
+    "atuais"
+   ],
+   "classe": "adjetivo",
+   "def": "culpa atual: pecado cometido pela própria pessoa, em oposição ao pecado de origem",
+   "exemplo": "aquelas, ao que parece, são culpas atuais e livres; estes, porém, são pecados não livres daquel",
+   "capitulo": 1
+  },
+  {
+   "lema": "deiforme",
+   "formas": [
+    "deiforme"
+   ],
+   "classe": "adjetivo",
+   "def": "semelhante a Deus, com a forma de Deus",
+   "exemplo": "manifestação é o sentido ( sentimento ) deiforme, que, começado nesta vida, constitui a luz da fé e",
+   "capitulo": 1
+  },
+  {
+   "lema": "compreensor",
+   "formas": [
+    "compreensores"
+   ],
+   "classe": "substantivo masculino",
+   "def": "bem-aventurado do céu, que já vê a Deus e alcançou a meta",
+   "exemplo": "nas criaturas são necessários aos compreensores; pois eles estão reunidos no exemplar eterno c",
+   "capitulo": 1
+  },
+  {
+   "lema": "exemplar",
+   "formas": [
+    "exemplar"
+   ],
+   "classe": "substantivo masculino",
+   "def": "modelo; aqui, a ideia eterna em Deus segundo a qual cada criatura é feita",
+   "exemplo": "compreensores; pois eles estão reunidos no exemplar eterno como a parte d’Ele que por aqueles pode ser",
+   "capitulo": 1
+  },
+  {
+   "lema": "notário",
+   "formas": [
+    "notário"
+   ],
+   "classe": "substantivo masculino",
+   "def": "funcionário que redige e autentica documentos oficiais",
+   "exemplo": "redentor, santificador. José Mancini, Notário da Santa Romana e Universal Inquisição.",
+   "capitulo": 1
+  }
+ ]
+}

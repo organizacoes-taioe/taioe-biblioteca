@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-constantinopla-iv",
+ "rotulo": "Concílio de Constantinopla IV (870)",
+ "url": "/biblioteca/igreja-catolica/constantinopla-iv/",
+ "escolhas": [
+  {
+   "id": "terminus",
+   "titulo": "O «Terminus» (a definição de fé do Concílio): entra nesta edição ou fica para depois?",
+   "ref": "Mansi XVI, col. 179–189: a definição de fé lida depois dos cânones (confissão de fé, anátemas e o caso de Fócio, com o Símbolo)",
+   "contexto": "O Concílio de 869–870 deixou duas peças: os vinte e sete cânones e a definição de fé (*horos*, «Terminus»), que vem depois deles na mesma ação. A tradição cita sobretudo os cânones (DH 650–664), e a versão de Anastácio os dá completos. Hoje no texto: só os cânones, e o «Terminus» (col. 179–189) ficou de fora, dito nas notas e na abertura.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "só os cânones, por ora, como está",
+     "nota": "O texto fica fechado e conferido nas imagens; o Terminus pode vir como outro documento.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "acrescentar o Terminus numa próxima rodada",
+     "nota": "A edição ganha a definição de fé inteira, mas a tradução e a conferência de mais 10 colunas ficam para depois."
+    }
+   ]
+  },
+  {
+   "id": "scriptura",
+   "titulo": "Cânon III: «a escrita que está nas cores» (*scriptura*) ou «a pintura»?",
+   "ref": "Cânon III: «quae enim in syllabis sermo, haec et scriptura, quae in coloribus est, praedicat et commendat»",
+   "contexto": "Mansi imprime *scriptura* e anota à margem «alias pictura». O grego tem *graphē*, que quer dizer tanto «escrita» como «pintura» (a mesma palavra de «escrever» e «pintar»), e Anastácio a traduziu pelo sentido de «escrita». Hoje no texto: «a escrita que está nas cores», à letra de Mansi; o sentido é o de «pintura», como o próprio cânon diz logo antes («pela obra figurativa das cores»).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a escrita que está nas cores», como está",
+     "nota": "Fiel à palavra de Mansi, e a imagem de uma escrita feita de cores é a do cânon.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a pintura que está nas cores»",
+     "nota": "Segue a variante da margem de Mansi e é claro de imediato, mas troca a palavra do texto de base."
+    }
+   ]
+  }
+ ]
+}

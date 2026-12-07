@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-post-obitum",
+ "rotulo": "Post Obitum (Santo Ofício, 1887)",
+ "url": "/biblioteca/igreja-catolica/post-obitum/",
+ "escolhas": [
+  {
+   "id": "real-finito",
+   "titulo": "Proposição XIV: o impresso diz «reale infinitum» (o real infinito); manter, ou emendar para «reale finitum» (o real finito)?",
+   "ref": "proposição XIV",
+   "contexto": "O texto das *Acta* (p. 401, conferido na imagem) diz: «divina vero imaginatione, producitur reale infinitum, seu realitates omnes, quibus mundus constat». As «realidades de que consta o mundo» são finitas; o italiano de Rosmini, impresso logo depois, diz «il reale finito»; e a proposição XV (p. 401) chama o mesmo real de «reale finitum». A forma «infinitum» parece erro de impressão, mas muda o sentido: o decreto condenaria que a imaginação divina produz o infinito, o que não é o que Rosmini diz. O *Enchiridion* de Denzinger (1900 e 1911) traz «reale finitum». Hoje no texto: «finito» (emendado), com a correção nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Emendar para «reale finitum» e traduzir «o real finito», como está",
+     "nota": "Concorda com o italiano, com a proposição XV e com a lógica da frase (as «realidades de que consta o mundo»); a emenda é de uma letra.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Manter «reale infinitum» no original e traduzir «o real infinito»",
+     "nota": "Respeita o impresso, mas faz o decreto dizer o contrário do autor que condena, e o leitor não teria como saber que é gralha."
+    },
+    {
+     "id": "c",
+     "texto": "Manter «infinitum» no original e traduzir «finito», com nota",
+     "nota": "Deixa o original sem emenda e a tradução certa, mas os dois deixam de coincidir e o leitor não vê o porquê."
+    }
+   ]
+  },
+  {
+   "id": "obiectivitas",
+   "titulo": "Proposição XXVI: o impresso omite *obiectivitas* na lista das três formas do ser; acrescentar a palavra, ou deixar como está impresso?",
+   "ref": "proposição XXVI",
+   "contexto": "O impresso (p. 405) diz: «Tres supremae formae *esse*, nempe subiectivitas, sanctitas, seu realitas, idealitas, moralitas»: três formas, mas só duas palavras antes do «seu», e três depois. O italiano de Rosmini, logo abaixo, tem as três: «subiettività, obiettività, santità, o per dirlo altramente: realità, idealità, moralità». Falta, portanto, *obiectivitas* (= idealitas) entre *subiectivitas* e *sanctitas*. O *Enchiridion* de Denzinger (1900 e 1911) traz as três palavras. Hoje no texto: «nempe subiectivitas, obiectivitas, sanctitas» (acrescentada), com a correção nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Acrescentar *obiectivitas* no original e na tradução, como está",
+     "nota": "Completa a tríade que o decreto anuncia («tres formae») e que o italiano dá; a palavra vem do próprio documento, não é conjetura.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Deixar como no impresso (duas palavras), e dizer na nota que falta uma",
+     "nota": "Respeita o impresso à letra; mas a frase fica incompleta no site, com «três formas» e dois nomes."
+    },
+    {
+     "id": "c",
+     "texto": "Acrescentar só na tradução, entre colchetes",
+     "nota": "O original continua sem a palavra, e a tradução mostra o que falta; mas colchetes na tradução não existem em nenhum outro documento da Biblioteca."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-constantinopla-543",
+ "rotulo": "Sínodo de Constantinopla (543)",
+ "url": "/biblioteca/igreja-catolica/constantinopla-543/",
+ "escolhas": [
+  {
+   "id": "logikas",
+   "titulo": "Anatematismo VI: as potências do céu e dos astros são «racionais» (emenda) ou «materiais» (o grego de Mansi)?",
+   "ref": "Anat. VI: «Εἴ τις λέγει, οὐρανὸν καὶ ἥλιον καὶ σελήνην καὶ ἀστέρας καὶ ὕδατα τὰ ὑπεράνω τῶν οὐρανῶν ἐμψύχους καὶ ὑλικάς τινας εἶναι δυνάμεις…»: «Se alguém diz que o céu, o sol, a lua, as estrelas e as águas que estão acima dos céus são certas potências animadas e racionais…»",
+   "contexto": "Mansi imprime *ὑλικάς* («materiais») e o latim *materiales*, mas anota na margem *λογικάς* («racionais»), lição de Paninus Prudentius, e no latim «ratione praeditas». O erro de Orígenes é o dos astros como inteligências animadas e racionais, e o Magistério temático (de ACO) traduz «animadas e racionais». Hoje no texto: emendado para «racionais», no grego e na tradução, com a correção registrada nas notas e na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«animadas e racionais», com a emenda no grego, como está",
+     "nota": "O sentido do erro condenado e a lição da edição crítica; a emenda é a que o próprio Mansi propõe na margem.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«animadas e materiais», como o grego impresso por Mansi",
+     "nota": "Fica fiel à edição de base, mas faz o sínodo condenar o contrário do que Orígenes ensinava."
+    }
+   ]
+  },
+  {
+   "id": "recorte-edito",
+   "titulo": "O que entra: só os nove anatematismos, ou também o tratado de Justiniano a Menas?",
+   "ref": "Mansi t. IX, col. 487-534: «Liber Imp. Iustiniani adversus Origenem»; os anatematismos ocupam as col. 533-534",
+   "contexto": "Os anatematismos que o sínodo de 543 promulgou (DH 403-411) vêm, em Mansi, no fim de um tratado longo do imperador, que cobre mais de cinquenta colunas, é bilíngue e não é ato do sínodo. Hoje no texto: só a frase que os introduz, os nove anatematismos e o anátema final, com o recorte dito nas notas e na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Só os anatematismos, como está",
+     "nota": "É o que o Magistério cita (DH 403-411) e o que o sínodo promulgou; o tratado seria outro livro, do imperador.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Traduzir também o tratado inteiro",
+     "nota": "Daria o contexto (as citações de Orígenes e a refutação), mas é texto do imperador, muito longo, e não Magistério da Igreja."
+    }
+   ]
+  }
+ ]
+}

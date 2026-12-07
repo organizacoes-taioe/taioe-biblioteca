@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-gravissimas-inter",
+ "rotulo": "Pio IX, Gravissimas inter (1862)",
+ "url": "/biblioteca/igreja-catolica/gravissimas-inter/",
+ "escolhas": [
+  {
+   "id": "retractare",
+   "titulo": "«retractare»: «retratar» ou «rever» o que a Igreja advertiu?",
+   "ref": "Parágrafo 8: «omni philosopho, qui Ecclesiae filius esse velit, ac etiam philosophiae officium incumbit, nihil unquam dicere contra ea, quae Ecclesia docet, et ea retractare, de quibus eos Ecclesia monuerit»",
+   "contexto": "O verbo latino pode ser «retratar» (desdizer-se) ou «rever, reexaminar». No contexto o Papa fala do filósofo católico que, advertido pela Igreja, deve emendar-se; a leitura «retratar» é a mais forte e a tradicional, a de «rever» deixa a obrigação mais branda. O Magistério temático traduz «retratar». Hoje no texto: «retratar aquilo de que a Igreja os tiver advertido».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«retratar», como está",
+     "nota": "Dá ao verbo o sentido de desdizer o que a Igreja condenou ou advertiu, o que combina com «nihil unquam dicere contra» e com a condenação dos livros logo depois.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«rever» ou «reconsiderar»",
+     "nota": "Fiel ao sentido básico de *retractare* (voltar a tratar), mas enfraquece a exigência que a carta faz ao filósofo católico."
+    }
+   ]
+  },
+  {
+   "id": "animadvertere",
+   "titulo": "«animadvertere in philosophiam»: a Igreja «toma medidas contra» a filosofia ou apenas «faz reparos»?",
+   "ref": "Parágrafo 8: «Ecclesiam non solum non debere in philosophiam unquam animadvertere, verum etiam debere ipsius philosophiae tolerare errores» (a tese de Frohschammer)",
+   "contexto": "*Animadvertere in* pode ser «observar, fazer reparos» ou, no latim jurídico e eclesiástico, «proceder contra, castigar». O contraste com *tolerare errores* e o que o Papa responde (a Igreja tem o direito e o dever de «proscrever e condenar») favorecem o segundo sentido. Hoje no texto: «tomar medidas contra a filosofia».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«tomar medidas contra a filosofia», como está",
+     "nota": "Lê o verbo no sentido de proceder contra, que combina com *tolerare* e com a resposta do Papa.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«fazer reparos à filosofia»",
+     "nota": "Sentido mais fraco e mais literal do verbo; a tese de Frohschammer ficaria menos radical do que o Papa a trata."
+    }
+   ]
+  }
+ ]
+}

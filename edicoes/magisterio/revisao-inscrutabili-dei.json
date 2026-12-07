@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-inscrutabili-dei",
+ "rotulo": "Inscrutabili Dei Consilio (Leão XIII, 1878)",
+ "url": "/biblioteca/igreja-catolica/inscrutabili-dei/",
+ "escolhas": [
+  {
+   "id": "humanitas",
+   "titulo": "*Civilis humanitas*, o termo central da encíclica: «civilização» ou «humanidade civil»?",
+   "ref": "§§ 3, 5, 6, 8",
+   "contexto": "O Papa mede os males pela «civilis humanitatis ratio» (§ 5): a ordem social só tem base sólida nas verdades eternas e na dileção; a Igreja é a «altrix magistra et mater» dessa *humanitas* (§ 5), e o que a contradiz é «civilis cultus figmentum et abs re nomen inane» (§ 6). Os adversários dizem que a Igreja é «contrária à *civili veri nominis humanitati*» (§ 3). Hoje no texto: «civilização», com «cultura civil» para *civilis cultus* e «cultura mais refinada» para *humanior cultus*. O inglês do vatican.va também diz «civilization».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«civilização», como está",
+     "nota": "Diz o que o Papa quer dizer (a vida social ordenada e culta, de que a Igreja é «mãe»), é a palavra de que os leitores se lembram da encíclica e dá o contraste claro com a «cultura civil» sem fundamento do § 6.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«humanidade civil» (decalque)",
+     "nota": "Mais perto da letra, mas em português «humanidade» é o gênero humano ou a bondade, e a frase «a humanidade civil da Igreja é mãe» fica obscura."
+    },
+    {
+     "id": "c",
+     "texto": "«cultura civil», em todo o texto",
+     "nota": "Boa para *civilis cultus*; mas perde a ligação com *humanitas* (§§ 3, 5, 7), e o § 6 passaria a repetir «cultura» duas vezes na mesma frase."
+    }
+   ]
+  },
+  {
+   "id": "antistes",
+   "titulo": "*Romanus Antistes*, *Romani Antistites* (§§ 3, 7, 12): «Prelado romano» ou «Pontífice romano»?",
+   "ref": "§§ 3, 7, 12",
+   "contexto": "O Papa usa duas palavras para si e para os seus predecessores: *Romanus Pontifex* (§§ 3 e 13: «supremamque potestatem Romani Pontificis»; «Romani Pontifices Decessores Nostri») e, sobretudo ao falar do Principado e dos méritos civis, *Romanus Antistes* (§ 3: «quem divina Providentia … Romano Antistiti concessit»; § 7: «Romani Antistites de universa civili societate … meriti»; § 12: «Romanos Antistites iampridem collocaverat»). *Antistes* é o que preside (o bispo, o prelado). Hoje no texto: «Prelado romano», para que «Romano Pontífice» fique como tradução fixa de *Romanus Pontifex* (tabela das CONVENCOES).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Prelado romano» / «Prelados romanos», como está",
+     "nota": "Guarda a diferença entre as duas palavras do latim e deixa «Romano Pontífice» só para *Romanus Pontifex*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Pontífice romano» / «Pontífices romanos»",
+     "nota": "Mais natural e é o que se diz hoje, mas funde as duas palavras do latim e faz o leitor perder que o Papa varia o título conforme fala do ofício ou do governo temporal."
+    },
+    {
+     "id": "c",
+     "texto": "«Sumo Sacerdote de Roma»",
+     "nota": "Traduz *Antistes* no sentido de «o que preside às coisas sagradas», mas soa estranho aplicado ao Papa e não é de uso na Igreja."
+    }
+   ]
+  }
+ ]
+}

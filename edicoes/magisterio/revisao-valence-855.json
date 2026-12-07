@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-valence-855",
+ "rotulo": "Sínodo de Valence (855)",
+ "url": "/biblioteca/igreja-catolica/valence-855/",
+ "escolhas": [
+  {
+   "id": "recorte",
+   "titulo": "Entram só os cânones doutrinais (I a VI) ou os 23 cânones do sínodo?",
+   "ref": "Proêmio e cânones I a VI: novidades de palavras, presciência, predestinação, redenção, os batizados, graça e livre-arbítrio",
+   "contexto": "O sínodo de Valence tem um proêmio e 23 cânones. Os seis primeiros são doutrinais (o Denzinger só traz estes); os cânones VII a XXIII tratam de disciplina (eleição de bispos, bens e dízimos das igrejas, juramento em juízo, duelos, escolas, visitas) e acabam com a sentença sobre um arquidiácono de Viena. Nas sessões de Trento a Biblioteca também deixou de fora os decretos de reforma. Hoje no texto: proêmio e cânones I a VI.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Só o proêmio e os cânones I a VI, como está",
+     "nota": "É o que interessa à doutrina e o que o Denzinger conserva; o recorte vem dito na página «Sobre».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Os 23 cânones",
+     "nota": "Documento inteiro, como o sínodo o promulgou; mas mais de dois terços são disciplina local do século IX, e custaria outra tradução de umas 3 mil palavras."
+    }
+   ]
+  },
+  {
+   "id": "ad-mortem",
+   "titulo": "Cânon III, *praedestinationem impiorum ad mortem*: «para a morte» ou «para a pena»?",
+   "ref": "Cân. III: «confessamos com confiança a predestinação dos eleitos para a vida e a predestinação dos ímpios para a morte»",
+   "contexto": "É a frase mais citada do concílio e a que mais o distingue de Quiercy («uma só predestinação»). O texto diz *ad mortem*, e logo explica que só a pena é predestinada, e não a culpa, porque *aos maus Deus soube de antemão a malícia, mas não a predestinou*. Hoje no texto: «para a morte», como o latim e o Magistério temático.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«para a morte», como está",
+     "nota": "As palavras do latim; o próprio cânone as explica nas frases seguintes, e o leitor tem o latim ao lado.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«para a pena (de morte)», com a glosa no texto",
+     "nota": "Evita que o leitor entenda uma predestinação ao mal, mas é glosa nossa, que o cânone dá em seguida com as suas palavras."
+    }
+   ]
+  }
+ ]
+}

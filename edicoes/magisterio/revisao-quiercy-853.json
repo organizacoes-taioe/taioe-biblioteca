@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quiercy-853",
+ "rotulo": "Sínodo de Quiercy (853)",
+ "url": "/biblioteca/igreja-catolica/quiercy-853/",
+ "escolhas": [
+  {
+   "id": "poenam-praedestinavit",
+   "titulo": "Capítulo I: «predestinou-lhes a pena eterna» (o mesmo verbo) ou um verbo diferente para a pena?",
+   "ref": "Cap. I: «quanto aos outros… soube de antemão que haviam de perecer, mas não os predestinou a perecer; predestinou-lhes, porém, a pena eterna, porque é justo»",
+   "contexto": "O latim usa o mesmo verbo, *praedestinavit*, para a vida eterna dos eleitos, para a pena dos réprobos («poenam autem illis… praedestinavit aeternam») e, negado, para o perecer deles («non ut perirent praedestinavit»). É o ponto mais delicado do texto: Godescalco falava de dupla predestinação, e o capítulo, ao mesmo tempo que fala de «uma só», concede a predestinação da pena, não a da culpa. Hoje no texto: «predestinou» nos três casos, para que a distinção entre perecer e pena (e a «unam… tantummodo» do fim) se leia como no latim.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«predestinou-lhes a pena eterna», o mesmo verbo, como está",
+     "nota": "Fiel à letra e ao jogo do capítulo; o leitor vê exatamente o que o sínodo afirma e o que nega.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«destinou-lhes a pena eterna» (ou «fixou-lhes»)",
+     "nota": "Soa menos forte, mas apaga o paralelo com *praedestinavit ad vitam* e muda o que o sínodo diz da pena."
+    }
+   ]
+  },
+  {
+   "id": "titulos",
+   "titulo": "Os títulos dos quatro capítulos entram no texto?",
+   "ref": "«I. _Que há uma só predestinação de Deus._ Deus todo-poderoso criou o homem reto…»",
+   "contexto": "Os títulos («Quod una tantum sit praedestinatio Dei», «Quod Deus omnes homines velit salvos fieri» etc.) estão na edição de Sirmond de 1629, mas não na de Hincmar de 1645, nem nas citações do Denzinger; podem ser de um manuscrito ou do próprio editor. Hoje no texto: com os títulos, em itálico, como nos capítulos de Orange II.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Com os títulos, em itálico, como está",
+     "nota": "Segue a edição de base inteira; o leitor cita pelo número e vê o assunto de cada capítulo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Sem os títulos",
+     "nota": "Fica só o que Hincmar transmite e o Denzinger imprime; mas se perde o que a edição de base dá."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-proposicoes-jansenistas-1690",
+ "rotulo": "Proposições jansenistas (Alexandre VIII, 1690)",
+ "url": "/biblioteca/igreja-catolica/proposicoes-jansenistas-1690/",
+ "escolhas": [
+  {
+   "id": "pecado-mortal-formal",
+   "titulo": "Proposição II: _a peccato mortali_ (Turim) ou _a peccato formali_ (Denzinger)?",
+   "ref": "proposição II",
+   "contexto": "A edição de Turim do _Bullarium Romanum_ imprime «non excusat a peccato mortali»; o Denzinger (1900) e o _Magistério temático_ têm «a peccato formali», que repete a proposição I («peccatum formale»). Pecado «formal» é o imputável, o que se comete sabendo e querendo; «mortal» é o grave. Hoje no texto: «não escusa de pecado mortal quem age a partir dela».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«pecado mortal», como está (Turim)",
+     "nota": "Segue o texto de base, que é o do _Bullarium_; o sentido é o mesmo no essencial, mas se afasta do temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«pecado formal» (Denzinger e temático)",
+     "nota": "Iguala o temático e a proposição I; a Igreja cita assim a proposição desde o Denzinger."
+    }
+   ]
+  },
+  {
+   "id": "liberdade-vontade-adao",
+   "titulo": "Proposição I: «na liberdade de Adão» (Turim) ou «na vontade de Adão» (Denzinger)?",
+   "ref": "proposição I",
+   "contexto": "Turim imprime «peccato originali et libertate Adami peccantis»; o Denzinger e o _Magistério temático_ têm «voluntate Adami peccantis». A frase repete a palavra _libertas_ do começo da proposição («illa libertas, qua voluntarium ac liberum fuit in causa sua»). Hoje no texto: «no pecado original e na liberdade de Adão pecador».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«na liberdade de Adão pecador», como está (Turim)",
+     "nota": "Segue o texto de base; a repetição de _libertas_ faz sentido na própria proposição.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«na vontade de Adão que pecava» (Denzinger e temático)",
+     "nota": "Iguala o temático e a forma mais citada, mas se afasta do impresso de base."
+    }
+   ]
+  }
+ ]
+}

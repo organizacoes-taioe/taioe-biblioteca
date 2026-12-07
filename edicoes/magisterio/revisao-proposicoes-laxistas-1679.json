@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-proposicoes-laxistas-1679",
+ "rotulo": "Decreto do Santo Ofício sobre as proposições laxistas (Inocêncio XI, 1679)",
+ "url": "/biblioteca/igreja-catolica/proposicoes-laxistas-1679/",
+ "escolhas": [
+  {
+   "id": "xiv-oracao-omitida",
+   "titulo": "Proposição XIV: o texto do Bullarium ou o do Denzinger?",
+   "ref": "Proposição XIV («Licitum est absoluto desiderio cupere mortem patris, sed ut bonum cupientis…»)",
+   "contexto": "O *Bullarium* de Turim (nosso texto de base) não tem a oração «non quidem ut malum patris»; o Denzinger, que é a citação corrente (DH 2114), e o *Magistério temático* a trazem. Sem ela, o «mas» da frase fica sem contraste expresso. Hoje no texto: «É lícito desejar com desejo absoluto a morte do pai, mas como bem de quem a deseja…».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Seguir o Bullarium, como está",
+     "nota": "Fiel ao texto de base lido na imagem; a diferença fica registrada nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Acrescentar «não como mal do pai,» conforme o Denzinger",
+     "nota": "Iguala o texto à citação corrente e ao temático, mas põe no decreto palavras que o impresso de base não tem."
+    }
+   ]
+  },
+  {
+   "id": "lx-esperanca-de-emenda",
+   "titulo": "Proposição LX: com ou sem «ainda que não apareça esperança de emenda»?",
+   "ref": "Proposição LX («Poenitenti, habenti consuetudinem peccandi… nec est neganda nec differenda absolutio…»)",
+   "contexto": "O *Bullarium* não traz «etsi emendationis spes nulla appareat»; o Denzinger (DH 2160) e o *Magistério temático* trazem. A oração muda o alcance do erro condenado: sem ela, condena-se negar ou adiar a absolvição a quem diz arrepender-se; com ela, mesmo quando não há esperança de emenda. Hoje no texto: «não se deve negar nem adiar a absolvição, contanto que diga de boca que se arrepende e que se propõe emendar-se».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Seguir o Bullarium, como está",
+     "nota": "Fiel ao texto de base lido na imagem; a diferença fica registrada nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Acrescentar «ainda que não apareça nenhuma esperança de emenda»",
+     "nota": "Iguala o texto à citação corrente e ao temático; dá o sentido mais forte, que a tradição atribui ao decreto."
+    }
+   ]
+  }
+ ]
+}

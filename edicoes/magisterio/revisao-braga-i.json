@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-braga-i",
+ "rotulo": "Concílio de Braga I (561)",
+ "url": "/biblioteca/igreja-catolica/braga-i/",
+ "escolhas": [
+  {
+   "id": "anat-x",
+   "titulo": "Anatematismo X (os doze signos): a lição da Hispana (Migne) ou a do Denzinger/Mansi?",
+   "ref": "X: «os doze signos dos astros, que os astrólogos costumam observar, estão distribuídos, um por um, pelas partes da alma e pelos membros do corpo, e diz que lhes foram atribuídos os nomes dos patriarcas»",
+   "contexto": "A Hispana, que Migne imprime e é a nossa base, lê *duodecim signa de sideribus … per singula animi vel corporis membra disposita* («distribuídos»). O Denzinger, que remete a Mansi, lê *duodecim signa vel sidera … animae vel corporis membra dissipata* («espalhados»), e no IX *fatali signo* onde Migne tem *fatalibus stellis*. O sentido é o mesmo (os signos repartidos pelos membros), mas a letra difere. Hoje no texto: a de Migne.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "A lição de Migne (Hispana), como está",
+     "nota": "É a do texto de base lido nas imagens; a diferença com Mansi fica dita na página «Sobre».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "A lição de Mansi e do Denzinger",
+     "nota": "É a mais citada nos manuais, mas vem de uma edição que não pudemos ler na imagem."
+    }
+   ]
+  },
+  {
+   "id": "recorte-xv-xvi",
+   "titulo": "Os anatematismos XV e XVI, de disciplina: ficam no texto, como na Hispana, ou saem, como no Denzinger?",
+   "ref": "XV: «afora a mãe, a irmã, a tia… mantém consigo outras mulheres, como que adotivas»; XVI: a missa da Quinta-feira Santa «depois da nona, em jejum»",
+   "contexto": "O Denzinger e o DH (451-464) dão só os anatematismos de fé (1-14 e 17) e declaram que o 15 e o 16 tratam de disciplina eclesiástica. Mas no concílio eles são numerados e anatematizados como os outros. Hoje no texto: os dezessete.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Os dezessete, como está",
+     "nota": "Fiel ao documento, e a página avisa que o Denzinger os omite.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Só os de fé (1-14 e 17)",
+     "nota": "Como o Denzinger, mas o texto passa a pular dois números do concílio."
+    }
+   ]
+  }
+ ]
+}

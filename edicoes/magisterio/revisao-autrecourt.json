@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-autrecourt",
+ "rotulo": "Nicolau de Autrecourt (sentença, 1346)",
+ "url": "/biblioteca/igreja-catolica/autrecourt/",
+ "escolhas": [
+  {
+   "id": "primo-principio",
+   "titulo": "«In primo principio quando legi Sententias»: «no primeiro princípio» ou «na lição inaugural»?",
+   "ref": "segundo artigo da primeira cédula",
+   "contexto": "_Principium_ era, nas escolas, a lição de abertura com que o bacharel começava a ler um livro das _Sentenças_ de Pedro Lombardo; mas a palavra também é «princípio» no sentido lógico, e o mesmo texto fala logo adiante do «primeiro princípio» (o da não contradição). Hoje no texto: «disse, ai de mim, no primeiro princípio, quando li as Sentenças».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«no primeiro princípio», como está",
+     "nota": "Fiel à palavra; o leitor pode entender o princípio lógico, e o sentido de «lição inaugural» fica nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«na lição inaugural, quando li as Sentenças»",
+     "nota": "Mais claro quanto ao uso escolar, mas decide por conta própria um sentido que o texto não explica."
+    }
+   ]
+  },
+  {
+   "id": "suposito",
+   "titulo": "_Suppositum_: «supósito» ou «sujeito individual»?",
+   "ref": "artigos sobre a geração, a recompensa dos bons e a volta dos supósitos",
+   "contexto": "Nos artigos físicos e escatológicos, _suppositum_ é o indivíduo subsistente (o composto de átomos que é «alguém»). O _Magistério temático_ não traduziu esses artigos. Hoje no texto: «supósito», termo técnico da escolástica, como já se diz em português na cristologia.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«supósito», como está",
+     "nota": "Mantém o termo técnico e a ligação com a cristologia; exige que o leitor o conheça.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sujeito individual»",
+     "nota": "Mais legível, mas apaga o termo escolástico e confunde-se com «sujeito» (_subjectum_), que também ocorre no texto."
+    }
+   ]
+  }
+ ]
+}

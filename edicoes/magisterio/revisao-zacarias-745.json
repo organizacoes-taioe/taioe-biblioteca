@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-zacarias-745",
+ "rotulo": "Sínodo de Roma (745): as atas contra Aldeberto e Clemente",
+ "url": "/biblioteca/igreja-catolica/zacarias-745/",
+ "escolhas": [
+  {
+   "id": "nomes-dos-anjos",
+   "titulo": "Na oração de Aldeberto, ler «Inias… Simiel» (Mansi) ou «Adinus… Sinnel» (Hardouin)?",
+   "ref": "«angele Michael, angele Inias, angele Tubuas, angele Sabaoc, angele Simiel»",
+   "contexto": "Mansi imprime os nomes assim, mas anota que a edição «Gregoriana», segundo Hardouin, traz *Adinus* no lugar de *Inias* e *Sinnel* no lugar de *Simiel*. Não há manuscrito à vista nem um segundo fac-símile conferido; são nomes de «anjos» que o concílio condena como nomes de demônios. Hoje no texto: os de Mansi, com a variante dita nas notas e na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Inias e Simiel, como Mansi",
+     "nota": "É o texto de base; a variante fica registrada.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Adinus e Sinnel, como Hardouin",
+     "nota": "Pode ser a leitura mais antiga (de Sirmond, via Hardouin), mas não foi vista no impresso."
+    }
+   ]
+  },
+  {
+   "id": "recorte",
+   "titulo": "O que entra: só as atas (três Ações e subscrições), ou também as cartas de Zacarias e de Gêmulo?",
+   "ref": "Mansi, t. 12: «Concilium Romanum II», atas, seguidas das cartas «Ad Bonifacium archiepiscopum» (Gêmulo, diácono) e de Zacarias",
+   "contexto": "Mansi põe depois das atas a carta do diácono Gêmulo a Bonifácio, sobre o sínodo, e a resposta de Zacarias. São documentos ligados ao sínodo mas distintos das atas, e não estão no Denzinger-Hünermann. Hoje no texto: só as atas, com a carta de Bonifácio, a «vida» e a carta de Aldeberto e a sua oração, que são lidas nelas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Só as atas e as subscrições, como está",
+     "nota": "É o ato do sínodo; as cartas, que são de outra natureza, ficam fora.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Também as cartas de Gêmulo e de Zacarias",
+     "nota": "Dá o contexto, mas mistura cartas privadas do papa com atas sinodais e alarga muito o documento."
+    }
+   ]
+  }
+ ]
+}

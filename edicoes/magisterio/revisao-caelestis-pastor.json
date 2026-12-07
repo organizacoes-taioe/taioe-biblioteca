@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-caelestis-pastor",
+ "rotulo": "Caelestis Pastor (Inocêncio XI, 1687)",
+ "url": "/biblioteca/igreja-catolica/caelestis-pastor/",
+ "escolhas": [
+  {
+   "id": "episcoporum",
+   "titulo": "Intitulação: «episcopus episcoporum» (o impresso de Turim) ou só «episcopus» (a fórmula habitual e as outras edições)?",
+   "ref": "«Innocentius episcopus episcoporum, servus servorum Dei, ad perpetuam rei memoriam»",
+   "contexto": "O texto de base, o *Bullarium* de Turim (t. XIX, p. 775), imprime *episcopus episcoporum* e, em nota, avisa que as outras edições não trazem *episcoporum*. A fórmula das bulas é *episcopus, servus servorum Dei*; «bispo dos bispos» seria um título que nenhum Papa usa e que o resto do Bullarium não tem. Hoje no texto: *episcoporum* omitido, no original e na tradução, com a correção dita nas notas e na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Omitir *episcoporum*, como está",
+     "nota": "Fórmula habitual, igual às outras edições; a correção fica registrada.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Manter *episcopus episcoporum* e traduzir «bispo dos bispos»",
+     "nota": "Fiel à letra de Turim, mas põe na boca do Papa um título que ele não usa, em quase certo erro do impresso."
+    }
+   ]
+  },
+  {
+   "id": "vitae",
+   "titulo": "Proposição LIV: «spirituales vitae ordinariae» (o impresso): «vidas espirituais ordinárias», ou «vias espirituais ordinárias»?",
+   "ref": "proposição LIV: «Spirituales vitae ordinariae in horà mortis se delusos invenient et confusos cum omnibus passionibus in alio mundo purgandis»",
+   "contexto": "O *Bullarium* de Turim imprime *vitae* e, em nota, sugere que talvez se deva ler *viae*; o Magistério temático, que parte de outra edição, traz «vias». «Vias espirituais ordinárias» combinaria com a oposição que Molinos faz entre a «via interior» e a «via ordinária» (proposições XXXII e XXVI); «vidas espirituais ordinárias» (as pessoas de vida espiritual comum) também faz sentido e é o que o impresso traz. A frase seguinte fala de quem «se encontrará iludido e confuso», o que pede sujeito de pessoas. Hoje no texto: «as vidas espirituais ordinárias», como o impresso.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«as vidas espirituais ordinárias», como o impresso de Turim, como está",
+     "nota": "Segue o texto de base, que traz *vitae*; o sujeito «vidas» se refere às pessoas de vida espiritual comum.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«as vias espirituais ordinárias», como o temático e como sugere a nota de Turim",
+     "nota": "Combina com a «via ordinária» da proposição XXXII, mas corrige o impresso por conjectura dos próprios editores, sem outra edição que o apoie."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-toledo-iv-633",
+ "rotulo": "Concílio de Toledo IV (633)",
+ "url": "/biblioteca/igreja-catolica/toledo-iv-633/",
+ "escolhas": [
+  {
+   "id": "natus-solus",
+   "titulo": "«E dela nasceu, ele só» (Patrologia) ou «só o Senhor Jesus Cristo, um da Trindade, assumiu o homem» (Mansi)?",
+   "ref": "«...e dela nasceu, ele só; que o mesmo Cristo Senhor Jesus, um da santa Trindade, assumindo o homem perfeito...»",
+   "contexto": "O mesmo trecho, na *Patrologia* (nosso texto de base): *natus ex ipsa solus; idem Christus Dominus Iesus unus de sancta Trinitate… suscipiens hominem*. Em Mansi: *natus ex ipsa, solus autem Dominus Iesus Christus, unus de sancta Trinitate… suscipiens hominem*, isto é, «só o Senhor Jesus Cristo assumiu o homem». As duas dizem que só o Filho se encarnou, mas pondo o «só» em lugares diferentes. Hoje no texto: a *Patrologia*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«e dela nasceu, ele só; o mesmo Cristo… assumindo o homem», como está",
+     "nota": "A leitura do texto de base; a diferença com Mansi fica dita nas notas do tradutor.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Seguir Mansi: «só o Senhor Jesus Cristo, um da santa Trindade, assumiu o homem»",
+     "nota": "Dá ao «só» o sentido de que apenas o Filho assumiu a carne (o que o texto diz também em outros lugares), mas muda o texto de base neste ponto."
+    }
+   ]
+  },
+  {
+   "id": "a-patre",
+   "titulo": "«Desceu... vindo do Pai» ou «foi enviado pelo Pai»?",
+   "ref": "«gerado da substância do Pai antes dos séculos, desceu, no último tempo, para a redenção do mundo, vindo do Pai, o qual nunca deixou de estar com o Pai»",
+   "contexto": "O latim diz *descendisse ultimo tempore, pro redemptione mundi, a Patre; qui nunquam desiit esse cum Patre*. O *a Patre* pode ser tomado como origem («vindo do Pai») ou como agente («enviado pelo Pai»); o «qui nunquam desiit esse cum Patre» pede cuidado, porque o Filho não se afastou do Pai ao descer. Hoje no texto: «vindo do Pai», que guarda a letra.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«desceu… vindo do Pai», como está",
+     "nota": "Fiel à letra (*a Patre*), sem decidir entre origem e envio.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«foi enviado pelo Pai»",
+     "nota": "Mais corrente em português e ligada à teologia da missão, mas interpreta o *a Patre* como agente e perde o *descendisse*."
+    }
+   ]
+  }
+ ]
+}

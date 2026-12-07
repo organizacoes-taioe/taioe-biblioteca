@@ -1,0 +1,26 @@
+{
+  "id": "magisterio-dionisio-262",
+  "rotulo": "São Dionísio, carta a Dionísio de Alexandria (c. 262)",
+  "url": "/biblioteca/igreja-catolica/dionisio-262/",
+  "escolhas": [
+    {
+      "id": "kolouein",
+      "titulo": "Conclusão: «κωλύειν» («impedir») ou «κολούειν» («diminuir»)?",
+      "ref": "último parágrafo",
+      "contexto": "O grego impresso diz «οὔτε ποιήσει κωλύειν τὸ ἀξίωμα», literalmente «nem impedir, pela feitura, a dignidade do Senhor». O latim que acompanha o texto e o sentido pedem «diminuir» (κολούειν). Hoje no texto: «nem tolher, com o nome de feitura, a dignidade e a suprema grandeza do Senhor», que serve às duas leituras.",
+      "opcoes": [
+        {
+          "id": "a",
+          "texto": "«tolher», como está",
+          "nota": "Cobre as duas leituras sem escolher entre elas.",
+          "recomendada": true
+        },
+        {
+          "id": "b",
+          "texto": "«diminuir»",
+          "nota": "Segue o latim; adota a emenda κολούειν."
+        }
+      ]
+    }
+  ]
+}

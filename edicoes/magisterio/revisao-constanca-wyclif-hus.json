@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-constanca-wyclif-hus",
+ "rotulo": "Concílio de Constança: Wyclif e Hus (1415)",
+ "url": "/biblioteca/igreja-catolica/constanca-wyclif-hus/",
+ "escolhas": [
+  {
+   "id": "virtuose",
+   "titulo": "Hus, artigo 16: «então age viciosamente» (emenda) ou «então age virtuosamente» (como Mansi imprime)?",
+   "ref": "Artigo 16 de Hus: «se o homem é vicioso e faz alguma coisa, então age viciosamente: porque, assim como o vício [...] infecta universalmente os atos do homem vicioso, assim a virtude vivifica todos os atos do homem virtuoso»",
+   "contexto": "Mansi imprime, no texto de base, «si homo est vitiosus, et agat quidquam, tunc agit virtuose», o que contradiz a frase seguinte e o próprio artigo; o mesmo Mansi dá «vitiose» quando repete o artigo na sessão XIX. Hoje no texto: «vitiose», com a correção dita na página «Sobre» e nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«age viciosamente», com a emenda, como está",
+     "nota": "É o sentido do artigo (o vício infecta todos os atos do vicioso) e o que o próprio Mansi traz na sessão XIX; a correção fica dita.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«age virtuosamente», como o impresso da sessão XV",
+     "nota": "Fiel à letra da edição de base, mas põe na condenação uma frase sem sentido."
+    }
+   ]
+  },
+  {
+   "id": "precito",
+   "titulo": "«Praescitus» (Wyclif 8, 26; Hus 3, 5, 20, 22): «precito» ou «réprobo»?",
+   "ref": "Hus, artigo 5: «O precito, ainda que às vezes esteja em graça segundo a justiça presente, nunca é parte da santa Igreja; e o predestinado permanece sempre membro da Igreja»",
+   "contexto": "O contrário de «praedestinatus» é «praescitus» (aquele de quem Deus previu a condenação). Hoje no texto: «precito», termo clássico em português teológico, que mantém o par com «predestinado». «Réprobo» é mais corrente, mas na teologia designa também quem foi de fato rejeitado, e não só o previsto.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«precito», como está",
+     "nota": "Calca o latim e o par predestinado/precito; é o termo dos outros documentos da Biblioteca.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«réprobo»",
+     "nota": "Mais conhecido do leitor comum, mas desfaz o par com «predestinado» e carrega um sentido a mais."
+    }
+   ]
+  }
+ ]
+}

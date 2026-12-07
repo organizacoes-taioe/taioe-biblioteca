@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ontologismo-1861",
+ "rotulo": "Santo Ofício, as proposições ontologistas (Pio IX, 1861)",
+ "url": "/biblioteca/igreja-catolica/ontologismo-1861/",
+ "escolhas": [
+  {
+   "id": "proposicoes-reprovadas",
+   "titulo": "«Propositiones reprobatae»: «Proposições reprovadas» ou «condenadas»?",
+   "ref": "O título dado pelas ASS: «Propositiones reprobatae circa ontologismum et modum explicandi creationem»",
+   "contexto": "O decreto responde só «Negative» à dúvida se as proposições podem ensinar-se *tuto*: é censura de prudência, e não condenação formal de heresia. As ASS intitulam-nas *reprobatae* («reprovadas»). Hoje no texto: «reprovadas», sem alargar o sentido.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«reprovadas», como está",
+     "nota": "Literal e a medida exata da censura: reprova-se o ensino seguro, sem definir erro de fé.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«condenadas»",
+     "nota": "Mais corrente, mas diz mais do que o decreto e do que o título latino."
+    }
+   ]
+  },
+  {
+   "id": "esse-ens",
+   "titulo": "*Esse* e *ens*: manter «ser» e «ente» distintos, ou usar «ser» para os dois?",
+   "ref": "Proposições II, IV, V: «esse illud… est esse divinum»; «Dei, tanquam entis simpliciter»; «Deus tanquam ens simpliciter intelligitur»",
+   "contexto": "O latim distingue *esse* (o ser, o ato de ser) de *ens* (o ente). A proposição II fala do *esse* que está em tudo e é o *esse divinum*; IV e V falam de Deus como *ens simpliciter*. O Magistério temático também distingue «ser» e «ente». Hoje no texto: «ser» para *esse* e «ente» para *ens*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ser» e «ente», como está",
+     "nota": "Fiel ao vocabulário da escola, que o decreto usa; o leitor vê onde o latim muda de termo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ser» para os dois",
+     "nota": "Mais corrente em português, mas apaga a diferença que o decreto faz."
+    }
+   ]
+  }
+ ]
+}

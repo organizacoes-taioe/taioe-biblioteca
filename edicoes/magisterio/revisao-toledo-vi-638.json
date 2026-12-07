@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-toledo-vi-638",
+ "rotulo": "Concílio de Toledo VI (638)",
+ "url": "/biblioteca/igreja-catolica/toledo-vi-638/",
+ "escolhas": [
+  {
+   "id": "solum-verbum",
+   "titulo": "«Só o Verbo se fez carne» (*solum*, Mansi) ou ficar com o *solus* da Patrologia?",
+   "ref": "«Nascido, pois, de Deus sem mãe, nascido da Virgem sem pai, só o Verbo se fez carne e habitou entre nós»",
+   "contexto": "A *Patrologia Latina* imprime *natus a virgine sine Patre solus [Æ., cuius] Verbum caro factum est*: *solus* não se liga ao resto da frase, e um manuscrito (Æ) tem *cuius*, «de quem o Verbo se fez carne». Mansi tem *solum Verbum caro factum est*. A ideia (só o Filho se encarnou, não a Trindade) é a do parágrafo todo. Hoje no texto: *solum*, emendado, com a correção dita na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "*solum Verbum*: «só o Verbo se fez carne», como está",
+     "nota": "A leitura de Mansi, que dá construção e sentido; trata o *solus* da PL como erro de impressão.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Manter *solus* da PL (e traduzir «ele só, o Verbo, se fez carne»)",
+     "nota": "Fiel à letra de nosso texto de base, mas a frase fica forçada e em desacordo com Mansi."
+    }
+   ]
+  },
+  {
+   "id": "ex-duabus-naturis",
+   "titulo": "«De duas naturezas e uma pessoa» ou «em duas naturezas»?",
+   "ref": "«e, como dissemos, de duas naturezas e uma pessoa é um só o Senhor nosso Jesus Cristo»",
+   "contexto": "O latim diz *ex duabus naturis et una persona unus est Dominus noster Iesus Christus*, mas um pouco antes o mesmo texto diz *unus Christus naturis in duabus* («em duas naturezas»). O *ex duabus* ecoa a fórmula pré-calcedônica («de duas naturezas»), enquanto Calcedônia define «em duas naturezas». Hoje no texto: «de duas naturezas», na letra, que não decide entre as duas fórmulas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de duas naturezas e uma pessoa», como está",
+     "nota": "Guarda a letra (*ex*); o «em duas naturezas» da frase anterior também fica na letra.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«em duas naturezas e uma pessoa»",
+     "nota": "Uniformiza com a frase anterior e com Calcedônia, mas apaga o *ex* e faz o texto dizer o que ele não diz neste ponto."
+    }
+   ]
+  }
+ ]
+}

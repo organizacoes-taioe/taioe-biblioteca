@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-inter-cunctas",
+ "rotulo": "Martinho V, bula Inter cunctas (1418)",
+ "url": "/biblioteca/igreja-catolica/inter-cunctas/",
+ "escolhas": [
+  {
+   "id": "rols-de-artigos",
+   "titulo": "Os dois rols de artigos (45 de Wyclif e 30 de Hus) entram na bula ou ficam só no documento do Concílio?",
+   "ref": "§ 12: «Os teores desses mesmos artigos ou capítulos, de que acima se faz menção, seguem por ordem nestas palavras.»",
+   "contexto": "A bula transcreve, entre as instruções e as perguntas, os 45 artigos de Wyclif e os 30 de Hus, os mesmos condenados em Constança (documento «constanca-wyclif-hus»). Repeti-los dobraria uns 2.500 palavras já traduzidas lá. Hoje no texto: ficam de fora, com o aviso do § 12 e a marca {§ 13} no lugar deles, e a nota na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Ficam de fora, como está",
+     "nota": "Sem repetição; o leitor vai ao documento de Constança, onde os artigos estão com a sentença.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Entram inteiros, no lugar em que a bula os põe",
+     "nota": "A bula fica completa e as perguntas se leem ao lado dos artigos a que respondem, mas o texto se repete."
+    }
+   ]
+  },
+  {
+   "id": "pergunta-religioes",
+   "titulo": "A pergunta sobre as ordens religiosas, que só Mansi traz depois da 28: entra ou não?",
+   "ref": "Depois da pergunta 28: «se crê que as religiões aprovadas pela Igreja foram retamente e com razão introduzidas pelos santos Padres» (Mansi)",
+   "contexto": "O texto de base, o Bullarium de Turim, vai da pergunta 28 (relíquias e imagens) direto à 29 (excomunhão), como se vê na imagem da página; Mansi, que dá o texto das perguntas no Concílio, tem entre as duas essa pergunta, que combina com o artigo 45 de Wyclif («todas as religiões foram introduzidas pelo diabo»). Hoje no texto: fica de fora, e a numeração é a de Turim (37 perguntas), a mesma do Magistério temático; a diferença está nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Fica de fora, como no Bullarium",
+     "nota": "Segue o texto de base e a numeração corrente; não se mistura uma segunda tradição do texto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Entra como pergunta própria, entre a 28 e a 29",
+     "nota": "Completa a lista pela tradição de Mansi, mas desloca em um a numeração das perguntas seguintes e se afasta do impresso de base."
+    }
+   ]
+  }
+ ]
+}

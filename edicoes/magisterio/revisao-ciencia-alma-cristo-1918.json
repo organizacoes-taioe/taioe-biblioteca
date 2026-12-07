@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ciencia-alma-cristo-1918",
+ "rotulo": "Santo Ofício, a ciência da alma de Cristo (Bento XV, 1918)",
+ "url": "/biblioteca/igreja-catolica/ciencia-alma-cristo-1918/",
+ "escolhas": [
+  {
+   "id": "tuto",
+   "titulo": "«Tuto doceri possint»: «ensinar-se com segurança» ou «ensinar-se sem perigo»?",
+   "ref": "A dúvida: «Utrum tuto doceri possint sequentes propositiones»",
+   "contexto": "O advérbio *tuto* é a fórmula do Santo Ofício para as respostas de prudência: dizer «negativamente» é declarar que não há segurança em ensinar, sem definir a doutrina contrária. O Magistério temático traduz «com segurança». Hoje no texto: «com segurança».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«com segurança», como está",
+     "nota": "Literal e curto; mantém a ideia de segurança doutrinal.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sem perigo de erro»",
+     "nota": "Explicita a censura de prudência, mas acrescenta palavras ao texto."
+    }
+   ]
+  },
+  {
+   "id": "comprehensores",
+   "titulo": "*Comprehensores*: «compreensores» (termo da escola) ou «os que veem a Deus»?",
+   "ref": "Proposição I: «scientiam, quam habent beati seu comprehensores»",
+   "contexto": "Na teologia, *comprehensores* são os que já possuem a visão de Deus no céu (oposto a *viatores*). O português «compreensores» é o termo técnico, mas pouco conhecido. Hoje no texto: «bem-aventurados ou compreensores», sem nota, como o Magistério temático.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«compreensores», como está",
+     "nota": "Fiel ao termo do original; o decreto não tem notas, e nada se acrescenta.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Trocar por «os que veem a Deus»",
+     "nota": "Mais claro ao leitor leigo, mas perde o termo técnico e explica o que o original não explica."
+    }
+   ]
+  }
+ ]
+}

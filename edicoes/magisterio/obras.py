@@ -656,6 +656,49 @@ DOCS = {
         'Inocêncio XII', '12 de março de 1699', 1699, 'latim', 'la',
         'Bullarium Romanum, t. XX (Turim, 1870), const. CLXXVII, p. 870-872', None,
         'https://archive.org/details/bullarumdiplomat20cath'),
+    'toledo-iv-633': ('Concílio de Toledo IV', 'A profissão de fé do concílio de 633, aberto por Santo Isidoro de Sevilha',
+        'Profissão de fé', 'Concílio de Toledo IV', '5 de dezembro de 633', 633, 'latim', 'la',
+        'Migne, Patrologia Latina, t. 84 (Paris, 1850), col. 365-366', None,
+        'https://archive.org/details/patrologiaecursu0084mign'),
+    'toledo-vi-638': ('Concílio de Toledo VI', 'A profissão de fé do concílio de 638, sob o rei Chintila',
+        'Profissão de fé', 'Concílio de Toledo VI', '5 de janeiro de 638', 638, 'latim', 'la',
+        'Migne, Patrologia Latina, t. 84 (Paris, 1850), col. 400-402', None,
+        'https://archive.org/details/patrologiaecursu0084mign'),
+    'dionisio-262': ('Carta a Dionísio de Alexandria', 'Contra os sabelianos e os triteístas',
+        'Carta', 'São Dionísio', 'c. 262', 262, 'grego', 'grc',
+        'Atanásio, Sobre os decretos do sínodo de Niceia, 26 (Migne, PG 25, col. 461-465)', None,
+        'https://archive.org/details/gri_33125011205750'),
+    'comissao-biblica-1905': ('Respostas da Comissão Bíblica de 1905', 'Citações implícitas e narrações só na aparência históricas',
+        'Respostas da Pontifícia Comissão Bíblica', 'São Pio X',
+        '13 de fevereiro e 23 de junho de 1905', 1905, 'latim', 'la',
+        'ASS 37 (1904-1905), p. 666, e ASS 38 (1905-1906), p. 124-125', None,
+        'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1904-1905_37'),
+    'constanca-wyclif-hus': ('Concílio de Constança', 'Os artigos condenados de Wyclif e de Hus, com as sentenças',
+        'Sentenças e artigos condenados', 'Concílio de Constança', '4 de maio e 6 de julho de 1415', 1415, 'latim', 'la',
+        'Mansi, t. 27 (Veneza, 1784), col. 632-636 e 752-756', None,
+        'https://archive.org/details/sacrorumconcilio0027joan'),
+    'inter-cunctas': ('Inter cunctas', 'Aos suspeitos de wiclefismo e hussitismo: as perguntas do interrogatório', 'Bula',
+        'Martinho V', '22 de fevereiro de 1418', 1418, 'latim', 'la',
+        'Bullarium Romanum, t. IV (Turim, 1859), p. 665-677', None,
+        'https://archive.org/details/BR-Tomo-04'),
+    'bautain-1840': ('As teses subscritas por Bautain (1840)',
+        'As seis teses sobre a razão e a fé que Louis-Eugène Bautain subscreveu',
+        'Teses subscritas', 'Louis-Eugène Bautain', '8 de setembro de 1840', 1840, 'latim', 'la',
+        'Denzinger, Enchiridion symbolorum, 9ª ed. (Würzburgo, 1900), n. CXXIV, p. 352', None,
+        'https://archive.org/details/enchiridionsymbo00denz_0'),
+    'bonnetty-1855': ('As teses subscritas por Bonnetty (1855)',
+        'As quatro teses sobre a razão e a fé que a Congregação do Índice propôs a Augustin Bonnetty',
+        'Teses e decreto do Índice', 'Congregação do Índice', '11 de junho de 1855', 1855, 'latim', 'la',
+        'Denzinger, Enchiridion symbolorum, 9ª ed. (Würzburgo, 1900), n. CXXX, p. 360', None,
+        'https://archive.org/details/enchiridionsymbo00denz_0'),
+    'ontologismo-1861': ('Propositiones reprobatae circa ontologismum', 'Sobre o ontologismo e o modo de explicar a criação',
+        'Decreto do Santo Ofício', 'Pio IX',
+        '18 de setembro de 1861', 1861, 'latim', 'la', 'ASS 3 (1867), p. 204-205', None,
+        'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1867_3'),
+    'ciencia-alma-cristo-1918': ('Circa quasdam propositiones de scientia animae Christi', 'Sobre a ciência da alma de Cristo',
+        'Decreto do Santo Ofício', 'Bento XV',
+        '5 de junho de 1918', 1918, 'latim', 'la', 'AAS 10 (1918), p. 282', None,
+        None),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -710,6 +753,13 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'autrecourt': 'Discussio et reprobatio errorum magistri Nicolai de Ultricuria',
     'proposicoes-laxistas-1679': 'Decretum Sancti Officii',
     'proposicoes-jansenistas-1690': 'Triginta et una propositiones damnatae',
+    'toledo-iv-633': 'Concilium Toletanum IV',
+    'toledo-vi-638': 'Concilium Toletanum VI',
+    'dionisio-262': 'Ἐπιστολὴ Διονυσίου πρὸς Διονύσιον',
+    'comissao-biblica-1905': 'Ex Commissione Biblica',
+    'constanca-wyclif-hus': 'Concilium Constantiense: articuli Joannis Wicleff et Joannis Hus damnati',
+    'bautain-1840': 'Theses a Bautainio subscriptae',
+    'bonnetty-1855': 'Theses contra Traditionalismum',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
@@ -724,6 +774,11 @@ DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolo
     'reims-1148': 'Concílio de Reims, 1148',
     'ne-super-his': 'João XXII, 1334 (publicada por Bento XII, 1335)',
     'autrecourt': 'Cardeal Guilherme Court, por mandato de Clemente VI, 1346',
+    'dionisio-262': 'São Dionísio, papa de 259 a 268; carta de c. 262',
+    'comissao-biblica-1905': 'São Pio X, 1905',
+    'constanca-wyclif-hus': 'Concílio de Constança, sessão VIII (4 de maio de 1415) e sessão XV (6 de julho de 1415)',
+    'bautain-1840': 'Louis-Eugène Bautain, 1840',
+    'bonnetty-1855': 'Congregação do Índice, 1855',
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego', 'fr': 'francês'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -1617,6 +1672,82 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
         'as variantes da edição de Mainardi que os editores de Turim registram em nota. ',
         [{'nome': 'Bullarium Romanum, t. XX (Turim, 1870), const. CLXXVII, p. 870-872',
           'url': 'https://archive.org/details/bullarumdiplomat20cath', 'nota': 'o texto de base, em fac-símile'}]),
+    'toledo-iv-633': (
+        'O texto de base é o latim do IV Concílio de Toledo na _Patrologia Latina_ (t. 84, Paris, 1850, col. 365-366), '
+        'na coleção de cânones atribuída a Santo Isidoro, transcrito das imagens do volume (o site da Santa Sé não tem '
+        'o texto) e conferido com Mansi (t. X, Florença, 1764, col. 611-612). ',
+        [{'nome': 'Migne, Patrologia Latina, t. 84 (Paris, 1850), col. 365-366',
+          'url': 'https://archive.org/details/patrologiaecursu0084mign', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. X (Florença, 1764), col. 611-612',
+          'url': 'https://archive.org/details/sacrorumconcilio0010vari', 'nota': 'a edição usada na conferência'}]),
+    'toledo-vi-638': (
+        'O texto de base é o latim do VI Concílio de Toledo na _Patrologia Latina_ (t. 84, Paris, 1850, col. 400-402), '
+        'na coleção de cânones atribuída a Santo Isidoro, transcrito das imagens do volume (o site da Santa Sé não tem '
+        'o texto) e conferido com Mansi (t. X, Florença, 1764, col. 662-663). ',
+        [{'nome': 'Migne, Patrologia Latina, t. 84 (Paris, 1850), col. 400-402',
+          'url': 'https://archive.org/details/patrologiaecursu0084mign', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. X (Florença, 1764), col. 662-663',
+          'url': 'https://archive.org/details/sacrorumconcilio0010vari', 'nota': 'a edição usada na conferência'}]),
+    'dionisio-262': (
+        'A carta de Dionísio só se conserva no fragmento que Santo Atanásio cita em _Sobre os decretos do sínodo de '
+        'Niceia_, 26. O texto de base é o grego da edição dos Beneditinos de São Mauro (Atanásio, _Opera omnia_, t. I, '
+        'Pádua, 1777, p. 182-183), conferido palavra a palavra na imagem das páginas. A edição de Migne (PG 25) não pôde ser conferida. ',
+        [{'nome': 'Atanásio, Opera omnia, ed. dos Beneditinos de São Mauro, t. I (Pádua, 1777)',
+          'url': 'https://archive.org/details/gri_33125011205750', 'nota': 'o texto de base, p. 182-183'}]),
+    'comissao-biblica-1905': (
+        'O texto de base é o latim oficial publicado nas _Acta Sanctae Sedis_ (37, 1904-1905, p. 666; 38, 1905-1906, '
+        'p. 124-125), lido da transcrição por máquina do fac-símile do Internet Archive (o site da Santa Sé não tem o texto) '
+        'e conferido com a imagem das páginas e com o _Enchiridion Biblicum_ (Roma, 1927). ',
+        [{'nome': 'Acta Sanctae Sedis 37 (1904-1905), p. 666 (as citações implícitas)',
+          'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1904-1905_37',
+          'nota': 'o texto oficial, em fac-símile'},
+         {'nome': 'Acta Sanctae Sedis 38 (1905-1906), p. 124-125 (as narrações só na aparência históricas)',
+          'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1905-1906_38',
+          'nota': 'o texto oficial, em fac-símile'}]),
+    'constanca-wyclif-hus': (
+        'O texto de base é o latim da coleção de Mansi (t. 27, Veneza, 1784, col. 632-636 para a sessão VIII e '
+        '752-756 para a sessão XV), transcrito das imagens do volume e conferido com outro exemplar do mesmo tomo; '
+        'o site da Santa Sé não tem o texto. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 27 (Veneza, 1784), col. 632-636 e 752-756',
+          'url': 'https://archive.org/details/sacrorumconcilio0027joan', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 27 (outro exemplar)',
+          'url': 'https://archive.org/details/bub_gb_ksm48LXlHUEC', 'nota': 'o exemplar usado na conferência'}]),
+    'inter-cunctas': (
+        'O texto de base é o latim do _Bullarium Romanum_ (edição de Turim, t. IV, 1859, p. 665-677), transcrito '
+        'das imagens do volume (o site da Santa Sé não tem o texto) e conferido, nos interrogatórios, com o texto '
+        'do Concílio de Constança no tomo XXVII de Mansi. Dos dois rols de artigos que a bula transcreve (os 45 de '
+        'Wyclif e os 30 de Hus), só fica o aviso que os anuncia, porque são os que o Concílio condenou e estão '
+        'no documento próprio. ',
+        [{'nome': 'Bullarium Romanum, t. IV (Turim, 1859), p. 665-677',
+          'url': 'https://archive.org/details/BR-Tomo-04', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. XXVII',
+          'url': 'https://archive.org/details/sacrorumconcilio0027joan', 'nota': 'usado na conferência dos interrogatórios'}]),
+    'bautain-1840': (
+    'O texto de base é o latim do _Enchiridion symbolorum_ de Denzinger (9ª ed., Würzburgo, 1900, n. CXXIV, p. 352), '
+    'lido na imagem da página (o site da Santa Sé não tem o texto). ',
+    [{'nome': 'Denzinger, Enchiridion symbolorum, 9ª ed. (Würzburgo, 1900), n. CXXIV, p. 352',
+      'url': 'https://archive.org/details/enchiridionsymbo00denz_0', 'nota': 'o texto de base, em fac-símile'}]),
+    'bonnetty-1855': (
+    'O texto de base é o latim do _Enchiridion symbolorum_ de Denzinger (9ª ed., Würzburgo, 1900, n. CXXX, p. 360), '
+    'lido na imagem da página (o site da Santa Sé não tem o texto) e conferido, pelo OCR das imagens, com as _Acta '
+    'Sanctae Sedis_ (t. 3, 1867, p. 224). ',
+    [{'nome': 'Denzinger, Enchiridion symbolorum, 9ª ed. (Würzburgo, 1900), n. CXXX, p. 360',
+      'url': 'https://archive.org/details/enchiridionsymbo00denz_0', 'nota': 'o texto de base, em fac-símile'},
+     {'nome': 'Acta Sanctae Sedis, t. 3 (1867), p. 224',
+      'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1867_3',
+      'nota': 'a conferência, em fac-símile'}]),
+    'ontologismo-1861': (
+        'O texto de base é o latim das _Acta Sanctae Sedis_ (vol. 3, 1867, p. 204-205), transcrito das imagens das '
+        'páginas no fac-símile do Internet Archive (o site da Santa Sé não tem o decreto). ',
+        [{'nome': 'Acta Sanctae Sedis, vol. 3 (1867), p. 204-205',
+          'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1867_3',
+          'nota': 'o texto de base, em fac-símile'}]),
+    'ciencia-alma-cristo-1918': (
+        'O texto de base é o latim oficial, publicado nas _Acta Apostolicae Sedis_ (vol. 10, 1918, p. 282), transcrito '
+        'da imagem da página no fac-símile do Internet Archive (o site da Santa Sé não tem o decreto). ',
+        [{'nome': 'Acta Apostolicae Sedis, vol. 10 (1918), p. 282',
+          'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1918-07-01_10_7',
+          'nota': 'o texto de base, em fac-símile'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -1886,6 +2017,23 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                                              'documento; o resto do texto não é numerado, e por isso não há marca à margem.',
     'cum-alias': 'Os números das 23 proposições (I a XXIII) são os do próprio breve; o resto do texto não é numerado, '
                  'e por isso não há marca à margem.',
+    'toledo-iv-633': 'A profissão de fé não tem numeração própria, e por isso não há marca à margem. A frase longa da '
+                     'profissão foi dividida em mais blocos, nos pontos em que o assunto muda.',
+    'toledo-vi-638': 'A profissão de fé não tem numeração própria, e por isso não há marca à margem. Os parágrafos '
+                     'longos da edição foram divididos em mais blocos, nos pontos em que o assunto muda.',
+    'dionisio-262': 'O fragmento não tem numeração própria, e por isso não há marca à margem. Os parágrafos são nossos.',
+    'comissao-biblica-1905': 'As duas respostas não têm numeração própria, e por isso não há marca à margem.',
+    'constanca-wyclif-hus': 'Os números dos artigos (1 a 45 de Wyclif, 1 a 30 de Hus) são os do próprio texto; os '
+                             'parágrafos não são numerados. Os títulos de seção são as rubricas de Mansi.',
+    'inter-cunctas': 'Os números à margem (1 a 18) são os dos parágrafos no _Bullarium_ de Turim; o proêmio não tem '
+                      'número. Os 37 interrogatórios têm a numeração do próprio texto. A marca do § 13 fica no lugar '
+                      'do rol dos artigos de Hus, que não entra.',
+    'bautain-1840': 'As seis teses são numeradas no próprio documento; o resto do texto não é numerado, e por isso '
+    'não há marca à margem.',
+    'bonnetty-1855': 'As quatro teses são numeradas no próprio documento; o resto do texto não é numerado, e por '
+    'isso não há marca à margem.',
+    'ontologismo-1861': 'As sete proposições (I a VII) são numeradas no próprio decreto.',
+    'ciencia-alma-cristo-1918': 'As três proposições (I a III) são numeradas no próprio decreto.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -2823,6 +2971,60 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                  'amor puro, a santa indiferença, o abandono, as provas extremas, a oração e a contemplação, como '
                  'temerárias, escandalosas, malsoantes, ofensivas dos ouvidos piedosos, perniciosas na prática e '
                  'errôneas, respectivamente, sem dizer qual nota cabe a cada uma. Declara que não aprova o resto do livro.',
+    'toledo-iv-633': 'Título, proêmio e primeiro capítulo, a profissão de fé, do IV Concílio de Toledo, reunido em 5 de '
+                     'dezembro de 633 sob o rei Sisenando, com sessenta e seis bispos da Hispânia e da Gália e a presidência '
+                     'de Santo Isidoro de Sevilha. O rei, prostrado diante dos bispos, pede que rezem por ele e os exorta a '
+                     'corrigir os abusos; os bispos decidem começar pela fé. A profissão confessa a Trindade, com o Espírito '
+                     'procedendo do Pai e do Filho, e a encarnação do Filho, um da Trindade, uma só pessoa em duas naturezas, '
+                     'sua paixão, descida aos infernos e ressurreição, a ressurreição da carne e o juízo. Ficam de fora os '
+                     'outros setenta e quatro capítulos, de disciplina.',
+    'toledo-vi-638': 'Título, proêmio e primeiro capítulo, a profissão de fé, do VI Concílio de Toledo, reunido em 5 de '
+                     'janeiro de 638 sob o rei Chintila, com quarenta e oito bispos da Hispânia e da Gália. Os bispos '
+                     'começam o concílio pela confissão da fé: a Trindade, um só Deus de uma só essência, com o Pai sem '
+                     'origem, o Filho gerado fora do tempo e o Espírito que procede do Pai e do Filho; a encarnação só do '
+                     'Filho, uma só pessoa em duas naturezas, sua paixão e ressurreição; a vinda no fim dos séculos, o '
+                     'juízo e a Igreja, corpo de Cristo. Ficam de fora os outros dezoito capítulos, de disciplina.',
+    'dionisio-262': 'Fragmento da carta do papa São Dionísio (259-268) a Dionísio, bispo de Alexandria, de cerca de 262, '
+    'conservado por Santo Atanásio. O Papa recusa ao mesmo tempo os que dividem a mônada divina em três deuses '
+    'e os que dizem que o Filho é coisa feita, '
+    'e confessa a Trindade no Deus único: é a primeira palavra da Sé romana sobre a Trindade que chegou até nós, e '
+    'Atanásio a invocou depois de Niceia.',
+    'comissao-biblica-1905': 'Duas respostas da Pontifícia Comissão Bíblica, aprovadas por São Pio X: a de 13 de fevereiro de 1905, sobre as '
+    'citações implícitas na Escritura (o hagiógrafo pode citar um documento alheio sem fazê-lo seu?), e a de 23 de junho '
+    'de 1905, sobre as narrações só na aparência históricas (os livros tidos por históricos podem apresentar apenas a '
+    'aparência de história?). Às duas a Comissão respondeu que não, salvo o caso em que se provem com argumentos '
+    'sólidos as duas exceções que ela mesma enuncia.',
+    'constanca-wyclif-hus': 'Sentenças do Concílio de Constança contra João Wyclif (sessão VIII, 4 de maio de 1415) e '
+                             'contra João Hus (sessão XV, 6 de julho de 1415), com os 45 artigos de Wyclif e os 30 de '
+                             'Hus que o Concílio condenou. Contra Wyclif, o Concílio condena os artigos e os livros, '
+                             'declara-o herege notório e manda exumar-lhe os ossos; contra Hus, declara-o herege, '
+                             'manda queimar os seus livros e entregá-lo ao braço secular.',
+    'inter-cunctas': 'Bula de Martinho V, de 22 de fevereiro de 1418, dada em Constança no fim do Concílio, contra os '
+                      'seguidores de Wyclif e de Hus. O Papa manda aos bispos e inquisidores que persigam os hereges '
+                      'da Boêmia e da Morávia e os que os acolhem, e que interroguem os suspeitos segundo uma lista de '
+                      '37 perguntas: sobre o Concílio de Constança e as condenações de Wyclif, de Hus e de Jerônimo '
+                      'de Praga, a Eucaristia, a comunhão sob uma só espécie, a confissão, o juramento, o primado do '
+                      'Papa, as indulgências, as excomunhões, os bens da Igreja e a pregação dos leigos. Dos rols '
+                      'dos 45 artigos de Wyclif e dos 30 de Hus, que a bula transcreve antes das perguntas, esta edição '
+                      'não traz o texto.',
+    'bautain-1840': 'Seis teses sobre a razão e a fé que Louis-Eugène Bautain, sacerdote e professor em Estrasburgo, '
+    'subscreveu em 8 de setembro de 1840, ao submeter ao juízo da Igreja a sua doutrina '
+    '(a razão pode provar com certeza a existência de Deus e a autenticidade da revelação, e precede a fé), contra o '
+    'fideísmo que se lhe imputava. Não são uma definição do Papa: são uma retratação imposta e aceita, e a Igreja as '
+    'retomou depois (Bonnetty, 1855). Texto latino, traduzido do francês, como o Denzinger o imprime.',
+    'bonnetty-1855': 'Quatro teses que o decreto da Congregação do Índice, de 11 de junho de 1855, aprovado por '
+    'Pio IX em 15 de junho, propôs a Augustin Bonnetty, diretor dos _Annales de philosophie chrétienne_, para que as '
+    'subscrevesse: a fé e a razão nunca se contradizem; a razão pode provar com certeza a existência de Deus, a '
+    'espiritualidade da alma e a liberdade; o uso da razão precede a fé; e o método dos escolásticos não leva ao '
+    'racionalismo. São as teses contra o tradicionalismo, e as duas do meio vêm de Bautain (1840). Texto latino, como o '
+    'Denzinger o imprime.',
+    'ontologismo-1861': 'Decreto do Santo Ofício (a Congregação da Sagrada e Universal Inquisição Romana), de 18 de '
+                         'setembro de 1861, sobre sete proposições dos ontologistas (o conhecimento imediato de Deus, o '
+                         'ser divino, as coisas criadas em Deus, a criação): se podem ensinar-se com segurança, a '
+                         'resposta é negativa.',
+    'ciencia-alma-cristo-1918': 'Decreto do Santo Ofício (a Suprema Sagrada Congregação), de 5 de junho de 1918, '
+                    'aprovado e confirmado por Bento XV no dia seguinte, sobre três proposições a respeito da ciência da '
+                    'alma de Cristo: se podem ensinar-se com segurança, a resposta é negativa.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -2830,7 +3032,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -3502,6 +3704,26 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
         '_congregatione_) e o número «I.I.» da proposição III. Nenhuma outra correção muda o sentido.',
     'cum-alias': 'Uma emenda de concordância: «tamquam continente propositiones» (§ 2, impresso) virou _continentem_, '
                  'como pede _librum_. Não muda o sentido. As variantes da edição de Mainardi, três, não foram seguidas.',
+    'toledo-iv-633': 'Um erro de impressão foi corrigido: a _Patrologia_ tem «suspiciens» onde Mansi e o sentido pedem '
+                     '«suscipiens». Onde Mansi diverge, ficou a _Patrologia_; as diferenças estão nas notas do tradutor.',
+    'toledo-vi-638': 'Um erro de impressão provável foi corrigido: a _Patrologia_ tem «solus Verbum caro factum est» onde '
+                     'Mansi e o sentido pedem «solum Verbum». Onde Mansi diverge em outros pontos, ficou a _Patrologia_; as '
+                     'diferenças estão nas notas do tradutor.',
+    'dionisio-262': 'O grego do impresso estava corrompido pela leitura por máquina (por exemplo γ lido como τ), e foi refeito pelo '
+    'sentido e pela versão latina; nenhuma correção muda a doutrina. A lição «tolher» (κωλύειν) da conclusão foi mantida.',
+    'comissao-biblica-1905': 'Os erros da leitura por máquina («lunii», «Dubtum», «iuré», o sinal do selo) foram corrigidos, e '
+    'nenhum muda o sentido.',
+    'constanca-wyclif-hus': 'Duas lições foram corrigidas; uma muda o sentido: no artigo 16 de Hus, «então age '
+                             'viciosamente» (_tunc agit vitiose_), onde Mansi imprime _virtuose_.',
+    'inter-cunctas': 'Três lições do impresso de Turim foram completadas ou corrigidas, as três pelo texto de Mansi: '
+                      'nos interrogatórios 6 e 7, faltavam palavras (_et quod condemnavit et condemnat esse fidei vel '
+                      'bonis moribus contrarium, hoc ab eisdem esse tenendum pro condemnato_; _rite et iuste factae, et a '
+                      'quolibet catholico_), e o próprio editor de Turim nota a lacuna; no 37, _mortaliter_ foi '
+                      'trocado por _mortalia_.',
+    'bonnetty-1855': 'Na tese 2, o parêntese da remissão a Bautain, que o impresso deixa aberto, foi fechado; não '
+    'muda o sentido. ',
+    'ontologismo-1861': 'O texto foi conferido com a imagem das páginas impressas das _Acta_; não houve erro a corrigir.',
+    'ciencia-alma-cristo-1918': 'O texto foi conferido com a imagem da página impressa das _Acta_; não houve erro a corrigir.',
 }
 
 
@@ -3628,6 +3850,16 @@ FACSIMILE = {
     'caelestis-pastor': 'https://archive.org/details/bullarumdiplomat19cath',
     'proposicoes-jansenistas-1690': 'https://archive.org/details/bullarumdiplomat20cath',
     'cum-alias': 'https://archive.org/details/bullarumdiplomat20cath',
+    'toledo-iv-633': 'https://archive.org/details/patrologiaecursu0084mign',
+    'toledo-vi-638': 'https://archive.org/details/patrologiaecursu0084mign',
+    'dionisio-262': 'https://archive.org/details/gri_33125011205750',
+    'comissao-biblica-1905': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1904-1905_37',
+    'constanca-wyclif-hus': 'https://archive.org/details/sacrorumconcilio0027joan',
+    'inter-cunctas': 'https://archive.org/details/BR-Tomo-04',
+    'bautain-1840': 'https://archive.org/details/enchiridionsymbo00denz_0',
+    'bonnetty-1855': 'https://archive.org/details/enchiridionsymbo00denz_0',
+    'ontologismo-1861': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1867_3',
+    'ciencia-alma-cristo-1918': 'https://archive.org/details/sim_acta-apostolicae-sedis_1918-07-01_10_7',
 }
 
 

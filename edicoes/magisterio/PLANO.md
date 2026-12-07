@@ -348,6 +348,23 @@ Da «Reserva 2», documentos curtos do DH. Branch `pedido-braga-i`, brief em `/m
 | 31 proposições jansenistas | Alexandre VIII (Santo Ofício) | 1690 | latim | ~1 mil | pronto (*Bullarium* de Turim 20 + Denzinger 1900) |
 | *Cum alias* (Fénelon) | Inocêncio XII | 1699 | latim | ~1,4 mil | pronto (*Bullarium* de Turim 20) |
 
+## Pedidos de 07/12 (lote 8)
+
+Documentos do DH, sobretudo curtos. Branch `pedido-toledo-iv`, brief em `/mnt/arquivos/claude-tmp/magisterio-0712f/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta a Dionísio de Alexandria (fragmento) | São Dionísio | c. 262 | grego | ~0,8 mil | pronto (Denzinger 1900, n. 48; Migne PG 25 não conferido) |
+| Profissão de fé (cap. I) | Concílio de Toledo IV | 633 | latim | ~0,7 mil | pronto (Migne PL 84 + Mansi 10) |
+| Símbolo (cap. I) | Concílio de Toledo VI | 638 | latim | ~0,9 mil | pronto (Migne PL 84 + Mansi 10) |
+| Artigos de Wyclif e de Hus | Concílio de Constança | 1415 | latim | ~4,5 mil | pronto (Mansi 27, dois exemplares) |
+| *Inter cunctas* | Martinho V | 1418 | latim | ~4 mil | pronto (*Bullarium* de Turim 4 + Mansi 27); os rols de Wyclif e Hus ficam no documento anterior |
+| Teses de Bautain | — | 1840 | latim | ~0,2 mil | pronto (Denzinger 1900) |
+| Teses de Bonnetty | Congregação do Índice | 1855 | latim | ~0,2 mil | pronto (Denzinger 1900 + ASS 3) |
+| Proposições ontologistas | Santo Ofício | 1861 | latim | ~0,3 mil | pronto (ASS 3) |
+| Respostas de 1905 | Pontifícia Comissão Bíblica | 1905 | latim | ~0,3 mil | pronto (ASS 37 e 38) |
+| A ciência da alma de Cristo | Santo Ofício | 1918 | latim | ~0,2 mil | pronto (AAS 10) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

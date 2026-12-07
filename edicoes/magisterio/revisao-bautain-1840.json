@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-bautain-1840",
+ "rotulo": "As teses subscritas por Bautain (1840)",
+ "url": "/biblioteca/igreja-catolica/bautain-1840/",
+ "escolhas": [
+  {
+   "id": "requirunt",
+   "titulo": "Tese 3: «os que a rejeitam ou a procuram sem ainda a admitir», ou «a exigem antes de admiti-la»?",
+   "ref": "«…illis demonstranda est, qui vel eam rejiciunt, vel quin admittant, requirunt»",
+   "contexto": "O latim é tradução do francês e a frase é ambígua: *requirunt* pode ser «procuram, desejam» (os que querem a prova da tradição) ou «exigem». *Quin admittant* é «sem que admitam» (ainda). Hoje no texto: «ou a procuram sem ainda a admitir», que combina com a tese 4 (não se pode exigir do incrédulo que creia antes das provas).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a procuram sem ainda a admitir», como está",
+     "nota": "Os que ainda não creem mas buscam a prova: o sentido que a tese 4 pede.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a exigem antes de admiti-la»",
+     "nota": "Possível pela letra de *requirunt*, mas faz da tese 3 uma resposta a quem põe condições, o que a tese 4 já trata."
+    }
+   ]
+  },
+  {
+   "id": "ratiocinatio",
+   "titulo": "Tese 1: *ratiocinatio* é «raciocínio» ou «a razão»?",
+   "ref": "«Ratiocinatio Dei existentiam cum certitudine probare valet» (tese 1); «Ratio cum certitudine authenticitatem revelationis… probare valet» (tese 6)",
+   "contexto": "O texto usa duas palavras: *ratiocinatio* (teses 1, 4) e *ratio* (teses 5, 6). Num debate sobre fideísmo a diferença importa: o ato de raciocinar ou a faculdade. Hoje no texto: «raciocínio» para *ratiocinatio* e «razão» para *ratio*, mantendo as duas palavras distintas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«raciocínio» e «razão», distinguindo as duas palavras, como está",
+     "nota": "Fiel ao impresso; o leitor vê que a tese 1 fala do ato de raciocinar e as teses 5 e 6, da faculdade.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a razão» nos dois casos",
+     "nota": "Lê mais leve e é o uso corrente da controvérsia, mas apaga uma distinção do texto."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-comissao-biblica-1905",
+ "rotulo": "Comissão Bíblica, as respostas de 1905 (São Pio X)",
+ "url": "/biblioteca/igreja-catolica/comissao-biblica-1905/",
+ "escolhas": [
+  {
+   "id": "citationes-implicitae",
+   "titulo": "«Citationes implicitas», «citatio tacita vel implicita»: como dizer em português?",
+   "ref": "título e pergunta da 1.ª resposta",
+   "contexto": "O título fala em _citationes implicitas_ e a pergunta, em _citatio tacita vel implicita_: citação feita sem dizer que se cita, de um documento que o hagiógrafo não faz seu. O Magistério temático usa «citações implícitas» no título e «tácita ou implícita» na pergunta. Hoje no texto: «citações implícitas» e «citação tácita ou implícita».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«citações implícitas» e «citação tácita ou implícita», como está",
+     "nota": "Fiel ao latim e ao termo corrente nos estudos bíblicos em português.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«citações encobertas» ou «não declaradas»",
+     "nota": "Diz mais claramente o que é, mas deixa o termo técnico do latim e da literatura."
+    }
+   ]
+  },
+  {
+   "id": "species-historiae",
+   "titulo": "«Speciem tantum historiae prae se ferre»: «apresentar uma aparência de história» ou outro modo?",
+   "ref": "dúvida da 2.ª resposta",
+   "contexto": "A dúvida pergunta se os livros históricos podem «speciem tantum historiae prae se ferre»: _prae se ferre_ é «trazer diante de si, ostentar», e _species_ é «aparência, aspecto» (não «espécie»). A resposta retoma _sub specie et forma historiae_. Hoje no texto: «apenas apresentam uma aparência de história» e «sob a aparência e a forma de história».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«apresentam uma aparência de história», como está",
+     "nota": "Mantém _species_ = «aparência» nas duas passagens.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ostentam apenas o aspecto de história»",
+     "nota": "Mais perto de _prae se ferre_, mas troca «aparência» por «aspecto» e o termo deixa de coincidir com a resposta."
+    }
+   ]
+  }
+ ]
+}

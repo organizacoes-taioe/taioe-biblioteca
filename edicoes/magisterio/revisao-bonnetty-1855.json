@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-bonnetty-1855",
+ "rotulo": "As teses subscritas por Bonnetty (Congregação do Índice, 1855)",
+ "url": "/biblioteca/igreja-catolica/bonnetty-1855/",
+ "escolhas": [
+  {
+   "id": "ratiocinatio",
+   "titulo": "Tese 2: *ratiocinatio* é «raciocínio» ou «a razão»?",
+   "ref": "«Ratiocinatio Dei existentiam, animae spiritualitatem, hominis libertatem cum certitudine probare potest» (tese 2); «Rationis usus fidem praecedit» (tese 3)",
+   "contexto": "Contra o tradicionalismo, o termo-chave é a capacidade da razão de provar com certeza. O texto usa *ratiocinatio* (o ato de raciocinar, tese 2) e *ratio* (a faculdade, teses 1 e 3). Hoje no texto: «raciocínio» e «razão», distintos, como na tese de Bautain de que a 2 é tirada.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«raciocínio» para *ratiocinatio* e «razão» para *ratio*, como está",
+     "nota": "Fiel ao impresso; só o raciocínio demonstra, e a razão é a faculdade a que a fé não se opõe.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a razão» nos dois casos",
+     "nota": "Lê mais leve, mas apaga a distinção entre o ato de provar e a faculdade."
+    }
+   ]
+  },
+  {
+   "id": "remissoes",
+   "titulo": "As remissões entre parênteses no fim de cada tese entram no texto?",
+   "ref": "«(Encycl. PP. Pii IX. 9. Nov. 1846.)», «(Prop. subscript. a. Bautainio 8. Sept. 1840)»",
+   "contexto": "As remissões (à encíclica de 1846, às proposições de Bautain, às de Bonnetty) estão no Denzinger e, com abreviaturas um pouco diferentes, nas Acta, e ligam as teses entre si; mas podem ser glosa do redator do decreto, e não parte das teses subscritas. Hoje no texto: ficam, entre parênteses, e traduzidas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Ficam, como estão",
+     "nota": "Estão nas duas edições; mostram que a 2 e a 3 são de Bautain.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Tirar, e deixar só as quatro teses",
+     "nota": "Texto mais limpo, mas se perde a ligação com Bautain e com a encíclica de Pio IX."
+    }
+   ]
+  }
+ ]
+}

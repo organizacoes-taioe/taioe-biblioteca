@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-comissao-biblica-1908",
+ "rotulo": "Comissão Bíblica, o livro de Isaías (São Pio X, 1908)",
+ "url": "/biblioteca/igreja-catolica/comissao-biblica-1908/",
+ "escolhas": [
+  {
+   "id": "vaticinia-vates",
+   "titulo": "«Vaticinia», «vates»: «profecias» e «vate», ou outro modo?",
+   "ref": "dúvidas I a III",
+   "contexto": "O texto usa _vaticinia_ (dúvidas I e II) e _propheta_ (I a III), e só na dúvida III chama o autor do «Dêutero-Isaías» de _vates_. Hoje no texto: _vaticinia_ → «profecias», _propheta_ → «profeta» e _vates_ → «vate»; assim o latim não perde a variação entre os dois termos.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«profecias», «profeta» e «vate», como está",
+     "nota": "Mantém no português a diferença que o latim faz; «vate» é termo corrente para o profeta-poeta.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«profecias» e «profeta» nos três casos",
+     "nota": "Mais simples, mas apaga a variação _propheta_ / _vates_ do impresso."
+    },
+    {
+     "id": "c",
+     "texto": "«vaticínios», «profeta» e «vate»",
+     "nota": "Mais perto do latim _vaticinia_, mas soa mais arcaico e menos usado nos estudos bíblicos."
+    }
+   ]
+  },
+  {
+   "id": "praedicta-responsa",
+   "titulo": "«Rata habuit», «publici iuris fieri mandavit»: como dizer em português?",
+   "ref": "fecho",
+   "contexto": "O fecho diz que o Papa «praedicta Responsa rata habuit ac publici iuris fieri mandavit»: expressão de chancelaria, que dá a resposta por válida e a faz de direito público. Hoje no texto: «deu por ratificadas as mencionadas respostas e mandou que se tornassem públicas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«deu por ratificadas … e mandou que se tornassem públicas», como está",
+     "nota": "Fiel ao sentido jurídico de _rata habuit_ e ao uso das outras respostas da Comissão.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«confirmou … e mandou publicá-las»",
+     "nota": "Mais curto, mas perde a nuance de «ter por válido»."
+    },
+    {
+     "id": "c",
+     "texto": "«deu por firmes … e ordenou que passassem a ser de domínio público»",
+     "nota": "Mais perto do latim literal, mas soa estranho em português."
+    }
+   ]
+  }
+ ]
+}

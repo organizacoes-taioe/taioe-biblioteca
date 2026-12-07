@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-comissao-biblica-1906",
+ "rotulo": "Comissão Bíblica, a autenticidade mosaica do Pentateuco (São Pio X, 1906)",
+ "url": "/biblioteca/igreja-catolica/comissao-biblica-1906/",
+ "escolhas": [
+  {
+   "id": "authentia",
+   "titulo": "«Authentia Mosaica»: «autenticidade mosaica» ou «autoria mosaica»?",
+   "ref": "título e dúvidas I, II e IV",
+   "contexto": "O latim fala em _authentia Mosaica_ e _integritas_ do Pentateuco. _Authentia_ aqui é a origem genuína da obra a partir de Moisés (que a Comissão, na dúvida II, não restringe ao ato de escrever com a própria mão). Hoje no texto: «autenticidade mosaica» em todo o documento.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«autenticidade mosaica», como está",
+     "nota": "Segue o latim e o termo corrente nos estudos bíblicos em português; deixa à Comissão a explicação do que a palavra abrange.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«autoria mosaica»",
+     "nota": "Mais claro para o leitor leigo, mas diz menos do que _authentia_ e esconde a distinção entre autor e redator que a dúvida II faz."
+    }
+   ]
+  },
+  {
+   "id": "afflatus",
+   "titulo": "«Sub divinae inspirationis afflatu»: «sopro» ou «influxo» da inspiração divina?",
+   "ref": "dúvidas II e III",
+   "contexto": "A expressão _sub divinae inspirationis afflatu_ aparece duas vezes (o plano da obra e as fontes). _Afflatus_ é «sopro», e a tradição portuguesa diz «sob o sopro» ou «sob a moção». Hoje no texto: «sob o sopro da inspiração divina».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sob o sopro da inspiração divina», como está",
+     "nota": "Mantém a imagem do latim e a coerência com as outras traduções do Magistério.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sob o influxo da inspiração divina»",
+     "nota": "Soa mais técnico, mas troca a imagem do latim por outra."
+    }
+   ]
+  }
+ ]
+}

@@ -741,6 +741,49 @@ DOCS = {
         'latim', 'la',
         'Denzinger, Enchiridion symbolorum, 9ª ed. (Würzburgo, 1900), n. XCII, p. 254-257', None,
         'https://archive.org/details/enchiridionsymbo00denz_0'),
+    'comissao-biblica-1906': ('Resposta da Comissão Bíblica de 1906',
+ 'A autenticidade mosaica do Pentateuco',
+ 'Resposta da Pontifícia Comissão Bíblica',
+ 'São Pio X',
+ '27 de junho de 1906',
+ 1906,
+ 'latim',
+ 'la',
+ 'ASS 39 (1906), p. 377-378',
+ None,
+ 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1906_39'),
+    'comissao-biblica-1907': ('Resposta da Comissão Bíblica de 1907',
+ 'O autor e a verdade histórica do quarto Evangelho',
+ 'Resposta da Pontifícia Comissão Bíblica',
+ 'São Pio X',
+ '29 de maio de 1907',
+ 1907,
+ 'latim',
+ 'la',
+ 'ASS 40 (1907), p. 383-384',
+ None,
+ 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1907_40'),
+    'comissao-biblica-1908': ('O livro de Isaías', 'Sobre o caráter e o autor do livro de Isaías',
+        'Resposta da Pontifícia Comissão Bíblica', 'São Pio X',
+        '29 de junho de 1908', 1908, 'latim', 'la', 'ASS 41 (1908), p. 613-614', None,
+        'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1908_41'),
+    'comissao-biblica-1911': ('O Evangelho segundo Mateus', 'Sobre o autor, a data e a verdade histórica do Evangelho segundo Mateus',
+        'Resposta da Pontifícia Comissão Bíblica', 'São Pio X',
+        '19 de junho de 1911', 1911, 'latim', 'la', 'AAS 3 (1911), p. 294-296', None,
+        'https://www.vatican.va/archive/aas/documents/AAS-03-1911-ocr.pdf'),
+    'comissao-biblica-1912': ('Respostas da Comissão Bíblica de 1912', 'Marcos e Lucas; a questão sinótica',
+        'Respostas da Pontifícia Comissão Bíblica', 'São Pio X',
+        '26 de junho de 1912', 1912, 'latim', 'la',
+        'AAS 4 (1912), p. 463-465', None,
+        'https://archive.org/details/sim_acta-apostolicae-sedis_acta-apostolicae-sedis_1912-07-01_4_12'),
+    'espiritismo-1917': ('De spiritismo', 'O espiritismo',
+        'Resposta do Santo Ofício', 'Bento XV',
+        '24 de abril de 1917', 1917, 'latim', 'la', 'AAS 9 (1917), p. 268', None,
+        None),
+    'teosofismo-1919': ('Dubium de theosophismo', 'O teosofismo',
+        'Decreto do Santo Ofício', 'Bento XV',
+        '16 de julho de 1919', 1919, 'latim', 'la', 'AAS 11 (1919), p. 317', None,
+        None),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -804,6 +847,11 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'bonnetty-1855': 'Theses contra Traditionalismum',
     'berengario': 'Iusiurandum Berengarii',
     'proposicoes-laxistas-1665': 'Propositiones damnatae ab Alexandro VII',
+    'comissao-biblica-1906': 'De Mosaica authentia Pentateuchi',
+    'comissao-biblica-1907': 'De auctore et veritate historica quarti Evangelii',
+    'comissao-biblica-1908': 'Ex Commissione de Re Biblica',
+    'comissao-biblica-1911': 'De auctore, de tempore compositionis et de historica veritate Evangelii secundum Matthaeum',
+    'comissao-biblica-1912': 'Commissio Pontificia de re Biblica',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
@@ -825,6 +873,11 @@ DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolo
     'bonnetty-1855': 'Congregação do Índice, 1855',
     'berengario': 'Sínodos romanos de 1059 e de 1079',
     'proposicoes-laxistas-1665': 'Alexandre VII, 1665 e 1666',
+    'comissao-biblica-1906': 'São Pio X, 1906',
+    'comissao-biblica-1907': 'São Pio X, 1907',
+    'comissao-biblica-1908': 'São Pio X, 1908',
+    'comissao-biblica-1911': 'São Pio X, 1911',
+    'comissao-biblica-1912': 'São Pio X, 1912',
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego', 'fr': 'francês'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -1869,6 +1922,44 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
         'O Denzinger dá só as proposições, sem o texto dos decretos. ',
         [{'nome': 'Denzinger, Enchiridion symbolorum, 9ª ed. (Würzburgo, 1900), n. XCII, p. 254-257',
           'url': 'https://archive.org/details/enchiridionsymbo00denz_0', 'nota': 'o texto de base, em fac-símile'}]),
+    'comissao-biblica-1906': ('O texto de base é o latim oficial publicado nas _Acta Sanctae Sedis_ (39, 1906, p. 377-378), lido da '
+ 'transcrição por máquina do fac-símile do Internet Archive (o site da Santa Sé não tem o texto) e conferido '
+ 'com a imagem das páginas. ',
+ [{'nome': 'Acta Sanctae Sedis 39 (1906), p. 377-378',
+   'nota': 'o texto oficial, em fac-símile',
+   'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1906_39'}]),
+    'comissao-biblica-1907': ('O texto de base é o latim oficial publicado nas _Acta Sanctae Sedis_ (40, 1907, p. 383-384), lido da '
+ 'transcrição por máquina do fac-símile do Internet Archive (o site da Santa Sé não tem o texto) e conferido '
+ 'com a imagem das páginas. ',
+ [{'nome': 'Acta Sanctae Sedis 40 (1907), p. 383-384',
+   'nota': 'o texto oficial, em fac-símile',
+   'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1907_40'}]),
+    'comissao-biblica-1908': (
+        'O texto de base é o latim oficial publicado nas _Acta Sanctae Sedis_ (41, 1908, p. 613-614), lido da '
+        'transcrição por máquina do fac-símile do Internet Archive (o site da Santa Sé não tem o texto) e conferido '
+        'com o _Enchiridion Biblicum_ (Roma, 1927). ',
+        [{'nome': 'Acta Sanctae Sedis 41 (1908), p. 613-614',
+          'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1908_41',
+          'nota': 'o texto oficial, em fac-símile'}]),
+    'comissao-biblica-1912': (
+        'O texto de base é o latim oficial publicado nas _Acta Apostolicae Sedis_ (4, 1912, p. 463-465), lido da '
+        'transcrição por máquina do fac-símile do Internet Archive (o site da Santa Sé não tem o texto) e conferido '
+        'com a imagem da página 465. ',
+        [{'nome': 'Acta Apostolicae Sedis 4 (1912), n. 12, p. 463-465',
+          'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_acta-apostolicae-sedis_1912-07-01_4_12',
+          'nota': 'o texto oficial, em fac-símile'}]),
+    'espiritismo-1917': (
+        'O texto de base é o latim oficial, publicado nas _Acta Apostolicae Sedis_ (vol. 9, 1917, p. 268), transcrito '
+        'da imagem da página no fac-símile do Internet Archive (o site da Santa Sé não tem o decreto). ',
+        [{'nome': 'Acta Apostolicae Sedis, vol. 9 (1917), p. 268',
+          'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1917-06-01_9_6',
+          'nota': 'o texto de base, em fac-símile'}]),
+    'teosofismo-1919': (
+        'O texto de base é o latim oficial, publicado nas _Acta Apostolicae Sedis_ (vol. 11, 1919, p. 317), transcrito '
+        'da imagem da página no fac-símile do Internet Archive (o site da Santa Sé não tem o decreto). ',
+        [{'nome': 'Acta Apostolicae Sedis, vol. 11 (1919), p. 317',
+          'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1919-08-01_11_9',
+          'nota': 'o texto de base, em fac-símile'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -2174,6 +2265,13 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                             'marca à margem.',
     'proposicoes-laxistas-1665': 'As proposições trazem o seu número no próprio texto (1 a 45; nos nn. 2021 a 2065 do '
                                           'Denzinger-Hünermann); por isso não há marca à margem. Os blocos são nossos.',
+    'comissao-biblica-1906': 'As quatro dúvidas (I a IV) são numeradas no próprio documento.',
+    'comissao-biblica-1907': 'As três dúvidas (I a III) são numeradas no próprio documento.',
+    'comissao-biblica-1908': 'As cinco dúvidas (I a V) são numeradas no próprio documento; não há marca à margem.',
+    'comissao-biblica-1911': 'As sete dúvidas (I a VII) são numeradas no próprio documento; não há marca à margem.',
+    'comissao-biblica-1912': 'As dúvidas têm numeração própria (I a IX e I a II), e por isso não há marca à margem.',
+    'espiritismo-1917': 'O decreto é curto e não tem numeração.',
+    'teosofismo-1919': 'O decreto é curto e não tem numeração.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -3232,6 +3330,31 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                                          'Tratam de fé, duelo, confissão, solicitação, estipêndios de Missas, homicídio, jejum, '
                                          'simonia, probabilismo e outros pontos de moral, em sentido frouxo (laxista). '
                                          'Todas foram condenadas ao menos como escandalosas.',
+    'comissao-biblica-1906': 'Respostas da Pontifícia Comissão Bíblica, de 27 de junho de 1906, aprovadas por São Pio X, sobre a '
+ 'autenticidade mosaica do Pentateuco: quatro dúvidas, cada uma com a sua resposta. A Comissão nega que os '
+ 'argumentos dos críticos permitam afirmar que Moisés não é o autor, admite que ele tenha confiado a escrita '
+ 'a outros e se serviu de fontes, e admite modificações posteriores do texto, salvo o juízo da Igreja.',
+    'comissao-biblica-1907': 'Respostas da Pontifícia Comissão Bíblica, de 29 de maio de 1907, aprovadas por São Pio X, sobre o autor e '
+ 'a verdade histórica do quarto Evangelho: três dúvidas, cada uma com a sua resposta. A Comissão afirma que '
+ 'a tradição e as razões internas atribuem o Evangelho ao Apóstolo João, e nega que os fatos e os discursos '
+ 'nele narrados sejam, no todo ou em parte, invenção doutrinal.',
+    'comissao-biblica-1908': 'Resposta da Pontifícia Comissão Bíblica, ratificada em 28 de junho de 1908 por São Pio X, '
+    'que mandou publicá-la, sobre o caráter e o autor do livro de Isaías: cinco dúvidas, cada uma com a sua resposta '
+    '(as profecias são verdadeiras profecias? o livro tem um só autor?). A todas a Comissão respondeu que não.',
+    'comissao-biblica-1911': 'Resposta da Pontifícia Comissão Bíblica, de 19 de junho de 1911, ratificada no mesmo dia por '
+    'São Pio X, que mandou publicá-la, sobre o autor, a data e a verdade histórica do Evangelho segundo Mateus: sete '
+    'dúvidas, cada uma com a sua resposta.',
+    'comissao-biblica-1912': 'Duas respostas da Pontifícia Comissão Bíblica, de 26 de junho de 1912, ratificadas por São '
+    'Pio X: sobre o autor, o tempo da composição e a verdade histórica dos Evangelhos de Marcos e de Lucas (nove '
+    'dúvidas) e sobre a questão sinótica, isto é, as relações entre os três primeiros Evangelhos (duas dúvidas).',
+    'espiritismo-1917': 'Resposta do Santo Ofício (a Suprema Sagrada Congregação), de 24 de abril de 1917, aprovada por '
+                        'Bento XV em 26 de abril, sobre a participação em sessões espíritas: se é lícito assistir a '
+                        'elas, com ou sem médium, mesmo só olhando e mesmo com protesto de não ter parte com os '
+                        'espíritos malignos. A resposta é negativa em tudo.',
+    'teosofismo-1919': 'Decreto do Santo Ofício (a Suprema Sagrada Congregação), de 16 de julho de 1919, aprovado por '
+                       'Bento XV em 17 de julho, sobre o teosofismo: se as doutrinas ditas teosóficas se conciliam com a '
+                       'doutrina católica e se é lícito filiar-se às sociedades teosóficas, assistir às suas reuniões e '
+                       'ler os seus escritos. A resposta é negativa em tudo.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -3239,7 +3362,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -3955,6 +4078,18 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                             'acento grave, _exequutioni_) foi mantida.',
     'proposicoes-laxistas-1665': 'Nenhum erro de impressão exigiu correção. O texto segue o Denzinger, sem as notas '
                                           'dele e sem os decretos em que as proposições foram condenadas. ',
+    'comissao-biblica-1906': 'Os erros da leitura por máquina («Negatzve», «Ecclestae tudzcio», «lunii», «I,») foram corrigidos, e '
+ 'nenhum muda o sentido.',
+    'comissao-biblica-1907': 'Os erros da leitura por máquina («Dubtum Jf.», «Liblica», as letras a) a d), o número da segunda dúvida) '
+ 'foram corrigidos, e nenhum muda o sentido.',
+    'comissao-biblica-1908': 'Os erros da leitura por máquina («Dubtum», «kesp.», «lunii», «Futcranus», «Actzs») '
+    'foram corrigidos, e nenhum muda o sentido.',
+    'comissao-biblica-1911': 'O texto foi conferido com a edição oficial da Comissão, o _Enchiridion Biblicum_ (Roma, 1927) e com a '
+    'transcrição independente do fac-símile do Internet Archive; não foi preciso corrigir nada no texto de base.',
+    'comissao-biblica-1912': 'Os erros da leitura por máquina («ila», «widerunt», «Ganticum», «Futcranus», os numerais e '
+    'o sinal do selo) foram corrigidos, e nenhum muda o sentido.',
+    'espiritismo-1917': 'O texto foi conferido com a imagem da página impressa das _Acta_; não houve erro a corrigir.',
+    'teosofismo-1919': 'O texto foi conferido com a imagem da página impressa das _Acta_; não houve erro a corrigir.',
 }
 
 
@@ -4101,6 +4236,13 @@ FACSIMILE = {
     'ad-sanctam-beati-petri': 'https://archive.org/details/bullarumdiplomat16cath',
     'regiminis-apostolici': 'https://archive.org/details/bullarumdiplomat17cath',
     'proposicoes-laxistas-1665': 'https://archive.org/details/enchiridionsymbo00denz_0',
+    'comissao-biblica-1906': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1906_39',
+    'comissao-biblica-1907': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1907_40',
+    'comissao-biblica-1908': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1908_41',
+    'comissao-biblica-1911': 'https://archive.org/details/sim_acta-apostolicae-sedis_1911-06-26_3_8',
+    'comissao-biblica-1912': 'https://archive.org/details/sim_acta-apostolicae-sedis_acta-apostolicae-sedis_1912-07-01_4_12',
+    'espiritismo-1917': 'https://archive.org/details/sim_acta-apostolicae-sedis_1917-06-01_9_6',
+    'teosofismo-1919': 'https://archive.org/details/sim_acta-apostolicae-sedis_1919-08-01_11_9',
 }
 
 

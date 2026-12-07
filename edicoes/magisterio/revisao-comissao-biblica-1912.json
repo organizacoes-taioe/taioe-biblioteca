@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-comissao-biblica-1912",
+ "rotulo": "Comissão Bíblica, Marcos e Lucas e a questão sinótica (São Pio X, 1912)",
+ "url": "/biblioteca/igreja-catolica/comissao-biblica-1912/",
+ "escolhas": [
+  {
+   "id": "sermones-domini",
+   "titulo": "Dúvida II: «collectio sermonum Domini»: «ditos» ou «discursos» do Senhor?",
+   "ref": "dúvida II da questão sinótica",
+   "contexto": "A «coleção chamada dos _sermones_ do Senhor» é a fonte hoje dita «Q». _Sermo_ pode ser «palavra, dito» ou «discurso». Hoje no texto: «coleção chamada dos ditos do Senhor».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ditos do Senhor», como está",
+     "nota": "Cobre palavras soltas e discursos, como a hipótese a entende.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«discursos do Senhor»",
+     "nota": "Mais literal, mas restringe a coleção a grandes falas."
+    }
+   ]
+  },
+  {
+   "id": "graphice",
+   "titulo": "Dúvida IX: «accurate et quasi graphice enarrantur»: «como num quadro» ou «vividamente»?",
+   "ref": "dúvida IX",
+   "contexto": "O advérbio _graphice_ (do grego, «ao modo de quem desenha ou escreve») diz que Marcos narra os fatos com exatidão e de forma pitoresca, quase pintada. Hoje no texto: «com exatidão e quase como num quadro».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«quase como num quadro», como está",
+     "nota": "Guarda a imagem de pintura do grego.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«com exatidão e quase de modo vívido»",
+     "nota": "Mais natural em português, mas perde a imagem do desenho."
+    }
+   ]
+  }
+ ]
+}

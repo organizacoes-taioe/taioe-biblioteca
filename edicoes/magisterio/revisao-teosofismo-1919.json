@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-teosofismo-1919",
+ "rotulo": "Santo Ofício: o teosofismo (1919)",
+ "url": "/biblioteca/igreja-catolica/teosofismo-1919/",
+ "escolhas": [
+  {
+   "id": "nomen-dare",
+   "titulo": "«nomen dare societatibus»: «dar o nome» ou «filiar-se»?",
+   "ref": "«an liceat nomen dare societatibus theosophicis»",
+   "contexto": "A fórmula latina é inscrever o nome numa sociedade, isto é, tornar-se membro. «Dar o nome» é calco literal, e entendido em português; «filiar-se» é mais corrente. Hoje no texto: «dar o nome às sociedades teosóficas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«dar o nome às sociedades teosóficas», como está",
+     "nota": "Fiel à fórmula do latim, e inteligível pelo contexto (reuniões e leitura vêm depois).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«filiar-se às sociedades teosóficas»",
+     "nota": "Mais fluente, mas troca a expressão do documento por uma interpretação."
+    }
+   ]
+  },
+  {
+   "id": "scripta",
+   "titulo": "«ephemerides, diaria»: «periódicos, jornais» ou «revistas, jornais»?",
+   "ref": "«ipsarumque libros, ephemerides, diaria, scripta legere»",
+   "contexto": "Ephemerides são as publicações periódicas (revistas), diaria os jornais diários. A ordem e a gradação do latim vão de livros a escritos em geral. Hoje no texto: «livros, periódicos, jornais e escritos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«periódicos, jornais», como está",
+     "nota": "Cobre as duas palavras sem fixar o tipo de publicação.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«revistas, jornais»",
+     "nota": "Mais usual hoje, mas mais restrito do que ephemerides."
+    }
+   ]
+  }
+ ]
+}

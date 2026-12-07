@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-eximiam-tuam",
+ "rotulo": "Pio IX, Eximiam tuam (1857)",
+ "url": "/biblioteca/igreja-catolica/eximiam-tuam/",
+ "escolhas": [
+  {
+   "id": "forma-do-corpo",
+   "titulo": "«vera per se, atque immediata corporis forma»: «por si mesma» liga-se a «verdadeira» ou a «forma»?",
+   "ref": "Parágrafo 3: «ut anima eaque rationalis sit vera per se, atque immediata corporis forma» (a doutrina de Günther sobre a alma e o corpo)",
+   "contexto": "A frase retoma a definição de Viena (1312): a alma racional é «por si e essencialmente» forma do corpo. Em latim, *per se* pode ir com *vera* («verdadeira por si», isto é, por sua natureza) ou com *forma* («forma por si mesma»); *immediata* acompanha *forma*. Hoje no texto: «é por si mesma a verdadeira e imediata forma do corpo», com *per se* sobre toda a expressão.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«é por si mesma a verdadeira e imediata forma do corpo», como está",
+     "nota": "Lê *per se* como a alma sendo forma por si mesma, sem intermediário (a ideia de Viena), e mantém o ritmo do latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«é verdadeira forma do corpo, por si e imediatamente»",
+     "nota": "Separa *per se* e *immediata* como dois advérbios de modo; mais explícito, mas afasta-se da ordem do original."
+    }
+   ]
+  },
+  {
+   "id": "notas-do-editor",
+   "titulo": "As remissões do editor às proposições do Syllabus: ficam fora ou entram?",
+   "ref": "Rodapés do volume romano: «Huc refertur Syllabi Propositio 14» (p. 165) e as indicações das proposições 8, 9 e 13",
+   "contexto": "O volume romano (a coletânea que serve de base ao *Syllabus*) põe, ao pé desta carta, chamadas que dizem a que proposição do *Syllabus* ela serve de fonte. Não são do documento, mas ajudam o leitor a ligar a carta ao *Syllabus* (que já está na Biblioteca, em *Quanta Cura*). Hoje no texto: só as duas notas do próprio documento (2Tm e *Cidade de Deus*); as remissões ficam fora, como nas outras traduções do Magistério.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Ficam fora, como está",
+     "nota": "Segue a regra das CONVENCOES (só as notas do documento) e não mistura a voz do editor de 1865 com a do Papa.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Entram, como notas do editor, marcadas como tais",
+     "nota": "Dão ao leitor o elo com o Syllabus, mas abrem uma exceção à regra e passam a depender da numeração do volume romano."
+    }
+   ]
+  }
+ ]
+}

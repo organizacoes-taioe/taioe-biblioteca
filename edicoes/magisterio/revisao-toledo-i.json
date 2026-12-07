@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-toledo-i",
+ "rotulo": "Concílio de Toledo I (400)",
+ "url": "/biblioteca/igreja-catolica/toledo-i/",
+ "escolhas": [
+  {
+   "id": "redacao-longa",
+   "titulo": "A regra de fé: a redação longa de Mansi, com «do Pai e do Filho», ou a forma curta de 400?",
+   "ref": "«…Spiritum quoque paracletum esse, qui nec Pater sit ipse, nec Filius, sed a Patre Filioque procedens»: «…o Espírito Paráclito, o qual não é nem o Pai nem o Filho, mas procede do Pai e do Filho»",
+   "contexto": "Mansi imprime a regra com o *Filioque* e dezoito anátemas, na redação ligada à carta de Leão Magno e ao ano de 447; o Denzinger moderno (188-208) e o Magistério temático seguem a forma curta de 400, sem o *Filioque* (e há manuscritos que omitem a frase inteira). O texto longo é o que as edições antigas, em domínio público, trazem como «Concílio de Toledo I». Hoje no texto: a redação de Mansi, traduzida inteira, com o recorte dito nas notas e na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "A redação longa de Mansi, como está",
+     "nota": "Fiel à edição de base e ao que se encontra nos concílios antigos; a página avisa que é a forma ligada a 447.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Trocar pela forma curta de 400, sem o Filioque",
+     "nota": "Seria o texto que o DH moderno dá, mas ele só existe em edição crítica recente, e não em fac-símile de domínio público."
+    }
+   ]
+  },
+  {
+   "id": "dei-parem",
+   "titulo": "Profissão, fim: a alma «nem substância divina nem igual a Deus» (*parem*) ou «nem parte de Deus» (*partem*)?",
+   "ref": "«animam autem hominis non divinam esse substantiam aut Dei parem, sed creaturam dicimus divina voluntate creatam»: «a alma do homem não é substância divina nem igual a Deus, mas criatura, criada por vontade divina»",
+   "contexto": "Mansi e Hahn (1842) imprimem *Dei parem* («igual a Deus»). A *Hispana*, citada por Künstle (1900), e o *Libellus* atribuído a Agostinho trazem *Dei partem* («parte de Deus»), que combina com o anátema XI («a alma humana, porção de Deus»). *Parem* dá sentido (a criatura não é igual a Deus), mas pode ser erro de cópia de *partem*. Hoje no texto: «igual a Deus», a leitura de Mansi.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«nem igual a Deus» (*parem*), como Mansi, como está",
+     "nota": "Mantém o texto de base sem emenda; a variante fica dita nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«nem parte de Deus» (*partem*), como a Hispana",
+     "nota": "Combina com o anátema XI e com a doutrina contra a emanação da alma, mas emenda a edição de base."
+    }
+   ]
+  }
+ ]
+}

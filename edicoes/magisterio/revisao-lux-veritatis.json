@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-lux-veritatis",
+ "rotulo": "Lux Veritatis (Pio XI, 1931)",
+ "url": "/biblioteca/igreja-catolica/lux-veritatis/",
+ "escolhas": [
+  {
+   "id": "deipara",
+   "titulo": "Na parte III, _Deipara, seu Theotocos_ fica «Deípara, ou Theotocos»?",
+   "ref": "Parte III",
+   "contexto": "Ao concluir que Maria não é só mãe de Cristo homem, o papa nomeia o título: _Deipara, seu Theotocos_. Hoje no texto: «não só Mãe de Cristo homem, mas Deípara, ou Theotocos». Nos demais lugares (_Dei Genitrix_, _Dei Mater_, _Dei Parens_, _Deipara Virgo_) o texto diz «Mãe de Deus», como em _Éfeso_, _Calcedônia_ e _Ineffabilis Deus_.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Deípara, ou Theotocos», como está",
+     "nota": "Guarda os dois títulos como títulos, em português e em grego, que é o que o papa nomeia; Θεοτόκος traduzido seria só «Mãe de Deus» outra vez.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Mãe de Deus (em grego, Theotocos)»",
+     "nota": "Uniforme com o resto do texto, mas a frase passa a repetir «Mãe de Deus» logo depois de «Mãe de Cristo homem»."
+    }
+   ]
+  },
+  {
+   "id": "novatores",
+   "titulo": "_Novatores_, os cristãos separados que o papa critica na parte III, fica «Inovadores»?",
+   "ref": "Parte III",
+   "contexto": "O papa diz _Novatores atque acatholici_ e fala de _Novatores_ que hoje reconhecem melhor a dignidade de Maria. O termo latino é «os que trazem novidades» (do mesmo radical de _novitas_, a «novidade» de Nestório). Hoje no texto: «Inovadores».  _Acatholici_, na mesma frase, é «acatólicos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Inovadores», como está",
+     "nota": "Literal; guarda o laço com a «novidade» de Nestório e o tom do papa, sem nomear confissões.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Reformadores»",
+     "nota": "Mais comum em português para os protestantes, mas o latim não diz _Reformatores_ e o texto fala de gente de hoje, não só do século XVI."
+    }
+   ]
+  }
+ ]
+}

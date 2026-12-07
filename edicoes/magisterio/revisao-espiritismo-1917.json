@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-espiritismo-1917",
+ "rotulo": "Santo Ofício: o espiritismo (1917)",
+ "url": "/biblioteca/igreja-catolica/espiritismo-1917/",
+ "escolhas": [
+  {
+   "id": "adsistere",
+   "titulo": "«adsistere»: o que se proíbe é «assistir» ou «participar»?",
+   "ref": "«An liceat … locutionibus aut manifestationibus spiritisticis quibuscumque adsistere … sive interrogando animas aut spiritus, sive audiendo responsa, sive tantum aspiciendo»",
+   "contexto": "O verbo latino cobre estar presente e tomar parte: o decreto o desdobra em três modos (interrogar, ouvir, apenas olhar), e o último é só presença de espectador. «Assistir» em português também tem dois sentidos (comparecer; prestar ajuda), mas aqui só o primeiro cabe, e o desdobramento o deixa claro. Hoje no texto: «assistir a quaisquer colóquios ou manifestações espíritas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«assistir a», como está",
+     "nota": "Mantém a amplitude do verbo, de presença que vai até a participação; os três modos do decreto especificam o alcance.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«tomar parte em»",
+     "nota": "Mais claro quanto à participação, mas deixaria de fora o «apenas olhando», que o decreto inclui expressamente."
+    }
+   ]
+  }
+ ]
+}

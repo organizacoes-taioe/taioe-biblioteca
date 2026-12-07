@@ -382,6 +382,22 @@ Documentos do DH, sobretudo curtos. Branch `pedido-berengario`, brief em `/mnt/a
 | *Regiminis apostolici* | Alexandre VII | 1665 | latim | ~0,7 mil | pronto (*Bullarium* de Turim 17) |
 | 45 proposições laxistas | Alexandre VII (Santo Ofício) | 1665–1666 | latim | ~0,9 mil | pronto (Denzinger 1900) |
 
+## Pedidos de 07/12 (lote 10)
+
+Respostas da Comissão Bíblica e decretos curtos do Santo Ofício. Branch `pedido-comissao-1906`, brief em
+`/mnt/arquivos/claude-tmp/magisterio-0712h/`. *Super soliditate* e Sínodo de Constantinopla 448 ficaram para outro
+lote (reserva no `../../../anexos/sugestoes-pesquisa.md`).
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| A autenticidade mosaica do Pentateuco | Pontifícia Comissão Bíblica | 1906 | latim | ~0,5 mil | pronto (ASS 39) |
+| O autor e a verdade histórica do Evangelho de João | Pontifícia Comissão Bíblica | 1907 | latim | ~0,5 mil | pronto (ASS 40) |
+| O caráter e o autor do livro de Isaías | Pontifícia Comissão Bíblica | 1908 | latim | ~0,4 mil | pronto (ASS 41 + *Enchiridion Biblicum* 1927) |
+| O Evangelho de Mateus | Pontifícia Comissão Bíblica | 1911 | latim | ~0,7 mil | pronto (AAS 3 + *Enchiridion Biblicum*) |
+| Marcos, Lucas e a questão sinótica | Pontifícia Comissão Bíblica | 1912 | latim | — | pronto (AAS 4) |
+| O espiritismo | Santo Ofício | 1917 | latim | ~0,2 mil | pronto (AAS 9) |
+| O teosofismo | Santo Ofício | 1919 | latim | ~0,1 mil | pronto (AAS 11) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

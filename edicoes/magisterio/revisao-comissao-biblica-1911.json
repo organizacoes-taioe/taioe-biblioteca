@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-comissao-biblica-1911",
+ "rotulo": "Comissão Bíblica, o Evangelho segundo Mateus (São Pio X, 1911)",
+ "url": "/biblioteca/igreja-catolica/comissao-biblica-1911/",
+ "escolhas": [
+  {
+   "id": "sermo-patrius",
+   "titulo": "«Patrio sermone»: «língua pátria» ou outro modo?",
+   "ref": "dúvidas II e V",
+   "contexto": "O texto diz que Mateus escreveu «patrio sermone a Iudaeis palaestinensibus tunc usitato», sem nomear o aramaico ou o hebraico. A tradução tem de dizer a mesma coisa e não mais. Hoje no texto: «na língua pátria então usada pelos judeus palestinenses».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«língua pátria», como está",
+     "nota": "Fiel ao latim, que não escolhe entre hebraico e aramaico.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«língua materna»",
+     "nota": "Soa mais natural, mas muda o termo: _patrius_ é o dos pais, o da pátria."
+    },
+    {
+     "id": "c",
+     "texto": "«aramaico»",
+     "nota": "Resolve a dúvida do leitor, mas acrescenta o que o texto deixou em aberto."
+    }
+   ]
+  },
+  {
+   "id": "adultior-ecclesiae-status",
+   "titulo": "«Adultioris Ecclesiae status»: como dizer em português?",
+   "ref": "dúvida VI",
+   "contexto": "A dúvida VI fala da alteração das narrações «sub influxu prophetiarum Veteris Testamenti et adultioris Ecclesiae status». _Adultior_ é o comparativo de _adultus_, «adulto, crescido». Hoje no texto: «do estado mais adulto da Igreja».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«estado mais adulto da Igreja», como está",
+     "nota": "Conserva a imagem do latim (a Igreja que cresceu).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«estado mais desenvolvido da Igreja»",
+     "nota": "Mais comum em português, mas troca a imagem pela ideia."
+    },
+    {
+     "id": "c",
+     "texto": "«estado mais maduro da Igreja»",
+     "nota": "Também comum, mas acrescenta a ideia de maturidade, que o latim não diz."
+    }
+   ]
+  }
+ ]
+}

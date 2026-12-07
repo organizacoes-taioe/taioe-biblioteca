@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-comissao-biblica-1907",
+ "rotulo": "Comissão Bíblica, o autor e a verdade histórica do quarto Evangelho (São Pio X, 1907)",
+ "url": "/biblioteca/igreja-catolica/comissao-biblica-1907/",
+ "escolhas": [
+  {
+   "id": "sermones",
+   "titulo": "«Sermones Domini»: «discursos» ou «palavras» do Senhor?",
+   "ref": "dúvida III",
+   "contexto": "A dúvida III opõe os _facta_ aos _sermones_ do Senhor no quarto Evangelho e nega que sejam _compositiones theologicas scriptoris_. _Sermo_ cobre desde a fala curta até o discurso longo. Hoje no texto: «discursos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«discursos», como está",
+     "nota": "Convém às longas falas de Jesus em João; evita «sermões», que soaria a pregação.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«palavras»",
+     "nota": "Mais perto do sentido amplo de _sermo_, mas perde o contraste com «fatos» e com «composições» da própria dúvida."
+    }
+   ]
+  },
+  {
+   "id": "conficta",
+   "titulo": "«Facta… conficta»: «inventados» ou «forjados»?",
+   "ref": "dúvida III",
+   "contexto": "A dúvida III pergunta se os fatos narrados são _totaliter vel ex parte conficta_ para serem alegorias ou símbolos doutrinais. _Conficta_ é «fabricados, inventados». Hoje no texto: «inventados».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«inventados», como está",
+     "nota": "Diz o que a Comissão exclui: fatos sem existência real, criados com fim doutrinal.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«forjados»",
+     "nota": "Mais perto do latim, mas soa a falsificação e carrega uma intenção que a dúvida não afirma."
+    }
+   ]
+  }
+ ]
+}

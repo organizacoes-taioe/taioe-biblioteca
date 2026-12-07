@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-militantis-ecclesiae",
+ "rotulo": "Militantis Ecclesiae (Leão XIII, 1897)",
+ "url": "/biblioteca/igreja-catolica/militantis-ecclesiae/",
+ "escolhas": [
+  {
+   "id": "humanitas",
+   "titulo": "«Humanitas» (§§ 3, 10, 11) é «cultura», «civilização» ou «humanismo»?",
+   "ref": "§§ 3, 10 e 11",
+   "contexto": "O Papa usa *humanitas* três vezes: «humanitas omnis nova in dies incrementa susciperet», «celerior quidam ad omnem humanitatem cursus» e «a cultu humanitatis nullatenus abhorrere» (e «gentes quae prae ceteris humanitate commendantur»). Pode ser o cultivo das letras e das artes, ou o progresso geral da civilização. Hoje no texto: «toda a cultura recebesse novos acréscimos a cada dia», «um avanço mais rápido em toda espécie de cultura», «não repugna de modo algum à cultura humana».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«cultura», como está",
+     "nota": "Cobre letras, artes e ciências, que é o que o contexto (escolas, doutrina, erudição) pede.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«civilização»",
+     "nota": "Mais amplo (costumes, instituições); soa mais moderno e menos ligado ao ensino."
+    }
+   ]
+  },
+  {
+   "id": "insipientibus",
+   "titulo": "Em «Sapientibus autem debitores sumus non minus quam insipientibus» (Rm 1,14), «insipientibus» é «ignorantes» ou «insensatos»?",
+   "ref": "§ 11",
+   "contexto": "O Papa cita Paulo para dizer que se deve estar na linha de batalha com os sábios e levantar os que vacilam. A Vulgata tem *sapientibus et insipientibus*, o grego *σοφοῖς τε καὶ ἀνοήτοις*; o latim vai em itálico. O site tem a forma errada *insipientem*; a imagem das *Acta* tem *insipientibus*. Hoje no texto: «Ora, aos sábios somos devedores não menos que aos ignorantes, de modo que devemos estar com aqueles na linha de batalha e levantar e firmar estes, que vacilam.»",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«aos ignorantes», como está",
+     "nota": "É a leitura corrente de Rm 1,14 e combina com o contexto («que vacilam»): são os que não têm instrução.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«aos insensatos»",
+     "nota": "Mais próximo de *insipientes*, mas dá ao trecho um tom de censura que o Papa não tem."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-nostis-et-nobiscum",
+ "rotulo": "Nostis et Nobiscum (Pio IX, 1849)",
+ "url": "/biblioteca/igreja-catolica/nostis-et-nobiscum/",
+ "escolhas": [
+  {
+   "id": "societates-communiones",
+   "titulo": "*Novas societates et communiones*: «novas sociedades e comunidades» ou outro par?",
+   "ref": "§ 25: «Non enim datum hominibus est, novas stabilire societates et communiones naturali humanarum rerum conditioni adversantes»",
+   "contexto": "É a frase em que o Papa dá a razão contra o _Socialismo_ e o _Communismo_ dos sistemas que acaba de nomear: ninguém pode instituir novas «societates et communiones» contrárias à condição natural das coisas humanas. *Communio* é também «comunhão» (de bens, de vida), e o par ecoa o nome do _Communismus_; o português tem «comunidades» (neutro, hoje de sentido amplo) e «comunhões» (que soa a Eucaristia). Hoje no texto: «novas sociedades e comunidades».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«novas sociedades e comunidades», como está",
+     "nota": "Claro para o leitor de hoje e sem o ruído eucarístico; perde o eco de «comunhão de bens» que o latim sugere.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«novas sociedades e comunhões»",
+     "nota": "Mais literal e guarda o eco do comunismo, mas «comunhões» soa a sacramento e estranha."
+    },
+    {
+     "id": "c",
+     "texto": "«novas sociedades e comunhões de bens»",
+     "nota": "Deixa o eco claro, mas acrescenta ao texto «de bens», que o Papa não escreveu."
+    }
+   ]
+  },
+  {
+   "id": "conventicula",
+   "titulo": "*Protestantium placita et conventicula*: «conventículos» ou «assembleias» dos Protestantes?",
+   "ref": "§ 3 e § 6: «a doutrinas e conventículos dos Protestantes»",
+   "contexto": "*Conventiculum* é, no latim eclesiástico, a pequena reunião de seita, muitas vezes clandestina, com tom de desprezo (os «conventículos» dos hereges); aqui o Papa o junta a *placita* (as doutrinas, «o que lhes agrada»), e os dois termos aparecem no § 3 e, repetidos, no § 6. A palavra portuguesa «conventículo» tem o mesmo tom, mas hoje soa arcaica ou ofensiva a leitores protestantes. Hoje no texto: «conventículos», que guarda o desprezo do latim.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«doutrinas e conventículos dos Protestantes», como está",
+     "nota": "Fiel ao registro polêmico do original, que é de 1849 e deve ser lido como tal; é a palavra que o português tem para *conventicula*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«doutrinas e reuniões (ou assembleias) dos Protestantes»",
+     "nota": "Neutro e claro para o leitor de hoje, mas tira do texto o juízo que o Papa faz ao escolher a palavra."
+    }
+   ]
+  }
+ ]
+}

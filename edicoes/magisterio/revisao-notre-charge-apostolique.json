@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-notre-charge-apostolique",
+ "rotulo": "Notre charge apostolique (São Pio X, 1910)",
+ "url": "/biblioteca/igreja-catolica/notre-charge-apostolique/",
+ "escolhas": [
+  {
+   "id": "nome-sillon",
+   "titulo": "O nome do movimento: manter «_Sillon_» e «sillonistas» ou traduzir por «Sulco»?",
+   "ref": "«as teorias do _Sillon_», «os chefes do _Sillon_», «o sillonista»; e, no § final, «tracer modestement leur sillon» (traçar o seu sulco)",
+   "contexto": "_Le Sillon_ (o sulco) é o nome próprio do movimento de Marc Sangnier, e a carta usa também a palavra comum _sillon_ numa passagem sobre os humildes («tracer modestement leur sillon»). As AAS imprimem o nome do movimento em itálico e a palavra comum em romano, o que separa os dois usos. Hoje no texto: _Sillon_ e «sillonistas» ficam em francês (como o português corrente da história da Igreja), e só a palavra comum é traduzida («o seu sulco»).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter «_Sillon_» e «sillonistas», como está",
+     "nota": "É a forma da historiografia e dos documentos em português; o itálico da impressão distingue o nome da palavra comum («sulco»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Traduzir: «o _Sulco_» e «sulquistas»",
+     "nota": "Dá ao leitor o jogo com o sentido de «sulco», mas é forma que ninguém usa e desfaz o nome próprio do movimento."
+    }
+   ]
+  },
+  {
+   "id": "cite-cidade",
+   "titulo": "«Cité» (a cidade futura, a cidade cristã): traduzir por «cidade» ou por «Estado»/«sociedade»?",
+   "ref": "«la cité future», «la cité chrétienne», «la cité catholique», «on ne bâtira pas la cité autrement que Dieu ne l'a bâtie»; e «bene constitutae civitatis» na citação de Leão XIII",
+   "contexto": "A carta usa _cité_ para o ideal social, o que o _Sillon_ constrói e o que a Igreja já construiu («la cité chrétienne»). A tabela das CONVENCOES dá _civitas_ como «Estado», ou «cidade» quando o texto fala da cidade; aqui o sentido não é o do aparelho político, mas o da comunidade ordenada, e a imagem de edificar e de ter bases pede «cidade». Hoje no texto: «cidade» em todo lugar, inclusive em «cidade bem constituída» (a citação de Leão XIII, cujo latim é _civitas_).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Cidade» em todo o texto, como está",
+     "nota": "Mantém a metáfora de edificar a cidade (Agostinho, civitas Dei) e a unidade do termo na carta toda.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Sociedade» ou «Estado», conforme o caso",
+     "nota": "Segue a tabela ao pé da letra, mas perde a imagem da construção e confunde com _société_, que a carta também usa."
+    }
+   ]
+  }
+ ]
+}

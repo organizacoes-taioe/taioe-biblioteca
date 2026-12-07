@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ad-salutem",
+ "rotulo": "Pio XI, Ad Salutem Humani (1930)",
+ "url": "/biblioteca/igreja-catolica/ad-salutem/",
+ "escolhas": [
+  {
+   "id": "obsequitur",
+   "titulo": "«Quisquis Ecclesiae obsequitur»: quem derrama o óleo e o vinho, o fiel que obedece ou quem serve à Igreja?",
+   "ref": "«Iamvero quisquis Ecclesiae obsequitur, quae ab divino Sponso caelestis gratiae divitias per sacramenta potissimum conciliandas accepit, is, boni instar Samaritani, in vulnera filiorum Adam oleum et vinum infundit»",
+   "contexto": "O verbo *obsequi* pode ser «obedecer» ou «prestar serviço». Como quem derrama óleo e vinho (os sacramentos) é o ministro, e o parágrafo seguinte fala dos «ministros de Cristo», lemos «serve à Igreja». Hoje no texto: «todo aquele que serve à Igreja».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«todo aquele que serve à Igreja», como está",
+     "nota": "Combina com o ministro que age como bom Samaritano e com o que vem depois.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«todo aquele que obedece à Igreja»",
+     "nota": "É o sentido mais comum do verbo, mas o fiel que obedece não derrama óleo e vinho nas feridas."
+    }
+   ]
+  },
+  {
+   "id": "infirmis-servavit",
+   "titulo": "Citação de Agostinho: «qui infirmis servavit, ut…» (De correptione et gratia): «reservou aos fracos esse dom» ou «preservou os fracos»?",
+   "ref": "«qui infirmis servavit, ut ipso donante invictissime quod bonum est vellent, et hoc deserere invictissime nollent»",
+   "contexto": "O trecho é curto e sem objeto expresso (*servavit* com dativo *infirmis*); o contexto é o dom da perseverança. Hoje no texto: «reservou aos fracos esse dom, para que, por sua dádiva, quisessem invictissimamente o que é bom…», com «esse dom» entendido do contexto.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«reservou aos fracos esse dom», como está",
+     "nota": "Mantém o dativo e lê o objeto implícito pelo contexto do dom.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«preservou os fracos»",
+     "nota": "Mais literal quanto ao verbo, mas faz do dativo um acusativo."
+    }
+   ]
+  }
+ ]
+}

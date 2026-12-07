@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-arles-473",
+ "rotulo": "Concílio de Arles (c. 473)",
+ "url": "/biblioteca/igreja-catolica/arles-473/",
+ "escolhas": [
+  {
+   "id": "ignes-et-inferna",
+   "titulo": "Entra a condenação de quem diz «que não há fogos nem infernos» (*ignes et inferna non esse*)?",
+   "ref": "Último dos erros condenados: «Que diz que não há fogos nem infernos. Tudo isso condeno como ímpio e cheio de sacrilégios.»",
+   "contexto": "A edição crítica de Engelbrecht (CSEL 21) tem a frase, apoiada nos códices de São Galo e H; o códice de Paris, o mais curto, e a edição de Sirmond (1629, que Mansi repete) a omitem, e a lista termina em «os patriarcas… no paraíso». A frase combina com o fim da carta, onde Lúcido professa «os fogos eternos e as chamas infernais». O Magistério temático também a traz. Hoje no texto: com a frase.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Com a frase, como está",
+     "nota": "É a leitura da edição crítica e a que o temático dá; fecha a lista com o inferno e prepara a profissão final.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Sem a frase (Sirmond e o códice de Paris)",
+     "nota": "Segue a edição antiga e o manuscrito mais curto; a lista fica com oito erros, e o «tudo isso condeno» fecha com os patriarcas."
+    }
+   ]
+  },
+  {
+   "id": "ex-omnibus",
+   "titulo": "Sobre os gentios: «porque todos perderam *de todo* o livre-arbítrio no primeiro pai» (*ex omnibus*) ou de outro modo?",
+   "ref": "«nenhum dos gentios foi salvo… pela lei da natureza, porque todos perderam de todo o livre-arbítrio no primeiro pai»",
+   "contexto": "O latim de Engelbrecht é *quod liberum arbitrium ex omnibus in primo parente perdiderint*. O editor entende *ex omnibus* como *ex toto* («de todo», como na primeira cláusula, *ex toto arbitrium voluntatis extinctum*); o códice de Paris e Sirmond não têm *ex omnibus* («porque perderam o livre-arbítrio no primeiro pai»), e Mommsen e Krusch conjecturam *eis omnibus… perierit* («o livre-arbítrio se perdeu para todos eles»). O sentido vai de «perda total» a «perda geral». Hoje no texto: «todos perderam de todo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«todos perderam de todo o livre-arbítrio», como está",
+     "nota": "Segue Engelbrecht e o paralelo com a primeira cláusula; é o erro que a carta rejeita (a perda total do livre-arbítrio por todos).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«porque perderam o livre-arbítrio no primeiro pai», sem *ex omnibus*",
+     "nota": "A leitura mais curta (Paris, Sirmond); fica sem o «de todo», e a frase diz só que a perda se deu em Adão."
+    },
+    {
+     "id": "c",
+     "texto": "«porque o livre-arbítrio se perdeu para todos eles no primeiro pai» (conjetura de Mommsen e Krusch)",
+     "nota": "Tira o «de todo» e põe o peso em «todos»; é emenda de editor, que o texto impresso não traz."
+    }
+   ]
+  }
+ ]
+}

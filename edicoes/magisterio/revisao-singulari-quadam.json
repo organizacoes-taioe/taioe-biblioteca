@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-singulari-quadam",
+ "rotulo": "Singulari quadam (Pio IX, 1854)",
+ "url": "/biblioteca/igreja-catolica/singulari-quadam/",
+ "escolhas": [
+  {
+   "id": "culpa-neste-ponto",
+   "titulo": "«nulla ipsos obstringi huiusce rei culpa»: «não ficam sujeitos a culpa alguma neste ponto» ou «não são culpados dessa ignorância»?",
+   "ref": "«…qui verae religionis ignorantia laborent, si ea sit invincibilis, nulla ipsos obstringi huiusce rei culpa ante oculos Domini»: «…os que padecem ignorância da verdadeira religião, se essa ignorância é invencível, não ficam por isso sujeitos a culpa alguma neste ponto diante dos olhos do Senhor»",
+   "contexto": "É a passagem doutrinal central da alocução (a «ignorância invencível»). *Huiusce rei* limita a isenção de culpa a este ponto, a ignorância da religião verdadeira: não declara inocente a pessoa em tudo, nem diz que ela se salva por essa ignorância; e o Papa recusa logo em seguida assinalar os limites de tal ignorância. Hoje no texto: «culpa alguma neste ponto», com a restrição do latim.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«não ficam sujeitos a culpa alguma neste ponto», como está",
+     "nota": "Guarda o *huiusce rei* e a gradação de *obstringi culpa* (estar preso à culpa); o leitor vê que a isenção vale só quanto à ignorância.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«não são culpados dessa ignorância»",
+     "nota": "Mais corrido em português, mas perde o *ante oculos Domini* e a ideia de vínculo de culpa, e pode soar como juízo sobre a pessoa inteira."
+    }
+   ]
+  },
+  {
+   "id": "immortaliter",
+   "titulo": "«Immortaliter quidem gaudemus»: «alegramo-Nos imensamente» ou «alegramo-Nos com alegria imortal»?",
+   "ref": "«Immortaliter quidem gaudemus catholicum Clerum nihil praetermittere…»: «Alegramo-Nos imensamente de que o clero católico nada omita…»",
+   "contexto": "*Immortaliter*, «imortalmente», é um advérbio raro, aqui reforço do afeto, como em «graças imortais». As duas edições conferidas o têm. Pode ter o sentido de «sem medida» ou o de «para sempre». Hoje no texto: «imensamente».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«imensamente», como está",
+     "nota": "Lê o advérbio como reforço, que é o uso comum em latim eclesiástico; não prende o Papa a uma eternidade que o contexto (a conduta do clero no tempo da peste) não pede.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«com alegria imortal»",
+     "nota": "Guarda a imagem da palavra latina, mas soa enfático em português e pode parecer promessa de eternidade."
+    }
+   ]
+  }
+ ]
+}

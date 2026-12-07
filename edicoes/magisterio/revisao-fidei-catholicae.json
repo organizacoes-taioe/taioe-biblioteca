@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-fidei-catholicae",
+ "rotulo": "Fidei Catholicae Fundamento (Concílio de Vienne, 1312)",
+ "url": "/biblioteca/igreja-catolica/fidei-catholicae/",
+ "escolhas": [
+  {
+   "id": "per-se-et-essentialiter",
+   "titulo": "«Por si e essencialmente» (*per se et essentialiter*): fica assim, ou se diz «por si mesma e em essência»?",
+   "ref": "§ 1: *quod anima rationalis seu intellectiva non sit forma corporis humani per se et essentialiter*",
+   "contexto": "É a fórmula que a definição fixa e que Latrão V retoma. *Per se* diz que a alma é forma do corpo diretamente, sem intermediário; *essentialiter*, que o é pela sua essência, e não por um acidente ou uma operação. O português não tem par exato, e «por si» soa também como «sozinha». Hoje no texto: «por si e essencialmente», como em Latrão V e no *Magistério temático*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«por si e essencialmente», como está",
+     "nota": "Calca o latim, uniforme com Latrão V e com o temático; a nota explica o sentido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«por si mesma e em essência»",
+     "nota": "Mais claro em português, mas desfaz a fórmula que a tradição cita e destoa de Latrão V."
+    }
+   ]
+  },
+  {
+   "id": "mateus",
+   "titulo": "A frase sobre o texto de Mateus, que alguns manuscritos põem depois de «abriu-lhe o lado»: entra ou fica de fora?",
+   "ref": "1º parágrafo, depois de *aperuit*",
+   "contexto": "Cinco manuscritos das *Clementinae* acrescentam que o texto de Mateus, que se diz achar-se em alguns livros antigos e narrar isto em outra ordem, deve entender-se por antecipação (a lança antes da morte, em alguns códices de Mt 27,49). João Andreae diz que essa frase constava da constituição lida no concílio e foi tirada depois. Friedberg, o texto corrente e o DH não a trazem. Hoje no texto: fora, com a lição registrada nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Fora, como em Friedberg e no DH, com a nota na página «Sobre»",
+     "nota": "É o texto das *Clementinae* e o que a Igreja cita; a frase não está na edição de base.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Dentro, como nos cinco manuscritos",
+     "nota": "Dá a forma lida no concílio, segundo Andreae, mas mistura ao texto de base uma lição que o editor rejeita, sem manuscrito aqui conferido."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-apostolici-regiminis",
+ "rotulo": "Apostolici Regiminis (Concílio de Latrão V, 1513)",
+ "url": "/biblioteca/igreja-catolica/apostolici-regiminis/",
+ "escolhas": [
+  {
+   "id": "ferimus",
+   "titulo": "«O que sofremos com dor» (*ferimus*, Bullarium) ou «o que com dor relatamos» (*referimus*, Mansi)?",
+   "ref": "§ 1: *zizaniae seminator… quod dolenter ferimus*",
+   "contexto": "O *Bullarium* de Turim traz *dolenter ferimus*, «suportamos com dor»; Mansi, que dá a ata da sessão, traz *dolenter referimus*, «relatamos, referimos com dor». A fórmula é a mesma de outras bulas, em que o Papa lamenta o que vê. O *Magistério temático* traduz «o que sofremos com dor». Hoje no texto: «o que sofremos com dor», pelo *Bullarium*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o que sofremos com dor», como está",
+     "nota": "É a lição do texto de base e a do Magistério temático; o sentido (a dor do Papa diante do erro) é o mesmo nas duas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o que com dor relatamos», como em Mansi",
+     "nota": "É a lição da ata do concílio; muda o verbo (de suportar a dizer), sem mudar a dor."
+    }
+   ]
+  },
+  {
+   "id": "quam-diuturniora",
+   "titulo": "§ 4: os estudos de filosofia «que se prolongam demais» e a filosofia que Deus «aniquilou e fez insensata»: leitura em relativo ou em comparativo?",
+   "ref": "§ 4: *humanae philosophiae studia diuturniora, quam Deus, secundum verbum Apostoli, evacuavit et stultam fecit absque divinae sapientiae condimento*",
+   "contexto": "A frase admite duas leituras. (1) *quam* é relativo («a filosofia humana, que Deus aniquilou e fez insensata», 1Cor 1,20.28), e *diuturniora* qualifica os estudos («que se prolongam demais»). (2) *quam* é comparativo de *diuturniora* («estudos mais longos do que Deus… quis»), o que deixa o verbo sem objeto. Os dois impressos têm a mesma pontuação. Hoje no texto: a leitura (1), com a explicação nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Relativo: «(essa filosofia que Deus, segundo a palavra do Apóstolo, aniquilou e fez insensata)», como está",
+     "nota": "Dá ao verbo um objeto e remete a 1Cor 1; é a leitura que a sintaxe de *evacuavit et stultam fecit* pede.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Comparativo: «estudos mais prolongados do que Deus…»",
+     "nota": "Segue o *diuturniora… quam* à letra, mas deixa *evacuavit et stultam fecit* sem complemento claro."
+    }
+   ]
+  }
+ ]
+}

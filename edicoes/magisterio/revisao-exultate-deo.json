@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-exultate-deo",
+ "rotulo": "Exultate Deo (Concílio de Florença, 1439)",
+ "url": "/biblioteca/igreja-catolica/exultate-deo/",
+ "escolhas": [
+  {
+   "id": "sacerdos-in-persona-christi",
+   "titulo": "No § 12 (a forma da eucaristia): pôr a frase «o sacerdote, falando na pessoa de Cristo, realiza este sacramento», que só Mansi traz, ou ficar com o Bullarium de Turim?",
+   "ref": "§ 12: «A forma deste sacramento são as palavras do Salvador, com as quais ele realizou este sacramento. Pois o sacerdote, falando na pessoa de Cristo, realiza este sacramento. Com efeito, pela força dessas mesmas palavras, a substância do pão converte-se no Corpo de Cristo…»",
+   "contexto": "O texto de base, o Bullarium de Turim, passa direto de «com as quais ele realizou este sacramento» a «Com efeito, pela força dessas mesmas palavras». Mansi (1798) tem entre os dois a frase «Sacerdos enim in persona Christi loquens, hoc conficit sacramentum», e é ela que o Magistério temático e o texto crítico trazem; é também a frase mais citada do parágrafo. Hoje no texto: a frase está, tomada de Mansi, e a correção vem dita na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Pôr a frase de Mansi, como está",
+     "nota": "O parágrafo fica completo e igual ao do Magistério temático; sem a frase, a passagem «Nam…» perde o apoio do que vem antes.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Ficar só com o texto do Bullarium de Turim, sem a frase",
+     "nota": "Fiel à letra da edição de base, mas deixa de fora a frase em que o parágrafo é mais citado, e o leitor a acharia no temático e não aqui."
+    }
+   ]
+  },
+  {
+   "id": "o-que-entra",
+   "titulo": "Os três textos que a bula só indica pelas primeiras palavras (o Símbolo com o «Filioque», o Símbolo de Atanásio e o «Laetentur Caeli»): ficam por «etc.», como no Bullarium, ou entram por extenso?",
+   "ref": "§ 5: «cujo teor é este: Creio em um só Deus etc.»; § 17: «Todo aquele que quer ser salvo etc.»; § 18: «Eugênio etc. Alegrem-se os céus etc.»",
+   "contexto": "A bula entregou aos armênios esses três textos por inteiro, mas o Bullarium de Turim (e Mansi) só dão o começo de cada um e «etc.». Os três já estão na Biblioteca, em documentos próprios (o Símbolo niceno-constantinopolitano, o Símbolo Quicumque e o Laetentur Caeli); em compensação, as definições de Calcedônia (§ 6) e de Constantinopla III (§ 7), que o Bullarium transcreve por extenso, entram completas aqui. Hoje no texto: os três ficam como no Bullarium, com o «etc.».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Ficar com o «etc.», como no Bullarium, e remeter aos documentos próprios",
+     "nota": "O original ao lado é o do Bullarium, sem acréscimo; o leitor tem os três textos completos nos documentos da Biblioteca.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Copiar os três textos para dentro da bula",
+     "nota": "A bula ficaria com o teor completo, mas o original ao lado deixaria de ser o do Bullarium e os três textos apareceriam duas vezes na Biblioteca."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-nuper-ad-nos",
+ "rotulo": "Nuper ad Nos (Bento XIV, 1743)",
+ "url": "/biblioteca/igreja-catolica/nuper-ad-nos/",
+ "escolhas": [
+  {
+   "id": "anatema",
+   "titulo": "Na cláusula final de rejeição, «condenados, rejeitados e anatematizados pela Igreja» vale só para os cismas e as heresias ou também para «todas as coisas contrárias»?",
+   "ref": "«contraria omnia, et Schismata, et Haereses ab eadem Ecclesia damnatas, rejectas, et anathematizatas, ego pariter damno, rejicio, et anathematizo»",
+   "contexto": "Depois de professar tudo o que a Igreja Romana recebe, o Eleito condena «todas as coisas contrárias» e «os cismas e as heresias». O particípio *damnatas, rejectas, anathematizatas* (feminino) concorda com *Haereses* e pode abarcar só os cismas e as heresias, ou o conjunto. Muda o alcance do anátema: se o conjunto, só se condena o que a Igreja já condenou; se só os cismas e as heresias, condena-se também, por conta própria, tudo o que é contrário à fé que se professa. Hoje no texto: «todas as coisas contrárias, e os cismas e as heresias condenados, rejeitados e anatematizados pela mesma Igreja, eu igualmente condeno, rejeito e anatematizo» (a Igreja condenou os cismas e as heresias; as «coisas contrárias» o Eleito condena por si).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "O particípio vale só para os cismas e as heresias, como está",
+     "nota": "Segue a concordância do latim (feminino, com *Haereses*) e a ordem das palavras; a pontuação do impresso separa «contraria omnia» do resto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "O particípio vale para tudo: «todas as coisas contrárias, e os cismas e as heresias, condenados… pela Igreja»",
+     "nota": "Restringe o anátema ao que a Igreja já condenou, mas força a concordância e passa por cima da vírgula."
+    }
+   ]
+  },
+  {
+   "id": "substantia",
+   "titulo": "Calcedônia dentro da profissão: «numa só pessoa e numa só substância» (o latim) ou «hipóstase» (como em `calcedonia`)?",
+   "ref": "Profissão de fé: «in unam personam, atque substantiam concurrente, non in duas personas partitum»",
+   "contexto": "A profissão reproduz a definição de Calcedônia em latim. O grego do Concílio diz *ὑπόστασιν* e a página `calcedonia` traduz «hipóstase»; o latim antigo e o que Bento XIV imprime dizem *substantiam*, palavra que em português soa a «essência», e não ao que o Concílio quis dizer (a pessoa subsistente). Hoje no texto: «substância», o latim, com a explicação nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«substância», como está",
+     "nota": "Fiel ao latim do documento; a diferença para a página de Calcedônia fica explicada nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«hipóstase», como em `calcedonia`",
+     "nota": "Uniformiza com a página do Concílio, mas põe no texto de Bento XIV um termo que o latim dele não tem."
+    }
+   ]
+  }
+ ]
+}

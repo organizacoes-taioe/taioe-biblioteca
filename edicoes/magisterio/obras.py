@@ -559,10 +559,7 @@ DOCS = {
         'Sínodo de Valence', '8 de janeiro de 855', 855, 'latim', 'la',
         'Sirmond, Concilia antiqua Galliae, t. III (Paris, 1629), p. 95-100', None,
         'https://archive.org/details/bub_gb_gc0HcJ5UyE8C'),
-    'constantinopla-iv': ('Concílio de Constantinopla IV', 'Os vinte e sete cânones, na versão latina de Anastácio Bibliotecário',
-        'Cânones', 'Concílio de Constantinopla IV', '28 de fevereiro de 870', 870, 'latim', 'la',
-        'Mansi, Sacrorum conciliorum collectio, t. XVI (Florença, 1771), col. 159-179', None,
-        'https://archive.org/details/sacrorumconcilio0016vari'),
+    'constantinopla-iv': ('Concílio de Constantinopla IV', 'Os vinte e sete cânones e a definição de fé (Terminus), na versão latina de Anastácio Bibliotecário', 'Cânones e definição', 'Concílio de Constantinopla IV', '28 de fevereiro de 870', 870, 'latim', 'la', 'Mansi, Sacrorum conciliorum collectio, t. XVI (Florença, 1771), col. 159-184', None, 'https://archive.org/details/sacrorumconcilio0016vari'),
     'eximiam-tuam': ('Eximiam Tuam', 'Sobre os erros de Anton Günther', 'Carta', 'Pio IX',
         '15 de junho de 1857', 1857, 'latim', 'la', 'Acta SS. D. N. Pii PP. IX (Roma, 1865), p. 165-168', None,
         'https://archive.org/details/actassdnpiippixe00romeuoft'),
@@ -784,6 +781,60 @@ DOCS = {
         'Decreto do Santo Ofício', 'Bento XV',
         '16 de julho de 1919', 1919, 'latim', 'la', 'AAS 11 (1919), p. 317', None,
         None),
+    'inter-praecipuas': ('Inter Praecipuas', 'Contra as sociedades bíblicas', 'Carta encíclica', 'Gregório XVI',
+        '8 de maio de 1844', 1844, 'latim', 'la', 'vol. 3 (1901), n. CCLXXVII, p. 332-336', None,
+        'https://archive.org/details/actagregoriipapa0003vinc'),
+    'iam-vos-omnes': ('Iam Vos Omnes', 'Aos protestantes e demais acatólicos, por ocasião do Concílio do Vaticano',
+        'Carta apostólica', 'Pio IX', '13 de setembro de 1868', 1868, 'latim', 'la', 'ASS 4 (1868), p. 131-135', None,
+        'https://www.vatican.va/archive/ass/documents/ASS-04-1868-ocr.pdf'),
+    'arcano-divinae-providentiae': ('Arcano Divinae Providentiae',
+        'Aos bispos orientais separados de Roma, convidando-os ao Concílio do Vaticano',
+        'Carta apostólica', 'Pio IX', '8 de setembro de 1868', 1868, 'latim', 'la', 'ASS 4 (1868), p. 129-131', None,
+        'https://www.vatican.va/archive/ass/documents/ASS-04-1868-ocr.pdf'),
+    'nuper-ad-nos': ('Nuper ad Nos', 'Sobre o Patriarca dos maronitas e a profissão de fé prescrita aos orientais',
+        'Constituição apostólica', 'Bento XIV', '16 de março de 1743', 1743, 'latim', 'la',
+        'Bullarium, t. I (Veneza, 1754), const. LXXVIII, p. 155-158', None,
+        'https://archive.org/details/bub_gb_tcu6AnCfsqsC'),
+    'comma-joanino-1897': ('De authenticitate textus s. Ioannis epist. I, c. 5, vers. 7', 'O _comma_ joanino (1Jo 5,7)',
+        'Resposta do Santo Ofício', 'Leão XIII',
+        '12 de janeiro de 1897', 1897, 'latim', 'la', 'ASS 29 (1896-1897), p. 637', None,
+        None),
+    'flaviano-448': ('Sínodo de Constantinopla (448)', 'A fórmula de união e a fala de Flaviano', 'Ata do sínodo',
+        'Sínodo de Constantinopla', '22 de novembro de 448', 448, 'grego', 'grc',
+        'Mansi, Sacrorum conciliorum collectio, t. VI (Florença, 1761), col. 733-737', None,
+        'https://archive.org/details/sacrorumconcilio0006joan'),
+    'sollicitudo-omnium-ecclesiarum': ('Sollicitudo omnium Ecclesiarum',
+        'Sobre a Imaculada Conceição da Virgem Maria',
+        'Constituição apostólica',
+        'Alexandre VII',
+        '8 de dezembro de 1661',
+        1661,
+        'latim',
+        'la',
+        'Bullarium Romanum, t. XVI (Turim, 1869), const. CCCLXVI, p. 739-742',
+        None,
+        'https://archive.org/details/bullarumdiplomat16cath'),
+    'vineam-domini': ('Vineam Domini Sabaoth',
+        'Contra o «silêncio obsequioso» dos jansenistas',
+        'Constituição apostólica',
+        'Clemente XI',
+        '16 de julho de 1705',
+        1705,
+        'latim',
+        'la',
+        'Bullarium Romanum, t. XXI (Turim, 1871), const. LXXVI, p. 233-236',
+        None,
+        'https://archive.org/details/bullarumdiplomat21cath'),
+    'ubi-primum-1824': ('Ubi Primum', 'Sobre o indiferentismo e as sociedades bíblicas', 'Carta encíclica', 'Leão XII',
+        '5 de maio de 1824', 1824, 'latim', 'la', 'Bullarii Romani continuatio, t. VIII (Prato, 1854), const. XXX, p. 53-57', None,
+        'https://archive.org/details/bub_gb_LyRTtyaBPxoC'),
+    'traditi-humilitati': ('Traditi Humilitati', 'Primeira encíclica de Pio VIII', 'Carta encíclica', 'Pio VIII',
+        '24 de maio de 1829', 1829, 'latim', 'la', 'Bullarii Romani continuatio, t. IX (Prato, 1856), const. XVII, p. 25-29', None,
+        'https://archive.org/details/bub_gb_HesOxVqHSV4C'),
+    'super-soliditate': ('Super Soliditate Petrae', 'Contra o livro de Eybel sobre o papa', 'Breve', 'Pio VI',
+        '28 de novembro de 1786', 1786, 'latim', 'la',
+        'Bullarii Romani continuatio, t. VII (Roma, 1845), const. DCXXVIII, p. 671-677', None,
+        'https://archive.org/details/BRC-Tomo-07'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -852,6 +903,7 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'comissao-biblica-1908': 'Ex Commissione de Re Biblica',
     'comissao-biblica-1911': 'De auctore, de tempore compositionis et de historica veritate Evangelii secundum Matthaeum',
     'comissao-biblica-1912': 'Commissio Pontificia de re Biblica',
+    'flaviano-448': 'Ἡ ἐν Κωνσταντινουπόλει Σύνοδος (448)',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
@@ -1582,14 +1634,7 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
           'url': 'https://archive.org/details/bub_gb_gc0HcJ5UyE8C', 'nota': 'o texto de base, em fac-símile'},
          {'nome': 'H. Denzinger, Enchiridion symbolorum et definitionum (Würzburg, 1900), n. 283-288',
           'url': 'https://archive.org/details/enchiridionsymbo00denz_0', 'nota': 'a edição usada na conferência'}]),
-    'constantinopla-iv': (
-        'O texto de base é o latim da versão de Anastácio Bibliotecário, na coleção de Mansi (_Sacrorum conciliorum '
-        'nova et amplissima collectio_, t. XVI, Florença, 1771; reimpressão anastática de Paris, 1902, col. 159-179: '
-        'os cânones lidos na ação X), transcrito das imagens do volume (o site da Santa Sé não tem o texto); as atas '
-        'gregas só sobrevivem em resumo, e a versão de Anastácio é a única forma completa dos cânones. As palavras são '
-        'as de Mansi, e a grafia foi modernizada. ',
-        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. XVI (Florença, 1771; reimpressão de Paris, 1902), col. 159-179',
-          'url': 'https://archive.org/details/sacrorumconcilio0016vari', 'nota': 'o texto de base, em fac-símile'}]),
+    'constantinopla-iv': ('O texto de base é o latim da versão de Anastácio Bibliotecário, na coleção de Mansi (_Sacrorum conciliorum nova et amplissima collectio_, t. XVI, Florença, 1771; reimpressão anastática de Paris, 1902, col. 159-184: os cânones lidos na ação X e, depois deles, a definição de fé, o «Terminus»), transcrito das imagens do volume (o site da Santa Sé não tem o texto); as atas gregas só sobrevivem em resumo, e a versão de Anastácio é a única forma completa dos cânones e da definição. As palavras são as de Mansi, e a grafia foi modernizada. ', [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. XVI (Florença, 1771; reimpressão de Paris, 1902), col. 159-184', 'url': 'https://archive.org/details/sacrorumconcilio0016vari', 'nota': 'o texto de base, em fac-símile'}]),
     'eximiam-tuam': (
         'O texto de base é o latim da coletânea romana _Acta SS. D. N. Pii PP. IX, ex quibus excerptus est Syllabus_ '
         '(Roma, 1865, p. 165-168), transcrito das imagens do volume e conferido com a edição de Ratisbona (Pustet, '
@@ -1960,6 +2005,63 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
         [{'nome': 'Acta Apostolicae Sedis, vol. 11 (1919), p. 317',
           'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1919-08-01_11_9',
           'nota': 'o texto de base, em fac-símile'}]),
+    'inter-praecipuas': (
+        'O texto de base é o latim das _Acta Gregorii Papae XVI_ (vol. 3, Roma, 1901, n. CCLXXVII, p. 332-336), '
+        'lido nas imagens do volume (o site da Santa Sé não tem esta encíclica). ',
+        [{'nome': 'Acta Gregorii Papae XVI, vol. 3 (Roma, 1901), n. CCLXXVII, p. 332-336',
+          'url': 'https://archive.org/details/actagregoriipapa0003vinc', 'nota': 'o texto de base, em fac-símile'}]),
+    'nuper-ad-nos': (
+        'O texto de base é o latim do _Bullarium_ de Bento XIV (t. I, Veneza, 1754, const. LXXVIII, p. 155-158), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido com o OCR independente do '
+        'mesmo volume. ',
+        [{'nome': 'Bullarium de Bento XIV, t. I (Veneza, 1754), const. LXXVIII, p. 155-158',
+          'url': 'https://archive.org/details/bub_gb_tcu6AnCfsqsC', 'nota': 'o texto de base, em fac-símile'}]),
+    'comma-joanino-1897': (
+        'O texto de base é o latim oficial, publicado nas _Acta Sanctae Sedis_ (vol. 29, 1896-1897, p. 637), '
+        'transcrito da imagem da página no fac-símile do Internet Archive e conferido com o reconhecimento '
+        'independente do volume (o site da Santa Sé não tem o texto). ',
+        [{'nome': 'Acta Sanctae Sedis, vol. 29 (1896-1897), p. 637',
+          'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1896-1897_29',
+          'nota': 'o texto de base, em fac-símile'}]),
+    'flaviano-448': (
+        'O texto de base é o grego da coleção de Mansi (_Sacrorum conciliorum nova et amplissima collectio_, '
+        't. VI, Florença, 1761: o grego nas col. 733, 736 e 737), transcrito das imagens do volume (o site da Santa '
+        'Sé não tem o texto) e conferido palavra a palavra com a edição de E. Schwartz (_Acta conciliorum '
+        'oecumenicorum_, t. II, vol. 1, parte 1, 1933, p. 139-140); as palavras são as de Mansi, e a acentuação e a '
+        'pontuação seguem o uso moderno. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. VI (Florença, 1761), col. 733-737',
+          'url': 'https://archive.org/details/sacrorumconcilio0006joan', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'E. Schwartz, Acta conciliorum oecumenicorum, t. II, vol. 1, parte 1 (Berlim, 1933), p. 139-140',
+          'url': 'https://archive.org/details/ActaConciliorumOecumenicorum.ConciliumUniversaleChalcedonensiscomplete',
+          'nota': 'a edição usada na conferência'}]),
+    'sollicitudo-omnium-ecclesiarum': (
+        'O texto de base é o latim do _Bullarium Romanum_ (edição de Turim, t. XVI, 1869, const. CCCLXVI, p. 739-742), '
+        'lido nas imagens do volume (o site da Santa Sé não tem o texto) e conferido, nos §§ 1, 4, 5 e no começo do § 6, '
+        'com a citação que Pio IX faz da constituição na bula _Ineffabilis Deus_. ',
+        [{'nome': 'Bullarium Romanum, t. XVI (Turim, 1869), const. CCCLXVI, p. 739-742',
+          'url': 'https://archive.org/details/bullarumdiplomat16cath', 'nota': 'o texto de base, em fac-símile'}]),
+    'vineam-domini': (
+        'O texto de base é o latim do _Bullarium Romanum_ (edição de Turim, t. XXI, 1871, const. LXXVI de Clemente XI, '
+        'p. 233-236), lido nas imagens do volume (o site da Santa Sé não tem o texto) e comparado, por script, com a '
+        'transcrição por máquina do mesmo volume. ',
+        [{'nome': 'Bullarium Romanum, t. XXI (Turim, 1871), const. LXXVI, p. 233-236',
+          'url': 'https://archive.org/details/bullarumdiplomat21cath', 'nota': 'o texto de base, em fac-símile'}]),
+    'ubi-primum-1824': (
+        'O texto de base é o latim do _Bullarii Romani continuatio_ (t. VIII, Prato, 1854, const. XXX, p. 53-57), '
+        'transcrito das imagens do volume (o site da Santa Sé só tem a encíclica em italiano). ',
+        [{'nome': 'Bullarii Romani continuatio, t. VIII (Prato, 1854), const. XXX, p. 53-57',
+          'url': 'https://archive.org/details/bub_gb_LyRTtyaBPxoC', 'nota': 'o texto de base, em fac-símile'}]),
+    'traditi-humilitati': (
+        'O texto de base é o latim do _Bullarii Romani continuatio_ (t. IX, Prato, 1856, const. XVII, p. 25-29), '
+        'transcrito das imagens do volume (o site da Santa Sé só tem a encíclica em italiano). ',
+        [{'nome': 'Bullarii Romani continuatio, t. IX (Prato, 1856), const. XVII, p. 25-29',
+          'url': 'https://archive.org/details/bub_gb_HesOxVqHSV4C', 'nota': 'o texto de base, em fac-símile'}]),
+    'super-soliditate': (
+        'O texto de base é o do _Bullarii Romani continuatio_ (t. VII, Roma, Tipografia da Reverenda Câmara Apostólica, '
+        '1845, const. DCXXVIII, p. 671-677), transcrito das imagens do volume; o site da Santa Sé não tem o texto, e não se '
+        'achou outra edição em fac-símile para conferir. ',
+        [{'nome': 'Bullarii Romani continuatio, t. VII (Roma, 1845), const. DCXXVIII, p. 671-677',
+          'url': 'https://archive.org/details/BRC-Tomo-07', 'nota': 'o texto de base, em fac-símile'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -2174,9 +2276,7 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                              'por isso não há marca à margem. Os títulos de cada capítulo são os da edição de Sirmond.',
     'valence-855': 'Os seis cânones são numerados no próprio texto, e é por esses números que se citam; por '
                              'isso não há marca à margem. Os títulos de cada cânone são os da edição de Sirmond.',
-    'constantinopla-iv': 'Os cânones (I a XXVII) têm a numeração de Mansi, que é a da versão de Anastácio e a que se '
-                         'cita; cada um traz, antes do texto, o sumário em itálico que Mansi imprime, dado como '
-                         'parágrafo à parte. Por isso não há marca à margem.',
+    'constantinopla-iv': 'Os cânones (I a XXVII) têm a numeração de Mansi, que é a da versão de Anastácio e a que se cita; cada um traz, antes do texto, o sumário em itálico que Mansi imprime, dado como parágrafo à parte. Depois do cânon XXVII vem o «Terminus», a definição de fé, em parágrafos sem número. Por isso não há marca à margem.',
     'eximiam-tuam': 'A carta não numera os parágrafos, e o site do Vaticano não a tem em inglês; por isso não há '
                      'marca à margem. As duas notas são as do próprio documento.',
     'gravissimas-inter': 'A carta não numera os parágrafos, e o site do Vaticano não a tem em inglês; por isso não há '
@@ -2272,6 +2372,28 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'comissao-biblica-1912': 'As dúvidas têm numeração própria (I a IX e I a II), e por isso não há marca à margem.',
     'espiritismo-1917': 'O decreto é curto e não tem numeração.',
     'teosofismo-1919': 'O decreto é curto e não tem numeração.',
+    'inter-praecipuas': 'O documento não numera os parágrafos, e o site do Vaticano não o tem, de modo que não há '
+                        'numeração de referência; por isso não há marca à margem.',
+    'iam-vos-omnes': 'A carta não numera os parágrafos, e o site do Vaticano não a tem em latim nem em inglês; por '
+                      'isso não há marca à margem.',
+    'arcano-divinae-providentiae': 'A carta não numera os parágrafos, e o site do Vaticano não a tem em latim nem em '
+                                    'inglês; por isso não há marca à margem. As cinco notas, que nas _Acta_ '
+                                    'recomeçam em cada página, seguem aqui em sequência.',
+    'nuper-ad-nos': 'Os números à margem (1 a 7) são os dos parágrafos no _Bullarium_ de Bento XIV; o primeiro '
+                     'parágrafo não tem número. A profissão de fé (§ 5) e o juramento (§ 6) não têm numeração própria.',
+    'comma-joanino-1897': 'A resposta é curta e não tem numeração, e por isso não há marca à margem.',
+    'flaviano-448': 'O trecho é curto e não tem numeração em Mansi (a numeração de Schwartz, § 474-490, não é a '
+                     'dele), e por isso não há marca à margem.',
+    'sollicitudo-omnium-ecclesiarum': 'Os números à margem (1 a 10) são os dos parágrafos no _Bullarium_ de Turim; o proêmio não tem número.',
+    'vineam-domini': 'Os números à margem (1 a 10) são os dos parágrafos no _Bullarium_ de Turim; o proêmio não tem número. '
+                     'As constituições de Alexandre VII que o § 1 cita aparecem, como no _Bullarium_, só pela intitulação, '
+                     'pelo começo e pela data.',
+    'ubi-primum-1824': 'O documento não numera os parágrafos, e o site do Vaticano não o tem em inglês, cuja '
+                        'numeração seguimos nos outros documentos; por isso não há marca à margem.',
+    'traditi-humilitati': 'O documento não numera os parágrafos, e o site do Vaticano não o tem em inglês, cuja '
+                           'numeração seguimos nos outros documentos; por isso não há marca à margem.',
+    'super-soliditate': 'Os números dos 26 parágrafos (§. 1 a §. 26) são os do próprio breve; o resto do texto não é '
+                        'numerado. As notas à margem do editor do _Bullarium_ ficaram de fora.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -3041,14 +3163,7 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                             'regional, sem confirmação romana certa. O concílio tem 23 cânones; aqui entram o '
                             'proêmio e os seis primeiros, que são os doutrinais, e ficam de fora os de disciplina '
                             '(VII a XXIII).',
-    'constantinopla-iv': 'Cânones do Concílio de Constantinopla IV, o oitavo ecumênico para o Ocidente, reunido de 869 a '
-                         '870 pelo imperador Basílio I e aprovado na ação X, em 28 de fevereiro de 870, na versão latina '
-                         'de Anastácio Bibliotecário. O Concílio depõe e anatematiza Fócio, confirma Inácio e as sentenças '
-                         'de Nicolau I e de Adriano II, manda venerar a imagem de Cristo como o livro dos evangelhos, '
-                         'condena a doutrina das duas almas e regula a eleição dos bispos (sem a ingerência dos governantes), '
-                         'o poder dos patriarcas sobre os metropolitas, a honra devida ao papa e aos patriarcas e o uso do pálio. '
-                         'Entram os vinte e sete cânones; ficam de fora a narrativa da ação, a definição de fé («Terminus») '
-                         'e as assinaturas.',
+    'constantinopla-iv': 'Cânones e definição de fé do Concílio de Constantinopla IV, o oitavo ecumênico para o Ocidente, reunido de 869 a 870 pelo imperador Basílio I e aprovado na ação X, em 28 de fevereiro de 870, na versão latina de Anastácio Bibliotecário. O Concílio depõe e anatematiza Fócio, confirma Inácio e as sentenças de Nicolau I e de Adriano II, manda venerar a imagem de Cristo como o livro dos evangelhos, condena a doutrina das duas almas e regula a eleição dos bispos (sem a ingerência dos governantes), o poder dos patriarcas sobre os metropolitas, a honra devida ao papa e aos patriarcas e o uso do pálio. A definição de fé (o «Terminus») confessa a Trindade e as duas naturezas de Cristo, recorda os concílios anteriores, anatematiza os hereges antigos, entre eles os monotelitas e, nomeado com eles, o papa Honório, e os iconoclastas, e narra e condena o caso de Fócio. Entram os vinte e sete cânones e o Terminus; ficam de fora a narrativa da ação, as aclamações, os discursos do imperador e as assinaturas.',
     'eximiam-tuam': 'Carta de Pio IX a Johannes von Geissel, cardeal-arcebispo de Colônia, de 15 de junho de 1857, '
                      'sobre o decreto do Índice que proscreveu as obras de Anton Günther: o Papa mostra que a falta '
                      'de censuras nominais não tira ao decreto a força de obrigar, aponta os erros güntherianos '
@@ -3355,6 +3470,57 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                        'Bento XV em 17 de julho, sobre o teosofismo: se as doutrinas ditas teosóficas se conciliam com a '
                        'doutrina católica e se é lícito filiar-se às sociedades teosóficas, assistir às suas reuniões e '
                        'ler os seus escritos. A resposta é negativa em tudo.',
+    'inter-praecipuas': 'Carta encíclica de Gregório XVI a todos os bispos, de 8 de maio de 1844, contra as sociedades '
+                        'bíblicas. O Papa lembra as cautelas da Igreja quanto às Bíblias em língua vulgar e as condenações '
+                        'de Pio VII, Leão XII e Pio VIII; denuncia a nova sociedade da _Aliança Cristã_, fundada em Nova York '
+                        'em 1843 para levar a «liberdade religiosa» aos italianos e aos romanos; condena-a e renova as regras '
+                        'sobre a edição e a leitura das Escrituras em língua vulgar, e pede aos bispos, sobretudo aos da '
+                        'Itália e dos portos, que instruam os fiéis, vigiem os pregadores e tragam de volta os seduzidos.',
+    'iam-vos-omnes': 'Carta apostólica de Pio IX, de 13 de setembro de 1868, dirigida a todos os protestantes e '
+                      'demais acatólicos ao convocar o Concílio do Vaticano: as sociedades religiosas separadas '
+                      'não são a Igreja una e católica que Cristo edificou, nem parte dela, e o Papa convida os '
+                      'cristãos separados a aproveitar o Concílio para voltar à unidade.',
+    'arcano-divinae-providentiae': 'Carta apostólica de Pio IX, de 8 de setembro de 1868, aos bispos das Igrejas de '
+                                    'rito oriental que não estão em comunhão com a Sé Apostólica: o Papa os convida '
+                                    'ao Concílio do Vaticano, como os seus antepassados vieram aos de Lião e de '
+                                    'Florença, na esperança de restabelecer a união.',
+    'nuper-ad-nos': 'Constituição apostólica de Bento XIV, de 16 de março de 1743. O Papa transfere Simão Evódio, '
+                     'arcebispo de Damasco, para a Igreja patriarcal de Antioquia dos maronitas, vaga e disputada, e o '
+                     'põe à frente dela. Antes de assumir o governo, o novo Patriarca deve emitir a profissão de fé '
+                     'prescrita aos orientais e prestar o juramento de fidelidade à Sé Apostólica; o Papa traz as '
+                     'duas fórmulas: a profissão recebe os Concílios ecumênicos e as definições de Florença e de '
+                     'Trento, do primado romano ao matrimônio indissolúvel.',
+    'comma-joanino-1897': 'Resposta da Sagrada Congregação da Santa Romana e Universal Inquisição (o Santo Ofício), de 12 '
+                          'de janeiro de 1897, aprovada por Leão XIII em 15 de janeiro, sobre a autenticidade do versículo '
+                          'de 1Jo 5,7 que fala das três testemunhas no céu (o _comma_ joanino): se se pode com segurança '
+                          'negá-la ou pô-la em dúvida. A resposta é negativa.',
+    'flaviano-448': 'Trecho da ata da sessão do sínodo de Constantinopla de 22 de novembro de 448, em que Flaviano, '
+                     'patriarca de Constantinopla, examina Eutiques, acusado por Eusébio de Dorileia. Lê-se a fórmula '
+                     'de união de Cirilo de Alexandria (a de 433), que Flaviano adota: Cristo, Deus perfeito e homem '
+                     'perfeito, consubstancial ao Pai e a nós, e a santa Virgem, Mãe de Deus. Segue-se o diálogo em '
+                     'que Flaviano, depois de recusar que Eutiques seja aceito sem exame, lhe pergunta se confessa a '
+                     'união «de duas naturezas», e Eutiques responde que sim. O trecho é um recorte, que vai da '
+                     'leitura da fórmula à resposta de Eutiques.',
+    'sollicitudo-omnium-ecclesiarum': 'Constituição apostólica de Alexandre VII, de 8 de dezembro de 1661, dada a pedido dos bispos da Espanha e do rei '
+        'Filipe IV: o Papa renova as constituições de Sisto IV, de Paulo V e de Gregório XV em favor da sentença que '
+        'afirma que a alma da Virgem Maria foi preservada do pecado original no primeiro instante da sua criação e da '
+        'sua infusão no corpo, e em favor da festa e do culto da Conceição segundo essa sentença. Proíbe discutir, '
+        'escrever ou pregar contra ela, com graves penas, mas proíbe também chamar herética ou pecaminosa a opinião '
+        'contrária, sobre a qual a Sé Apostólica ainda não decidiu.',
+    'vineam-domini': 'Constituição apostólica de Clemente XI, de 16 de julho de 1705, que confirma e renova as constituições de '
+        'Inocêncio X (_Cum occasione_) e de Alexandre VII (_Ad sanctam Beati Petri Sedem_ e _Regiminis apostolici_) contra '
+        'o jansenismo. Os jansenistas diziam que bastava um «silêncio obsequioso» sobre o livro de Jansênio, sem condenar '
+        'por dentro o sentido das cinco proposições, e que a fórmula se podia subscrever sem essa convicção; o Papa declara '
+        'que o silêncio não satisfaz à obediência devida, que aquele sentido deve ser rejeitado como herético «não só com a '
+        'boca, mas também com o coração», e que não é lícito subscrever a fórmula com outro ânimo, sob as penas das '
+        'constituições anteriores.',
+    'super-soliditate': 'Breve de Pio VI, de 28 de novembro de 1786, que condena e proíbe o livro _Quid est papa_ (_Was '
+                        'ist der Papst?_, Viena, 1782), do canonista Joseph Valentin Eybel, escrito para os vienenses '
+                        'quando o Papa ia visitar José II. Eybel fazia do papa um simples presidente da república dos '
+                        'bispos, com o primado reduzido a exortar e a suprir a negligência dos outros. O Papa responde '
+                        'com os Padres e os concílios: o primado é de direito divino, o bispo recebe a sua porção do '
+                        'rebanho por ordenação da Igreja, e o sucessor de Pedro tem todo o rebanho de Cristo. Condena o '
+                        'livro em todas as línguas e proíbe lê-lo, retê-lo ou imprimi-lo.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -3362,7 +3528,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -3938,11 +4104,7 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                              'Hincmar de 1645, que não faz sentido na frase. Não houve outro erro a corrigir.',
     'valence-855': 'Não houve erro evidente de impressão a corrigir. No cânone IV ficaram, sem colchetes, as '
                              'palavras sobre os «quatro capítulos» que o sínodo de Langres (859) riscou, como em Sirmond.',
-    'constantinopla-iv': 'Não houve erro de impressão a corrigir em Mansi. A grafia foi modernizada (i no lugar de j, ae '
-                         'no lugar de æ, «et» no lugar de «&»; _Deiloquis_ por _Dei loquis_). Três lições de Mansi, '
-                         'que ele mesmo anota à margem com «alias», ficaram como estão, e a tradução as diz: _scriptura_ '
-                         '(III; margem: _pictura_), _potentia_ (XII; margem: _potentatu_) e _Dei domum_ (XII; margem: '
-                         '_dominum_). As notas marginais de Mansi ficaram de fora.',
+    'constantinopla-iv': 'Nos cânones não houve erro de impressão a corrigir em Mansi. A grafia foi modernizada (i no lugar de j, ae no lugar de æ, «et» no lugar de «&»; _Deiloquis_ por _Dei loquis_). Três lições de Mansi, que ele mesmo anota à margem com «alias», ficaram como estão, e a tradução as diz: _scriptura_ (III; margem: _pictura_), _potentia_ (XII; margem: _potentatu_) e _Dei domum_ (XII; margem: _dominum_). As notas marginais de Mansi ficaram de fora. No Terminus há três emendas: _ad injustitiae confirmationem_ foi lido _ad iustitiae_ (col. 179), _pravissimos et piissimos_ foi lido _impiissimos_ (col. 179; margem de Mansi: _forte impiissimos_), e _acquiescentem_ foi lido _non acquiescentem_ (col. 183; margem: _forte, et non acquiescentem_). As notas marginais e as _Notae ex editione Romana_ de Mansi ficaram de fora.',
     'eximiam-tuam': 'Uma só emenda ao volume romano: _maxime adversarentur_, onde ele tem _maxima_ (a edição de '
                      'Ratisbona traz _maxime_). As chamadas e notas do editor que remetem às proposições do _Syllabus_ '
                      'ficam fora; só as duas notas do próprio documento entram.',
@@ -4090,6 +4252,39 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'o sinal do selo) foram corrigidos, e nenhum muda o sentido.',
     'espiritismo-1917': 'O texto foi conferido com a imagem da página impressa das _Acta_; não houve erro a corrigir.',
     'teosofismo-1919': 'O texto foi conferido com a imagem da página impressa das _Acta_; não houve erro a corrigir.',
+    'inter-praecipuas': 'O texto foi lido na imagem das páginas e comparado com o OCR do volume; não houve erro do '
+                        'impresso a corrigir.',
+    'iam-vos-omnes': 'O texto foi lido na imagem do fac-símile, e os erros do impresso foram corrigidos: _aqud_ '
+                      'por _apud_ na data e _inhexaustis_ por _inexhaustis_, sem mudança de sentido. As _Acta_ '
+                      'põem o texto entre aspas francesas, que não foram mantidas.',
+    'arcano-divinae-providentiae': 'O texto foi lido na imagem do fac-símile, e os erros do impresso foram '
+                                    'corrigidos: _in ac asperitate_ por _in hac asperitate_ (letra caída), sem '
+                                    'mudança de sentido. As _Acta_ põem o texto entre aspas francesas, que não '
+                                    'foram mantidas.',
+    'nuper-ad-nos': 'Nenhum erro de impressão foi corrigido; a grafia é a do impresso (por exemplo, _universales_, '
+                     '_solicitis_). O Breve de que o Papa fala no começo, que o _Bullarium_ aqui só cita, não é '
+                     'repetido.',
+    'comma-joanino-1897': 'O texto foi conferido com a imagem da página impressa das _Acta_; não houve erro a corrigir '
+                          '(fica a forma «capo V» do impresso).',
+    'flaviano-448': 'Uma palavra de Mansi foi emendada, sem mudar o sentido: «πρόκριμα» (prejuízo), que ele imprime '
+                     '«προκειμα», nos três lugares em que ocorre, com a versão latina de Mansi (_praeiudicium_) e '
+                     'com Schwartz.',
+    'sollicitudo-omnium-ecclesiarum': 'Nenhum erro evidente do impresso foi corrigido. Onde o _Bullarium_ de Turim e a citação de Pio IX na _Ineffabilis '
+        'Deus_ diferem, seguimos Turim: _loquutiones_ (Pio IX: _locutiones_), _editos … edendos_ no § 6 (Pio IX: _edita … '
+        'edenda_, como a edição de Mainardi, que o editor de Turim dá por errada), _Conceptioni_ no § 4 (Pio IX: '
+        '_Conceptionis_). Nenhuma diferença muda o sentido.',
+    'vineam-domini': 'Um erro evidente do impresso foi corrigido: a data da constituição _Regiminis apostolici_, citada no § 1, vem '
+        'como 1664 (_MDCLXIV_), e o próprio editor de Turim, em nota, pede 1665; seguimos 1665, que é a data do documento. '
+        'A correção não muda o sentido. A nota do editor no § 5 (_forsan deest sunt_) não foi seguida.',
+    'ubi-primum-1824': 'O texto foi lido nas imagens do volume (o OCR é fraco demais para a conferência por script). '
+                        'Uma concordância foi corrigida (_quem_ por _quam_, em _quam pestem avertendam_) e a referência a Ap 17,5, que o impresso dá como «cap. 1»; nenhuma muda o sentido.',
+    'traditi-humilitati': 'O texto foi lido nas imagens do volume (o OCR é fraco demais para a conferência por script). '
+                           'Quatro erros evidentes de impressão foram corrigidos: _charismitatum_ por _charismatum_ («carismas»); '
+                           'nas notas, «Jerem. 2. 25» por 2. 15 (a passagem dos leões), «13. jun. 1737» por 1757 (o decreto do Índice, de Bento XIV) '
+                           'e «3 Tymoth.» por 2 Tymoth. (2Tm 2,17). Nenhum muda o sentido do texto.',
+    'super-soliditate': 'Dois erros evidentes de impressão foram corrigidos (_Pontifex_ por _Pontifices_, na citação de '
+                        'Trento, e _Quae sumus_ por _Quaesumus_, na carta de Avito); nenhum muda o sentido. O breve não '
+                        'tem notas de rodapé.',
 }
 
 
@@ -4243,6 +4438,17 @@ FACSIMILE = {
     'comissao-biblica-1912': 'https://archive.org/details/sim_acta-apostolicae-sedis_acta-apostolicae-sedis_1912-07-01_4_12',
     'espiritismo-1917': 'https://archive.org/details/sim_acta-apostolicae-sedis_1917-06-01_9_6',
     'teosofismo-1919': 'https://archive.org/details/sim_acta-apostolicae-sedis_1919-08-01_11_9',
+    'inter-praecipuas': 'https://archive.org/details/actagregoriipapa0003vinc',
+    'iam-vos-omnes': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1868_4',
+    'arcano-divinae-providentiae': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1868_4',
+    'nuper-ad-nos': 'https://archive.org/details/bub_gb_tcu6AnCfsqsC',
+    'comma-joanino-1897': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1896-1897_29',
+    'flaviano-448': 'https://archive.org/details/sacrorumconcilio0006joan',
+    'sollicitudo-omnium-ecclesiarum': 'https://archive.org/details/bullarumdiplomat16cath',
+    'vineam-domini': 'https://archive.org/details/bullarumdiplomat21cath',
+    'ubi-primum-1824': 'https://archive.org/details/bub_gb_LyRTtyaBPxoC',
+    'traditi-humilitati': 'https://archive.org/details/bub_gb_HesOxVqHSV4C',
+    'super-soliditate': 'https://archive.org/details/BRC-Tomo-07',
 }
 
 

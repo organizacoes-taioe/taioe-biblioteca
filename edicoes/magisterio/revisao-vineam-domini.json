@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-vineam-domini",
+ "rotulo": "Vineam Domini Sabaoth (Clemente XI, 1705)",
+ "url": "/biblioteca/igreja-catolica/vineam-domini/",
+ "escolhas": [
+  {
+   "id": "silencio-obsequioso",
+   "titulo": "*Obsequiosum silentium* (§§ 3 e 6): «silêncio obsequioso» ou «silêncio respeitoso»?",
+   "ref": "§ 3 («obsequiosum (ut ipsi vocant) silentium») e § 6 («obsequioso illo silentio minime satisfieri»)",
+   "contexto": "É o termo central da bula: os jansenistas diziam que bastava calar com respeito sobre o sentido do livro de Jansênio, e o Papa responde que isso não é obediência. Em português corrente a expressão se diz «silêncio respeitoso»; o _Magistério temático_ traduz «silêncio obsequioso», que é o calco do latim. Hoje no texto: «um silêncio obsequioso (como eles dizem)».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«silêncio obsequioso», como está",
+     "nota": "Calco do latim, igual ao _Magistério temático_ e ao nome pelo qual a controvérsia é citada; «obsequioso» soa estranho hoje, mas o texto o põe na boca dos jansenistas («como eles dizem»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«silêncio respeitoso»",
+     "nota": "Mais claro para o leitor de hoje, mas diverge do _Magistério temático_ e perde a ligação com _obsequioso_ («prestando obséquio») do § 6, que o Papa opõe à obediência interior."
+    }
+   ]
+  },
+  {
+   "id": "sensus-obvius",
+   "titulo": "*Sensus obvius* (§§ 2 e 6): «sentido óbvio» ou «sentido natural»?",
+   "ref": "§ 2 («in sensu obvio, quem ipsamet propositionum verba exhibent ac praeseferunt»)",
+   "contexto": "É o ponto em que os jansenistas apelam às cartas de Inocêncio XII: o Papa teria condenado as proposições só no «sentido óbvio» das palavras, e não no sentido do livro de Jansênio. A bula responde que o sentido óbvio é o do livro e o que o autor pretendeu. _Obvius_ é o que se apresenta ao encontro, o que as palavras dizem à primeira leitura. Hoje no texto: «no sentido óbvio, que as próprias palavras das proposições mostram e apresentam».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sentido óbvio», como está",
+     "nota": "Calco do latim, que mantém a ligação com a controvérsia, em que a expressão é citada assim; o texto explica logo o que ela quer dizer.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sentido natural» (ou «imediato»)",
+     "nota": "Português mais corrente, mas apaga a palavra-chave dos dois lados da disputa e sugere a ideia, que a bula não afirma, de que o sentido é só o da primeira leitura."
+    }
+   ]
+  }
+ ]
+}

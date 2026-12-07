@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-inter-praecipuas",
+ "rotulo": "Inter Praecipuas (Gregório XVI, 1844)",
+ "url": "/biblioteca/igreja-catolica/inter-praecipuas/",
+ "escolhas": [
+  {
+   "id": "alianca-crista",
+   "titulo": "O nome da sociedade de Nova York: «Aliança Cristã» (traduzido) ou o latim *Foedus Christianum*?",
+   "ref": "«nomine nuncupatam *Foederis Christiani*» e as outras seis menções: «a nova sociedade da *Aliança Cristã*»",
+   "contexto": "A encíclica condena nominalmente essa sociedade e a chama, em latim, *Foedus Christianum* (genitivo *Foederis Christiani*; uma vez, *Christiani Foederis*). O nome que ela usava em Nova York, em 1843, era em inglês (*Christian Alliance*). Hoje no texto: «Aliança Cristã», em itálico como o impresso, sem o inglês nem o latim.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Aliança Cristã», em itálico, como está",
+     "nota": "O nome é uma descrição que o leitor entende (*foedus* = aliança); segue a regra de traduzir os nomes comuns e deixa o texto corrido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Manter o latim, *Foedus Christianum*, em itálico",
+     "nota": "Guarda a forma do documento e evita uma tradução que não é o nome que a sociedade usava, mas o leitor perde o sentido à primeira vista."
+    }
+   ]
+  },
+  {
+   "id": "indiferenca-religiao",
+   "titulo": "*Indifferentia in religionis negotio*: «indiferença em matéria de religião» ou «indiferentismo»?",
+   "ref": "«ut religiosam libertatem, seu potius vesanum indifferentiae super religione studium, … infundant» e «indifferentiam in religionis negotio a sectariis sub religiosae libertatis nomine propagatam»",
+   "contexto": "O Papa não usa *indifferentismus*, o termo técnico da *Mirari vos* (traduzido ali por «indiferentismo»), mas a locução *indifferentia in religionis negotio* (e, na primeira vez, *indifferentiae super religione studium*, «zelo da indiferença»). Hoje no texto: «indiferença em matéria de religião» e «o insensato zelo da indiferença em matéria de religião».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Indiferença em matéria de religião», como está",
+     "nota": "Segue as palavras do latim, que descrevem uma atitude e não uma doutrina nomeada; o leitor liga ao indiferentismo da *Mirari vos* pelo contexto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Indiferentismo»",
+     "nota": "Uniformiza com a *Mirari vos* e com o uso corrente, mas põe no texto uma palavra que o Papa aqui não escreveu."
+    }
+   ]
+  }
+ ]
+}

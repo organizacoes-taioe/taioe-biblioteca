@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-traditi-humilitati",
+ "rotulo": "Traditi humilitati (Pio VIII, 1829)",
+ "url": "/biblioteca/igreja-catolica/traditi-humilitati/",
+ "escolhas": [
+  {
+   "id": "cessent",
+   "titulo": "Bíblias em língua vulgar, *ubi aquas… haurire cessent*: a letra do impresso («deixam de haurir») ou a emenda («julgam haurir»)?",
+   "ref": "Parágrafo «Pervigilandum quoque est…»: «ut lethale obbibant venenum, ubi aquas sese haurire cessent sapientiae salutaris»",
+   "contexto": "O impresso de Prato traz *cessent* (de *cessare*, «cessar»): os leitores bebem veneno mortal «quando deixam de haurir» as águas da sabedoria salutar. A tradução italiana do site do Vaticano lê «onde acreditavam haurir», o que corresponde a *censent* (ou *credant*): bebem veneno onde julgavam beber sabedoria. Não achamos outra edição para conferir. Hoje no texto: a letra do impresso, «quando deixam de haurir», sem emenda.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«quando deixam de haurir», a letra do impresso, como está",
+     "nota": "Fiel ao único texto que podemos ver; o sentido (bebem o veneno em lugar da sabedoria) se sustenta, e a divergência fica dita nas notas e aqui.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«julgam haurir» (emendando para *censent*)",
+     "nota": "O sentido que a tradução italiana dá e que parece o mais natural, mas é conjetura nossa, sem apoio em outra edição."
+    }
+   ]
+  },
+  {
+   "id": "individua",
+   "titulo": "*Praesidesque sacrorum in individua rapiuntur*: «arrebatados um a um» ou «isolados» (ou «reduzidos à vida privada»)?",
+   "ref": "Parágrafo «Verum licet ex virtute…»: «Infringitur qua late patet Ecclesiae auctoritas, praesidesque sacrorum in individua rapiuntur, et in contemptionem»",
+   "contexto": "A frase descreve o que sofrem os presidentes das coisas sagradas (os bispos e sacerdotes) quando a autoridade da Igreja é quebrada. *In individua* é obscuro: o plural neutro de *individuus* («indivisível», «particular») pode ser «um a um», «à condição de indivíduos isolados» ou «à vida privada». A tradução italiana do site diz «isolados e desprezados». Hoje no texto: «arrebatados um a um e entregues ao desprezo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«arrebatados um a um e entregues ao desprezo», como está",
+     "nota": "Conserva a imagem do rapto (*rapiuntur*) e o sentido de que são atingidos individualmente, sem decidir entre as leituras possíveis.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«isolados e arrastados ao desprezo»",
+     "nota": "Segue a tradução italiana do site; claro, mas decide por uma leitura de *in individua* que o latim não impõe."
+    },
+    {
+     "id": "c",
+     "texto": "«reduzidos à vida privada e ao desprezo»",
+     "nota": "Também possível (*individua* como a condição de simples particular), mas mais interpretativa."
+    }
+   ]
+  }
+ ]
+}

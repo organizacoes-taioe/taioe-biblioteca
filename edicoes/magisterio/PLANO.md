@@ -314,6 +314,23 @@ Da «Reserva 2». Branch `pedido-toledo-i`, brief em `/mnt/arquivos/claude-tmp/m
 | *Post obitum* | Santo Ofício | 1887 | latim | ~1,7 mil | pronto (ASS 20 + Denzinger 1900 e 1911) |
 | *Lux veritatis* | Pio XI | 1931 | latim | ~6,6 mil | pronto (AAS 23, fac-símile) |
 
+## Pedidos de 07/12 (lote 6)
+
+Da «Reserva 2». Branch `pedido-arles-473`, brief em `/mnt/arquivos/claude-tmp/magisterio-0712d/`; mesmo método.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta de Lúcido | Concílio de Arles | c. 473 | latim | ~0,5 mil | pronto (Engelbrecht, CSEL 21, + Sirmond) |
+| Discurso e símbolo de Paulino | Sínodo de Friuli | 796/797 | latim | ~5,2 mil | pronto (Werminghoff, MGH Concilia II,1); os 14 capítulos de disciplina ficaram fora |
+| Símbolo de Toledo XVI | Concílio de Toledo XVI | 693 | latim | ~2,2 mil | pronto (Mansi 12 + Migne PL 84) |
+| *Singulari quadam* | Pio IX | 1854 | latim | ~1,9 mil | pronto (*Acta* 1865) |
+| *Nostis et nobiscum* | Pio IX | 1849 | latim | ~5,3 mil | pronto (*Acta* 1865) |
+| *Commissum divinitus* | Gregório XVI | 1835 | latim | ~2,9 mil | pronto (*Acta Gregorii XVI* 1901) |
+| *Militantis Ecclesiae* | Leão XIII | 1897 | latim | ~2,1 mil | pronto (ASS 30) |
+| *Notre charge apostolique* | São Pio X | 1910 | francês | ~8,7 mil | pronto (AAS 2) |
+| *Ad salutem humani* | Pio XI | 1930 | latim | ~10 mil | pronto (AAS 22) |
+| *Caritate Christi compulsi* | Pio XI | 1932 | latim | ~4,8 mil | pronto (AAS 24) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

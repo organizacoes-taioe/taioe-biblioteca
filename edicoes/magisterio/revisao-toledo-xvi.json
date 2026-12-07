@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-toledo-xvi",
+ "rotulo": "Concílio de Toledo XVI (693)",
+ "url": "/biblioteca/igreja-catolica/toledo-xvi/",
+ "escolhas": [
+  {
+   "id": "mutabilem",
+   "titulo": "«Nem convinha que de um Pai imutável nascesse um Filho *mutável*»: a emenda *mutabilem* (Migne) ou a letra de Mansi, *immutabilem*?",
+   "ref": "«Nam de immutabili et perfecto Patre mutabilem imperfectumque Filium nec decuit nasci, nec convenit credere»: «Com efeito, de um Pai imutável e perfeito, nem convinha que nascesse, nem convém crer, um Filho mutável e imperfeito»",
+   "contexto": "Mansi imprime *immutabilem imperfectumque Filium*; Migne (*Patrologia Latina* 84, col. 532) tem *mutabilem*. Numa profissão de fé a diferença muda o sentido: com *immutabilem* a frase diria que não convinha nascer do Pai imutável um Filho imutável e imperfeito, o que contradiz a frase anterior («nada imperfeito e mutável») e a própria profissão. O tradutor seguiu Migne e a lógica do argumento, e registra a lição de Mansi nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "*mutabilem*, «um Filho mutável e imperfeito», como está",
+     "nota": "É a lição de Migne e a que o contexto exige: a frase nega que o Filho seja mutável e imperfeito, como os arianos o pensavam; a emenda consta das notas e da página «Sobre».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "*immutabilem*, como o texto impresso de Mansi",
+     "nota": "Fiel à letra da edição de base, mas dá um absurdo doutrinal («não convinha nascer um Filho imutável e imperfeito»), que quase certamente é erro de impressão."
+    }
+   ]
+  },
+  {
+   "id": "vontade-gerou-vontade",
+   "titulo": "«Pater voluntas genuit Filium voluntatem»: «o Pai, vontade, gerou o Filho, vontade» (pela letra) ou «o Pai, que é vontade, gerou o Filho, que é vontade» (com oração relativa)?",
+   "ref": "«…ita Pater voluntas genuit Filium voluntatem»: «…assim o Pai, vontade, gerou o Filho, vontade»",
+   "contexto": "É a frase que Juliano de Toledo defendeu em Toledo XV (688) e que os Padres de 693 retomam: como se diz Deus de Deus, luz de luz, diz-se também *voluntas de voluntate*, vontade da vontade, sabedoria da sabedoria, essência da essência. No latim, *voluntas* e *voluntatem* estão em aposição a *Pater* e a *Filium*, sem verbo nem relativo; a oração relativa em português diria que a vontade é um atributo do Pai e do Filho, e a aposição diz que o Pai *é* vontade, o que é justamente o que está em debate (a vontade dita segundo a essência, e não segundo a relação). Hoje no texto: a aposição, com vírgulas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o Pai, vontade, gerou o Filho, vontade», como está",
+     "nota": "Guarda a aposição do latim, sem decidir por tradução o que o concílio diz com a aposição; o leitor lê as palavras do texto e o comentário dos que o estudam.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o Pai, que é vontade, gerou o Filho, que é vontade»",
+     "nota": "Lê-se mais claro em português, mas acrescenta o verbo «é» que o latim não tem e fixa uma das leituras possíveis da frase."
+    }
+   ]
+  }
+ ]
+}

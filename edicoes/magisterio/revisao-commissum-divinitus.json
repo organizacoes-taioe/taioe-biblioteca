@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-commissum-divinitus",
+ "rotulo": "Commissum Divinitus (Gregório XVI, 1835)",
+ "url": "/biblioteca/igreja-catolica/commissum-divinitus/",
+ "escolhas": [
+  {
+   "id": "dominis-fratribus",
+   "titulo": "Bênção final: «venerabilibus fratribus et *dominis fratribus*», como está no impresso, ou emendar?",
+   "ref": "§ 9: «quam vobis venerabilibus fratribus et dominis fratribus cum fideli populo communicandam amantissime impertimur»",
+   "contexto": "A carta se dirige a «venerabiles fratres et dilecti filii» (os bispos e o clero), e a bênção final repete os dois destinatários, mas o impresso das _Acta Gregorii XVI_ (vol. 2, p. 36, lido na imagem) traz «et dominis fratribus», que não faz sentido ali; o esperado seria «dilectis filiis». Não achei outra edição para conferir. Hoje no texto: o latim como está no impresso e, na tradução, «veneráveis irmãos e senhores irmãos», literal, sem emenda.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter o impresso e traduzir à letra, como está",
+     "nota": "Nada se corrige sem outro testemunho; a expressão fica estranha, mas o leitor vê o que o impresso tem, e o fato fica dito nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Emendar para «dilectis filiis» («diletos filhos»)",
+     "nota": "Dá o sentido provável e iguala a saudação do começo, mas é conjectura minha, sem edição que a apoie."
+    }
+   ]
+  },
+  {
+   "id": "conventus-badensis",
+   "titulo": "*Conventus Badensis*: «congresso de Baden», «conferência de Baden» ou «assembleia»?",
+   "ref": "«habito vix Badensi conventu», «Badensis conventus articuli»",
+   "contexto": "O Papa fala sempre em «conventus», a reunião de delegados leigos de sete cantões em Baden (janeiro de 1834) que redigiu os 14 artigos; na história suíça o nome corrente é «Conferência de Baden» (_Badener Konferenz_) e os 14 são os «Artigos de Baden». Hoje no texto: «congresso de Baden», como tradução de «conventus», que o Papa usa e que os leitores de língua portuguesa costumam ver como «congresso» ou «assembleia».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«congresso de Baden», como está",
+     "nota": "Fiel ao latim «conventus», com o tom de assembleia deliberativa que o Papa lhe dá; o leitor reconhece a Conferência de Baden pelo lugar, pela data e pelos «artigos».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«conferência de Baden»",
+     "nota": "O nome histórico corrente; mas o Papa não escreveu «conferência», e o texto fica menos solene do que o latim."
+    },
+    {
+     "id": "c",
+     "texto": "«assembleia de Baden»",
+     "nota": "Neutro e claro; perde o realce de ser uma reunião marcada e deliberante."
+    }
+   ]
+  }
+ ]
+}

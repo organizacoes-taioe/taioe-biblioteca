@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-caritate-christi-compulsi",
+ "rotulo": "Caritate Christi Compulsi (Pio XI, 1932)",
+ "url": "/biblioteca/igreja-catolica/caritate-christi-compulsi/",
+ "escolhas": [
+  {
+   "id": "piacula",
+   "titulo": "*Piacula*, *piamina*, *expiare* (e *reparanda*, no § 30): «expiação» e «expiar», como o latim, ou «reparação» e «reparar», a palavra corrente da devoção ao Sagrado Coração?",
+   "ref": "Título e §§ 18, 22, 25, 30-33",
+   "contexto": "O título da carta é *de precationibus piaculisque*; o Papa fala de *piacula* e *piamina* (preces e obras de expiação), *expiandi* e *piaculares exercitia*, e só uma vez diz *piaculis reparanda* (§ 30: os ultrajes ao Coração de Jesus «reparados com expiações»). A tradição da devoção, e a versão inglesa do site, dizem «reparação». Hoje no texto: «orações e expiações», «obras expiatórias», «a vontade de expiar», «sejam publicamente reparados com expiações os tantos delitos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«expiação», «expiar», «expiatório», como está",
+     "nota": "Segue o latim, que usa uma família de palavras só (*piaculum*), e liga as passagens sobre a penitência dos Santos (§ 25) e sobre a oitava (§ 33); «reparar» fica para o verbo *reparare*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«reparação», «reparar», «reparador»",
+     "nota": "É o nome com que a devoção é conhecida («oração e reparação»), mas apaga a diferença entre *expiare* e *reparare* e dá ao § 25 («tomar sobre si os pecados alheios») um sentido que o latim diz com outra palavra."
+    }
+   ]
+  },
+  {
+   "id": "otium",
+   "titulo": "*Otium* e *in otium egestatemque adacti*: «inatividade forçada» e «ócio e penúria», como o latim, ou «desemprego»?",
+   "ref": "§§ 1 e 18, 33",
+   "contexto": "A carta fala da crise de 1929: *hominum agmina otio coacto afflictorum* (§ 1), os que *ob operum intermissionem, mercede imminuta* vivem mais apertadamente (§ 33) e os que *ob nimiam rerum confectarum copiam in otium egestatemque sunt adacti* (§ 18). O latim não tem uma palavra para «desemprego». Hoje no texto: «multidões de homens afligidos pela inatividade forçada», «reduzidos ao ócio e à penúria», «por interrupção do trabalho e diminuição do salário».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«inatividade forçada», «ócio e penúria», como está",
+     "nota": "Guarda a palavra do latim (*otium*), que no § 18 joga com o «ócio» oposto à oração, e não põe um termo moderno que o Papa não usa.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«desemprego», «reduzidos ao desemprego e à penúria»",
+     "nota": "Mais claro para o leitor de hoje, que reconhece logo a crise; mas troca a imagem latina (*otium*) por um nome técnico."
+    }
+   ]
+  }
+ ]
+}

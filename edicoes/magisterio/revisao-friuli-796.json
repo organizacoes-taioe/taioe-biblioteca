@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-friuli-796",
+ "rotulo": "Sínodo de Friuli (796 ou 797)",
+ "url": "/biblioteca/igreja-catolica/friuli-796/",
+ "escolhas": [
+  {
+   "id": "recorte",
+   "titulo": "O que entra: só o discurso de Paulino, com o símbolo, ou também os 14 capítulos disciplinares?",
+   "ref": "Fim do texto: «…mortis vulnere mirabiliter sumus sanati.» (o próximo bloco do original seria «Capitulo I»)",
+   "contexto": "O sínodo de Friuli deixou dois blocos: o discurso de Paulino (a exposição da fé, o símbolo com o «e do Filho» e a profissão sobre a Trindade e a Encarnação, de onde vêm DH 616-619) e 14 capítulos de disciplina (simonia, vida do clero, matrimônio etc.). Os 14 capítulos somam mais umas 3 mil palavras e não são doutrina; nas sessões de Trento, a Biblioteca deixou de fora os decretos de reforma. Hoje no texto: só o discurso, até a última frase.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Só o discurso de Paulino (o símbolo e a exposição da fé), como está",
+     "nota": "É o que o Denzinger cita e o que importa à doutrina; a mesma regra das sessões de Trento e de Latrão IV.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "O discurso e os 14 capítulos",
+     "nota": "O documento inteiro das atas, mas com mais umas 3 mil palavras de disciplina antiga, que pedem tradução e conferência à parte."
+    }
+   ]
+  },
+  {
+   "id": "principium",
+   "titulo": "*Principium* («Tecum principium in die virtutis tuae»; «unum principium confitemur»): «princípio» ou «origem»?",
+   "ref": "«Nós, porém, com os santos padres, confessamos um só princípio: o Pai, o Filho e o Espírito Santo. Está escrito, com efeito: _Contigo o princípio no dia da tua virtude._ Não o princípio que começa, ou como inicial, mas o princípio que precede todas as coisas…»",
+   "contexto": "É o argumento de Paulino contra os que «confessam três princípios»: as três pessoas são um só *principium*, que não é começo no tempo, mas o que «precede todas as coisas». *Principium* pode ser o «princípio» (como no Sl 109,3 da Vulgata e no prólogo de João) ou a «origem»; a segunda leitura evita que o leitor entenda «princípio» como começo, mas perde o eco do salmo e do Evangelho. Hoje no texto: «princípio».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«princípio», como está",
+     "nota": "Guarda o termo do salmo e de João, que Paulino cita, e o que a teologia usa; o texto mesmo diz que não é começo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«origem»",
+     "nota": "Mais claro para quem lê «princípio» como início; perde o eco do Sl 109,3 e do prólogo de João, e destoa do que o temático traz para «principium»."
+    }
+   ]
+  }
+ ]
+}

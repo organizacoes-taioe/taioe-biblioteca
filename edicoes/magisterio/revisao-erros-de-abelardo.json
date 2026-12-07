@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-erros-de-abelardo",
+ "rotulo": "Testante Apostolo e os erros de Abelardo (Inocêncio II, 1140)",
+ "url": "/biblioteca/igreja-catolica/erros-de-abelardo/",
+ "escolhas": [
+  {
+   "id": "manicheu-ou-macedonio",
+   "titulo": "A carta diz que o Concílio de Constantinopla condenou «Maniqueu»: deixar assim ou trocar por «Macedônio»?",
+   "ref": "«O Concílio de Constantinopla condenou, com a devida sentença, o herege Maniqueu» (*Constantinopolitana synodus Manichaeum haereticum…*)",
+   "contexto": "O concílio de 381 condenou Macedônio e os que negavam a divindade do Espírito Santo, não Maniqueu. Mansi e Migne imprimem *Manichaeum*; Migne acrescenta entre colchetes «f. *Macedonium*» («talvez Macedônio»), e Mansi traz uma nota à margem que parece dizer o mesmo (o texto da nota está cortado na margem da imagem). Nenhum manuscrito foi visto. Hoje no texto: «Maniqueu», como os dois impressos, com a diferença dita na página «Sobre» e nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Maniqueu», como está",
+     "nota": "A palavra que a carta traz nas duas edições; o leitor vê o lapso do original, avisado na página «Sobre».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Macedônio», pela emenda sugerida",
+     "nota": "Dá o fato histórico certo, mas o original ao lado continua dizendo *Manichaeum*, e a emenda seria só nossa, sem manuscrito."
+    }
+   ]
+  },
+  {
+   "id": "ab-animo",
+   "titulo": "Capítulo 14: ler *ab alio* («que não vem de outro») onde Mansi imprime *ab animo*?",
+   "ref": "Cap. 14: «Que ao Pai, que não vem de outro, cabe propriamente, ou de modo especial, a operação, e não também a sabedoria e a bondade»",
+   "contexto": "Mansi e o Denzinger de 1900 imprimem *qui ab animo non est*, que não faz sentido («que não é da mente»). O capítulo resume um passo de Abelardo que, na carta 190 de Bernardo (PL 182), diz que o Pai «tem de si, e não de outro» (*a se, non ab alio*) o existir; por isso *ab alio non est* é a fórmula esperada para o Pai. Hoje no texto: emendado para *ab alio*, no latim e na tradução, com a correção dita nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "*ab alio*, «que não vem de outro», como está",
+     "nota": "O sentido que o contexto e a carta de Bernardo pedem; a correção fica dita na página «Sobre».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "*ab animo*, como o impresso",
+     "nota": "Fiel à letra de Mansi, mas a frase fica sem sentido, e a tradução teria de ser «que não vem da mente»."
+    }
+   ]
+  }
+ ]
+}

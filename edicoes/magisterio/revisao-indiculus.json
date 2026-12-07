@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-indiculus",
+ "rotulo": "Indiculus (c. 435-442)",
+ "url": "/biblioteca/igreja-catolica/indiculus/",
+ "escolhas": [
+  {
+   "id": "sacramenta-obsecrationum",
+   "titulo": "Sentença VIII, «obsecrationum sacerdotalium sacramenta»: «os sacramentos das orações sacerdotais» ou «os ritos das orações sacerdotais»?",
+   "ref": "Sent. VIII: «atentemos também nos sacramentos das orações sacerdotais, que, transmitidos pelos apóstolos, se celebram do mesmo modo em todo o mundo»",
+   "contexto": "Aqui *sacramenta* não é o que hoje se chama «os sete sacramentos», mas o que se diz e se faz nas orações que os sacerdotes elevam por todos (pela conversão dos infiéis, dos judeus, dos hereges, dos que caíram, pelos catecúmenos). A palavra é o termo-chave de onde vem a argumentação do adágio da sentença seguinte, e o leitor de hoje pode entendê-la mal. O Magistério temático traduziu «sacramentos». Hoje no texto: «sacramentos», sem nota no corpo do texto (o sentido está nas notas do tradutor).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«os sacramentos das orações sacerdotais», como está",
+     "nota": "Mantém a palavra do latim e a do temático; o leitor pode ler «sacramento» no sentido estrito de hoje, mas o contexto (orações pelos infiéis, hereges, catecúmenos) ajuda.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os ritos das orações sacerdotais» (ou «os mistérios»)",
+     "nota": "Evita o sentido estrito de hoje; mas troca a palavra do original e destoa do temático."
+    }
+   ]
+  },
+  {
+   "id": "lex-supplicandi",
+   "titulo": "Sentença VIII, *legem credendi lex statuat supplicandi*: «a lei da oração estabeleça a lei da fé» ou «a lei de suplicar estabeleça a lei de crer»?",
+   "ref": "Sent. VIII: «…que, transmitidos pelos apóstolos, se celebram do mesmo modo em toda a Igreja católica, para que a lei da oração estabeleça a lei da fé»",
+   "contexto": "É a frase de onde vem o adágio *lex orandi, lex credendi*, que o Magistério usa (Pio XII, *Mediator Dei*). O latim, porém, não diz *orandi*, mas *supplicandi* («de suplicar»), e *credendi* («de crer»), duas ações, não dois nomes; e o verbo é *statuat* («fixe, estabeleça»). O temático traz «a lei da oração estabeleça a lei da fé». Hoje no texto: essa forma.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a lei da oração estabeleça a lei da fé», como está",
+     "nota": "As palavras com que o adágio é conhecido e citado em português, as mesmas do temático; perde que o latim fala do ato de suplicar e do de crer.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a lei de suplicar estabeleça a lei de crer»",
+     "nota": "Mais perto da letra (*supplicandi*, *credendi*), mas deixa de soar como o adágio que o leitor reconhece."
+    }
+   ]
+  }
+ ]
+}

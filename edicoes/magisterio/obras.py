@@ -502,6 +502,47 @@ DOCS = {
         'Lightfoot, The Apostolic Fathers, parte I, S. Clement of Rome (2 vols., Londres, 1890), na edição de Harmer '
         '(Londres, 1891), p. 5-40',
         None, 'https://archive.org/details/apostolicfathers00lighuoft'),
+    'erros-de-abelardo': ('Testante Apostolo (Erros de Abelardo)',
+        'A condenação de Pedro Abelardo depois do Concílio de Sens, com os 19 capítulos de erros',
+        'Cartas', 'Inocêncio II', 'julho de 1140', 1140, 'latim', 'la',
+        'Mansi, t. 21 (Veneza, 1776), «Concilium Senonense», col. 564-565 e 568-570', None,
+        'https://archive.org/details/sacrorumconcilio0021joan'),
+    'ad-abolendam': ('Ad abolendam', 'Contra os hereges: cátaros, valdenses e outros',
+        'Decretal', 'Lúcio III', 'novembro de 1184', 1184, 'latim', 'la',
+        'Mansi, t. 22 (Veneza, 1778), col. 475-478', None,
+        'https://archive.org/details/sacrorumconcilio0000joan_u1u8'),
+    'ad-nostrum-qui': ('Ad Nostrum Qui', 'Sobre os erros dos begardos e das beguinas', 'Constituição', 'Concílio de Vienne',
+        '6 de maio de 1312', 1312, 'latim', 'la',
+        'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Clementinae V,3,3, col. 1183-1184', None,
+        'https://archive.org/details/BD1141952'),
+    'in-agro-dominico': ('In Agro Dominico', 'Sobre os erros de Mestre Eckhart', 'Bula', 'João XXII',
+        '27 de março de 1329', 1329, 'latim', 'la',
+        'Denifle, Archiv für Literatur- und Kirchengeschichte des Mittelalters, t. II (Berlim, 1886), p. 636-640', None,
+        'https://archive.org/details/archivfurlitera01ggoog'),
+    'cartago-418': ('Concílio de Cartago', 'Os cânones contra Pelágio e Celéstio, sobre o pecado original e a graça',
+        'Cânones', 'Concílio de Cartago', '1º de maio de 418', 418, 'latim', 'la',
+        'Mansi, t. 3 (Florença, 1759), col. 810-816', None,
+        'https://archive.org/details/sacrorumconcilio0003phil'),
+    'indiculus': ('Indiculus', 'Sentenças dos antigos bispos da Sé Apostólica sobre a graça e o livre-arbítrio',
+        'Coletânea', 'Atribuído a São Celestino I', 'c. 435-442', 440, 'latim', 'la',
+        'Mansi, t. 4 (Florença, 1760), col. 458-462', None,
+        'https://archive.org/details/sacrorumconcilio0004phil'),
+    'latrao-649': ('Sínodo de Latrão (649)', 'A fé nas duas vontades e nas duas operações de Cristo, contra o monotelismo',
+        'Cânones', 'São Martinho I', '31 de outubro de 649', 649, 'latim', 'la',
+        'Mansi, t. 10 (Florença, 1764), col. 1149-1162', None,
+        'https://archive.org/details/sacrorumconcilio0010vari'),
+    'pelagio-humani-generis': ('Humani generis', 'Carta ao rei Childeberto I, com a profissão de fé do papa',
+        'Carta', 'Pelágio I', '557', 557, 'latim', 'la',
+        'Migne, Patrologia Latina, vol. 69, Pelágio I, ep. 15, col. 408-410', None,
+        'https://archive.org/details/patrologiaecursu69mign'),
+    'tomus-damasi': ('Tomus Damasi', 'Confissão de fé do sínodo romano, com os vinte e quatro anatematismos',
+        'Confissão de fé e anatematismos', 'São Dâmaso I', '382', 382, 'latim', 'la',
+        'Migne, Patrologia Latina, t. 13 (Paris, 1845), col. 358-364', None,
+        'https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_13'),
+    'toledo-xi': ('Concílio de Toledo XI', 'A profissão de fé do concílio dos bispos da Espanha visigótica',
+        'Proêmio e profissão de fé', 'Concílio de Toledo XI', '7 de novembro de 675', 675, 'latim', 'la',
+        'Migne, Patrologia Latina, t. 84 (Paris, 1850), col. 451-457', None,
+        'https://archive.org/details/patrologiaecursu0084mign'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -533,12 +574,21 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'constantinopla-ii': 'Concilium Constantinopolitanum II',
     'constantinopla-iii': 'Ἡ ἁγία καὶ μεγάλη καὶ οἰκουμενικὴ σύνοδος',
     'clemente-romano-aos-corintios': 'Πρὸς Κορινθίους',
+    'erros-de-abelardo': 'Testante Apostolo',
+    'ad-nostrum-qui': 'Ad nostrum qui',
+    'in-agro-dominico': 'In agro dominico',
+    'cartago-418': 'Concilium Carthaginense (a. 418)',
+    'indiculus': 'Praeteritorum Sedis Apostolicae episcoporum auctoritates',
+    'latrao-649': 'Concilium Lateranense Romanum sub Martino I',
+    'tomus-damasi': 'Confessio fidei catholicæ',
+    'toledo-xi': 'Concilium Toletanum XI',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
     'simbolo-niceno-constantinopolitano': 'Concílio de Constantinopla I, 381; forma latina do Missal Romano',
     'simbolo-dos-apostolos': 'séc. III (o antigo símbolo romano); forma atual, séc. VIII',
     'clemente-romano-aos-corintios': 'São Clemente I, c. 96',
+    'indiculus': 'c. 435-442, atribuído a São Celestino I',
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego', 'fr': 'francês'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -1111,6 +1161,102 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
          {'nome': 'K. Lake, The Apostolic Fathers, t. I (Loeb, Londres, 1912)',
           'url': 'https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg1271/tlg001',
           'nota': 'o texto usado na conferência (leitura digital)'}]),
+    'erros-de-abelardo': (
+        'O texto de base é o latim da coleção conciliar de Mansi (_Sacrorum conciliorum nova et amplissima collectio_, '
+        't. 21, Veneza, 1776, «Concilium Senonense», col. 564-565 e 568-570), transcrito das imagens do volume (o site '
+        'da Santa Sé não tem o texto) e conferido com a _Patrologia Latina_ de Migne (t. 179, col. 515-518) e, nos '
+        '19 capítulos, com o _Enchiridion symbolorum_ de Denzinger (9ª ed., Würzburgo, 1900, n. XLV); a grafia foi '
+        'modernizada. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 21 (Veneza, 1776), col. 564-565 e 568-570',
+          'url': 'https://archive.org/details/sacrorumconcilio0021joan', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Migne, Patrologia Latina, t. 179, col. 515-518',
+          'url': 'https://archive.org/details/patrologiaecur179mign', 'nota': 'a edição usada na conferência das cartas'},
+         {'nome': 'Denzinger, Enchiridion symbolorum, 9ª ed. (Würzburgo, 1900), n. XLV',
+          'url': 'https://archive.org/details/enchiridionsymbo00denz_0',
+          'nota': 'a edição usada na conferência dos capítulos'}]),
+    'ad-abolendam': (
+        'O texto de base é o latim da coleção conciliar de Mansi (_Sacrorum conciliorum nova et amplissima collectio_, '
+        't. 22, Veneza, 1778, col. 475-478), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e '
+        'conferido com as _Decretales_ de Gregório IX (X 5.7.9) na edição de Friedberg (_Corpus iuris canonici_, t. II, '
+        'Leipzig, 1881); a grafia foi modernizada. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 22 (Veneza, 1778), col. 475-478',
+          'url': 'https://archive.org/details/sacrorumconcilio0000joan_u1u8', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Friedberg, Corpus iuris canonici, t. II (Leipzig, 1881), Decretales de Gregório IX, X 5.7.9',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'a edição usada na conferência'}]),
+    'ad-nostrum-qui': (
+        'O texto de base é o latim do _Corpus iuris canonici_ na edição de Emil Friedberg (parte II, Leipzig, 1881, '
+        '_Clementinae_ V, 3, 3, col. 1183-1184), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e '
+        'conferido, quanto às oito proposições, com o _Enchiridion symbolorum_ de Denzinger (9ª ed., 1900). ',
+        [{'nome': 'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881; reimpressão de Graz, 1955), '
+                  'Clementinae V, 3, 3, col. 1183-1184',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'H. Denzinger, Enchiridion symbolorum, 9ª ed. (Würzburg, 1900), nn. 399-406',
+          'url': 'https://archive.org/details/enchiridionsymbo00denz_0',
+          'nota': 'o texto usado na conferência das oito proposições'}]),
+    'in-agro-dominico': (
+        'O texto de base é o latim da edição de Heinrich Denifle (_Archiv für Literatur- und Kirchengeschichte des '
+        'Mittelalters_, t. II, Berlim, 1886, p. 636-640), que o publica do original do Arquivo Vaticano, transcrito das '
+        'imagens do volume (o site da Santa Sé não tem o texto), e conferido com o texto de Odorico Raynaldi nos _Annales '
+        'ecclesiastici_ (ed. Mansi, t. XXIV, Lucca, 1750, ad ann. 1329, p. 450-452), que diverge em alguns pontos. ',
+        [{'nome': 'H. Denifle, «Acten zum Processe Meister Eckeharts», Archiv für Literatur- und Kirchengeschichte '
+                  'des Mittelalters, t. II (Berlim, 1886), n. IV, p. 636-640',
+          'url': 'https://archive.org/details/archivfurlitera01ggoog', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'O. Raynaldi, Annales ecclesiastici, ed. Mansi, t. XXIV (Lucca, 1750), ad ann. 1329, n. LXX-LXXII, '
+                  'p. 450-452',
+          'url': 'https://archive.org/details/bub_gb_Zb-jkahPiJAC',
+          'nota': 'o texto usado na conferência (sem o proêmio)'}]),
+    'cartago-418': (
+        'O texto de base é o latim do _Codex canonum Ecclesiae Africanae_ na coleção de Mansi (t. 3, Florença, '
+        '1759, col. 810-816, cânones 108 a 116 do Codex), que o dá ao lado do grego, transcrito das imagens do '
+        'volume e conferido com a recensão de Isidoro, que o mesmo Mansi imprime como «Concílio de Milevi II» '
+        '(t. 4, Florença, 1760, col. 325-330); o site da Santa Sé não tem o texto. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 3 (Florença, 1759), col. 810-816',
+          'url': 'https://archive.org/details/sacrorumconcilio0003phil', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 4 (Florença, 1760), col. 325-330',
+          'url': 'https://archive.org/details/sacrorumconcilio0004phil', 'nota': 'a edição usada na conferência'}]),
+    'indiculus': (
+        'O texto de base é o latim da coleção de concílios de Mansi (t. 4, Florença, 1760, col. 458-462), onde vem '
+        'depois da carta de Celestino I aos bispos da Gália, transcrito das imagens do volume e conferido com o da '
+        'Patrologia latina de Migne (t. 51, Paris, 1861, col. 205-212), entre as obras de Próspero de Aquitânia; o '
+        'site da Santa Sé não tem o texto. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 4 (Florença, 1760), col. 458-462',
+          'url': 'https://archive.org/details/sacrorumconcilio0004phil', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Migne, Patrologia latina, t. 51 (Paris, 1861), col. 205-212',
+          'url': 'https://archive.org/details/patrologiaecursu0051mign', 'nota': 'a edição usada na conferência'}]),
+    'latrao-649': (
+        'O texto de base é o latim da coleção de concílios de Mansi (t. 10, Florença, 1764, col. 1149-1162), '
+        'que o dá ao lado da versão grega, transcrito das imagens do volume (o site da Santa Sé não tem o texto) '
+        'e conferido com a coleção de Hardouin (t. 3, Paris, 1714, col. 919-924); as palavras são as de Mansi, e a '
+        'grafia foi modernizada. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 10 (Florença, 1764), col. 1149-1162',
+          'url': 'https://archive.org/details/sacrorumconcilio0010vari', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Hardouin, Acta conciliorum et epistolae decretales, t. 3 (Paris, 1714), col. 919-924',
+          'url': 'https://archive.org/details/bub_gb_8iDIO9MJ9cAC', 'nota': 'a edição usada na conferência'}]),
+    'pelagio-humani-generis': (
+        'O texto de base é o latim da _Patrologia Latina_ de Migne (vol. 69, Paris, 1848, Pelágio I, ep. 15, '
+        'col. 408-410), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido com a '
+        'coleção de Hardouin (t. 3, Paris, 1714, col. 331-334). ',
+        [{'nome': 'Patrologia Latina, vol. 69 (Paris, 1848), Pelágio I, ep. 15, col. 408-410',
+          'url': 'https://archive.org/details/patrologiaecursu69mign', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Hardouin, Acta conciliorum et epistolae decretales, t. 3 (Paris, 1714), col. 331-334',
+          'url': 'https://archive.org/details/bub_gb_8iDIO9MJ9cAC', 'nota': 'a edição usada na conferência'}]),
+    'tomus-damasi': (
+        'O texto de base é o latim da epístola IV de Dâmaso na _Patrologia Latina_ (t. 13, Paris, 1845, col. 358-364), '
+        'que segue a edição de P. Coustant (_Epistolae Romanorum pontificum_, 1721), transcrito das imagens do volume '
+        '(o site da Santa Sé não tem o texto) e conferido com o texto de Mansi (t. III, Florença, 1759, col. 482-484). ',
+        [{'nome': 'Migne, Patrologia Latina, t. 13 (Paris, 1845), col. 358-364',
+          'url': 'https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_13',
+          'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. III (Florença, 1759), col. 482-484',
+          'url': 'https://archive.org/details/sacrorumconcilio0003phil', 'nota': 'a edição usada na conferência'}]),
+    'toledo-xi': (
+        'O texto de base é o latim do XI Concílio de Toledo na _Patrologia Latina_ (t. 84, Paris, 1850, col. 451-457), '
+        'na coleção de cânones atribuída a Santo Isidoro, transcrito das imagens do volume (o site da Santa Sé não tem '
+        'o texto) e conferido com Mansi (t. XI, Florença, 1765, col. 131-138). ',
+        [{'nome': 'Migne, Patrologia Latina, t. 84 (Paris, 1850), col. 451-457',
+          'url': 'https://archive.org/details/patrologiaecursu0084mign', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. XI (Florença, 1765), col. 131-138',
+          'url': 'https://archive.org/details/sacrorumconcilio0000vari_m7f6', 'nota': 'a edição usada na conferência'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -1288,6 +1434,34 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'clemente-romano-aos-corintios': 'Os números à margem (1 a 65) são os dos capítulos tradicionais da carta, pelos '
                                       'quais ela se cita; a saudação não é numerada. Os números de seção dentro de '
                                       'cada capítulo ficaram de fora.',
+    'erros-de-abelardo': 'Os documentos não têm numeração de parágrafos, e por isso não há marca à margem; os '
+                          '19 capítulos de erros trazem o número no próprio texto (os nn. 721 a 739 do '
+                          'Denzinger-Hünermann). Os blocos são nossos.',
+    'ad-abolendam': 'A decretal não tem numeração de parágrafos, e por isso não há marca à margem. Os parágrafos são '
+                     'os de Mansi.',
+    'ad-nostrum-qui': 'O texto não tem numeração de parágrafos nem de proposições além dos ordinais do próprio '
+                      'documento («primeiro», «segundo»…), e por isso não há números à margem. O período longo foi '
+                      'dividido em blocos: o proêmio, as oito proposições, a sentença e o mandato aos ordinários e '
+                      'inquisidores.',
+    'in-agro-dominico': 'O texto não tem numeração de parágrafos; as proposições levam os ordinais do próprio '
+                        'documento («artigo primeiro», «artigo segundo»…), em duas listas: os vinte e seis artigos '
+                        'tirados da confissão de Eckhart e os dois que lhe foram objetados depois. Por isso não há '
+                        'números à margem. O mesmo vale para a numeração do Denzinger-Hünermann (950-980), que não '
+                        'está no documento.',
+    'cartago-418': 'Os números (CVIII a CXVI) e os títulos dos cânones são os de Mansi, tirados do _Codex_ africano; '
+                    'os cânones doutrinais, CIX a CXVI, são os que se citam como cânones 1 a 8 (DH 222-230), e por '
+                    'isso não há marca à margem.',
+    'indiculus': 'As dez sentenças (I a X) têm os números do próprio texto, e é por eles que se citam; por isso não '
+                  'há marca à margem.',
+    'latrao-649': 'Os cânones (I a XX) têm a numeração do próprio sínodo, e é por ela que se citam; a declaração '
+                   'que os precede, a exortação final e a subscrição não são numeradas, e por isso não há marca à '
+                   'margem.',
+    'pelagio-humani-generis': 'A carta não tem numeração, e por isso não há marca à margem. A edição imprime a '
+                               'profissão de fé num só trecho; a divisão em parágrafos é nossa.',
+    'tomus-damasi': 'Os números dos anatematismos (I a XXIV) são os da edição, e é por eles que se cita; por isso '
+                     'não há marca à margem. O último anatematismo e o fecho foram divididos em mais blocos.',
+    'toledo-xi': 'A profissão de fé não tem numeração própria, e por isso não há marca à margem. Os parágrafos '
+                  'longos da edição foram divididos em mais blocos, nos pontos em que o assunto muda.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -1935,6 +2109,96 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                                       'estabeleceram a continuidade do ministério (caps. 42-44), manda que os autores '
                                       'da sedição se submetam aos presbíteros e termina com uma longa oração, que pede '
                                       'também pelos governantes (caps. 59-61).',
+    'erros-de-abelardo': 'Duas cartas de Inocêncio II, de julho de 1140, e a lista dos 19 capítulos de erros de Pedro '
+                          'Abelardo, depois do Concílio de Sens. Na _Testante Apostolo_, escrita aos arcebispos de Sens '
+                          'e de Reims, aos seus sufragâneos e a Bernardo de Claraval, o Papa lembra como a Igreja '
+                          'sempre condenou as heresias e, ouvido o colégio dos cardeais, condena os capítulos que lhe '
+                          'foram enviados, com todos os ensinamentos de Abelardo, a quem impõe perpétuo silêncio. Na '
+                          'segunda carta, manda encerrar Abelardo e Arnaldo de Bréscia em lugares religiosos e queimar '
+                          'os seus livros. Os capítulos são os que Bernardo delatou a Roma: a Trindade (o Pai como '
+                          'plena potência, o Espírito Santo como alma do mundo), a redenção, o pecado original, o livre-'
+                          'arbítrio, o poder das chaves, entre outros.',
+    'ad-abolendam': 'Decretal de Lúcio III, do Concílio de Verona, em novembro de 1184, com a presença do imperador '
+                     'Frederico I. O Papa condena toda heresia, em especial os cátaros, os patarinos, os humilhados, os '
+                     'Pobres de Lyon, os passaginos, os josefinos e os arnaldistas; proíbe pregar sem missão da Sé '
+                     'Apostólica ou do bispo; entrega os clérigos hereges e os leigos relapsos ao braço secular; manda '
+                     'os bispos visitar as dioceses suspeitas, ouvir os acusados e fazê-los jurar; e obriga os '
+                     'governantes das cidades a ajudar a Igreja, sob pena de perder as honras e de excomunhão.',
+    'ad-nostrum-qui': 'Constituição de Clemente V, publicada na sessão III do Concílio de Vienne, o décimo quinto '
+                      'ecumênico, em 6 de maio de 1312, e depois incluída nas _Clementinae_. Condena a seita dos '
+                      'begardos e das beguinas da Alemanha e oito dos seus erros, que dizem respeito ao estado de '
+                      'perfeição nesta vida (a impecabilidade, a dispensa do jejum, da oração, da obediência e das '
+                      'virtudes, a bem-aventurança já nesta vida, a reverência à Eucaristia), proíbe sustentá-los e '
+                      'manda os bispos e os inquisidores agirem contra eles.',
+    'in-agro-dominico': 'Bula de João XXII, de 27 de março de 1329, que condena vinte e oito proposições tiradas das '
+                        'obras e da pregação de Mestre Eckhart, frade pregador. A bula conta como se apurou o caso (a '
+                        'inquirição do arcebispo de Colônia, renovada na Cúria), transcreve os vinte e seis artigos e '
+                        'os dois que lhes foram objetados depois, e distingue: os quinze primeiros e os dois últimos '
+                        'são condenados como heréticos; os outros onze, como mal-soantes, temerários e suspeitos de '
+                        'heresia; e anuncia que Eckhart, ao fim da vida, revogou o que pudesse ter sentido herético '
+                        'e se submeteu à Sé Apostólica.',
+    'cartago-418': 'Cânones do concílio plenário da África, reunido em Cartago a 1º de maio de 418, com o bispo '
+                    'Aurélio, contra a heresia de Pelágio e de Celéstio. São oito: Adão não foi feito mortal, e '
+                    'morreu por causa do pecado; as crianças são batizadas para a remissão dos pecados, porque '
+                    'trazem de Adão o pecado original; e a graça de Deus não é só perdão dos pecados passados, nem '
+                    'só a luz que mostra o que fazer, nem só facilidade para o que se poderia cumprir sem ela, mas '
+                    'ajuda para não pecar, amor e força para cumprir o que se conhece. Os três últimos dizem que os '
+                    'santos, quando rezam «perdoa-nos as nossas dívidas», dizem com verdade, e não só por '
+                    'humildade, que têm pecado. A Sé Apostólica abraçou os cânones sobre a graça, como mostra o '
+                    '_Indiculus_. Entram aqui o cabeçalho e os oito cânones; ficam de fora o cânon sobre os '
+                    'donatistas e os de disciplina.',
+    'indiculus': 'Coletânea de testemunhos da Sé Apostólica e dos concílios africanos sobre a graça, composta em '
+                  'Roma por volta de 435-442, no tempo da controvérsia com os adversários de Santo Agostinho, e '
+                  'atribuída desde a Idade Média ao papa Celestino I, de quem não é: é obra de um particular, '
+                  'provavelmente Próspero de Aquitânia. Não é ato de papa nem de concílio, mas a Igreja a tem '
+                  'por testemunho antigo da doutrina romana. Depois de um prefácio, dez sentenças, cada uma com o '
+                  'seu título: que Adão feriu todos os homens e só a graça salva; que ninguém é bom por si '
+                  'mesmo; que sem a ajuda contínua da graça não vencemos as ciladas do diabo; que é por Cristo que '
+                  'se usa bem do livre-arbítrio; que todos os méritos dos santos são dons de Deus; que a graça '
+                  'não só perdoa, mas ajuda a não pecar e a cumprir a lei (aqui estão os cânones 3 a 5 do concílio '
+                  'de Cartago, de 418); que as orações da Igreja ressoam a graça, de onde vem o princípio «a lei '
+                  'da oração estabeleça a lei da fé»; que os exorcismos do batismo a atestam; e que as questões '
+                  'mais profundas nem se desprezam nem se afirmam por inteiro.',
+    'latrao-649': 'Declaração de fé e vinte cânones do sínodo reunido na basílica de Latrão, em Roma, de 5 a 31 de '
+                   'outubro de 649, sob o papa Martinho I, a que assistiram cerca de cento e cinco bispos, sobretudo '
+                   'do Ocidente, sob a influência de Máximo, o Confessor. Contra a Ékthesis do imperador '
+                   'Heráclio (638) e o Týpos de Constante II (648), que mandavam calar-se sobre as vontades e as '
+                   'operações de Cristo, o sínodo declara que o mesmo Cristo, um só em duas naturezas, tem duas vontades '
+                   'naturais e duas operações naturais, a divina e a humana. Os cânones 1 a 9 recolhem a fé trinitária '
+                   'e cristológica de Éfeso e de Calcedônia; os 10 a 16 condenam as fórmulas monotelitas, entre elas '
+                   '«divino-viril» tomada como uma só operação; o 17 acolhe tudo o que os cinco concílios ecumênicos e '
+                   'os Padres ensinaram; o 18 lista os hereges condenados, entre os quais Sérgio, Ciro, Pirro e Paulo, '
+                   'o Týpos e a Ékthesis; o 19 e o 20 condenam quem calunia os Padres ou muda os seus marcos. Seguem a '
+                   'exortação final e a subscrição de Martinho I. Os cânones '
+                   'foram depois recebidos pelo papa Agatão. As atas foram redigidas em latim e traduzidas ao '
+                   'grego; as outras sessões e as subscrições dos bispos ficam de fora.',
+    'pelagio-humani-generis': 'Carta do papa Pelágio I ao rei franco Childeberto I, de 557, conhecida pelas palavras '
+                               'iniciais, «Humani generis». Pelágio fora acusado, na Gália, de ter abandonado o '
+                               'Concílio de Calcedônia ao aceitar a condenação dos Três Capítulos, em 553. O legado '
+                               'do rei, Rufino, pediu-lhe que declarasse guardar o Tomo de Leão Magno ou enviasse a '
+                               'sua própria profissão de fé; o Papa faz as duas coisas. Segue a profissão: a '
+                               'Trindade, três pessoas ou subsistências de uma só essência; a encarnação, em que a '
+                               'carne nunca existiu antes de ser a do Verbo, nascida da Virgem, que por isso é '
+                               'Mãe de Deus, de duas e em duas naturezas, sem divisão nem confusão; a paixão, a '
+                               'ressurreição e a ascensão; e a ressurreição de todos os homens, o prêmio dos '
+                               'justos e o fogo eterno dos iníquos. A carta termina com o pedido de que o rei vigie '
+                               'a Gália contra os que semeiam escândalos. Não traz data no fim.',
+    'tomus-damasi': 'Confissão de fé do sínodo romano reunido sob o papa Dâmaso, que a tradição data de 382 e '
+                     'chama «Tomo de Dâmaso», enviada a Paulino, bispo de Antioquia. Depois de lembrar que os '
+                     'bispos de Roma acrescentaram ao símbolo de Niceia o que toca ao Espírito Santo, anatematiza, em '
+                     'vinte e quatro artigos, os erros sobre a Trindade e a encarnação: Sabélio, Ário e Eunômio, os '
+                     'macedonianos, Fotino, os que negam a alma humana de Cristo. Confessa o Filho e o Espírito Santo eternos e consubstanciais '
+                     'ao Pai, com uma só divindade, poder e glória, e conclui que somos batizados só no nome do Pai, do '
+                     'Filho e do Espírito Santo. Tem também, no artigo IX, uma regra de disciplina sobre os que mudam '
+                     'de Igreja.',
+    'toledo-xi': 'Proêmio e profissão de fé do XI Concílio de Toledo, reunido em 7 de novembro de 675, sob o rei '
+                  'Vamba, com dezessete bispos da província de Cartagena. Os bispos contam que, depois de tantos anos '
+                  'sem concílios, quiseram começar pela pureza da fé, cada um expondo-a à sua vez durante três dias. '
+                  'A profissão confessa a Trindade, um só Deus de uma só substância, com o Pai sem origem, o Filho '
+                  'gerado antes dos séculos e o Espírito que procede do Pai e do Filho; a unidade da natureza e a '
+                  'distinção das pessoas pelas relações; e a encarnação do Filho, uma só pessoa em duas naturezas, '
+                  'a ressurreição da carne, o juízo e o reino. Ficam de fora os dezesseis capítulos de disciplina '
+                  'que vêm depois.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -1942,7 +2206,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -2466,6 +2730,48 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                                       'ou erros da leitura digital de Lake), ficou Lightfoot, com as suas emendas '
                                       'assinaladas por ele (as de Turner, Young, Laurent e dele mesmo) e os seus '
                                       'colchetes e cruzes.',
+    'erros-de-abelardo': 'Um erro de impressão de Mansi foi corrigido pelo sentido (_ab animo_ por _ab alio_, no '
+                          'capítulo 14: o Pai, «que não vem de outro»). A _Patrologia Latina_ confirma o resto, e '
+                          'nenhuma outra diferença muda o sentido. No Concílio de Constantinopla, Mansi e Migne '
+                          'imprimem «Maniqueu» onde se esperaria «Macedônio»; ficou como no impresso. ',
+    'ad-abolendam': 'Um erro de impressão de Mansi foi corrigido (_ad ministratione_ por _administratione_). Nas '
+                     'diferenças em relação às _Decretales_, ficou o texto de Mansi, que é inteiro; por exemplo, as '
+                     'palavras «de diversas partes do mundo» (Friedberg: «do império»).',
+    'ad-nostrum-qui': 'Não houve correção de sentido no texto de Friedberg. O texto diz «qui Beguardi» sem verbo '
+                      '(«os que são chamados begardos»), e a tradução o deixa assim, numa aposição.',
+    'in-agro-dominico': 'Não houve correção de sentido no texto de Denifle. A lição «extollant» (e não «extollantur», '
+                        'que o _Zeitschrift für deutsches Alterthum_ traz) é a do impresso. O título e as notas de '
+                        'Denifle ficaram de fora. Raynaldi (_Annales ecclesiastici_, 1329) lê de outro modo o artigo '
+                        '10 (a pontuação) e o artigo 23 («nec ponitur unum cum aliquo»), e traz «Dum dicitur» no '
+                        'artigo 25; ficou o texto de Denifle, do original do Arquivo Vaticano.',
+    'cartago-418': 'Na frase do cânon CXII, o t. 3 de Mansi tem «etiam facere diligamus» fora do lugar, o que '
+                    'inverteria o sentido; ficou a frase da recensão de Isidoro (Mansi, t. 4), «ut quod faciendum '
+                    'cognoverimus, etiam facere diligamus atque valeamus», que é também a do grego do próprio '
+                    '_Codex_. No cânon CXVI, o erro de impressão «quinque» ficou «quicumque», como o próprio Mansi '
+                    'corrige à margem. O cânon sobre as crianças mortas sem batismo, que Mansi só traz em nota '
+                    'porque falta nas coleções de Dionísio e de Isidoro, ficou de fora. Onde a recensão de Isidoro '
+                    'diverge sem mudar o sentido, ficou o _Codex_.',
+    'indiculus': 'Na sentença IX, onde Mansi imprime «operatores» e dá «cooperatores» à margem, ficou '
+                  '«cooperatores», que é também a lição de Migne e a que pede o contexto. Onde Migne diverge '
+                  'sem mudar o sentido, ficou Mansi. As notas de Sirmond, de Binio e de Labbe, e as remissões à '
+                  'margem, ficaram de fora.',
+    'latrao-649': 'Três correções mudam o sentido e se apoiam no grego: na declaração, _intransgressibiliter_ '
+                   '(«de modo inviolável») onde Mansi e Hardouin imprimem _transgressibiliter_; no cân. III, '
+                   '_eum genuisse_ («o gerou», o Verbo) onde os dois imprimem _eam_; e, no cân. XVIII, _depositi_ '
+                   '(«depostos») onde Mansi tem _deponti_. Menores: _immutabilem_ (cân. I) por _immutabitem_ e '
+                   '_pium_ (cân. XVIII) por _piuro_. Na imagem, a palavra do cân. XX partida entre as páginas («incogni-» / «tas») ficou inteira: _incognitas_. As notas à margem de Mansi ficaram de fora.',
+    'pelagio-humani-generis': 'Migne imprime _mutavi_ no exórdio (a outra parte do pedido de Rufino, que o Papa '
+                               'diz ter feito), e Hardouin, na imagem, _maturavi_, «apressei-me»: ficou Hardouin, '
+                               'pois _mutavi_ não tem sentido. As outras diferenças entre as duas edições são só de '
+                               'pontuação e de uma palavra (_ante omne omnino_, em Migne, sem _omne_ em Hardouin).',
+    'tomus-damasi': 'Dois erros de impressão da _Patrologia Latina_ foram corrigidos, sem mudança de sentido: '
+                     '_Eunonium_, no artigo III, ficou _Eunomium_, como em Mansi; e a vírgula no fim do artigo V '
+                     'ficou ponto final. Onde Mansi diverge, ficou a _Patrologia_; as diferenças, entre elas o '
+                     '«partiatur» do artigo XXIV, estão nas notas do tradutor. Ficaram de fora o símbolo de Niceia e '
+                     'as outras fórmulas que Mansi tira do códice de Lucca.',
+    'toledo-xi': 'Um erro de impressão do título foi corrigido: a _Patrologia_ tem «era DCCXXIII» onde o concílio é da '
+                  'era DCCXIII (675), como Mansi anota à margem. Onde Mansi diverge, ficou a _Patrologia_; as '
+                  'diferenças, entre elas uma frase sobre o Pai que Mansi não tem, estão nas notas do tradutor.',
 }
 
 
@@ -2552,6 +2858,16 @@ FACSIMILE = {
     'exultate-deo': 'https://archive.org/details/BR-Tomo-05',
     'cum-praeexcelsa': 'https://archive.org/details/BD1141952',
     'clemente-romano-aos-corintios': 'https://archive.org/details/apostolicfathers00lighuoft',
+    'erros-de-abelardo': 'https://archive.org/details/sacrorumconcilio0021joan',
+    'ad-abolendam': 'https://archive.org/details/sacrorumconcilio0000joan_u1u8',
+    'ad-nostrum-qui': 'https://archive.org/details/BD1141952',
+    'in-agro-dominico': 'https://archive.org/details/archivfurlitera01ggoog',
+    'cartago-418': 'https://archive.org/details/sacrorumconcilio0003phil',
+    'indiculus': 'https://archive.org/details/sacrorumconcilio0004phil',
+    'latrao-649': 'https://archive.org/details/sacrorumconcilio0010vari',
+    'pelagio-humani-generis': 'https://archive.org/details/patrologiaecursu69mign',
+    'tomus-damasi': 'https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_13',
+    'toledo-xi': 'https://archive.org/details/patrologiaecursu0084mign',
 }
 
 

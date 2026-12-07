@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-cartago-418",
+ "rotulo": "Concílio de Cartago (418)",
+ "url": "/biblioteca/igreja-catolica/cartago-418/",
+ "escolhas": [
+  {
+   "id": "cap-iv-diligamus",
+   "titulo": "Cânon CXII (o 4º), a frase da graça: «amar e poder fazer», como na recensão de Isidoro, ou o texto de Mansi, com a frase fora do lugar?",
+   "ref": "Cân. CXII: «mas que por ela não nos é concedido também amar e poder fazer o que conhecemos que se deve fazer»",
+   "contexto": "O cânon condena quem diz que a graça só nos mostra o que fazer, sem dar o amor e a força de fazê-lo. O texto de base (Mansi, t. 3, o Codex africano) tem a frase transposta: «para sabermos o que devemos desejar e evitar, *amar também o fazer*, mas que por ela não nos é concedido que possamos *cumprir* o que conhecemos»; lida assim, a graça daria o amor e o herege negaria só o poder. A recensão de Isidoro (Mansi, t. 4), o grego que o próprio Mansi imprime ao lado e a tradução do Magistério temático (Dionísio, o Exíguo) dizem «não nos é concedido que, o que conhecemos que se deve fazer, também amemos fazer e possamos». Hoje no texto: a forma de Isidoro, com o latim emendado (nota em «Sobre esta tradução»).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "a forma de Isidoro, do grego e do temático, como está",
+     "nota": "É o sentido do resto do cânon («tanto saber o que devemos fazer como amar para o fazer») e o do DH; corrige uma transposição evidente.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "o texto de Mansi, t. 3, tal como impresso",
+     "nota": "Fiel à letra da edição de base, mas faz o cânon dizer quase o contrário do que o resto dele diz; ficaria só a nota."
+    }
+   ]
+  },
+  {
+   "id": "criancas-sem-batismo",
+   "titulo": "O cânon sobre as crianças mortas sem batismo (DH 224): fica fora do texto, em nota, ou entra entre os cânones?",
+   "ref": "Entre os cân. CX e CXI: «quem disser que… haverá algum lugar intermédio… onde vivam felizes as crianças que saíram desta vida sem o batismo… seja anátema»",
+   "contexto": "Mansi só o traz numa nota, dizendo que um códice muito antigo o tinha e que falta em Dionísio, o Exíguo, e em Isidoro, e que ninguém o cita entre os cânones africanos; o *Indiculus* conta como 3º, 4º e 5º os cânones que seguem. O DH e algumas edições o imprimem como cânon (e o Magistério temático o traz no eixo 12, com a ressalva de que a transmissão é incerta). Hoje no texto: fora, traduzido nas notas do tradutor.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "fora do texto, só nas notas, como está",
+     "nota": "Segue Mansi e as coleções antigas; a Igreja não o tomou como os cân. 1 e 2; o leitor que o conhece do DH o acha nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "dentro do texto, como cânon entre colchetes, entre CX e CXI",
+     "nota": "Dá ao leitor o que o DH traz sem ir às notas; mas põe no texto um cânon que as melhores coleções não têm, e muda a ordem dos números."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-pelagio-humani-generis",
+ "rotulo": "Pelágio I, Humani generis (557)",
+ "url": "/biblioteca/igreja-catolica/pelagio-humani-generis/",
+ "escolhas": [
+  {
+   "id": "duabus",
+   "titulo": "Cristo: *ex duabus et in duabus naturis*: «de duas e em duas naturezas» ou só «em duas naturezas»?",
+   "ref": "Profissão: «Propter quod eum ex duabus et in duabus, manentibus indivisis inconfusisque credimus esse naturis»",
+   "contexto": "A fórmula junta as duas expressões que se disputaram depois de Calcedônia: *ex duabus* (a de Eutiques e de muitos monofisitas, aceitável só com o *in duabus*) e *in duabus* (a do Concílio de 451). Pelágio, que fora acusado de abandonar Calcedônia, escreve as duas. Hoje no texto: «de duas e em duas naturezas», que mantém as duas preposições do latim.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de duas e em duas naturezas», como está",
+     "nota": "Mantém as duas fórmulas, que são o ponto da profissão; soa um pouco pesado em português.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«em duas naturezas»",
+     "nota": "Mais fluente e mais próxima do texto de Calcedônia; perde o *ex duabus* que o Papa quis dizer expressamente."
+    }
+   ]
+  },
+  {
+   "id": "subsistentias",
+   "titulo": "Trindade: *tres personas, sive tres subsistentias*: «pessoas, ou subsistências» ou «pessoas, ou hipóstases»?",
+   "ref": "Profissão: «Hoc est tres personas, sive tres subsistentias unius essentiae sive naturae, unius virtutis, unius operationis, unius beatitudinis atque unius potestatis»",
+   "contexto": "*Subsistentia* é o latim que o papa escolhe para o grego *hypóstasis*, quatro anos depois de Constantinopla II (553), que usara a palavra grega; a frase afirma que «pessoa» e «subsistência» dizem aqui o mesmo, o que o latim anterior evitava. «Subsistência» traduz o termo latino, e «hipóstase» o grego que ele traduz. Hoje no texto: «três pessoas, ou três subsistências», como o *Magistério temático*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«três pessoas, ou três subsistências», como está",
+     "nota": "Segue a palavra latina que o papa escreveu.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«três pessoas, ou três hipóstases»",
+     "nota": "Mostra a equivalência com o grego de 553, mas põe na boca do papa uma palavra que ele não escreveu."
+    }
+   ]
+  }
+ ]
+}

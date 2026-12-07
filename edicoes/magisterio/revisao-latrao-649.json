@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-latrao-649",
+ "rotulo": "Sínodo de Latrão (649)",
+ "url": "/biblioteca/igreja-catolica/latrao-649/",
+ "escolhas": [
+  {
+   "id": "recorte",
+   "titulo": "O que entra: só os 20 cânones, ou também a declaração de fé, a exortação final e a subscrição de Martinho I?",
+   "ref": "Antes dos cânones: «Licet auctores novitatis… consonanter dicimus omnes»; depois: «His itaque a nobis pie promulgatis… » e «Martinus, gratia Dei episcopus… statuens subscripsi»",
+   "contexto": "As atas do sínodo ocupam quase 300 colunas de Mansi (cinco sessões, testemunhos dos Padres e dos hereges); o que se cita e se ensina como «Latrão» são os 20 cânones, que Mansi põe sob o título CANONES, na sessão V. Logo antes deles vem a declaração com que o sínodo professa as duas vontades (DH 500), e logo depois uma exortação com Sofonias e a subscrição do Papa. Hoje no texto: declaração, cânones, exortação e subscrição de Martinho I; ficam de fora as sessões anteriores, a carta encíclica e as subscrições dos outros bispos.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Declaração, 20 cânones, exortação e subscrição do Papa, como está",
+     "nota": "O documento inteiro da sessão V, sem as assinaturas; a declaração é a primeira definição das duas vontades, e a subscrição mostra que o Papa a confirma.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Só os 20 cânones",
+     "nota": "O recorte mais curto e o mais citado; perde-se a definição positiva da fé (a declaração) e o fecho."
+    }
+   ]
+  },
+  {
+   "id": "deivirilis",
+   "titulo": "Cân. XV, *deivirilis* (grego θεανδρική): «divino-viril» ou «teândrica»?",
+   "ref": "Cân. XV: «aceita insensatamente como uma só a operação divino-viril, que os gregos chamam θεανδρικήν… ou, quanto à própria palavra «divino-viril», diz que é uma nova expressão…»",
+   "contexto": "O cânon discute a própria palavra: o latim traz um neologismo, *deivirilis* (Deus + varão), em calque do grego θεανδρική, e cita o grego. «Teândrica» é a palavra técnica em português, da mesma raiz grega, mas esconde que o cânon fala de uma expressão «nova» e a dá em duas línguas; o *Magistério temático* usa «divino-humana», que dilui o *vir*. Hoje no texto: «divino-viril», com o grego citado.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«divino-viril», com o grego θεανδρικήν citado, como está",
+     "nota": "Guarda o calque latino e deixa ver a frase do cânon, que fala de uma palavra nova; é estranho ao ouvido, e a nota do tradutor o explica.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«teândrica» nas duas ocorrências",
+     "nota": "A palavra consagrada na teologia; o cânon, porém, deixa de mostrar a diferença entre o latim e o grego."
+    }
+   ]
+  }
+ ]
+}

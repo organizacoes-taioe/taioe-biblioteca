@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-in-agro-dominico",
+ "rotulo": "In Agro Dominico (João XXII, 1329)",
+ "url": "/biblioteca/igreja-catolica/in-agro-dominico/",
+ "escolhas": [
+  {
+   "id": "artigo-22",
+   "titulo": "Artigo 22, «gera-me, a mim, como seu filho e como o mesmo Filho» (*generat me suum filium et eundem filium*): fica assim, ou se traduz «como seu filho, o mesmo Filho»?",
+   "ref": "art. 22: *Pater generat me suum filium et eundem filium*",
+   "contexto": "O latim tem dois acusativos predicativos de *me*: «seu filho» e «o mesmo filho» (o Filho eterno). A tradução pode manter os dois, com «como…» repetido, ou fundi-los numa aposição («como seu filho, o mesmo Filho»), o que acentua a identidade que Eckhart afirma e a bula condena. Hoje no texto: «como seu filho e como o mesmo Filho».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«gera-me, a mim, como seu filho e como o mesmo Filho», como está",
+     "nota": "Calca os dois acusativos e deixa ver a afirmação de identidade sem a forçar.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«gera-me, a mim, como seu filho, o mesmo Filho»",
+     "nota": "Mais seco, mas funde os dois termos e carrega a identidade."
+    }
+   ]
+  },
+  {
+   "id": "male-sonantes",
+   "titulo": "A censura dos onze artigos, «mal-soantes» (*male sonantes*, *nimis male sonare*): fica este termo, ou se diz «de som ofensivo»?",
+   "ref": "*alios vero undecim… reperimus nimis male sonare et multum esse temerarios de heresique suspectos… tanquam male sonantes, temerarios, et suspectos de heresi*",
+   "contexto": "É a nota teológica que separa os onze artigos dos dezessete heréticos: soam muito mal, mas, com explicações, podem ter sentido católico. «Mal-soante» é o termo corrente da teologia em português (calco de *male sonans*); «de som ofensivo» é mais claro ao leitor comum, mas perde o termo técnico. Hoje no texto: «mal-soantes» (e «soam muito mal»).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«mal-soantes», como está",
+     "nota": "O termo técnico, que o leitor de teologia reconhece.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«de som ofensivo»",
+     "nota": "Mais claro, mas deixa de ser o termo das censuras teológicas."
+    }
+   ]
+  }
+ ]
+}

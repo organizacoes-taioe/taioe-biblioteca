@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-tomus-damasi",
+ "rotulo": "Tomus Damasi (382)",
+ "url": "/biblioteca/igreja-catolica/tomus-damasi/",
+ "escolhas": [
+  {
+   "id": "recorte-simbolo",
+   "titulo": "A confissão sozinha (como na Patrologia Latina) ou com o símbolo de Niceia e as outras fórmulas do códice de Lucca (como em Mansi)?",
+   "ref": "Antes do proêmio, «Post concilium Nicænum, quod in urbe Roma concilium congregatum est…»",
+   "contexto": "A edição de base (PL 13, texto de Coustant) começa no proêmio e termina em «ut æternam attingere mereamur ad vitam». Mansi imprime, antes, o símbolo de Niceia («Credimus in unum Deum…», com o anátema contra «erat tempus quando non erat») e, depois, três fórmulas de fé (entre elas «Credimus unum Deum…» e «Incipit de Fide Catholica»), todas do códice de Lucca; ele mesmo avisa que Quesnel e os Ballerini as dão sem o nome de Dâmaso. Hoje no texto: só a confissão, do proêmio ao fecho.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Só a confissão da PL, como está",
+     "nota": "É o texto que a tradição cita como anatematismos de Dâmaso (DH 152-177), com a numeração I a XXIV; o que vem de Lucca não é atribuído a Dâmaso nem aos bispos de Roma.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Acrescentar o símbolo de Niceia e as fórmulas de Mansi",
+     "nota": "Dá o conjunto do códice de Lucca, mas mistura com o Tomo textos de outra origem, que Mansi já põe em dúvida, e tira a numeração limpa do texto."
+    }
+   ]
+  },
+  {
+   "id": "xxiv-patiatur",
+   "titulo": "Anatematismo XXIV: «se alguém consente (patiatur) que se digam deuses» ou «se alguém reparte (partiatur) o Deus único, dizendo deuses»?",
+   "ref": "XXIV: «Quod si quis patiatur, Deum Patrem dicens, et Deum Filium ejus, et Deum Spiritum sanctum, Deos dici, et non Deum propter unam divinitatem…»",
+   "contexto": "A PL (Coustant) lê «patiatur… Deos dici» (passivo: admitir que se digam «deuses»); Mansi lê «partiatur… Deos dicere» (ativo: dividir a divindade e dizer «deuses»), e o Pseudo-Isidoro tem «diviserit… affirmans deos dici». As duas leituras condenam o triteísmo, mas a frase latina nem fecha bem com a PL: o verbo «existimet» e os infinitivos «dici aut credi» ficam soltos. Hoje no texto: «patiatur», traduzido «consente que… se digam deuses».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«consente que… se digam deuses» (patiatur, PL), como está",
+     "nota": "Fiel à edição de base e a Coustant, que a conferiu em manuscritos; o sentido de «admitir» se encaixa no «dici aut credi» do fim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«reparte… dizendo deuses» (partiatur, Mansi)",
+     "nota": "Combina com a lição do Pseudo-Isidoro («diviserit») e com a ideia de dividir a divindade, mas a edição de Mansi, que a traz, é a que tem o fim do anatematismo cortado."
+    }
+   ]
+  }
+ ]
+}

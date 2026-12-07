@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ad-abolendam",
+ "rotulo": "Ad abolendam (Lúcio III, Verona, 1184)",
+ "url": "/biblioteca/igreja-catolica/ad-abolendam/",
+ "escolhas": [
+  {
+   "id": "condenada-desprezada",
+   "titulo": "A «severidade da disciplina eclesiástica» é «condenada» (Mansi) ou «desprezada» (Decretales) por quem não a compreende?",
+   "ref": "«…sucede às vezes que a severidade da disciplina eclesiástica é condenada por aqueles que não compreendem a sua força» (*ab iis qui virtutem eius non intelligunt, condemnetur*)",
+   "contexto": "Mansi traz *condemnetur*; as *Decretales* de Gregório IX, na edição de Friedberg, trazem *contemnatur* («seja desprezada»). Muda o que fazem os que não entendem a força da disciplina: condená-la (julgá-la errada) ou desprezá-la (não a levar em conta). As duas leituras cabem no contexto, e o impresso não decide. Hoje no texto: «condenada», como Mansi, com a diferença dita nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«é condenada», como Mansi, como está",
+     "nota": "A lição do texto de base, que dá a decretal inteira.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«é desprezada», como as *Decretales*",
+     "nota": "A lição da coleção oficial; combina bem com «não compreendem a sua força», mas é a do texto retocado."
+    }
+   ]
+  },
+  {
+   "id": "mundi-imperii",
+   "titulo": "Os príncipes que vieram a Verona: «de diversas partes do mundo» (Mansi) ou «do império» (Decretales)?",
+   "ref": "«…os demais patriarcas, arcebispos e muitos príncipes que vieram de diversas partes do mundo» (*qui de diversis mundi partibus convenerunt*)",
+   "contexto": "Mansi traz *de diversis mundi partibus*; as *Decretales*, na edição de Friedberg, *de diversis partibus imperii* («de diversas partes do império»). A diferença muda quem o Papa diz que estava em Verona: príncipes de toda a cristandade, ou do império. Hoje no texto: «do mundo», como Mansi, com a diferença dita na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de diversas partes do mundo», como Mansi, como está",
+     "nota": "A lição do texto de base, que dá a decretal inteira.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«de diversas partes do império», como as *Decretales*",
+     "nota": "A lição da coleção oficial, mais precisa para a assembleia de Verona, mas é a do texto retocado."
+    }
+   ]
+  }
+ ]
+}

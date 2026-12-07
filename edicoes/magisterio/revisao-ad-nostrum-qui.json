@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ad-nostrum-qui",
+ "rotulo": "Ad Nostrum Qui (Concílio de Vienne, 1312)",
+ "url": "/biblioteca/igreja-catolica/ad-nostrum-qui/",
+ "escolhas": [
+  {
+   "id": "licentiat",
+   "titulo": "Na 6ª proposição, a alma perfeita «despede de si as virtudes» (*licentiat a se virtutes*): fica assim, ou se diz «dispensa-se das virtudes»?",
+   "ref": "6ª proposição: *et perfecta anima licentiat a se virtutes*",
+   "contexto": "*Licentiare* é dar licença para ir embora, despedir. O sentido condenado é que a alma perfeita põe as virtudes de lado como quem já não precisa delas, e não só que ela se isenta de praticá-las. O português «despedir» guarda a imagem; «dispensar-se» é mais corrente, mas muda o sujeito do verbo (a alma passa a ser dispensada, e não a que despede). Hoje no texto: «despede de si as virtudes», como no *Magistério temático*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«despede de si as virtudes», como está",
+     "nota": "Guarda o verbo e a imagem do latim, e fica igual ao temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«dispensa-se das virtudes»",
+     "nota": "Mais corrente, mas perde a imagem de despedir e inverte o movimento."
+    }
+   ]
+  },
+  {
+   "id": "exercens",
+   "titulo": "Na 7ª proposição, «sobretudo quando é tentado quem o pratica» (*maxime quum tentatur exercens*): quem é o sujeito de «tentado»?",
+   "ref": "7ª proposição: *actus autem carnalis… peccatum non est, maxime quum tentatur exercens*",
+   "contexto": "*Exercens* pode ser o particípio de quem pratica o ato carnal (quem é tentado, quando o pratica, está menos em falta, diriam os begardos) ou, de modo mais solto, «quando se é tentado a exercê-lo». O latim não diz «o ato» nem «ele». Hoje no texto: «sobretudo quando é tentado quem o pratica», com o *exercens* como sujeito.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sobretudo quando é tentado quem o pratica», como está",
+     "nota": "Calca o particípio como sujeito; é a leitura mais literal.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sobretudo quando se é tentado a praticá-lo»",
+     "nota": "Mais fluente, mas desfaz o particípio e fixa um sentido que o latim deixa aberto."
+    }
+   ]
+  }
+ ]
+}

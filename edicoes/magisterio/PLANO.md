@@ -276,6 +276,27 @@ levantamento (`../../../anexos/sugestoes-pesquisa.md`).
 
 O *Magistério temático* omite o «não» na *Fidei Catholicae* (§ 1), o que inverte a proposição condenada: corrigir lá.
 
+## Pedidos de 07/12 (lote 4)
+
+Nova reserva (`../../../anexos/sugestoes-pesquisa.md`, «Reserva 2»): os documentos que o *Magistério temático* cita e a
+Biblioteca não tinha. Branch `pedido-cartago-418`, brief em `/mnt/arquivos/claude-tmp/magisterio-0712b/`; mesmo método.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Cânones sobre o pecado original e a graça | Concílio de Cartago | 418 | latim | ~1,1 mil | pronto (Mansi 3, conferido com Mansi 4, recensão de Isidoro) |
+| *Indiculus* | atribuído a São Celestino I | c. 435–442 | latim | ~2 mil | pronto (Mansi 4 + Migne PL 51) |
+| *Tomus Damasi* | Sínodo romano sob Dâmaso | 382 | latim | ~0,7 mil | pronto (Migne PL 13 + Mansi 3) |
+| Símbolo de Toledo XI | Concílio de Toledo XI | 675 | latim | ~2,8 mil | pronto (Migne PL 84 + Mansi 11) |
+| Cânones do Sínodo de Latrão | Sínodo de Latrão (Martinho I) | 649 | latim | ~2 mil | pronto (Mansi 10 + Hardouin 3) |
+| *Humani generis* | Pelágio I | 557 | latim | ~1,2 mil | pronto (Migne PL 69 + Hardouin 3) |
+| Erros de Abelardo | Concílio de Sens e Inocêncio II | 1140/41 | latim | ~0,8 mil | pronto (Mansi 21 + PL 179 + Denzinger 1900) |
+| *Ad abolendam* | Lúcio III | 1184 | latim | ~0,9 mil | pronto (Mansi 22 + Friedberg) |
+| *Ad nostrum qui* | Concílio de Vienne | 1312 | latim | ~0,5 mil | pronto (Friedberg, *Clementinae*) |
+| *In agro dominico* | João XXII | 1329 | latim | ~1,3 mil | pronto (Denifle 1886 + Raynaldi) |
+
+O *Magistério temático* traduziu o Toledo XI e o *Tomus Damasi* do texto crítico do DH, que difere das edições antigas
+(«com os santos anjos e os homens» × *cum sanctis omnibus*; «é herege» × *anathema sit*): não é erro de lá.
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

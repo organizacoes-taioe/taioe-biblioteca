@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-toledo-xi",
+ "rotulo": "Concílio de Toledo XI (675)",
+ "url": "/biblioteca/igreja-catolica/toledo-xi/",
+ "escolhas": [
+  {
+   "id": "nec-tamen-aliud",
+   "titulo": "A frase «nec tamen aliud quam quod ipse est genuit» (o Pai gerou o que ele mesmo é): entra, como na Patrologia Latina, ou fica de fora, como em Mansi?",
+   "ref": "Parágrafo sobre o Pai: «qui de ineffabili substantia Filium ineffabiliter genuit, nec tamen aliud quam quod ipse est genuit, Deus Deum, lux lucem»",
+   "contexto": "A PL (a coleção hispânica) traz a oração «nec tamen aliud quam quod ipse est genuit», que afirma que o Filho é da mesma natureza do Pai; Mansi (col. 133) imprime «ineffabiliter genuit; Deus Deum, lux lucem» sem ela. Hoje no texto: a frase está, e é traduzida «sem contudo gerar outra coisa que o que ele mesmo é».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Com a frase (PL), como está",
+     "nota": "Segue a edição de base; é a oração que dá o sentido de «Deus Deum, lux lucem» e de homousion no parágrafo seguinte.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Sem a frase (Mansi)",
+     "nota": "Só uma das duas edições a omite, e sem ela a profissão perde uma afirmação explícita; mas é o texto mais curto, que Mansi tirou de outra tradição."
+    }
+   ]
+  },
+  {
+   "id": "disectae-defectae",
+   "titulo": "O Filho gerado do Pai: «porção de natureza cortada» (disectae, PL) ou «de natureza deficiente» (defectae, Mansi)?",
+   "ref": "«nec enim eumdem Filium Dei pro eo quod de Patre sit genitus disectae naturae portiunculam nominamus; sed perfectum Patrem, perfectum Filium sine diminutione, sine dissectione genuisse asserimus»",
+   "contexto": "A PL lê «disectæ naturæ portiunculam… sine dissectione» (um pedaço cortado de uma natureza, sem corte); Mansi lê «defectæ naturæ portiunculam… sine defectione» (um pedaço de natureza deficiente, sem defeito). As duas excluem que o Filho seja menos que o Pai, mas por imagens diferentes (divisão e falta). O Magistério temático, traduzindo do Denzinger, tem «cortada… sem corte». Hoje no texto: a leitura da PL, «pequena porção de natureza cortada… sem corte».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«cortada… sem corte» (disectae, PL), como está",
+     "nota": "Segue a edição de base e o Magistério temático; a imagem de dividir a natureza é a que o concílio nega do Filho, que é gerado sem diminuição nem partilha.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«deficiente… sem defeito» (defectae, Mansi)",
+     "nota": "Tem o apoio de Mansi e se entende bem no contexto («perfectum… sine diminutione»), mas afasta o texto do Magistério temático."
+    }
+   ]
+  }
+ ]
+}

@@ -365,6 +365,23 @@ Documentos do DH, sobretudo curtos. Branch `pedido-toledo-iv`, brief em `/mnt/ar
 | Respostas de 1905 | Pontifícia Comissão Bíblica | 1905 | latim | ~0,3 mil | pronto (ASS 37 e 38) |
 | A ciência da alma de Cristo | Santo Ofício | 1918 | latim | ~0,2 mil | pronto (AAS 10) |
 
+## Pedidos de 07/12 (lote 9)
+
+Documentos do DH, sobretudo curtos. Branch `pedido-berengario`, brief em `/mnt/arquivos/claude-tmp/magisterio-0712g/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Congratulamur vehementer* | São Leão IX | 1053 | latim | — | pronto |
+| Juramentos de Berengário | Sínodos romanos | 1059 e 1079 | latim | ~0,4 mil | pronto |
+| *Maiores Ecclesiae causas* | Inocêncio III | 1201 | latim | ~1,4 mil | pronto |
+| *Cum Marthae circa* | Inocêncio III | 1202 | latim | — | pronto |
+| *Unigenitus Dei Filius* | Clemente VI | 1343 | latim | ~1,2 mil | pronto (Friedberg, *Extravagantes communes*) |
+| *Execrabilis* | Pio II | 1460 | latim | ~0,5 mil | pronto (*Bullarium* de Turim 5) |
+| *Ex omnibus afflictionibus* (Baio) | São Pio V | 1567 | latim | ~2,3 mil | pronto (Baio, *Opera* 1696 + Denzinger 1911) |
+| *Ad sanctam beati Petri sedem* | Alexandre VII | 1656 | latim | ~1,2 mil | pronto (*Bullarium* de Turim 16) |
+| *Regiminis apostolici* | Alexandre VII | 1665 | latim | ~0,7 mil | pronto (*Bullarium* de Turim 17) |
+| 45 proposições laxistas | Alexandre VII (Santo Ofício) | 1665–1666 | latim | ~0,9 mil | pronto (Denzinger 1900) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

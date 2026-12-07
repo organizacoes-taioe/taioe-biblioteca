@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-cum-marthae",
+ "rotulo": "Inocêncio III, Cum Marthae circa (1202)",
+ "url": "/biblioteca/igreja-catolica/cum-marthae/",
+ "escolhas": [
+  {
+   "id": "agua-fleuma",
+   "titulo": "«aquam videlicet in phlegma converti»: «fleuma» ou «humor viscoso» para o erro condenado?",
+   "ref": "«Illud autem est nefarium opinari, quod quidam dicere praesumpserunt, aquam videlicet in phlegma converti. Nam et de latere Christi non aquam, sed humorem aquaticum mentiuntur exisse…»",
+   "contexto": "Depois de expor as opiniões sobre a água misturada ao vinho no cálice, Inocêncio rejeita como ímpia a de que a água se converte em *phlegma*, termo da medicina antiga (um dos quatro humores). A palavra opõe-se a *aqua*, matéria do batismo («não se é batizado em fleuma, mas em água»). Hoje no texto: «fleuma».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«fleuma», transliteração do termo antigo, como está",
+     "nota": "Mantém o termo técnico e o contraste com a água do batismo; o leitor moderno talvez o tome por «catarro», sentido que a palavra também tem.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«humor viscoso» (ou «catarro»)",
+     "nota": "Mais claro hoje, mas apaga o termo da medicina dos humores que o texto usa."
+    }
+   ]
+  },
+  {
+   "id": "abiectus",
+   "titulo": "«quasi abiectus elegeris habitare»: «como um humilde» (a lição de Friedberg) ou «como um escolhido» (a variante)?",
+   "ref": "«in domo Domini quasi abiectus elegeris habitare cum illis, qui partem optimam elegerunt»",
+   "contexto": "Friedberg imprime *abiectus*, eco do Sl 83,11 (*elegi abiectus esse in domo Dei meae*): o antigo arcebispo escolheu ser um humilde na casa do Senhor. O aparato dá *electus* («escolhido») em alguns manuscritos, o que muda o sentido para «como que escolhido». Hoje no texto: «como um humilde».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«como um humilde» (*abiectus*), como está",
+     "nota": "A lição de Friedberg, que ecoa o salmo e combina com a renúncia ao cargo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«como escolhido» (*electus*)",
+     "nota": "Lição de alguns manuscritos; lê-se bem, mas perde a alusão ao salmo e não é a da edição de base."
+    }
+   ]
+  }
+ ]
+}

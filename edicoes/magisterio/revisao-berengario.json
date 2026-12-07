@@ -1,0 +1,27 @@
+{
+ "id": "magisterio-berengario",
+ "rotulo": "Juramentos de Berengário (1059 e 1079)",
+ "url": "/biblioteca/igreja-catolica/berengario/",
+ "escolhas": [
+  {
+   "id": "sensualiter",
+   "titulo": "Juramento de 1059: *sensualiter* como «sensivelmente» ou «sensualmente»?",
+   "ref": "«e que, sensivelmente, não somente no sacramento, mas na verdade, são manuseados pelas mãos dos sacerdotes, e partidos, e triturados pelos dentes dos fiéis»",
+   "contexto": "O latim diz *sensualiter ... manibus sacerdotum tractari, et frangi, et fidelium dentibus atteri*. Em latim medieval *sensualiter* é «de modo sensível, pelos sentidos»; em português corrente «sensualmente» tem outro sentido e soaria ridículo. Hoje no texto: «sensivelmente», com «manuseados», «partidos» e «triturados».",
+   "opcoes": [
+    {"id": "a", "texto": "«sensivelmente», como está", "nota": "Dá o sentido do latim: a fórmula afirma o corpo verdadeiro, e não só o sinal, pelas mãos e pelos dentes.", "recomendada": true},
+    {"id": "b", "texto": "«de modo sensível» ou «realmente»", "nota": "Mais claro, mas perde a palavra dos sentidos que a fórmula escolheu."}
+   ]
+  },
+  {
+   "id": "recorte",
+   "titulo": "O que entra: só os dois juramentos, ou também a narrativa de Mansi em volta?",
+   "ref": "Juramento de 1079 em Mansi, t. 20, col. 523-525",
+   "contexto": "Mansi dá cada juramento dentro da narrativa do sínodo (tirada de Tomás Valdense), com a ordem do papa a Berengário depois do segundo. Essa narrativa não é do Magistério, e o de 1059 vem sozinho. Hoje no texto: só os dois juramentos.",
+   "opcoes": [
+    {"id": "a", "texto": "Só os dois juramentos, como está", "nota": "O Magistério é o texto jurado; o resto é crônica.", "recomendada": true},
+    {"id": "b", "texto": "Acrescentar o resumo do sínodo de 1079 e a ordem do papa", "nota": "Dá o contexto, mas traduz texto de cronista que não é documento pontifício."}
+   ]
+  }
+ ]
+}

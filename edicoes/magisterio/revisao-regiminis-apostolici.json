@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-regiminis-apostolici",
+ "rotulo": "Regiminis Apostolici (Alexandre VII, 1665)",
+ "url": "/biblioteca/igreja-catolica/regiminis-apostolici/",
+ "escolhas": [
+  {
+   "id": "sentido-do-autor",
+   "titulo": "Fórmula: «in sensu ab eodem auctore intento» como «no sentido pretendido pelo mesmo autor»?",
+   "ref": "a fórmula a subscrever",
+   "contexto": "O ponto da fórmula, e da polêmica que se seguiu (o «fato» e o «direito»), é que as cinco proposições sejam rejeitadas «no sentido pretendido pelo autor». _Intento_ é o particípio de _intendere_: o sentido que Jansênio teve em vista. Nas nossas _Cum Occasione_ e _Ad Sanctam_ está «no sentido que o próprio Jansênio pretendeu». Hoje no texto: «no sentido pretendido pelo mesmo autor».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«no sentido pretendido pelo mesmo autor», como está",
+     "nota": "Fiel ao particípio e igual, em substância, às outras duas constituições.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«no sentido que o mesmo autor tinha em mira»",
+     "nota": "Mais corrente, mas se afasta da forma das outras duas constituições."
+    }
+   ]
+  },
+  {
+   "id": "prout-damnavit",
+   "titulo": "«prout illas … Sedes Apostolica damnavit»: «tal como a Sé Apostólica as condenou» refere-se às proposições ou ao sentido?",
+   "ref": "a fórmula a subscrever",
+   "contexto": "Na fórmula, «quinque propositiones … et in sensu ab eodem auctore intento, prout illas per dictas constitutiones Sedes Apostolica damnavit, … reiicio ac damno». O _illas_ é feminino e retoma as proposições, mas a frase fica entre «no sentido pretendido pelo autor» e o verbo; foi aí que se travou a polêmica sobre se a Sé Apostólica condenou as proposições no sentido de Jansênio. Hoje no texto: «as cinco proposições …, no sentido pretendido pelo mesmo autor, tal como a Sé Apostólica as condenou pelas ditas constituições».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«tal como a Sé Apostólica as condenou», como está",
+     "nota": "Deixa o pronome «as» nas proposições, como o latim (_illas_), sem decidir mais do que o texto decide.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«e, tal como a Sé Apostólica o condenou, no sentido pretendido pelo autor»",
+     "nota": "Prende a condenação ao sentido; é a leitura de um dos lados da polêmica, que o latim não impõe."
+    }
+   ]
+  }
+ ]
+}

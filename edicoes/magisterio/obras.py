@@ -699,6 +699,48 @@ DOCS = {
         'Decreto do Santo Ofício', 'Bento XV',
         '5 de junho de 1918', 1918, 'latim', 'la', 'AAS 10 (1918), p. 282', None,
         None),
+    'berengario': ('Juramentos de Berengário de Tours', 'A presença real na eucaristia: as profissões de fé de Berengário',
+        'Juramentos', 'Nicolau II e Gregório VII', '1059 e 1079', 1059, 'latim', 'la',
+        'Mansi, t. 19 (Veneza, 1774), col. 900, e t. 20 (Veneza, 1775), col. 524', None,
+        'https://archive.org/details/sacrorumconcilio0019joan'),
+    'congratulamur-vehementer': ('Congratulamur vehementer', 'A carta a Pedro de Antioquia: o primado romano e a profissão de fé',
+        'Carta', 'Leão IX', '13 de abril de 1053', 1053, 'latim', 'la',
+        'Migne, Patrologia Latina, t. 143 (Paris, 1853), col. 769-773; Mansi, t. 19 (Veneza, 1774), col. 660-664', None,
+        'https://archive.org/details/patrologiaecur143mign'),
+    'maiores-ecclesiae': ('Maiores Ecclesiae Causas', 'Sobre o batismo das crianças e o caráter sacramental', 'Carta',
+        'Inocêncio III', 'fins de 1201', 1201, 'latim', 'la',
+        'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Decretais de Gregório IX, X 3.42.3, col. 644-646',
+        None, 'https://archive.org/details/BD1141952'),
+    'cum-marthae': ('Cum Marthae Circa', 'Sobre a forma da Eucaristia: o «mistério da fé», a água no cálice e a oração por São Leão',
+        'Carta', 'Inocêncio III', '29 de novembro de 1202', 1202, 'latim', 'la',
+        'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Decretais de Gregório IX, X 3.41.6, col. 637-640',
+        None, 'https://archive.org/details/BD1141952'),
+    'unigenitus-1343': ('Unigenitus Dei Filius', 'Sobre o tesouro da Igreja e as indulgências do Jubileu', 'Bula',
+                        'Clemente VI', '27 de janeiro de 1343', 1343, 'latim', 'la',
+                        'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Extravagantes communes V,9,2, col. 1304-1306',
+                        None, 'https://archive.org/details/BD1141952'),
+    'execrabilis': ('Execrabilis', 'Contra a apelação do Papa ao concílio', 'Bula', 'Pio II',
+                    '18 de janeiro de 1460', 1460, 'latim', 'la',
+                    'Bullarium Romanum, ed. Cherubini, t. III, p. 97-98', None,
+                    'https://la.wikisource.org/wiki/Execrabilis'),
+    'ex-omnibus-afflictionibus': ('Ex omnibus afflictionibus', 'Condenação de setenta e nove proposições de Miguel Baio', 'Bula', 'Pio V',
+        '1.º de outubro de 1567', 1567, 'latim', 'la',
+        'Baio, Opera (Colônia, 1696), «Baiana», p. 49-58; Denzinger, Enchiridion (1911), n. 1001-1080', None,
+        'https://archive.org/details/bub_gb_otOQfLpDWtsC'),
+    'ad-sanctam-beati-petri': ('Ad Sanctam Beati Petri Sedem', 'Confirmação da condenação das cinco proposições de Jansênio',
+        'Constituição apostólica', 'Alexandre VII', '16 de outubro de 1656', 1656, 'latim', 'la',
+        'Bullarium Romanum, t. XVI (Turim, 1869), const. CXXXVIII, p. 245-247', None,
+        'https://archive.org/details/bullarumdiplomat16cath'),
+    'regiminis-apostolici': ('Regiminis Apostolici', 'Fórmula de submissão contra as cinco proposições de Jansênio',
+        'Constituição apostólica', 'Alexandre VII', '15 de fevereiro de 1665', 1665, 'latim', 'la',
+        'Bullarium Romanum, t. XVII (Turim, 1870), const. DIV, p. 335-337', None,
+        'https://archive.org/details/bullarumdiplomat17cath'),
+    'proposicoes-laxistas-1665': ('Proposições laxistas',
+        'As 45 proposições de moral laxista condenadas por Alexandre VII em 1665 e 1666',
+        'Decretos do Santo Ofício', 'Alexandre VII', '24 de setembro de 1665 e 18 de março de 1666', 1665,
+        'latim', 'la',
+        'Denzinger, Enchiridion symbolorum, 9ª ed. (Würzburgo, 1900), n. XCII, p. 254-257', None,
+        'https://archive.org/details/enchiridionsymbo00denz_0'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -760,6 +802,8 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'constanca-wyclif-hus': 'Concilium Constantiense: articuli Joannis Wicleff et Joannis Hus damnati',
     'bautain-1840': 'Theses a Bautainio subscriptae',
     'bonnetty-1855': 'Theses contra Traditionalismum',
+    'berengario': 'Iusiurandum Berengarii',
+    'proposicoes-laxistas-1665': 'Propositiones damnatae ab Alexandro VII',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
@@ -779,6 +823,8 @@ DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolo
     'constanca-wyclif-hus': 'Concílio de Constança, sessão VIII (4 de maio de 1415) e sessão XV (6 de julho de 1415)',
     'bautain-1840': 'Louis-Eugène Bautain, 1840',
     'bonnetty-1855': 'Congregação do Índice, 1855',
+    'berengario': 'Sínodos romanos de 1059 e de 1079',
+    'proposicoes-laxistas-1665': 'Alexandre VII, 1665 e 1666',
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego', 'fr': 'francês'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -1748,6 +1794,81 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
         [{'nome': 'Acta Apostolicae Sedis, vol. 10 (1918), p. 282',
           'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1918-07-01_10_7',
           'nota': 'o texto de base, em fac-símile'}]),
+    'berengario': (
+        'O texto de base é o latim da coleção de concílios de Mansi (t. 19, Veneza, 1774, col. 900, e t. 20, '
+        'Veneza, 1775, col. 524), transcrito das imagens dos volumes (o site da Santa Sé não tem o texto); a '
+        'grafia foi modernizada. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 19 (Veneza, 1774), col. 900',
+          'url': 'https://archive.org/details/sacrorumconcilio0019joan', 'nota': 'o juramento de 1059, em fac-símile'},
+         {'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 20 (Veneza, 1775), col. 524',
+          'url': 'https://archive.org/details/sacrorumconcilio0020joan', 'nota': 'o juramento de 1079, em fac-símile'}]),
+    'congratulamur-vehementer': (
+        'O texto de base é o latim da _Patrologia Latina_ de Migne (t. 143, Paris, 1853, col. 769-773), lido nas '
+        'imagens do volume (o site da Santa Sé não tem o texto) e conferido com a coleção de concílios de Mansi '
+        '(t. 19, Veneza, 1774, col. 660-664); a grafia foi modernizada. ',
+        [{'nome': 'Migne, Patrologia Latina, t. 143 (Paris, 1853), col. 769-773',
+          'url': 'https://archive.org/details/patrologiaecur143mign', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 19 (Veneza, 1774), col. 660-664',
+          'url': 'https://archive.org/details/sacrorumconcilio0019joan', 'nota': 'a edição usada na conferência'}]),
+    'maiores-ecclesiae': (
+        'O texto de base é o latim do _Corpus iuris canonici_ na edição de Emil Friedberg (parte II, Leipzig, '
+        '1881, Decretais de Gregório IX, livro III, título 42, cap. 3, col. 644-646), transcrito das imagens do '
+        'volume (o site da Santa Sé não tem o texto). É a carta como as Decretais a recolheram, a que o direito '
+        'comum cita, com os trechos que o compilador cortou e que Friedberg restitui do registro de Inocêncio III. ',
+        [{'nome': 'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881; reimpressão de Graz, 1955), '
+                  'X 3.42.3, col. 644-646',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'}]),
+    'cum-marthae': (
+        'O texto de base é o latim do _Corpus iuris canonici_ na edição de Emil Friedberg (parte II, Leipzig, '
+        '1881, Decretais de Gregório IX, livro III, título 41, cap. 6, col. 637-640), transcrito das imagens do '
+        'volume (o site da Santa Sé não tem o texto). É a carta como as Decretais a recolheram, a que o direito '
+        'comum cita, com os trechos que o compilador cortou e que Friedberg restitui do registro de Inocêncio III. ',
+        [{'nome': 'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881; reimpressão de Graz, 1955), '
+                  'X 3.41.6, col. 637-640',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'}]),
+    'unigenitus-1343': (
+        'O texto de base é o latim do _Corpus iuris canonici_ na edição de Emil Friedberg (parte II, Leipzig, 1881, '
+        '_Extravagantes communes_ V,9,2, col. 1304-1306), transcrito das imagens do volume (o site da Santa Sé não '
+        'tem o texto). ',
+        [{'nome': 'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881; reimpressão de Graz, 1955), Extravagantes communes V,9,2, col. 1304-1306',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'}]),
+    'execrabilis': (
+        'O texto de base é o latim do _Bullarium Romanum_ de Cherubini (t. III, p. 97-98), na transcrição da '
+        'Wikisource latina (o site da Santa Sé não tem o texto); conferido na imagem da edição de Turim (t. V, 1860, p. 149-150). ',
+        [{'nome': 'Bullarum… Taurinensis editio, t. V (Turim, 1860), p. 149-150, n. III',
+          'url': 'https://archive.org/details/bullarumdiplomat05cath', 'nota': 'fac-símile usado na conferência'},
+         {'nome': 'Bullarium Romanum, ed. Cherubini, t. III, p. 97-98, transcrição da Wikisource latina',
+          'url': 'https://la.wikisource.org/wiki/Execrabilis', 'nota': 'o texto de base'},
+         {'nome': 'B. Jungmann, Dissertationes selectae in historiam ecclesiasticam, t. V (Regensburg, 1880), p. 411',
+          'url': 'https://archive.org/details/dissertationess05junggoog',
+          'nota': 'a citação do início da bula, em fac-símile, usada na conferência'}]),
+    'ex-omnibus-afflictionibus': (
+        'O texto de base do proêmio e do fecho é o latim impresso em Michael Baius, _Opera cum bullis Pontificum_ '
+        '(Colônia, 1696), «Baiana», p. 49-58 (o site da Santa Sé não tem o texto, e a bula não está nos _Bullaria_); '
+        'as 79 proposições seguem o _Enchiridion_ de Denzinger (1911), n. 1001-1079, conferido por script com o texto de Baio. ',
+        [{'nome': 'Michael Baius, Opera cum bullis Pontificum (Colônia, 1696), «Baiana», p. 49-58',
+          'url': 'https://archive.org/details/bub_gb_otOQfLpDWtsC', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Denzinger, Enchiridion symbolorum (1911), n. 1001-1080',
+          'url': 'https://archive.org/details/enchiridionsymbo00denz', 'nota': 'as proposições, conferidas com Baio'}]),
+    'ad-sanctam-beati-petri': (
+        'O texto de base é o latim do _Bullarium Romanum_ (edição de Turim, t. XVI, 1869, const. CXXXVIII de '
+        'Alexandre VII, p. 245-247), lido nas imagens das p. 245 e 247 e, na p. 246, comparado com o OCR do volume (o site da Santa Sé não tem '
+        'o texto). A constituição de Inocêncio X, _Cum occasione_, vem nela reimpressa por inteiro e segue o mesmo '
+        'texto da nossa edição daquele documento. ',
+        [{'nome': 'Bullarium Romanum, t. XVI (Turim, 1869), const. CXXXVIII, p. 245-247',
+          'url': 'https://archive.org/details/bullarumdiplomat16cath', 'nota': 'o texto de base, em fac-símile'}]),
+    'regiminis-apostolici': (
+        'O texto de base é o latim do _Bullarium Romanum_ (edição de Turim, t. XVII, 1870, const. DIV de '
+        'Alexandre VII, p. 335-337), lido nas imagens do volume e comparado com o seu OCR (o site da Santa Sé não tem '
+        'o texto). ',
+        [{'nome': 'Bullarium Romanum, t. XVII (Turim, 1870), const. DIV, p. 335-337',
+          'url': 'https://archive.org/details/bullarumdiplomat17cath', 'nota': 'o texto de base, em fac-símile'}]),
+    'proposicoes-laxistas-1665': (
+        'O texto de base é o latim do _Enchiridion symbolorum_ de Denzinger (9ª ed., Würzburgo, 1900, n. XCII, '
+        'p. 254-257), lido nas imagens das páginas (o site da Santa Sé não tem o texto); a grafia foi modernizada. '
+        'O Denzinger dá só as proposições, sem o texto dos decretos. ',
+        [{'nome': 'Denzinger, Enchiridion symbolorum, 9ª ed. (Würzburgo, 1900), n. XCII, p. 254-257',
+          'url': 'https://archive.org/details/enchiridionsymbo00denz_0', 'nota': 'o texto de base, em fac-símile'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -2034,6 +2155,25 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'isso não há marca à margem.',
     'ontologismo-1861': 'As sete proposições (I a VII) são numeradas no próprio decreto.',
     'ciencia-alma-cristo-1918': 'As três proposições (I a III) são numeradas no próprio decreto.',
+    'berengario': 'Os juramentos não têm numeração de parágrafos, e por isso não há marca à margem.',
+    'congratulamur-vehementer': 'A carta não numera os parágrafos, e por isso não há marca à margem. Os parágrafos são os de Migne.',
+    'maiores-ecclesiae': 'A carta não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca à '
+                          'margem. Nas edições o texto corre num bloco só: os parágrafos são nossos.',
+    'cum-marthae': 'Os números à margem (1 e 2) são os dos parágrafos (§) que Friedberg dá à carta, sobre a água no '
+                    'cálice e sobre a oração de São Leão; o começo, sobre o «mistério da fé», não tem número. Os '
+                    'outros parágrafos são nossos (as edições imprimem a carta num bloco só).',
+    'unigenitus-1343': 'A bula não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca à '
+                        'margem. Nas edições o texto corre num parágrafo só: os parágrafos são nossos.',
+    'execrabilis': 'A bula numera os seus três parágrafos na edição de Cherubini, e a pequena marca à margem '
+                    'dá essa numeração.',
+    'ex-omnibus-afflictionibus': 'Os números (1 a 79) são os das proposições na numeração usual (a do Denzinger e do DH); '
+        'a edição de 1696 numera de outro modo (I a LXXVI), e por isso não há marca à margem.',
+    'ad-sanctam-beati-petri': 'O documento não numera os parágrafos, e o site da Santa Sé não o tem; por isso não há '
+                              'marca à margem.',
+    'regiminis-apostolici': 'O documento não numera os parágrafos, e o site da Santa Sé não o tem; por isso não há '
+                            'marca à margem.',
+    'proposicoes-laxistas-1665': 'As proposições trazem o seu número no próprio texto (1 a 45; nos nn. 2021 a 2065 do '
+                                          'Denzinger-Hünermann); por isso não há marca à margem. Os blocos são nossos.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -3025,6 +3165,73 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
     'ciencia-alma-cristo-1918': 'Decreto do Santo Ofício (a Suprema Sagrada Congregação), de 5 de junho de 1918, '
                     'aprovado e confirmado por Bento XV no dia seguinte, sobre três proposições a respeito da ciência da '
                     'alma de Cristo: se podem ensinar-se com segurança, a resposta é negativa.',
+    'berengario': 'Os dois juramentos de Berengário de Tours sobre a eucaristia. O primeiro, de 1059, foi feito no '
+                   'Sínodo romano de Nicolau II, numa fórmula redigida pelo cardeal Humberto: o pão e o vinho, depois '
+                   'da consagração, não são somente sacramento, mas o verdadeiro corpo e sangue de Cristo, tocados '
+                   'sensivelmente pelas mãos dos sacerdotes. O segundo, de 1079, foi feito no Sínodo romano de '
+                   'Gregório VII: o pão e o vinho se convertem substancialmente no corpo e no sangue de Cristo, não '
+                   'só em sinal, mas na verdade da substância. ',
+    'congratulamur-vehementer': 'Carta de Leão IX a Pedro, patriarca de Antioquia, de 13 de abril de 1053, em resposta à '
+                                 'carta em que ele anunciava a sua eleição e expunha a sua fé. O Papa o felicita, mas só '
+                                 'aprova a eleição se foi feita segundo os cânones; afirma que a Sé Romana é a cabeça de todas as '
+                                 'Igrejas, firmada na oração de Cristo por Pedro, e exorta o patriarca a defender a '
+                                 'dignidade de Antioquia, a terceira depois de Roma. Segue-se a profissão de fé que o '
+                                 'Papa diz ser a sua e a da Sé Romana: a Trindade, as duas naturezas de Cristo, a '
+                                 'procissão do Espírito Santo do Pai e do Filho, a Igreja, o livre-arbítrio, os sete '
+                                 'concílios ecumênicos. ',
+    'maiores-ecclesiae': 'Carta de Inocêncio III a Imberto, arcebispo de Arles, de fins de 1201, que as Decretais de '
+                          'Gregório IX recolheram. O arcebispo consultara o Papa sobre as objeções de hereges ao batismo '
+                          'das crianças. Inocêncio lembra que as causas maiores, sobretudo de fé, se referem à Sé de '
+                          'Pedro; responde que o batismo sucedeu à circuncisão e se confere às crianças, às quais se '
+                          'perdoa sem o seu consentimento o pecado original, e não o atual; e distingue o que acontece '
+                          'com os dementes e os que dormem, com os fingidos e com os coagidos, quanto ao caráter do '
+                          'sacramento.',
+    'cum-marthae': 'Carta de Inocêncio III a João, antigo arcebispo de Lyon, de 29 de novembro de 1202, que as '
+                    'Decretais de Gregório IX recolheram. Responde a três perguntas: quem acrescentou ao cânon da missa '
+                    'as palavras «mistério da fé» (o Papa mostra que os Apóstolos receberam de Cristo o que os '
+                    'Evangelistas não escreveram, e que o «mistério da fé» não faz do sacramento uma figura, pois se '
+                    'vê uma coisa e se crê outra, e distingue a forma visível, a verdade do corpo e a virtude da '
+                    'unidade); se a água se converte em sangue com o vinho; e por que se mudou a oração por São Leão, '
+                    'porque os santos não precisam das orações de quem os venera.',
+    'unigenitus-1343': 'Bula de Clemente VI ao arcebispo de Tarragona e seus sufragâneos, de 27 de janeiro de 1343 '
+                        '(Avinhão), que reduz de cem para cinquenta anos o intervalo do Jubileu, para o de 1350. '
+                        'Ensina que Cristo, que derramou o seu sangue, adquiriu para a Igreja um tesouro infinito, '
+                        'a que se juntam os méritos da Mãe de Deus e de todos os eleitos, confiado a Pedro e aos '
+                        'seus sucessores para ser dispensado, como remissão total ou parcial da pena temporal devida '
+                        'pelos pecados, aos arrependidos e confessados; e fixa as condições do Jubileu: visitar as '
+                        'basílicas de São Pedro e de São Paulo e agora também a de Latrão, trinta dias os romanos '
+                        'e quinze os peregrinos. Termina mandando publicar a bula.',
+    'execrabilis': 'Bula de Pio II, dada em Mântua em 18 de janeiro de 1460 (1459 pelo estilo da Encarnação), '
+                    'durante o congresso para a cruzada contra os turcos. Proíbe apelar do Romano Pontífice a um '
+                    'futuro concílio: condena e anula essas apelações, proíbe-as para o futuro e comina a quem as '
+                    'interpuser ou a elas aderir a execração, de que só o Papa absolve, e o interdito às '
+                    'universidades e colégios.',
+    'ex-omnibus-afflictionibus': 'Bula de São Pio V, de 1.º de outubro de 1567, que condena setenta e nove proposições tiradas '
+        'dos escritos de Miguel Baio, professor em Lovaina, sem lhe citar o nome. Tratam do estado original do homem, do mérito, '
+        'da graça e das obras dos infiéis, do livre-arbítrio, da caridade, da justificação, do pecado original, da penitência, '
+        'das indulgências e da concupiscência. O Papa as condena em bloco, como heréticas, errôneas, suspeitas, temerárias, '
+        'escandalosas e ofensivas aos ouvidos piedosos, segundo o caso, sem dizer qual nota cabe a cada uma, proíbe falar delas '
+        'e confia ao cardeal de Granvela a execução.',
+    'ad-sanctam-beati-petri': 'Constituição apostólica de Alexandre VII, de 16 de outubro de 1656, que confirma e renova a '
+                              'constituição _Cum occasione_, de Inocêncio X (reproduzida por inteiro no texto), com a '
+                              'condenação das cinco proposições tiradas do _Augustinus_ de Jansênio. Alguns diziam que '
+                              'as proposições não estavam no livro ou não tinham sido condenadas no sentido do autor; o '
+                              'Papa, que como cardeal assistira às discussões, declara que foram condenadas no sentido '
+                              'que o próprio Jansênio pretendeu, e as condena de novo. Proíbe o livro e todos os que '
+                              'defendam essa doutrina, e manda aos Ordinários e inquisidores que façam observar o que '
+                              'foi definido.',
+    'regiminis-apostolici': 'Constituição apostólica de Alexandre VII, de 15 de fevereiro de 1665, que impõe a todos os '
+                            'eclesiásticos do reino da França (bispos, clérigos, religiosos, doutores, reitores e mestres) '
+                            'a subscrição de uma fórmula de submissão às constituições de Inocêncio X e de Alexandre VII, '
+                            'com a rejeição e a condenação, sob juramento, das cinco proposições do _Augustinus_ de '
+                            'Jansênio no sentido pretendido pelo autor. O Papa atende ao pedido do rei cristianíssimo, '
+                            'dá três meses de prazo, manda proceder contra os que não obedecerem e encarrega os '
+                            'Ordinários da execução.',
+    'proposicoes-laxistas-1665': 'Duas listas de proposições condenadas pelo Santo Ofício sob Alexandre VII: '
+                                         'as 28 do decreto de 24 de setembro de 1665 e as 17 do decreto de 18 de março de 1666. '
+                                         'Tratam de fé, duelo, confissão, solicitação, estipêndios de Missas, homicídio, jejum, '
+                                         'simonia, probabilismo e outros pontos de moral, em sentido frouxo (laxista). '
+                                         'Todas foram condenadas ao menos como escandalosas.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -3032,7 +3239,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -3724,6 +3931,30 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'muda o sentido. ',
     'ontologismo-1861': 'O texto foi conferido com a imagem das páginas impressas das _Acta_; não houve erro a corrigir.',
     'ciencia-alma-cristo-1918': 'O texto foi conferido com a imagem da página impressa das _Acta_; não houve erro a corrigir.',
+    'congratulamur-vehementer': 'Um erro de impressão da _Patrologia_ foi corrigido (_refloruisse_ por _relloruisse_, '
+                                 'no primeiro parágrafo; Mansi traz _refloruisse_). Em cinco pontos Mansi tem outra '
+                                 'palavra (_bigamus_, _authore_, _Hadriano_, _quicumque_, _uniusque_), sem mudar o sentido. ',
+    'maiores-ecclesiae': 'Não houve correção no texto de Friedberg, só nos erros da leitura digital. O itálico e a '
+                          'cruz que ele usa para marcar os trechos restituídos do registro não foram '
+                          'reproduzidos; esses trechos ficam no texto.',
+    'cum-marthae': 'Não houve correção no texto de Friedberg, só nos erros da leitura digital. O itálico e a cruz que '
+                    'ele usa para marcar os trechos restituídos do registro não foram reproduzidos; esses trechos '
+                    'ficam no texto.',
+    'unigenitus-1343': 'A transcrição do OCR do volume foi conferida com a imagem da página; o único erro do próprio '
+                        'impresso («nnncios») foi corrigido, e uma citação, aberta e não fechada, foi fechada.',
+    'execrabilis': 'Dois erros evidentes («precipientes» e «nostrorum voluntatis») ficaram corrigidos; o texto '
+                    'foi conferido na imagem da edição de Turim, t. V; a de Cherubini não foi achada em fac-símile.',
+    'ex-omnibus-afflictionibus': 'O texto das proposições é o do Denzinger (1911), conferido por script com o de Baio (1696); '
+        'ficaram de fora os colchetes e as indicações bíblicas do Denzinger. As diferenças entre as duas edições (a 29 e a 30, '
+        'juntas em Baio; as teses 15 a 19, em forma de relato em Baio; algumas variantes) estão nas notas do tradutor.',
+    'ad-sanctam-beati-petri': 'O impresso de Turim não traz erro evidente que mude o sentido. As notas do editor de '
+                              'Turim apontam leituras ruins da edição de Mainardi (_iniusta_ por _inusta_, _Hhero_), '
+                              'que não seguimos; na p. 246 o impresso traz _ferventibus_ e _infrascriptam_, e lemos _ferventius_ (emenda proposta pelo próprio editor); a grafia do Bullarium (as ablativas com acento grave) '
+                              'foi mantida.',
+    'regiminis-apostolici': 'O impresso de Turim não traz erro evidente que mude o sentido; a grafia (ablativas com '
+                            'acento grave, _exequutioni_) foi mantida.',
+    'proposicoes-laxistas-1665': 'Nenhum erro de impressão exigiu correção. O texto segue o Denzinger, sem as notas '
+                                          'dele e sem os decretos em que as proposições foram condenadas. ',
 }
 
 
@@ -3860,6 +4091,16 @@ FACSIMILE = {
     'bonnetty-1855': 'https://archive.org/details/enchiridionsymbo00denz_0',
     'ontologismo-1861': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1867_3',
     'ciencia-alma-cristo-1918': 'https://archive.org/details/sim_acta-apostolicae-sedis_1918-07-01_10_7',
+    'berengario': 'https://archive.org/details/sacrorumconcilio0019joan',
+    'congratulamur-vehementer': 'https://archive.org/details/patrologiaecur143mign',
+    'maiores-ecclesiae': 'https://archive.org/details/BD1141952',
+    'cum-marthae': 'https://archive.org/details/BD1141952',
+    'unigenitus-1343': 'https://archive.org/details/BD1141952',
+    'execrabilis': 'https://archive.org/details/bullarumdiplomat05cath',
+    'ex-omnibus-afflictionibus': 'https://archive.org/details/bub_gb_otOQfLpDWtsC',
+    'ad-sanctam-beati-petri': 'https://archive.org/details/bullarumdiplomat16cath',
+    'regiminis-apostolici': 'https://archive.org/details/bullarumdiplomat17cath',
+    'proposicoes-laxistas-1665': 'https://archive.org/details/enchiridionsymbo00denz_0',
 }
 
 

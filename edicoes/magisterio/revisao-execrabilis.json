@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-execrabilis",
+ "rotulo": "Pio II, Execrabilis (1460)",
+ "url": "/biblioteca/igreja-catolica/execrabilis/",
+ "escolhas": [
+  {
+   "id": "execracao",
+   "titulo": "«Sentença de execração» (literal) ou «excomunhão»?",
+   "ref": "§ 3: «ipso facto sententiam execrationis incurrat, a qua nisi per Romanum Pontificem, et in mortis articulo, absolvi non possit»",
+   "contexto": "A bula pune com a *sententia execrationis*, reservada ao Papa, quem apelar do Papa ao concílio. A palavra é a mesma do título (*execrabilis*). Os comentaristas a entendem como excomunhão reservada, mas o texto não diz «excomunicatio». Hoje no texto: «sentença de execração».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sentença de execração», como está",
+     "nota": "Fiel à palavra; a nota do tradutor explica que se trata de censura reservada ao Papa.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«excomunhão»",
+     "nota": "Diz o que a censura é na prática, mas escolhe por Pio II uma palavra que ele não usou."
+    }
+   ]
+  },
+  {
+   "id": "ano-pontificado",
+   "titulo": "«Pontificatus nostri anno»: «segundo» (Cherubini) ou «primeiro» (Turim)?",
+   "ref": "«Datum Mantuae, anno Incarnationis Dominicae millesimo quadringentesimo quinquagesimo nono, decimo quinto Kalendas Februarii, Pontificatus nostri anno secundo»",
+   "contexto": "A transcrição de Cherubini traz «anno secundo»; a edição de Turim (t. V, p. 150), «anno primo», com a legenda «18 de janeiro de 1459». Pio II foi eleito em agosto de 1458 e só chegou a Mântua em maio de 1459; por isso o 18 de janeiro é de 1460 (ano da Encarnação 1459), o segundo do pontificado. Hoje no texto: «segundo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«no segundo ano», como está",
+     "nota": "Concorda com a data de 18/1/1460 e com a base (Cherubini); a nota registra a variante de Turim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«no primeiro ano», como em Turim",
+     "nota": "É o que imprime a edição conferida na imagem, mas contradiz a cronologia do pontificado."
+    }
+   ]
+  }
+ ]
+}

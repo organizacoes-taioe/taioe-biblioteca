@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-congratulamur-vehementer",
+ "rotulo": "Congratulamur vehementer (Leão IX, 1053)",
+ "url": "/biblioteca/igreja-catolica/congratulamur-vehementer/",
+ "escolhas": [
+  {
+   "id": "natureza",
+   "titulo": "«proprium in utraque natura atque perfectum»: «próprio e perfeito em cada natureza» ou «perfeito em ambas as naturezas»?",
+   "ref": "«Deus verdadeiro e homem verdadeiro; próprio e perfeito em cada natureza»",
+   "contexto": "O latim é elíptico: *proprius* pode dizer que Cristo tem em cada natureza o que lhe é próprio, ou que lhe é próprio (a ele, o Filho) ser perfeito em ambas. Hoje no texto: «próprio e perfeito em cada natureza».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«próprio e perfeito em cada natureza», como está",
+     "nota": "Cada natureza com o que lhe é próprio, e perfeita.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«perfeito e próprio em ambas as naturezas»",
+     "nota": "Lê o «próprio» como atributo do Filho nas duas naturezas."
+    }
+   ]
+  },
+  {
+   "id": "bigamo",
+   "titulo": "«seu digamus» («bigamus» em Mansi): «bígamo» ou «casado duas vezes»?",
+   "ref": "«desde que não a tenhas obtido como neófito, nem como cortesão, nem como bígamo, nem por dinheiro»",
+   "contexto": "Migne imprime *digamus*; o OCR de Mansi lê *bigamus*. O impedimento canônico antigo é o de quem se casou duas vezes (1Tm 3,2), o que o termo «bígamo» em português corrente não diz (hoje significa ter duas mulheres ao mesmo tempo). Hoje no texto: «bígamo», sem nota na página.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«bígamo», como está",
+     "nota": "É a palavra do latim e a que se usa nos textos canônicos antigos em português.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«casado duas vezes»",
+     "nota": "Mais claro para o leitor de hoje, mas troca uma palavra por uma explicação."
+    }
+   ]
+  }
+ ]
+}

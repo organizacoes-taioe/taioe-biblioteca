@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-unigenitus-1343",
+ "rotulo": "Clemente VI, Unigenitus Dei Filius (1343)",
+ "url": "/biblioteca/igreja-catolica/unigenitus-1343/",
+ "escolhas": [
+  {
+   "id": "confiou-aos-fieis",
+   "titulo": "«Commisit fidelibus salubriter dispensandum»: a quem se dispensa o tesouro?",
+   "ref": "«per beatum Petrum coeli clavigerum, eiusque successores suos in terris vicarios, commisit fidelibus salubriter dispensandum»",
+   "contexto": "*Fidelibus* pode ser dativo de vantagem («para ser dispensado aos fiéis») ou complemento de *commisit* («confiou aos fiéis»). O gerundivo *dispensandum* tem como agentes Pedro e os sucessores, e o texto passa logo a «aplicar» a quem estiver arrependido e confessado. Hoje no texto: «confiou-o, para ser dispensado de modo salutar aos fiéis».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«para ser dispensado… aos fiéis», como está",
+     "nota": "Pedro e os sucessores são os dispensadores, como diz a frase seguinte (aplicar aos penitentes); os fiéis são os beneficiários.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«confiou-o aos fiéis, para que o dispensassem»",
+     "nota": "Leitura literal do dativo, mas faria dos fiéis os dispensadores, contra o sentido da bula."
+    }
+   ]
+  },
+  {
+   "id": "clavigerum",
+   "titulo": "«Beatum Petrum coeli clavigerum»: «porteiro do céu» ou «portador das chaves do céu»?",
+   "ref": "«per beatum Petrum coeli clavigerum, eiusque successores suos in terris vicarios, commisit fidelibus salubriter dispensandum»",
+   "contexto": "*Clavigerum* é «o que leva as chaves», título tradicional de São Pedro (Mt 16,19), e a bula o usa para dizer a quem foi confiado o tesouro. «Porteiro do céu» é a forma corrente em português, mas faz pensar num guarda de portaria, e o texto diz só «portador de chaves». Hoje no texto: «porteiro do céu».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«porteiro do céu», como está",
+     "nota": "A forma corrente em português para o título de Pedro; as chaves ficam implícitas na imagem.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«portador das chaves do céu»",
+     "nota": "Fiel à palavra (*clavis*, *gerere*), mas mais pesada e menos usada."
+    }
+   ]
+  }
+ ]
+}

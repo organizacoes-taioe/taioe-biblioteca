@@ -331,6 +331,23 @@ Da «Reserva 2». Branch `pedido-arles-473`, brief em `/mnt/arquivos/claude-tmp/
 | *Ad salutem humani* | Pio XI | 1930 | latim | ~10 mil | pronto (AAS 22) |
 | *Caritate Christi compulsi* | Pio XI | 1932 | latim | ~4,8 mil | pronto (AAS 24) |
 
+## Pedidos de 07/12 (lote 7)
+
+Da «Reserva 2», documentos curtos do DH. Branch `pedido-braga-i`, brief em `/mnt/arquivos/claude-tmp/magisterio-0712e/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Consulenti tibi* | Santo Inocêncio I | 405 | latim | ~1,4 mil | pronto (Migne PL 20) |
+| Anátemas contra os priscilianistas | Concílio de Braga I | 561 | latim | ~1,3 mil | pronto (Migne PL 84 + Denzinger 1911) |
+| Atas do sínodo romano contra Aldeberto e Clemente | Sínodo romano (Zacarias) | 745 | latim | ~3 mil | pronto (Mansi 12) |
+| Símbolo contra Gilberto Porretano | Concílio de Reims | 1148 | latim | ~0,2 mil | pronto (Mansi 21 + Denzinger 1900) |
+| *Ne super his* | João XXII (bula de Bento XII) | 1334/35 | latim | ~0,9 mil | pronto (Raynaldi-Theiner + Mansi 25) |
+| Artigos de Nicolau de Autrecourt | Clemente VI | 1346 | latim | ~4,9 mil | pronto (*Chartularium Univ. Paris.* II) |
+| 65 proposições laxistas | Inocêncio XI (Santo Ofício) | 1679 | latim | ~2,1 mil | pronto (*Bullarium* de Turim 19 + Denzinger 1911) |
+| *Caelestis Pastor* (Molinos) | Inocêncio XI | 1687 | latim | ~3,5 mil | pronto (*Bullarium* de Turim 19) |
+| 31 proposições jansenistas | Alexandre VIII (Santo Ofício) | 1690 | latim | ~1 mil | pronto (*Bullarium* de Turim 20 + Denzinger 1900) |
+| *Cum alias* (Fénelon) | Inocêncio XII | 1699 | latim | ~1,4 mil | pronto (*Bullarium* de Turim 20) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

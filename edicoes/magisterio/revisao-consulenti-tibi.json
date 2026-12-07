@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-consulenti-tibi",
+ "rotulo": "Carta Consulenti tibi (405)",
+ "url": "/biblioteca/igreja-catolica/consulenti-tibi/",
+ "escolhas": [
+  {
+   "id": "colchetes-andre",
+   "titulo": "Na lista dos apócrifos: manter entre colchetes «ou sob o nome de André, o que foi escrito por Nexocárides e Leônidas», ou tirar?",
+   "ref": "§ 13: «sob o nome de Pedro e de João, escrito por um certo Leúcio [ou sob o nome de André, o que foi escrito pelos filósofos Nexocárides e Leônidas], ou sob o nome de Tomé»",
+   "contexto": "Migne imprime esse trecho entre colchetes e avisa em nota que Quesnel o omite e que só aparece nos exemplares da coleção de Dionísio, a hispânica e a de Isidoro; as edições antigas e os manuscritos da carta divergem. O Magistério temático (e o Denzinger) o traduzem sem colchetes. Hoje no texto: mantido entre colchetes, como no impresso.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter entre colchetes, como está",
+     "nota": "Fiel ao impresso de base e avisa o leitor de que o trecho não é pacífico.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Tirar os colchetes",
+     "nota": "Segue o Denzinger e o Magistério temático, mas apaga no texto a incerteza que a edição de base registra."
+    }
+   ]
+  },
+  {
+   "id": "nomes-livros",
+   "titulo": "Na lista dos livros canônicos: manter «Reinos» e «Paralipômenos», ou usar «Reis» e «Crônicas»?",
+   "ref": "§ 13: «quatro livros dos Reinos, e também Rute … dois livros dos Paralipômenos»",
+   "contexto": "O original diz Regnorum libri quatuor e Paralipomenon libri duo, os nomes da Vulgata e dos Padres; os nomes de hoje são Reis (com Samuel) e Crônicas. A carta conta quatro livros dos Reinos (1-2 Samuel e 1-2 Reis) e Rute à parte. Hoje no texto: «Reinos» e «Paralipômenos», como no impresso.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter «Reinos» e «Paralipômenos», como está",
+     "nota": "Fiel ao nome antigo e à contagem da carta (quatro livros dos Reinos).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Usar «Reis» e «Crônicas»",
+     "nota": "Nome conhecido do leitor de hoje, mas «quatro livros de Reis» esconderia que a carta conta Samuel junto."
+    }
+   ]
+  }
+ ]
+}

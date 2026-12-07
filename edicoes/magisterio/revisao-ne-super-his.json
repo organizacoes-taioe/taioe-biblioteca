@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ne-super-his",
+ "rotulo": "Ne super his (João XXII, 1334): a retratação sobre a visão beatífica",
+ "url": "/biblioteca/igreja-catolica/ne-super-his/",
+ "escolhas": [
+  {
+   "id": "recensao",
+   "titulo": "Que forma do texto seguir: a de Raynaldi (a do Denzinger-Hünermann) ou a mais curta de Mansi?",
+   "ref": "Raynaldi: «…illa diximus… recitando dicta sacrae Scripturae et sanctorum et conferendo, et non determinando, nec etiam tenendo» × Mansi: «…quoquo modo illa diximus… contra praemissa… illa abnegamus»",
+   "contexto": "Há duas formas da declaração. A de Raynaldi (que copia a bula de Bento XII) diz que o que João XXII disse de diferente foi dito ao recitar e ao conferir, «e não ao determinar, nem ao sustentar»; é a que traz o Denzinger-Hünermann e a que o *Magistério temático* já usa. A de Mansi (de Nicolau, o antipapa, e datada de 3 de dezembro) é mais curta e diz apenas que renega o que tenha dito contra a fé. Hoje no texto: Raynaldi, com a diferença dita na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Raynaldi (Bento XII), como está",
+     "nota": "É a forma oficial, publicada pelo sucessor, e a que o Magistério cita.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Mansi (a forma curta, de 3 de dezembro)",
+     "nota": "Mais perto da data do título, mas é a versão de um adversário do papa e não tem a cláusula central."
+    }
+   ]
+  },
+  {
+   "id": "recorte",
+   "titulo": "O que entra: toda a bula de Bento XII, ou só a declaração de João XXII?",
+   "ref": "Raynaldi, nn. 35-37: «Benedictus, etc. ad perpetuam rei memoriam. Sicut habet humanae naturae corruptio…» até «Dat. Avinione XVI kal. Aprilis, anno primo»",
+   "contexto": "A declaração de João XXII (n. 37, DH 990-991) só chegou a nós dentro da bula de Bento XII, que a precede com a história da dúvida e da protestação de 3 de janeiro de 1334 e a segue com o mandato de publicação. Hoje no texto: a bula inteira como Raynaldi a transcreve (cerca de 900 palavras), sob o nome de João XXII, com a abertura explicando de quem é cada parte.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "A bula inteira, como está",
+     "nota": "Dá o contexto e a data de publicação; é o documento como se conservou.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Só a declaração (n. 37)",
+     "nota": "Fica mais curto e só do papa que se retratou, mas sem o motivo da publicação e sem a data."
+    }
+   ]
+  }
+ ]
+}

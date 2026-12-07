@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-cum-alias",
+ "rotulo": "Cum Alias (Inocêncio XII, 1699)",
+ "url": "/biblioteca/igreja-catolica/cum-alias/",
+ "escolhas": [
+  {
+   "id": "interesse",
+   "titulo": "*Interesse proprium*, *interessatus*: «interesse próprio», «interessado», ou «proveito próprio», «interesseiro»?",
+   "ref": "proposição I: «charitas pura et sine ullà admixtione motivi proprii interesse»; XV: «amoris interessati»; XIX: «anima passiva et disinteressata»",
+   "contexto": "É a palavra-chave do breve: aparece em treze das 23 proposições (I, II, IV a VIII, X a XII, XV, XIX e XXII). *Interesse* é o termo técnico da querela do quietismo («amor interessado» × «amor puro»), e o latim do breve o toma como substantivo, não como adjetivo. «Interesseiro» tem hoje sentido pejorativo que o latim não tem. Hoje no texto: «interesse próprio», «amor interessado», «alma desinteressada», como o Magistério temático.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«interesse próprio», «interessado», «desinteressado», como está",
+     "nota": "Mantém o termo técnico da controvérsia, igual ao Magistério temático e ao uso teológico em português; a proposição VI traz «o máximo de todos os nossos interesses», que combina.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«proveito próprio», «movido por proveito», «alma sem proveito próprio»",
+     "nota": "Evita o termo, mas perde a fórmula consagrada («amor desinteressado») e destoa do temático."
+    }
+   ]
+  },
+  {
+   "id": "derelictio",
+   "titulo": "*Derelictio*: «abandono» (de si, a Deus), ou «desamparo»/«entrega»?",
+   "ref": "proposições VII e X: «Derelictio non est nisi abnegatio, seu sui ipsius renunciatio»; «Deus, Deus meus, ut quid dereliquisti me»",
+   "contexto": "O livro de Fénelon traduz o *délaissement* (o abandono de si nas mãos de Deus); mas o mesmo verbo, em X, é o de Cristo na cruz (*dereliquisti*), que em português é «abandonaste». Com «abandono» nos dois lugares, o leitor percebe que a proposição VII e a X jogam com a mesma palavra, e o breve condena as duas. Com «entrega» em VII o jogo se perde e a frase «derelictio não é senão abnegação» fica mais fraca. Hoje no texto: «abandono» e «abandonaste» (como o temático).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«abandono» em VII e «abandonaste» em X, como está",
+     "nota": "Mantém a mesma raiz em português, como no latim, e concorda com o temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«entrega de si» em VII e «abandonaste» em X",
+     "nota": "Soa mais próximo da espiritualidade de Fénelon, mas desfaz a relação entre as duas proposições e o leitor já não vê que o latim usa a mesma palavra."
+    }
+   ]
+  }
+ ]
+}

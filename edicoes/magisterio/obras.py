@@ -615,6 +615,47 @@ DOCS = {
     'caritate-christi-compulsi': ('Caritate Christi Compulsi', 'Sobre a oração e a reparação diante da crise',
         'Carta encíclica', 'Pio XI', '3 de maio de 1932', 1932, 'latim', 'la', 'AAS 24 (1932), p. 177-194', None,
         'https://archive.org/details/sim_acta-apostolicae-sedis_1932-06-01_24_6'),
+    'consulenti-tibi': ('Consulenti Tibi', 'Sobre a continência do clero, a penitência, a pena capital e o cânon da Escritura',
+        'Carta', 'Santo Inocêncio I', '20 de fevereiro de 405', 405, 'latim', 'la',
+        'Migne, Patrologia Latina, t. 20 (Paris, 1845), col. 495-502 (ep. 6)', None,
+        'https://archive.org/details/patrologiaecursu20mign'),
+    'braga-i': ('Concílio de Braga I', 'Os dezessete anatematismos contra os priscilianistas',
+        'Anatematismos', 'Concílio de Braga I', '1º de maio de 561', 561, 'latim', 'la',
+        'Migne, Patrologia Latina, t. 84 (Paris, 1850), col. 561-564', None,
+        'https://archive.org/details/patrologiaecursu0084mign'),
+    'zacarias-745': ('Sínodo de Roma (745)', 'As atas contra os hereges Aldeberto e Clemente',
+        'Atas sinodais', 'Sínodo de Roma', '25 de outubro de 745', 745, 'latim', 'la',
+        'Mansi, t. 12 (Florença, 1766), «Concilium Romanum II», col. 384 (série intercalada, com letras)', None,
+        'https://archive.org/details/sacrorumconcilio0012vari'),
+    'reims-1148': ('Concílio de Reims (1148)', 'A profissão de fé contra Gilberto Porretano',
+        'Símbolo de fé', 'Concílio de Reims', 'março de 1148', 1148, 'latim', 'la',
+        'Mansi, t. 21 (Veneza, 1776), «Concilium Remense», col. 712-713', None,
+        'https://archive.org/details/sacrorumconcilio0021joan'),
+    'ne-super-his': ('Ne super his', 'A retratação de João XXII sobre a visão de Deus das almas separadas',
+        'Bula', 'João XXII', '3 de dezembro de 1334', 1334, 'latim', 'la',
+        'Raynaldi, Annales ecclesiastici, ed. Theiner, t. 25 (Bar-le-Duc, 1872), ano 1334, nn. 35-37, p. 15-16', None,
+        'https://archive.org/details/annalesecclesias25barouoft'),
+    'autrecourt': ('Nicolau de Autrecourt', 'Os artigos retratados por Nicolau de Autrecourt', 'Sentença',
+        'Clemente VI', 'antes de 19 de maio de 1346', 1346, 'latim', 'la',
+        'Chartularium Universitatis Parisiensis, t. II (Paris, 1891), n. 1124, p. 576-586', None,
+        'https://archive.org/details/chartulariumuniv02univuoft'),
+    'proposicoes-laxistas-1679': ('Proposições laxistas condenadas',
+        'Decreto do Santo Ofício contra sessenta e cinco proposições de moral laxista',
+        'Decreto do Santo Ofício', 'Inocêncio XI', '2 de março de 1679', 1679, 'latim', 'la',
+        'Bullarium Romanum, t. XIX (Turim, 1870), const. LIV, p. 445-449', None,
+        'https://archive.org/details/bullariumromanum0019aloy'),
+    'caelestis-pastor': ('Caelestis Pastor', 'Condenação de sessenta e oito proposições de Miguel de Molinos', 'Constituição apostólica',
+        'Inocêncio XI', '20 de novembro de 1687', 1687, 'latim', 'la',
+        'Bullarium Romanum, t. XIX (Turim, 1870), const. CXCI, p. 774-782', None,
+        'https://archive.org/details/bullarumdiplomat19cath'),
+    'proposicoes-jansenistas-1690': ('Proposições jansenistas (1690)', 'Condenação de trinta e uma proposições jansenistas',
+        'Decreto do Santo Ofício', 'Alexandre VIII', '7 de dezembro de 1690', 1690, 'latim', 'la',
+        'Bullarium Romanum, t. XX (Turim, 1870), const. XXXVI, p. 158-160', None,
+        'https://archive.org/details/bullarumdiplomat20cath'),
+    'cum-alias': ('Cum Alias', 'Condenação do livro de Fénelon sobre as máximas dos santos', 'Breve',
+        'Inocêncio XII', '12 de março de 1699', 1699, 'latim', 'la',
+        'Bullarium Romanum, t. XX (Turim, 1870), const. CLXXVII, p. 870-872', None,
+        'https://archive.org/details/bullarumdiplomat20cath'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -662,6 +703,13 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'arles-473': 'Epistola Lucidi presbyteri',
     'friuli-796': 'Concilium Foroiuliense',
     'toledo-xvi': 'Concilium Toletanum XVI',
+    'consulenti-tibi': 'Epistola Innocentii I ad Exsuperium episcopum Tolosanum',
+    'braga-i': 'Concilium Bracarense primum',
+    'zacarias-745': 'Concilium Romanum II. De haereticis Aldeberto et Clemente',
+    'reims-1148': 'Fidei symbolum contra praecedentes errores Giliberti',
+    'autrecourt': 'Discussio et reprobatio errorum magistri Nicolai de Ultricuria',
+    'proposicoes-laxistas-1679': 'Decretum Sancti Officii',
+    'proposicoes-jansenistas-1690': 'Triginta et una propositiones damnatae',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
@@ -672,6 +720,10 @@ DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolo
     'quiercy-853': 'Sínodo de Quiercy, 853',
     'valence-855': 'Sínodo de Valence, 855',
     'friuli-796': 'Sínodo de Friuli, 796 ou 797',
+    'zacarias-745': 'Sínodo de Roma sob o papa Zacarias, 745',
+    'reims-1148': 'Concílio de Reims, 1148',
+    'ne-super-his': 'João XXII, 1334 (publicada por Bento XII, 1335)',
+    'autrecourt': 'Cardeal Guilherme Court, por mandato de Clemente VI, 1346',
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego', 'fr': 'francês'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -1487,6 +1539,84 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
         [{'nome': 'Acta Apostolicae Sedis, AAS 24 (1932), p. 177-194',
           'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1932-06-01_24_6',
           'nota': 'o texto oficial, em fac-símile'}]),
+    'consulenti-tibi': (
+        'O texto de base é o latim da edição de Migne (_Patrologia Latina_, vol. 20, Paris, 1845, col. 495-502, ep. 6), '
+        'que reimprime a de Pierre Coustant (1721), transcrito das imagens do volume (o site da Santa Sé não tem o '
+        'texto) e consultado, por amostragem, no de Mansi (_Sacrorum conciliorum collectio_, t. 3, Florença, 1759). ',
+        [{'nome': 'Patrologia Latina, vol. 20 (Paris, 1845), col. 495-502 (ep. 6)',
+          'url': 'https://archive.org/details/patrologiaecursu20mign', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 3 (Florença, 1759)',
+          'url': 'https://archive.org/details/sacrorumconcilio0003phil', 'nota': 'consultado por amostragem (só o OCR)'}]),
+    'braga-i': (
+        'O texto de base é o latim da _Collectio canonum Ecclesiae Hispanae_ (a «Hispana», atribuída a Isidoro de '
+        'Sevilha), na edição de Migne (_Patrologia Latina_, vol. 84, Paris, 1850, col. 561-564), transcrito das imagens '
+        'do volume (o site da Santa Sé não tem o texto) e conferido com a transcrição dos anatematismos no _Enchiridion '
+        'symbolorum_ de Denzinger, que remete a Mansi (t. 9, col. 774 ss.). ',
+        [{'nome': 'Patrologia Latina, vol. 84 (Paris, 1850), col. 561-564',
+          'url': 'https://archive.org/details/patrologiaecursu0084mign', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Denzinger, Enchiridion symbolorum (ed. Bannwart), n. 231-247',
+          'url': 'https://archive.org/details/enchiridionsymbo00denz', 'nota': 'a edição usada na conferência'}]),
+    'zacarias-745': (
+        'O texto de base é o latim da coleção de Mansi (_Sacrorum conciliorum nova et amplissima collectio_, t. 12, '
+        'Florença, 1766, «Concilium Romanum II», col. 384, na série intercalada com letras), transcrito das imagens '
+        'do volume (o site da Santa Sé não tem o texto); a grafia foi modernizada. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 12 (Florença, 1766), «Concilium Romanum II»',
+          'url': 'https://archive.org/details/sacrorumconcilio0012vari', 'nota': 'o texto de base, em fac-símile'}]),
+    'reims-1148': (
+        'O texto de base é o latim da coleção de Mansi (_Sacrorum conciliorum nova et amplissima collectio_, t. 21, '
+        'Veneza, 1776, «Concilium Remense», col. 712-713), transcrito das imagens do volume (o site da Santa Sé não '
+        'tem o texto) e conferido com o _Enchiridion symbolorum_ de Denzinger (9ª ed., Würzburgo, 1900, n. XLVI); a '
+        'grafia foi modernizada. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 21 (Veneza, 1776), col. 712-713',
+          'url': 'https://archive.org/details/sacrorumconcilio0021joan', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Denzinger, Enchiridion symbolorum, 9ª ed. (Würzburgo, 1900), n. XLVI',
+          'url': 'https://archive.org/details/enchiridionsymbo00denz_0',
+          'nota': 'a edição usada na conferência'}]),
+    'ne-super-his': (
+        'O texto de base é o latim dos _Annales ecclesiastici_ de Raynaldi, na edição de Theiner (t. 25, Bar-le-Duc, '
+        '1872, ano 1334, nn. 35-37, p. 15-16), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e '
+        'conferido com a coleção de Mansi (_Sacrorum conciliorum nova et amplissima collectio_, t. 25, Veneza, 1782, '
+        'col. 569-570), que traz uma recensão mais curta; a grafia foi modernizada. ',
+        [{'nome': 'Raynaldi, Annales ecclesiastici, ed. Theiner, t. 25 (Bar-le-Duc, 1872), ano 1334, nn. 35-37, p. 15-16',
+          'url': 'https://archive.org/details/annalesecclesias25barouoft', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 25 (Veneza, 1782), col. 569-570',
+          'url': 'https://archive.org/details/sacrorumconcilio0025joan',
+          'nota': 'a edição usada na conferência (recensão mais curta)'}]),
+    'autrecourt': (
+        'O texto de base é o latim do _Chartularium Universitatis Parisiensis_ (t. II, Paris, 1891, n. 1124, '
+        'p. 576-586), lido nas imagens do volume (o site da Santa Sé não tem o texto): a carta de sentença do '
+        'cardeal Guilherme Court, por mandato de Clemente VI, com as duas cédulas de Nicolau e as censuras aos '
+        'artigos, tal como o Arquivo Vaticano a guarda, incompleta no fim. ',
+        [{'nome': 'Chartularium Universitatis Parisiensis, t. II (Paris, 1891), n. 1124, p. 576-586',
+          'url': 'https://archive.org/details/chartulariumuniv02univuoft', 'nota': 'o texto de base, em fac-símile'}]),
+    'proposicoes-laxistas-1679': (
+        'O texto de base é o latim do _Bullarium Romanum_ (edição de Turim, t. XIX, 1870, const. LIV de Inocêncio XI, '
+        'p. 445-449), lido nas imagens do volume (o site da Santa Sé não tem o texto) e conferido, proposição por '
+        'proposição, com o _Enchiridion symbolorum_ de Denzinger (11ª ed., Friburgo, 1911, n. 1151-1215). ',
+        [{'nome': 'Bullarium Romanum, t. XIX (Turim, 1870), const. LIV, p. 445-449',
+          'url': 'https://archive.org/details/bullariumromanum0019aloy', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Denzinger, Enchiridion symbolorum, 11ª ed. (Friburgo, 1911), n. 1151-1215',
+          'url': 'https://archive.org/details/enchiridionsymbo01denz', 'nota': 'a edição usada na conferência'}]),
+    'caelestis-pastor': (
+        'O texto de base é o latim do _Bullarium Romanum_ (edição de Turim, t. XIX, 1870, const. CXCI de '
+        'Inocêncio XI, p. 774-782), lido nas imagens do volume (o site da Santa Sé não tem o texto) e conferido com '
+        'as variantes de outras edições e da de Mainardi que os editores de Turim registram em nota. ',
+        [{'nome': 'Bullarium Romanum, t. XIX (Turim, 1870), const. CXCI, p. 774-782',
+          'url': 'https://archive.org/details/bullarumdiplomat19cath', 'nota': 'o texto de base, em fac-símile'}]),
+    'proposicoes-jansenistas-1690': (
+        'O texto de base é o latim do _Bullarium Romanum_ (edição de Turim, t. XX, 1870, const. XXXVI de '
+        'Alexandre VIII, p. 158-160), lido nas imagens do volume (o site da Santa Sé não tem o texto) e conferido, '
+        'nas proposições, com o _Enchiridion symbolorum_ de Denzinger (9ª ed., Würzburg, 1900, nn. 1158-1188). ',
+        [{'nome': 'Bullarium Romanum, t. XX (Turim, 1870), const. XXXVI, p. 158-160',
+          'url': 'https://archive.org/details/bullarumdiplomat20cath', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Enchiridion symbolorum, de H. Denzinger (9ª ed., 1900), nn. 1158-1188',
+          'url': 'https://archive.org/details/enchiridionsymbo00denz_0', 'nota': 'a edição usada na conferência das proposições'}]),
+    'cum-alias': (
+        'O texto de base é o latim do _Bullarium Romanum_ (edição de Turim, t. XX, 1870, const. CLXXVII de '
+        'Inocêncio XII, p. 870-872), lido nas imagens do volume (o site da Santa Sé não tem o texto) e conferido com '
+        'as variantes da edição de Mainardi que os editores de Turim registram em nota. ',
+        [{'nome': 'Bullarium Romanum, t. XX (Turim, 1870), const. CLXXVII, p. 870-872',
+          'url': 'https://archive.org/details/bullarumdiplomat20cath', 'nota': 'o texto de base, em fac-símile'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -1735,6 +1865,27 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'ad-salutem': 'A carta não numera os parágrafos, e o site do Vaticano não tem o texto em inglês; por isso não '
                   'há marca à margem. As notas estão logo depois do parágrafo que as chama (no impresso ficam ao pé '
                   'de cada página).',
+    'consulenti-tibi': 'Os números à margem (1 a 13) são os dos parágrafos na edição de Coustant e de Migne; os '
+                       '«capítulos» (I a VII) e os sumários dessas edições, que vêm de Dionísio, o Exíguo, ficaram de fora.',
+    'braga-i': 'Os anatematismos levam o número romano (I a XVII) da edição de Migne, e por isso não há marca à margem. '
+               'O Denzinger só dá os anatematismos 1 a 14 e 17, deixando fora o 15 e o 16, que tratam de disciplina; '
+               'aqui entram os dezessete.',
+    'zacarias-745': 'As atas não têm numeração de parágrafos, e por isso não há marca à margem; os blocos '
+                             'seguem as falas e os parágrafos de Mansi.',
+    'reims-1148': 'O símbolo não tem numeração de parágrafos, e por isso não há marca à margem; os parágrafos '
+                           'são os de Mansi (os nn. 745 a 747 do Denzinger-Hünermann).',
+    'ne-super-his': 'O texto não tem numeração de parágrafos, e por isso não há marca à margem; os nn. 35 a 37 '
+                             'de Raynaldi são do editor, e os parágrafos são os da edição (a declaração do papa é o n. '
+                             '990-991 do Denzinger-Hünermann).',
+    'autrecourt': 'O documento não é numerado, e por isso não há marca à margem.',
+    'proposicoes-laxistas-1679': 'Os números das proposições (I a LXV) são os do próprio decreto; o resto do texto '
+                                 'não é numerado, e por isso não há marca à margem.',
+    'caelestis-pastor': 'Os números das 68 proposições (I a LXVIII) são os do próprio documento; o resto do texto não é '
+                        'numerado, e por isso não há marca à margem.',
+    'proposicoes-jansenistas-1690': 'Os números das trinta e uma proposições (I a XXXI) são os do próprio '
+                                             'documento; o resto do texto não é numerado, e por isso não há marca à margem.',
+    'cum-alias': 'Os números das 23 proposições (I a XXIII) são os do próprio breve; o resto do texto não é numerado, '
+                 'e por isso não há marca à margem.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -2600,6 +2751,78 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                                   'ateia, mostra que só a oração e a penitência atingem a raiz deles e manda que a '
                                   'oitava do Sagrado Coração de Jesus seja, em todo o mundo, tempo de oração, de '
                                   'expiação e de austeridade.',
+    'consulenti-tibi': 'Carta de Santo Inocêncio I a Exupério, bispo de Tolosa, de 20 de fevereiro de 405, resposta a '
+                       'uma consulta sobre vários pontos de disciplina: a continência dos clérigos que tiveram filhos, '
+                       'a penitência e a comunhão no fim da vida, os que exerceram cargos de justiça, o segundo '
+                       'matrimônio depois do repúdio, e, no fim, a lista dos livros que se recebem no cânon da '
+                       'Escritura, que a carta dá em anexo.',
+    'braga-i': 'Anatematismos do primeiro concílio de Braga, reunido em 1º de maio de 561 por oito bispos da Galécia, '
+               'sob o rei suevo Ariamiro e a presidência do bispo Lucrécio, para condenar o priscilianismo (que ainda '
+               'corria na província). Antes dos anatematismos, vão as palavras de abertura e a menção da regra de '
+               'fé que os bispos da Península tinham enviado a Balcônio de Braga, segundo os preceitos de Leão Magno; os vinte e dois cânones de disciplina que o concílio promulgou em '
+               'seguida ficaram de fora.',
+    'zacarias-745': 'Atas do sínodo reunido no Latrão pelo papa Zacarias, em 25 de outubro de 745, contra os '
+                            'hereges Aldeberto (gaulês) e Clemente (escocês), que Bonifácio, arcebispo da Germânia, '
+                            'tinha feito condenar no sínodo dos francos. O legado Denearde apresenta a carta de '
+                            'Bonifácio; leem-se a «vida» de Aldeberto, uma carta que ele dizia caída do céu e a sua '
+                            'oração aos anjos; o sínodo depõe os dois, com anátema se perseverarem, e manda queimar os '
+                            'escritos de Aldeberto. Seguem as subscrições. Ficam de fora as cartas de Zacarias a '
+                            'Bonifácio e a do diácono Gêmulo, que Mansi põe depois.',
+    'reims-1148': 'Profissão de fé firmada no Concílio de Reims, em março de 1148, sob o papa Eugênio III, contra '
+                          'a doutrina de Gilberto Porretano, bispo de Poitiers: a natureza simples da Divindade é Deus; '
+                          'Deus é sábio, grande e uno só pela sabedoria, a grandeza e a unidade que são o próprio Deus; '
+                          'as três pessoas são um só Deus e uma só substância; nada em Deus, relação ou propriedade, é '
+                          'eterno sem ser Deus; e a Divindade se encarnou, mas no Filho. O símbolo é obra dos Padres do '
+                          'concílio; o papa só sentenciou sobre o primeiro ponto. Ficam de fora as quatro teses '
+                          'atribuídas a Gilberto e os cânones disciplinares do concílio.',
+    'ne-super-his': 'Retratação de João XXII sobre a visão beatífica, no leito de morte, em 3 de dezembro de '
+                            '1334, publicada na bula de Bento XII de 17 de março de 1335. Ela vem precedida da dúvida '
+                            'que João XXII levantara sobre se as almas purificadas veem a essência divina antes da '
+                            'ressurreição dos corpos, e da protestação que fez em janeiro de 1334; o papa declara '
+                            'crer que elas estão no céu e veem a Deus face a face, e submete à Igreja tudo o que tenha '
+                            'dito em contrário. Como a carta não chegou a ser selada por causa da sua morte, o seu '
+                            'sucessor a publica. Ficam de fora os comentários de Raynaldi.',
+    'autrecourt': 'Sentença do cardeal Guilherme Court, legado de Clemente VI, de 1346, que reprova os erros do mestre '
+                   'Nicolau de Autrecourt, licenciado em teologia da Universidade de Paris. Traz as duas cédulas de '
+                   'Nicolau, com a retratação de artigos sobre a evidência, a causalidade, a eternidade das coisas e '
+                   'outros pontos, cada artigo com a sua censura (falso, errôneo, herético, blasfemo, presunçoso); '
+                   'em seguida a sentença: os livros do autor serão queimados em Paris, ele os revogará publicamente '
+                   'e jurará nunca os sustentar, será privado do magistério e declarado inábil para o magistério '
+                   'em teologia, sob pena de excomunhão.',
+    'proposicoes-laxistas-1679': 'Decreto da Congregação do Santo Ofício, aprovado por Inocêncio XI e afixado em Roma a 4 de março de 1679 '
+        '(o dia 2 de março é o que a citação corrente dá ao decreto), que condena sessenta e cinco proposições de '
+        'moral laxista, tiradas de livros, teses e escritos de vários autores. Elas tratam do probabilismo, do amor de '
+        'Deus e do próximo, da fé, do juramento e da restrição mental, do homicídio e da legítima defesa, do aborto, '
+        'do furto e da restituição, da usura, da simonia, da luxúria, dos preceitos da Igreja e do sacramento da '
+        'penitência (a atrição, a ocasião próxima, a absolvição). O Papa as declara, cada uma como soa, pelo menos '
+        'escandalosas e perniciosas na prática, proíbe defendê-las, publicá-las ou ensiná-las, sob excomunhão '
+        '_latae sententiae_ reservada ao Romano Pontífice, e proíbe levá-las à prática; manda ainda que, nas '
+        'proposições que os católicos ainda discutem, ninguém se lance em censuras e afrontas até que a Sé '
+        'Apostólica decida.',
+    'caelestis-pastor': 'Constituição apostólica de Inocêncio XI, de 20 de novembro de 1687, que condena sessenta e oito '
+                        'proposições tiradas dos escritos de Miguel de Molinos, sacerdote espanhol que vivia em Roma e '
+                        'ensinava a «oração de quietude» (o quietismo): a alma deve aniquilar as suas potências, não '
+                        'pedir, não refletir, não confessar certas violências atribuídas ao demônio, e dispensar a '
+                        'confissão, a direção e a obediência exterior. O Papa conta como Molinos foi preso, julgado e '
+                        'condenado a cárcere perpétuo pelo Santo Ofício, com abjuração pública na igreja de Santa Maria '
+                        'sobre Minerva, em 3 de setembro; condena as proposições como heréticas, suspeitas, errôneas, '
+                        'escandalosas, blasfemas, temerárias e sediciosas, respectivamente, proíbe os livros e '
+                        'manuscritos de Molinos e confirma o decreto do Santo Ofício de 28 de agosto.',
+    'proposicoes-jansenistas-1690': 'Decreto da congregação geral do Santo Ofício, de 7 de dezembro de 1690, diante de '
+                                     'Alexandre VIII, que condena trinta e uma proposições sobre a graça, a liberdade, '
+                                     'a moral, a penitência, os sacramentos, Maria e a autoridade do Papa, tiradas '
+                                     'sobretudo de teses jansenistas. O Papa as condena e proíbe, respectivamente, como '
+                                     'temerárias, escandalosas, mal-soantes, injuriosas, próximas da heresia, com sabor '
+                                     'de heresia, errôneas, cismáticas e heréticas, sob pena de excomunhão; quem as '
+                                     'ensinar ou defender incorre nela, e só o Romano Pontífice pode absolvê-lo, '
+                                     'salvo em artigo de morte.',
+    'cum-alias': 'Breve de Inocêncio XII, de 12 de março de 1699, que condena o livro _Explication des maximes des '
+                 'Saints sur la vie intérieure_, de François de Salignac Fénélon, arcebispo de Cambrai e preceptor dos '
+                 'netos de Luís XIV, depois de longo exame por cardeais e teólogos e de grande rumor na França. O Papa '
+                 'proíbe o livro, sob pena de excomunhão, e reprova vinte e três proposições dele, em latim, sobre o '
+                 'amor puro, a santa indiferença, o abandono, as provas extremas, a oração e a contemplação, como '
+                 'temerárias, escandalosas, malsoantes, ofensivas dos ouvidos piedosos, perniciosas na prática e '
+                 'errôneas, respectivamente, sem dizer qual nota cabe a cada uma. Declara que não aprova o resto do livro.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -2607,7 +2830,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -3246,6 +3469,39 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                                   'página impressa. Do próprio impresso só uma forma foi corrigida, sem mudar o '
                                   'sentido: no § 29, _compellamus_, onde o impresso tem _compellemus_. As notas, que no '
                                   'impresso recomeçam a cada página, vão numeradas em sequência.',
+    'consulenti-tibi': 'Não houve erro a corrigir no impresso. As chamadas e remissões dos editores (ao Decreto de '
+                       'Graciano e a Ivo) ficaram de fora, e o trecho entre colchetes na lista dos apócrifos, que '
+                       'Migne imprime assim, foi mantido como ele o dá.',
+    'braga-i': 'Não houve erro evidente a corrigir. No anatematismo X, a edição de base (a Hispana) lê _de sideribus … '
+               'animi … disposita_, e o texto que o Denzinger imprime lê _vel sidera … animae … dissipata_; ficou o de '
+               'Migne. No IX, o Denzinger lê _fatali signo_ onde Migne lê _fatalibus stellis_; ficou Migne.',
+    'zacarias-745': 'Não houve erro de impressão de sentido a corrigir; só um erro de letra (_Zachiarias_) foi '
+                             'corrigido. Na oração de Aldeberto, os nomes dos anjos são os de Mansi; a edição de '
+                             'Hardouin traz outros para dois deles. ',
+    'reims-1148': 'Um erro de impressão de Mansi foi corrigido pelo sentido (_Domini_ por _Deum_ em «Deus é '
+                           'sábio pela sabedoria»). O Denzinger de 1900 traz o mesmo texto, e nenhuma outra diferença '
+                           'muda o sentido. ',
+    'ne-super-his': 'Dois erros evidentes de impressão foram corrigidos (_sunt caelo_ por _sunt in caelo_ e '
+                             '_cit._ por _tit._ na lista dos cardeais). Mansi traz uma recensão mais curta, sem a '
+                             'cláusula «ao recitar e ao conferir, e não ao determinar»; ficou o texto de Raynaldi. ',
+    'autrecourt': 'A carta do Arquivo Vaticano tem as folhas rasgadas no alto, e o editor completou as palavras '
+                   'faltantes entre colchetes; entram aqui sem os colchetes (nos dois ou três lugares em que ele deixou '
+                   'pontos, ficam reticências). Não há como conferir com o manuscrito. As referências do editor aos '
+                   'artigos, as notas e as chamadas de nota ficam de fora. Nenhuma correção muda o sentido.',
+    'proposicoes-laxistas-1679': 'Uma lição foi corrigida, na proposição LX (_poponere_ por _proponere_), e nenhuma muda o sentido. Duas '
+        'proposições (XIV e LX) trazem no _Bullarium_ menos palavras do que no Denzinger: seguimos o _Bullarium_, e '
+        'as palavras a mais ficam registradas nas notas.',
+    'caelestis-pastor': 'Quatro correções, nenhuma de peso na doutrina: _episcoporum_ na intitulação foi omitido (as '
+                        'outras edições não o têm); a proposição que o impresso numera LXIII, repetindo o número, foi '
+                        'posta como LIII; _redempionis_ virou _redemptionis_; e _mortificatio num_ (quebra de linha) '
+                        'virou _mortificationum_. As variantes que os editores de Turim registram não foram seguidas, '
+                        'salvo onde ficou dito.',
+    'proposicoes-jansenistas-1690': 'Duas lições do _Bullarium_ diferem das do Denzinger: na proposição I, _libertate Adami_ (Denzinger, _voluntate_); '
+        'na II, _a peccato mortali_ (Denzinger, _a peccato formali_); seguimos o _Bullarium_, e as duas são decisões '
+        'abertas para revisão. Foram corrigidos dois erros evidentes de impressão: «In congregationi» (por '
+        '_congregatione_) e o número «I.I.» da proposição III. Nenhuma outra correção muda o sentido.',
+    'cum-alias': 'Uma emenda de concordância: «tamquam continente propositiones» (§ 2, impresso) virou _continentem_, '
+                 'como pede _librum_. Não muda o sentido. As variantes da edição de Mainardi, três, não foram seguidas.',
 }
 
 
@@ -3362,6 +3618,16 @@ FACSIMILE = {
     'notre-charge-apostolique': 'https://archive.org/details/sim_acta-apostolicae-sedis_1910-08-31_2_16',
     'ad-salutem': 'https://archive.org/details/sim_acta-apostolicae-sedis_1930-05-01_22_5',
     'caritate-christi-compulsi': 'https://archive.org/details/sim_acta-apostolicae-sedis_1932-06-01_24_6',
+    'consulenti-tibi': 'https://archive.org/details/patrologiaecursu20mign',
+    'braga-i': 'https://archive.org/details/patrologiaecursu0084mign',
+    'zacarias-745': 'https://archive.org/details/sacrorumconcilio0012vari',
+    'reims-1148': 'https://archive.org/details/sacrorumconcilio0021joan',
+    'ne-super-his': 'https://archive.org/details/annalesecclesias25barouoft',
+    'autrecourt': 'https://archive.org/details/chartulariumuniv02univuoft',
+    'proposicoes-laxistas-1679': 'https://archive.org/details/bullariumromanum0019aloy',
+    'caelestis-pastor': 'https://archive.org/details/bullarumdiplomat19cath',
+    'proposicoes-jansenistas-1690': 'https://archive.org/details/bullarumdiplomat20cath',
+    'cum-alias': 'https://archive.org/details/bullarumdiplomat20cath',
 }
 
 

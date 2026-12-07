@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-reims-1148",
+ "rotulo": "Concílio de Reims (1148): a profissão contra Gilberto Porretano",
+ "url": "/biblioteca/igreja-catolica/reims-1148/",
+ "escolhas": [
+  {
+   "id": "domini-deum",
+   "titulo": "Ler *Deum* onde Mansi imprime *Domini* («Deus é sábio pela sabedoria»)?",
+   "ref": "«Sicubi vero dicitur: *Domini* sapientia sapientem, magnitudine magnum, Divinitate Deum esse»",
+   "contexto": "Mansi e o Denzinger de 1900 imprimem *Domini*, que não rege *sapientem* (nem faz sentido com a lista seguinte, que termina em *Divinitate Deum esse*). Nenhum manuscrito foi visto. Hoje no texto: emendado para *Deum*, no latim e na tradução, com a correção dita nas notas e na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "*Deum*, «Deus é sábio…», como está",
+     "nota": "O que a gramática e a lista pedem; a correção fica dita na página «Sobre».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "*Domini*, como o impresso",
+     "nota": "Fiel à letra de Mansi, mas a frase fica sem sentido («do Senhor, sábio pela sabedoria…»)."
+    }
+   ]
+  },
+  {
+   "id": "recorte",
+   "titulo": "O que entra: só o símbolo, ou também as quatro teses atribuídas a Gilberto?",
+   "ref": "Mansi, col. 712: «Assertiones Giliberti Porretani Pictaviensis episcopi» (4 teses), antes do «Fidei symbolum contra praecedentes errores Giliberti»",
+   "contexto": "Mansi imprime as quatro teses de Gilberto (a divindade não é Deus; as três pessoas não são a divindade; as propriedades das pessoas são eternas sem serem Deus; a natureza divina não se encarnou) logo antes do símbolo, que as contradiz ponto por ponto. São a acusação, não doutrina da Igreja, e não estão no Denzinger-Hünermann. Hoje no texto: só o símbolo (4 parágrafos), com o título e a linha de Mansi.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Só o símbolo, como está",
+     "nota": "É o que o Magistério cita (DH 745-747); as teses ficam citadas nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "O símbolo precedido das quatro teses",
+     "nota": "Dá o contexto do embate, mas põe, numa página de Magistério, afirmações que a Igreja rejeitou, e que são só a versão dos acusadores."
+    }
+   ]
+  }
+ ]
+}

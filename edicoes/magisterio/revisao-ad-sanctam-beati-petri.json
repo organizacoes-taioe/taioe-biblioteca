@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ad-sanctam-beati-petri",
+ "rotulo": "Ad Sanctam Beati Petri Sedem (Alexandre VII, 1656)",
+ "url": "/biblioteca/igreja-catolica/ad-sanctam-beati-petri/",
+ "escolhas": [
+  {
+   "id": "inusta-nota",
+   "titulo": "«inustà … notà … inuritur»: como traduzir a «nota» que se imprime a cada proposição?",
+   "ref": "§ 6 (confirmação)",
+   "contexto": "O Papa condena de novo as cinco proposições «inustà scilicet eàdem singulis notà, quae in praedictà declaratione et definitione unicuique illarum singillatim inuritur». _Nota_ é a qualificação teológica (herética, temerária…), e _inurere_ é «marcar a ferro». A edição de Mainardi lê, mal, _iniusta_ (injusta). Hoje no texto: «imprimindo a cada uma a mesma nota que na referida declaração e definição se imprime em particular a cada uma delas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«imprimindo … a mesma nota … se imprime», como está",
+     "nota": "Fiel ao verbo do latim; «nota» no sentido técnico de qualificação teológica.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«aplicando a cada uma a mesma censura que … se aplica»",
+     "nota": "Mais corrente em português, mas perde a imagem da marca a ferro e troca «nota» por «censura»."
+    }
+   ]
+  },
+  {
+   "id": "ferventibus-ferventius",
+   "titulo": "«iteratis eisdem ferventibus»: ler «ferventius» (com maior fervor), como propõe o editor?",
+   "ref": "constituição inserida, § 2 do editor",
+   "contexto": "O Bullarium de Turim imprime «postmodum iteratis eisdem ferventibus», que não concorda com nada, e propõe em nota (Puto _ferventius_ pro _ferventibus_ esse legendum). A edição de Mainardi também traz _ferventibus_. Hoje no texto: _ferventius_, e a tradução «renovadas as mesmas com maior fervor», igual à de _Cum Occasione_.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Ler «ferventius», como está",
+     "nota": "Segue a emenda do próprio editor; dá sentido claro e mantém a tradução única com _Cum Occasione_.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Manter «ferventibus» no texto, com nota",
+     "nota": "Fiel à letra do impresso, mas a palavra não se constrói com a frase e a tradução ficaria forçada."
+    }
+   ]
+  }
+ ]
+}

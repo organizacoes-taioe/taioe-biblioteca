@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-maiores-ecclesiae",
+ "rotulo": "Inocêncio III, Maiores Ecclesiae causas (1201)",
+ "url": "/biblioteca/igreja-catolica/maiores-ecclesiae/",
+ "escolhas": [
+  {
+   "id": "trechos-restituidos",
+   "titulo": "Os trechos que as Decretais cortaram e Friedberg restitui do registro: ficam no texto ou saem?",
+   "ref": "Por exemplo: «Et sic eis baptisma non confert, quia non est talibus conferendum… utpote non credentes» e «Unde, sicut anima circumcisi de populo suo non peribat, sic… regni coelorum introitum obtinebit»",
+   "contexto": "A carta chegou ao direito comum pelas Decretais de Gregório IX (X 3.42.3), onde Raimundo de Peñafort a abreviou. Friedberg imprime o texto das Decretais e põe em itálico, entre cruzes, os trechos que o compilador cortou e que o registro de Inocêncio III conserva. O Denzinger cita a carta pela forma das Decretais. Hoje no texto: todos os trechos, sem marca, porque o pedido é traduzir o documento inteiro.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter todos os trechos, sem marca, como está",
+     "nota": "A carta toda, como Inocêncio a escreveu; o argumento (a circuncisão, o reino dos céus) fica completo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Tirar os trechos em itálico, para ficar só a forma das Decretais",
+     "nota": "É a forma que o direito comum cita (e o Denzinger), mas a carta fica mutilada em pontos de que o argumento depende."
+    }
+   ]
+  },
+  {
+   "id": "tamen",
+   "titulo": "«cogendus est [tamen] ad observantiam fidei Christianae»: guardar o «tamen» entre colchetes, como Friedberg, ou tirá-lo?",
+   "ref": "«talis… tanquam conditionaliter volens, licet absolute non velit, cogendus est [tamen] ad observantiam fidei Christianae»",
+   "contexto": "O «tamen» («contudo») não está em todos os manuscritos: Friedberg o põe entre colchetes porque o tirou de outros testemunhos para completar a frase (a nota do aparato diz «add.: tamen»). Com ele, a frase contrasta o querer condicional com o não querer absoluto; sem ele, o sentido é o mesmo, só menos marcado. Hoje no texto: «[tamen]» entre colchetes, no latim e em «[contudo]» na tradução.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter «[tamen]» e «[contudo]» entre colchetes, como Friedberg",
+     "nota": "Mostra ao leitor que a palavra é acréscimo do editor, e não muda o sentido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Tirar os colchetes e deixar «tamen» e «contudo» no texto corrido",
+     "nota": "Lê melhor, mas apaga a marca de que a edição de base completou a frase."
+    }
+   ]
+  }
+ ]
+}

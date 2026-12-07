@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-proposicoes-laxistas-1665",
+ "rotulo": "Proposições laxistas (Alexandre VII, 1665-1666)",
+ "url": "/biblioteca/igreja-catolica/proposicoes-laxistas-1665/",
+ "escolhas": [
+  {
+   "id": "decretos",
+   "titulo": "Publicar só as 45 proposições, como no Denzinger, ou juntar o texto dos dois decretos?",
+   "ref": "o recorte do documento",
+   "contexto": "O Denzinger, nossa edição de base em fac-símile, dá só as 45 proposições, com a data de cada decreto (24/9/1665 e 18/3/1666) e a cláusula «condenadas ao menos como escandalosas»; o proêmio e a cláusula de publicação dos decretos não aparecem nele. Os decretos inteiros estão no Bullarium Romanum. Hoje no texto: só o que o Denzinger traz.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Só as proposições e a cláusula, como está",
+     "nota": "É o texto que todos citam (DH 2021-2065), com uma edição só e conferida na imagem.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Juntar o texto dos dois decretos, tirado do Bullarium",
+     "nota": "Documento mais completo, mas exige outra edição e mais conferência."
+    }
+   ]
+  },
+  {
+   "id": "officiales",
+   "titulo": "Proposição 30: traduzir «officiales … in republica» por «oficiais … no Estado»?",
+   "ref": "30. Omnes officiales, qui in republica corporaliter laborant…",
+   "contexto": "Officiales são os que vivem de um ofício, de trabalho do corpo (artesãos, trabalhadores manuais); in republica é «na comunidade política». As CONVENCOES fixam respublica como «Estado». Hoje no texto: «Todos os oficiais que trabalham corporalmente no Estado».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«oficiais … no Estado», como está",
+     "nota": "Segue a tabela de termos e o latim; «oficiais» fica no sentido de quem tem ofício.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«artesãos e trabalhadores manuais … na comunidade»",
+     "nota": "Mais claro para o leitor, mas interpreta o latim em vez de traduzi-lo."
+    }
+   ]
+  }
+ ]
+}

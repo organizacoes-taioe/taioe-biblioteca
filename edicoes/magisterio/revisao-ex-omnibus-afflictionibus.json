@@ -1,0 +1,27 @@
+{
+ "id": "magisterio-ex-omnibus-afflictionibus",
+ "rotulo": "São Pio V, Ex omnibus afflictionibus (1567)",
+ "url": "/biblioteca/igreja-catolica/ex-omnibus-afflictionibus/",
+ "escolhas": [
+  {
+   "id": "numeracao",
+   "titulo": "Numeração: 79 proposições (como o Denzinger) ou 76 (como a edição de Baio de 1696)?",
+   "ref": "Proposições 29 e 30: «Não são ladrões e salteadores apenas os que negam Cristo […], mas também todos os que ensinam que se pode subir ao caminho da justiça […] por outra via que não seja ele, / ou que o homem pode, sem o auxílio da graça do próprio Cristo, resistir a alguma tentação…»",
+   "contexto": "A edição de 1696 (nosso fac-símile do proêmio e do fecho) numera I a LXXVI e imprime a 29 e a 30 como uma só frase; o Denzinger, que reproduz Du Plessis d'Argentré, dá 79 e separa as duas, e é a numeração usada em toda citação (DH 1901-1980). Hoje no texto: 79, com a 29 terminando em vírgula e a 30 continuando a frase.",
+   "opcoes": [
+    {"id": "a", "texto": "79 proposições, como está", "nota": "É a numeração que o leitor encontra nas citações e no Magistério temático.", "recomendada": true},
+    {"id": "b", "texto": "76, como a edição de 1696", "nota": "Fiel ao impresso que temos em imagem, mas as citações usuais deixam de coincidir."}
+   ]
+  },
+  {
+   "id": "forma-15-19",
+   "titulo": "Proposições 15 a 19: asserção direta (Denzinger) ou forma de relato (Baio, 1696)?",
+   "ref": "Prop. 15: «A razão de mérito não consiste em que quem obra bem tenha a graça e o Espírito Santo que nele habita, mas só em que obedece à lei divina.»",
+   "contexto": "Em Baio, as teses 15 a 19 vêm assim: «Docet rationem meriti non consistere…», «Dicit opera catechumenorum…», «Videtur insinuare…», isto é, como relato do que o autor ensina; no Denzinger, como asserções diretas, a forma em que a bula as cita e em que se condenam. Hoje no texto: a forma direta.",
+   "opcoes": [
+    {"id": "a", "texto": "Asserção direta, como está", "nota": "A forma das outras 74 e das citações usuais; a relatada parece reformulação de editor.", "recomendada": true},
+    {"id": "b", "texto": "Forma de relato, como Baio", "nota": "Segue o impresso de 1696, mas as cinco teses ficam diferentes das demais."}
+   ]
+  }
+ ]
+}

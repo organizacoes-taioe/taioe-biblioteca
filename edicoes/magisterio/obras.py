@@ -456,6 +456,52 @@ DOCS = {
     'ex-quo-singulari': ('Ex Quo Singulari', 'Sobre os ritos chineses', 'Constituição apostólica', 'Bento XIV',
         '11 de julho de 1742', 1742, 'latim', 'la', 'Bullarium, t. I (Veneza, 1754), const. LIX, p. 114-124', None,
         'https://archive.org/details/bub_gb_tcu6AnCfsqsC'),
+    'profissao-de-miguel-paleologo': (
+        'Profissão de fé de Miguel Paleólogo',
+        'A fé católica e o primado romano, lidos no Concílio de Lyon II',
+        'Profissão de fé', 'Concílio de Lyon II', '6 de julho de 1274', 1274, 'latim', 'la',
+        'Mansi, t. 24 (Veneza, 1780), col. 70-71 e 73-74', None,
+        'https://archive.org/details/sacrorumconcilio0024joan'),
+    'eius-exemplo': (
+        'Eius exemplo',
+        'A profissão de fé e o propósito de vida de Durando de Huesca e dos valdenses que voltavam à Igreja',
+        'Carta', 'Inocêncio III', '18 de dezembro de 1208', 1208, 'latim', 'la',
+        'Migne, Patrologia Latina, t. 215 (Paris, 1855), Registro XI, carta 196, col. 1510-1513', None,
+        'https://archive.org/details/patrologiaecursu0215mign_f2r4'),
+    'apostolici-regiminis': ('Apostolici Regiminis', 'Sobre a imortalidade da alma e o ensino da filosofia', 'Bula',
+        'Concílio de Latrão V', '19 de dezembro de 1513', 1513, 'latim', 'la',
+        'Bullarium Romanum, t. V (Turim, 1860), Leão X, const. VI, p. 601-602', None,
+        'https://archive.org/details/BR-Tomo-05'),
+    'fidei-catholicae': ('Fidei Catholicae Fundamento', 'Sobre a alma, forma do corpo humano, e o batismo',
+        'Constituição', 'Concílio de Vienne', '6 de maio de 1312', 1312, 'latim', 'la',
+        'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Clementinae I,1, col. 1135-1136', None,
+        'https://archive.org/details/BD1141952'),
+    'formula-de-hormisdas': ('Fórmula de Hormisdas', 'Profissão de fé e de comunhão com a Sé Apostólica',
+        'Profissão de fé', 'São Hormisdas', '515-519 (subscrita no Oriente em 28 de março de 519)', 519, 'latim', 'la',
+        'Thiel, Epistolae Romanorum pontificum genuinae, t. I (Braunsberg, 1868), ep. 26, n. 4, p. 795-796', None,
+        'https://archive.org/details/epistolaeromanor01cath'),
+    'constantinopla-ii': ('Concílio de Constantinopla II', 'Os catorze anátemas sobre os Três Capítulos',
+        'Anátemas', 'Concílio de Constantinopla II', '2 de junho de 553', 553, 'latim', 'la',
+        'Mansi, Sacrorum conciliorum collectio, t. IX (Florença, 1763), col. 375-388', None,
+        'https://archive.org/details/sancrorumconcili0009joan'),
+    'constantinopla-iii': ('Concílio de Constantinopla III', 'A definição de fé sobre as duas vontades e as duas operações de Cristo',
+        'Definição de fé', 'Concílio de Constantinopla III', '16 de setembro de 681', 681, 'grego', 'grc',
+        'Mansi, Sacrorum conciliorum collectio, t. XI (Florença, 1765), col. 631-640', None,
+        'https://archive.org/details/sacrorumconcilio0000vari_m7f6'),
+    'exultate-deo': ('Exultate Deo', 'Decreto de união com os armênios', 'Bula', 'Concílio de Florença',
+        '22 de novembro de 1439', 1439, 'latim', 'la',
+        'Bullarium Romanum, t. V (Turim, 1860), const. XXIII de Eugênio IV, p. 44-52', None,
+        'https://archive.org/details/BR-Tomo-05'),
+    'cum-praeexcelsa': ('Cum Praeexcelsa', 'Sobre a missa e o ofício da Conceição da Virgem Maria',
+        'Constituição apostólica', 'Sisto IV', '27 de fevereiro de 1477', 1477, 'latim', 'la',
+        'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Extravagantes communes III,12,1, col. 1285-1286',
+        None, 'https://archive.org/details/BD1141952'),
+    'clemente-romano-aos-corintios': ('Primeira Carta aos Coríntios',
+        'Da Igreja de Roma à Igreja de Corinto, sobre a sedição contra os presbíteros',
+        'Carta', 'São Clemente I', 'c. 96', 96, 'grego', 'grc',
+        'Lightfoot, The Apostolic Fathers, parte I, S. Clement of Rome (2 vols., Londres, 1890), na edição de Harmer '
+        '(Londres, 1891), p. 5-40',
+        None, 'https://archive.org/details/apostolicfathers00lighuoft'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -481,11 +527,18 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'trento-sessao-25': 'Concilium Tridentinum, Sessio XXV',
     'in-eminenti': 'In eminenti apostolatus specula',
     'regnans-in-excelsis': 'Regnans in excelsis',
+    'profissao-de-miguel-paleologo': 'Professio fidei Michaelis Palaeologi imperatoris',
+    'eius-exemplo': 'Eius exemplo',
+    'formula-de-hormisdas': 'Libellus fidei',
+    'constantinopla-ii': 'Concilium Constantinopolitanum II',
+    'constantinopla-iii': 'Ἡ ἁγία καὶ μεγάλη καὶ οἰκουμενικὴ σύνοδος',
+    'clemente-romano-aos-corintios': 'Πρὸς Κορινθίους',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
     'simbolo-niceno-constantinopolitano': 'Concílio de Constantinopla I, 381; forma latina do Missal Romano',
     'simbolo-dos-apostolos': 'séc. III (o antigo símbolo romano); forma atual, séc. VIII',
+    'clemente-romano-aos-corintios': 'São Clemente I, c. 96',
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego', 'fr': 'francês'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -952,6 +1005,112 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
           'url': 'https://archive.org/details/bub_gb_tcu6AnCfsqsC', 'nota': 'o texto de base, em fac-símile'},
          {'nome': 'Bullarium de Bento XIV, t. I (Veneza, 1777), «editio recentior auctior et emendatior»',
           'url': 'https://archive.org/details/bub_gb_mBUX_AGi_ggC', 'nota': 'a edição usada na conferência'}]),
+    'profissao-de-miguel-paleologo': (
+        'O texto de base é o latim da coleção de concílios de Mansi (t. 24, Veneza, 1780, col. 70-71 e 73-74), '
+        'que dá a carta do imperador em latim e em grego, transcrito das imagens do volume (o site da Santa Sé não '
+        'tem o texto) e conferido com o _Enchiridion symbolorum_ de Denzinger (9ª ed., Würzburgo, 1900, n. LIX); '
+        'a grafia foi modernizada. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 24 (Veneza, 1780), col. 70-71 e 73-74',
+          'url': 'https://archive.org/details/sacrorumconcilio0024joan', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Denzinger, Enchiridion symbolorum, 9ª ed. (Würzburgo, 1900), n. LIX',
+          'url': 'https://archive.org/details/enchiridionsymbo00denz_0', 'nota': 'a edição usada na conferência'}]),
+    'eius-exemplo': (
+        'O texto de base é o latim da _Patrologia Latina_ de Migne (t. 215, Paris, 1855, Registro XI, carta 196, '
+        'col. 1510-1513), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido, na '
+        'profissão de fé, com a forma de 1210 que dá o _Enchiridion symbolorum_ de Denzinger (9ª ed., Würzburgo, '
+        '1900, n. LIII); a grafia foi modernizada. ',
+        [{'nome': 'Migne, Patrologia Latina, t. 215 (Paris, 1855), Registro XI, carta 196, col. 1510-1513',
+          'url': 'https://archive.org/details/patrologiaecursu0215mign_f2r4', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Denzinger, Enchiridion symbolorum, 9ª ed. (Würzburgo, 1900), n. LIII',
+          'url': 'https://archive.org/details/enchiridionsymbo00denz_0',
+          'nota': 'a edição usada na conferência (a profissão na carta de 1210)'}]),
+    'apostolici-regiminis': (
+        'O texto de base é o latim do _Bullarium Romanum_ (edição de Turim, t. V, 1860, Leão X, const. VI, p. 601-602), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido com a ata da sessão VIII na '
+        'coleção de Mansi (t. 32, col. 842-843), que traz a sanção inteira. ',
+        [{'nome': 'Bullarium Romanum, t. V (Turim, 1860), Leão X, const. VI, p. 601-602',
+          'url': 'https://archive.org/details/BR-Tomo-05', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 32 (Veneza, 1798; reimpressão '
+                  'de Paris, 1901), col. 842-843',
+          'url': 'https://archive.org/details/sacrorumconcilio0032joan',
+          'nota': 'a edição usada na conferência'}]),
+    'fidei-catholicae': (
+        'O texto de base é o latim do _Corpus iuris canonici_ na edição de Emil Friedberg (parte II, Leipzig, 1881, '
+        '_Clementinae_ I, 1, col. 1135-1136), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e '
+        'conferido com o excerto da constituição que Mansi traz nas notas ao Concílio de Vienne (t. 25, col. 411-412). ',
+        [{'nome': 'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881; reimpressão de Graz, 1955), '
+                  'Clementinae I, 1, col. 1135-1136',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 25 (Veneza, 1782), '
+                  'col. 411-412',
+          'url': 'https://archive.org/details/sacrorumconcilio0025joan',
+          'nota': 'o excerto usado na conferência'}]),
+    'formula-de-hormisdas': (
+        'O texto de base é o latim da edição de Andreas Thiel (_Epistolae Romanorum pontificum genuinae_, t. I, '
+        'Braunsberg, 1868, ep. 26, n. 4, p. 795-796), que dá a fórmula na forma que Roma mandou aos bispos da Espanha '
+        'em 517, transcrita das imagens do volume (o site da Santa Sé não tem o texto) e conferida com a forma de 515 '
+        '(Thiel, ep. 7, n. 9), com a que João de Constantinopla subscreveu em 519 (ep. 61) e com a edição da _Collectio '
+        'Avellana_ de Otto Günther (CSEL 35, 1895-1898). ',
+        [{'nome': 'Thiel, Epistolae Romanorum pontificum genuinae, t. I (Braunsberg, 1868), ep. 26, n. 4, p. 795-796',
+          'url': 'https://archive.org/details/epistolaeromanor01cath', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'O. Günther, Epistulae imperatorum pontificum aliorum… Avellana quae dicitur collectio, vol. II '
+                  '(CSEL 35, Viena, 1898), ep. 116 b e apêndice IV',
+          'url': 'https://archive.org/details/epistulaeimperat02gnth', 'nota': 'a edição usada na conferência'}]),
+    'constantinopla-ii': (
+        'O texto de base é o latim da versão antiga das atas, na coleção de Mansi (_Sacrorum conciliorum nova et '
+        'amplissima collectio_, t. IX, Florença, 1763, col. 375-388), transcrito das imagens do volume (o site da Santa '
+        'Sé não tem o texto) e conferido com o grego dos catorze anátemas e do fecho, que Mansi imprime em coluna '
+        'paralela; as palavras são as de Mansi, e a grafia foi modernizada. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. IX (Florença, 1763), col. 375-388',
+          'url': 'https://archive.org/details/sancrorumconcili0009joan', 'nota': 'o texto de base, em fac-símile'}]),
+    'constantinopla-iii': (
+        'O texto de base é o grego da coleção de Mansi (_Sacrorum conciliorum nova et amplissima collectio_, t. XI, '
+        'Florença, 1765, col. 631-640: a definição de fé lida e aprovada na ação XVIII), transcrito das imagens do '
+        'volume (o site da Santa Sé não tem o texto) e conferido, quanto ao sentido, com a versão latina antiga que '
+        'Mansi imprime ao lado; as palavras são as de Mansi, e a acentuação, os espíritos, a pontuação e as maiúsculas '
+        'seguem o uso moderno. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. XI (Florença, 1765; reimpressão de Paris, 1901), col. 631-640',
+          'url': 'https://archive.org/details/sacrorumconcilio0000vari_m7f6', 'nota': 'o texto de base, em fac-símile'}]),
+    'exultate-deo': (
+        'O texto de base é o latim do _Bullarium Romanum_ (edição de Turim, t. V, 1860, const. XXIII de Eugênio IV, '
+        'p. 44-52), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido, nas imagens, '
+        'com a coleção de Mansi (t. XXXI, Veneza, 1798, col. 1048-1060). A bula entra inteira, como o _Bullarium_ a '
+        'imprime, com as definições de Calcedônia e de Constantinopla III por extenso; o Símbolo de Constantinopla '
+        '(com o _Filioque_), o Símbolo de Atanásio e o decreto _Laetentur Caeli_ o _Bullarium_ só os indica pelas '
+        'primeiras palavras e «etc.», e assim ficam (os três estão na Biblioteca, em documentos próprios). ',
+        [{'nome': 'Bullarium Romanum, t. V (Turim, 1860), const. XXIII, p. 44-52',
+          'url': 'https://archive.org/details/BR-Tomo-05', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Sacrorum conciliorum nova et amplissima collectio, t. XXXI (Veneza, 1798), col. 1048-1060',
+          'url': 'https://archive.org/details/sacrorumconcilio0031jonn', 'nota': 'a edição usada na conferência'}]),
+    'cum-praeexcelsa': (
+        'O texto de base é o latim do _Corpus iuris canonici_ na edição de Emil Friedberg (parte II, Leipzig, '
+        '1881, _Extravagantes communes_ III,12,1, col. 1285-1286), lido nas imagens do volume (o site da Santa '
+        'Sé não tem o texto, e a constituição não está no _Bullarium Romanum_ de Turim) e conferido com as edições '
+        'romanas do _Corpus_ (Veneza, 1591; Lião, 1613). O _Corpus_ dá só o corpo da constituição, sem a '
+        'intitulação nem o «Nulli ergo» final. ',
+        [{'nome': 'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881; reimpressão de Graz, 1955), '
+                  'Extravagantes communes III,12,1, col. 1285-1286',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Liber sextus decretalium… Extravagantes tum viginti Ioannis XXII tum communes, t. II (Veneza, 1591), '
+                  'p. 226-227',
+          'url': 'https://archive.org/details/cualibersextusde02xxxx', 'nota': 'a edição romana usada na conferência'},
+         {'nome': 'Corpus iuris canonici emendatum et notis illustratum Gregorii XIII… (Lião, 1613), p. 373-374',
+          'url': 'https://archive.org/details/bub_gb_eKIviWBEQAEC', 'nota': 'a outra edição usada na conferência'}]),
+    'clemente-romano-aos-corintios': (
+        'O texto de base é o grego de J. B. Lightfoot (_The Apostolic Fathers_, parte I, _S. Clement of Rome_, '
+        '2 vols., Londres, 1890), na reimpressão compacta de J. R. Harmer (Londres, 1891, p. 5-40), transcrito das '
+        'imagens do volume (o site da Santa Sé não tem o texto) e conferido, palavra a palavra, com o texto grego de '
+        'K. Lake (Loeb, Londres, 1912), na leitura digital do First1KGreek. Lightfoot edita a carta sobre o códice '
+        'Alexandrino, o de Constantinopla e a versão siríaca; os colchetes e as cruzes que ele põe no texto '
+        '(palavra duvidosa, passagem corrompida) ficam no original. ',
+        [{'nome': 'J. B. Lightfoot, The Apostolic Fathers, parte I (Londres, 1890), ed. J. R. Harmer (Londres, 1891), p. 5-40',
+          'url': 'https://archive.org/details/apostolicfathers00lighuoft', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'J. B. Lightfoot, The Apostolic Fathers, parte I, S. Clement of Rome, t. II (Londres, 1890)',
+          'url': 'https://archive.org/details/apostolicfathers0000jbli_w4e4',
+          'nota': 'a edição grande de Lightfoot, com o aparato crítico e o comentário'},
+         {'nome': 'K. Lake, The Apostolic Fathers, t. I (Loeb, Londres, 1912)',
+          'url': 'https://github.com/OpenGreekAndLatin/First1KGreek/tree/master/data/tlg1271/tlg001',
+          'nota': 'o texto usado na conferência (leitura digital)'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -1105,6 +1264,30 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                          'parágrafo não tem número. A constituição _Ex illa die_ de Clemente XI, que o Papa transcreve, '
                          'está toda no § 10 e não tem numeração própria; as cartas e os breves transcritos '
                          'dentro dela e nos §§ 15 e 19 também não.',
+    'profissao-de-miguel-paleologo': 'Mansi não numera os parágrafos, e os números de Denzinger variam de edição '
+                                      'para edição; por isso não há marca à margem. Os parágrafos são nossos.',
+    'eius-exemplo': 'A carta não tem numeração, e os números de Denzinger são os da forma de 1210; por isso não há '
+                     'marca à margem. Os parágrafos são nossos.',
+    'apostolici-regiminis': 'Os números à margem (1 a 5) são os dos parágrafos no _Bullarium_ de Turim; o proêmio não '
+                             'tem número.',
+    'fidei-catholicae': 'Os números à margem (1 a 3) são os dos parágrafos nas _Clementinae_, na edição de Friedberg; '
+                         'o texto que os precede não tem número. O primeiro parágrafo, longo, foi dividido em dois '
+                         'blocos.',
+    'formula-de-hormisdas': 'O documento não tem numeração própria, e Thiel não o divide; os dois blocos seguem a '
+                             'mudança de página de Thiel.',
+    'constantinopla-ii': 'Os anátemas (I a XIV) têm a numeração de Mansi, e é por ela que se citam; os dois textos que '
+                          'os cercam não são numerados, e por isso não há marca à margem.',
+    'constantinopla-iii': 'As edições não numeram os parágrafos, e a definição se cita pelas colunas de Mansi; por isso '
+                           'não há marca à margem. Os parágrafos longos de Mansi foram divididos em mais blocos.',
+    'exultate-deo': 'Os números à margem (1 a 20) são os dos parágrafos no _Bullarium_ de Turim; o proêmio não tem '
+                     'número. As definições de Calcedônia e de Constantinopla III, que no _Bullarium_ correm em um '
+                     'parágrafo cada, foram divididas nos pontos em que as próprias definições se dividem.',
+    'cum-praeexcelsa': 'A constituição não numera os parágrafos, e o site do Vaticano não a tem; por isso não há '
+                        'marca à margem. Nas edições o texto corre num parágrafo só: os dois parágrafos e a data em '
+                        'bloco próprio são nossos.',
+    'clemente-romano-aos-corintios': 'Os números à margem (1 a 65) são os dos capítulos tradicionais da carta, pelos '
+                                      'quais ela se cita; a saudação não é numerada. Os números de seção dentro de '
+                                      'cada capítulo ficaram de fora.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -1665,6 +1848,93 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                          '1721 para suavizar a proibição, confirma a constituição de Clemente XI, manda que ninguém use '
                          'as Permissões nem as interprete de outro modo, e prescreve nova fórmula do juramento, que todos '
                          'os missionários, religiosos ou seculares, devem prestar.',
+    'profissao-de-miguel-paleologo': 'Profissão de fé do imperador bizantino Miguel VIII Paleólogo, enviada ao Papa Gregório X e lida na sessão '
+        'IV do Concílio de Lyon II, a 6 de julho de 1274, como condição da união das Igrejas grega e latina. Segue a '
+        'fórmula que Clemente IV propusera ao imperador em 1267: a Trindade, com o Espírito Santo que procede «do Pai '
+        'e do Filho»; a encarnação, a paixão e a ressurreição de Cristo; a Igreja, o batismo e a ressurreição da '
+        'carne; o purgatório, a sorte das almas logo depois da morte e o juízo; os sete sacramentos; e o sumo e pleno '
+        'primado da Igreja Romana, a que todas as igrejas estão sujeitas. No fim, o imperador aceita a profissão e o '
+        'primado e pede que a Igreja grega possa dizer o Símbolo como o dizia antes do cisma e guardar os seus ritos.',
+    'eius-exemplo': 'Carta de Inocêncio III ao arcebispo e aos sufragâneos de Tarragona, de 18 de dezembro de 1208, sobre Durando '
+        'de Huesca e os seus companheiros, valdenses que voltavam à Igreja. O Papa os recebeu, ouviu a sua fé e lhes '
+        'fez jurar uma profissão: a Trindade e a encarnação; a Igreja una, fora da qual ninguém se salva; os '
+        'sacramentos, válidos ainda que o ministro seja pecador, e a eucaristia, que só o sacerdote ordenado por um '
+        'bispo pode consagrar; a licitude do matrimônio e do juramento; os sufrágios pelos defuntos; e a pregação '
+        'com licença dos prelados. Segue o propósito de vida dos irmãos (pobreza, oração, estudo e disputa contra os '
+        'erros) e a ordem aos prelados de os reconciliar com a Igreja. Repetida, com variantes, em 1210, tornou-se a '
+        'fórmula prescrita aos valdenses que voltavam.',
+    'apostolici-regiminis': 'Bula de Leão X, aprovada pelo Concílio de Latrão V na sessão VIII, de 19 de dezembro de '
+                             '1513, contra os que ensinavam, ao menos segundo a filosofia, que a alma racional é '
+                             'mortal ou uma só em todos os homens. O concílio os condena, define que a alma é, por si e '
+                             'essencialmente, a forma do corpo humano, como em Vienne, e também imortal e multiplicada '
+                             'segundo os corpos, e declara falsa toda afirmação contrária à verdade da fé, porque a '
+                             'verdade não contradiz a verdade. Manda os filósofos que ensinam nas universidades '
+                             'refutarem os argumentos contrários à fé, e limita a cinco anos, para os clérigos em ordens '
+                             'sacras, os estudos de filosofia e de poesia sem teologia ou direito canônico.',
+    'fidei-catholicae': 'Constituição de Clemente V, publicada na sessão III do Concílio de Vienne, o décimo quinto '
+                         'ecumênico, em 6 de maio de 1312, e depois incluída nas _Clementinae_. Confessa que o Filho de '
+                         'Deus assumiu um corpo passível e uma alma racional que o informa, e que, já morto, quis ter o '
+                         'lado traspassado pela lança, de onde nasce a Igreja, como Eva do lado de Adão; reprova a '
+                         'doutrina que nega que a alma racional é, por si e essencialmente, a forma do corpo humano, '
+                         'e manda tratar como herege quem a sustentar com pertinácia; ensina um só batismo, remédio '
+                         'perfeito para adultos e crianças, e escolhe, entre duas opiniões dos teólogos, a que diz que '
+                         'o batismo confere também às crianças a graça e as virtudes. A definição sobre a alma foi '
+                         'retomada pelo Concílio de Latrão V.',
+    'formula-de-hormisdas': 'Profissão de fé que o papa São Hormisdas mandou assinar, a partir de 515, aos bispos do '
+                             'Oriente que voltavam da separação de Roma aberta pelo cisma de Acácio (484-519), e que '
+                             'muitos deles subscreveram em 519, com o patriarca João de Constantinopla. '
+                             'O texto aqui é o da forma que Roma mandou à Espanha em 517. '
+                             'Quem assina recebe a regra da reta fé e os concílios, condena Nestório, Êutiques, '
+                             'Acácio e os seus seguidores, aprova as cartas de São Leão e promete a comunhão com a Sé '
+                             'Apostólica, na qual diz estar a solidez íntegra da religião cristã, porque nela a '
+                             'religião católica sempre se conservou sem mancha. O Concílio de Constantinopla IV a '
+                             'recebeu em 869, e o Vaticano I a cita na _Pastor aeternus_.',
+    'constantinopla-ii': 'Anátemas do Concílio de Constantinopla II, o quinto ecumênico, reunido pelo imperador '
+                          'Justiniano em 553 e confirmado pelo papa Vigílio, votados na sessão (_collatio_) VIII, em 2 de '
+                          'junho. O Concílio condena os Três Capítulos (Teodoro de Mopsuéstia, os escritos de Teodoreto '
+                          'contra Cirilo e a carta de Ibas a Máris) e, nos catorze anátemas, resume a fé de Calcedônia '
+                          'lida à luz de Cirilo: um só Deus em três hipóstases; os dois nascimentos do Verbo; a união '
+                          'segundo a hipóstase, e não por graça, por afeto ou por homonímia; a Virgem Maria, verdadeira '
+                          'Mãe de Deus; um só Cristo, em duas naturezas; uma só adoração; o crucificado, um da '
+                          'Trindade; e a condenação dos hereges e dos Três Capítulos. Entram a conclusão da sentença, '
+                          'que os anuncia, os catorze anátemas e o fecho; ficam de fora o resto da sentença, as '
+                          'assinaturas e o grego, que só sobrevive nos anátemas e no fecho.',
+    'constantinopla-iii': 'Definição de fé (_horos_) do Concílio de Constantinopla III, o sexto ecumênico, reunido de '
+                           '680 a 681 pelo imperador Constantino IV e aprovada na ação XVIII, em 16 de setembro de 681. '
+                           'Depois de recordar os cinco concílios anteriores e de transcrever os Símbolos de Niceia e de '
+                           'Constantinopla, o Concílio condena Teodoro de Faran, Sérgio, Pirro, Paulo, Pedro, Ciro, '
+                           'Macário, Estêvão e o papa Honório, que ensinaram uma só vontade e uma só operação em Cristo, '
+                           'acolhe as cartas do papa Agatão e do seu sínodo romano, e define que há em Cristo duas '
+                           'vontades naturais e duas operações naturais, sem divisão, sem mudança, sem partição e sem '
+                           'confusão, a vontade humana seguindo sempre, sem resistir, a vontade divina e onipotente. '
+                           'Fecha proibindo qualquer outra fé, com as penas dos que a propuserem. Ficam de fora a '
+                           'versão latina, a aclamação do imperador que a precede e as assinaturas.',
+    'exultate-deo': 'Bula de Eugênio IV, de 22 de novembro de 1439, promulgada em sessão pública do Concílio de '
+                     'Florença, que selou a união da Igreja armênia com a Igreja Romana, pouco depois da dos gregos '
+                     '(_Laetentur Caeli_, 6 de julho de 1439). Aos oradores do patriarca dos armênios a Igreja '
+                     'Romana entrega, num breve compêndio, a fé que professa: o Símbolo com o _Filioque_, a '
+                     'definição de Calcedônia sobre as duas naturezas de Cristo e a de Constantinopla III sobre as '
+                     'suas duas vontades e operações, a veneração de São Leão e dos concílios universais, a '
+                     'doutrina dos sete sacramentos (o chamado «decreto para os armênios»), o Símbolo de Atanásio, a '
+                     'união dos gregos e o dia das festas da Anunciação, de São João Batista, do Natal, da '
+                     'Circuncisão, da Epifania e da Apresentação. Os oradores a aceitam em nome do patriarca e de '
+                     'todos os armênios. A união não teve efeito duradouro.',
+    'cum-praeexcelsa': 'Constituição de Sisto IV, de 27 de fevereiro de 1477 (1476 no ano da Encarnação, que '
+                        'começava em 25 de março), que aprova a missa e o ofício da Conceição da Virgem Maria, '
+                        'compostos por Leonardo de Nogarolis, notário do Papa, e concede aos fiéis que os celebrarem '
+                        'ou lhes assistirem, no dia da festa e durante a sua oitava, a mesma indulgência da festa do '
+                        'Corpo de Cristo. O Papa louva a Deus pela admirável conceição da Virgem imaculada, que a '
+                        'providência preparou desde a eternidade para morada do seu Unigênito. A constituição '
+                        'aprova um culto e o enriquece de indulgências; não define a doutrina.',
+    'clemente-romano-aos-corintios': 'Carta da Igreja de Roma à Igreja de Corinto, escrita em grego por volta do ano 96, '
+                                      'atribuída desde a Antiguidade a São Clemente, bispo de Roma; a carta não nomeia '
+                                      'o autor e fala em nome da Igreja de Roma. Os '
+                                      'coríntios tinham deposto alguns presbíteros que serviam bem; Roma intervém sem ter '
+                                      'sido chamada, exorta à concórdia e à humildade com exemplos da Escritura, da '
+                                      'natureza e dos mártires, lembra que os apóstolos constituíram bispos e diáconos e '
+                                      'estabeleceram a continuidade do ministério (caps. 42-44), manda que os autores '
+                                      'da sedição se submetam aos presbíteros e termina com uma longa oração, que pede '
+                                      'também pelos governantes (caps. 59-61).',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -1672,7 +1942,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -2148,6 +2418,54 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'servorum Dei»); seguimos esta.',
     'ex-quo-singulari': 'Um erro evidente de impressão foi corrigido (_seluso_ por _secluso_, «excluído», na 1ª '
                          'Permissão); nenhum muda o sentido. A grafia é a do impresso (por exemplo, _pronuntiatum_).',
+    'profissao-de-miguel-paleologo': 'Um erro de impressão de Mansi foi corrigido pelo grego, que está ao lado, e por Denzinger: na col. 70, '
+        '«commutabilem» (mutável) por _incommutabilem_ («imutável»), erro evidente do impresso. Onde Denzinger diverge '
+        'ficou Mansi, sem mudança de sentido: por exemplo, «relevandas» (Denzinger: «relevandos») e «dexteram» '
+        '(Denzinger: «dextram»).',
+    'eius-exemplo': 'Sete erros de impressão de Migne foram corrigidos pelo sentido e pela forma de 1210 (_orthodooam_, '
+        '_contemur_, _una Filius_, _qui se_, _commitant_, _a Lugdunensis_ e _alii eos_); nenhum muda a doutrina. Por '
+        'exemplo, onde o impresso tem «a Lugdunensis», ficou _a Lugdunensibus_ («dos Lioneses», os valdenses de Lyon, '
+        'de quem os irmãos se separam). O trecho entre colchetes sobre o poder secular, que Migne marca como tirado do '
+        'Registro XIII, ficou, entre colchetes.',
+    'apostolici-regiminis': 'Não houve erro de impressão a corrigir. O _Bullarium_ separa em dois parágrafos, com ponto, '
+                             'uma única frase (a que Mansi dá inteira); ficou vírgula. A sanção final, que o _Bullarium_ '
+                             'abrevia («Nulli ergo etc.»), vem inteira de Mansi. Onde os dois divergem, ficou o '
+                             '_Bullarium_: por exemplo, «o que sofremos com dor» (_ferimus_), onde Mansi tem «o que com '
+                             'dor relatamos» (_referimus_).',
+    'fidei-catholicae': 'Não houve correção no texto de Friedberg. Depois de «aperuit», cinco manuscritos acrescentam '
+                         'uma frase sobre a ordem do texto de Mateus, que Friedberg não imprime e que ficou de fora. '
+                         'Mansi traz só trechos, com poucas diferenças de palavras.',
+    'formula-de-hormisdas': 'Não houve correção no texto de Thiel. A fórmula existe em seis formas, que diferem em '
+                             'palavras; a de 517 é a completa, com a cláusula final contra quem se desviar. A forma '
+                             'de 515 e a que a _Pastor aeternus_ cita (a de 869) dizem que a religião católica se '
+                             'conservou «imaculada» (_immaculata_) na Sé Apostólica, onde esta diz «sem mancha» '
+                             '(_citra maculam_).',
+    'constantinopla-ii': 'Não houve erro de impressão a corrigir em Mansi. A grafia foi modernizada (i no lugar de j, ae '
+                          'no lugar de æ, «et» no lugar de «&»). Onde o latim diz _subsistentia_, que traduz o grego '
+                          '_hypóstasis_, a tradução diz «hipóstase». As notas e as variantes de Mansi ficaram de fora.',
+    'constantinopla-iii': 'Dois erros evidentes de Mansi foram corrigidos: no Símbolo de Constantinopla, _τὸν σὺν '
+                           'πατρί_ por _τὸ σὺν πατρί_ («que com o Pai e o Filho é adorado»), e _φίσιν_ por _φύσιν_ '
+                           '(«cada natureza»). Duas palavras do grego impresso foram conferidas na imagem e ficam como estão: '
+                           '_πιότητος_, «abundância» (a versão latina não a traduz; traduzida «por meio da abundância, reunida por Deus, desta nossa sagrada assembleia»), '
+                           'e _προσηκαμένη_, aoristo médio de _προσίημι_ («tendo acolhido»). O Símbolo de Niceia está na '
+                           'forma que Mansi dá aqui, sem _κτιστόν_ entre os adjetivos finais, como no latim.',
+    'exultate-deo': 'Quatro lições do _Bullarium_ foram corrigidas: no § 6, _Entychis_ por _Eutychis_; no § 7, '
+                     '_salutata_ por _salvata_ («salva») e _Deo, modo glorificamus_ por _Deo nostro glorificamus_; no '
+                     '§ 12, _universe orbe_ por _universo orbe_, tudo como em Mansi (e, no § 7, como no grego). E, '
+                     'no § 12, a frase «pois o sacerdote, falando na pessoa de Cristo, realiza este sacramento» '
+                     '(_Sacerdos enim in persona Christi loquens, hoc conficit sacramentum_), que o _Bullarium_ de '
+                     'Turim não traz, foi tomada de Mansi.',
+    'cum-praeexcelsa': 'Duas lições de Friedberg se afastam das edições romanas: no começo, _praerutilat_ («resplandece»), '
+                        'onde as edições romanas têm _praerutilans_, que deixaria a oração sem verbo (Friedberg anota '
+                        'erro de impressão); e, na indulgência, as constituições de Urbano IV «_approbatas_», onde '
+                        'Friedberg imprime _approbatae_ (e anota que se deve ler _approbatam_): ficou a lição das '
+                        'edições romanas, que concorda com _constitutiones_. A data das edições romanas, _MCCCCLXVI_ '
+                        '(1466), é erro de impressão, e se leu _MCCCCLXXVI_ como Friedberg.',
+    'clemente-romano-aos-corintios': 'No texto de Lightfoot só houve duas palavras coladas por erro de digitação (29,2 e 32,2), separadas. Onde Lake diverge (uns 150 '
+                                      'trechos em quase dez mil palavras, quase todos leituras de outros manuscritos '
+                                      'ou erros da leitura digital de Lake), ficou Lightfoot, com as suas emendas '
+                                      'assinaladas por ele (as de Turner, Young, Laurent e dele mesmo) e os seus '
+                                      'colchetes e cruzes.',
 }
 
 
@@ -2224,6 +2542,16 @@ FACSIMILE = {
     'quo-primum': 'https://archive.org/details/bullarumdiplomat07cath',
     'regnans-in-excelsis': 'https://archive.org/details/bullarumdiplomat0007vari_t2g0',
     'ex-quo-singulari': 'https://archive.org/details/bub_gb_tcu6AnCfsqsC',
+    'profissao-de-miguel-paleologo': 'https://archive.org/details/sacrorumconcilio0024joan',
+    'eius-exemplo': 'https://archive.org/details/patrologiaecursu0215mign_f2r4',
+    'apostolici-regiminis': 'https://archive.org/details/BR-Tomo-05',
+    'fidei-catholicae': 'https://archive.org/details/BD1141952',
+    'formula-de-hormisdas': 'https://archive.org/details/epistolaeromanor01cath',
+    'constantinopla-ii': 'https://archive.org/details/sancrorumconcili0009joan',
+    'constantinopla-iii': 'https://archive.org/details/sacrorumconcilio0000vari_m7f6',
+    'exultate-deo': 'https://archive.org/details/BR-Tomo-05',
+    'cum-praeexcelsa': 'https://archive.org/details/BD1141952',
+    'clemente-romano-aos-corintios': 'https://archive.org/details/apostolicfathers00lighuoft',
 }
 
 

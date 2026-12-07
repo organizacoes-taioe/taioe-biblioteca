@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-constantinopla-ii",
+ "rotulo": "Concílio de Constantinopla II (553)",
+ "url": "/biblioteca/igreja-catolica/constantinopla-ii/",
+ "escolhas": [
+  {
+   "id": "natureza-encarnada",
+   "titulo": "Anátema VIII: «uma só natureza encarnada do Verbo de Deus», como a fórmula de Cirilo?",
+   "ref": "Anátema VIII: «…vel unam naturam Dei verbi incarnatam dicens, non sic ea excipit sicut patres docuerunt…»: «…ou dizendo uma só natureza encarnada do Verbo de Deus, não as entende assim como ensinaram os santos Padres…»",
+   "contexto": "A fórmula é de Cirilo de Alexandria (μία φύσις τοῦ Θεοῦ λόγου σεσαρκωμένη), que o concílio aceita no sentido dos Padres (a união segundo a hipóstase) e condena no sentido de uma só natureza, mistura de divindade e carne. Em latim, _incarnatam_ concorda com _naturam_, e é esse o sentido que se dá a «encarnada». O Magistério temático também diz «uma só natureza encarnada do Verbo de Deus». Hoje no texto: «uma só natureza encarnada do Verbo de Deus».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«uma só natureza encarnada do Verbo de Deus», como está",
+     "nota": "Mantém a ordem e a concordância da fórmula tal como Cirilo e o latim a dão (a natureza que se encarnou); é a que o leitor reconhece nos manuais.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«uma só natureza do Verbo de Deus encarnado»",
+     "nota": "Lê-se mais fácil, mas faz o particípio concordar com o Verbo e perde a ambiguidade própria da fórmula, que é justamente o que o concílio discute."
+    },
+    {
+     "id": "c",
+     "texto": "«uma só natureza do Verbo de Deus feita carne»",
+     "nota": "Aproxima-se do grego (σεσαρκωμένη, «feita carne»), mas destoa de «encarnar-se», que é o verbo usado em todo o resto do documento."
+    }
+   ]
+  },
+  {
+   "id": "subsistentia",
+   "titulo": "_Subsistentia_: «hipóstase» ou «subsistência»?",
+   "ref": "Anátema V: «Si quis unam subsistentiam domini nostri Jesu Christi sic intelligit…»: «Se alguém entende a única hipóstase de nosso Senhor Jesus Cristo…»",
+   "contexto": "O latim das atas traduz ὑπόστασις por _subsistentia_ e, junto, por _persona_ (_subsistentias, seu personas_). O Magistério temático põe «hipóstase», que é a palavra grega e a das traduções do DH. «Subsistência» é o calco latino, que em português parece outra coisa. Hoje no texto: «hipóstase».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«hipóstase», como está",
+     "nota": "Como no Magistério temático e nos outros concílios gregos da Biblioteca; diz a palavra que o concílio usou.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«subsistência», como o latim",
+     "nota": "Fica fiel ao latim da base, mas o leitor não liga a palavra a Calcedônia, que diz «hipóstase»."
+    }
+   ]
+  }
+ ]
+}

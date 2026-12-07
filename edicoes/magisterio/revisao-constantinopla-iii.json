@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-constantinopla-iii",
+ "rotulo": "Concílio de Constantinopla III (681)",
+ "url": "/biblioteca/igreja-catolica/constantinopla-iii/",
+ "escolhas": [
+  {
+   "id": "volicoes-e-vontades",
+   "titulo": "«Duas volições naturais, isto é, vontades»: manter a distinção entre os dois termos gregos?",
+   "ref": "«…δύο φυσικὰς θελήσεις ἤτοι θελήματα ἐν αὐτῷ, καὶ δύο φυσικὰς ἐνεργείας…»: «E pregamos igualmente nele… duas volições naturais, isto é, vontades, e duas operações naturais…»",
+   "contexto": "O grego usa dois termos: θέλησις (o querer, a faculdade) e θέλημα (a vontade querida), que a definição junta com «isto é». O Magistério temático diz «vontades ou quereres». No resto da definição só aparece θέλημα, sempre «vontade». Hoje no texto: «duas volições naturais, isto é, vontades».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«duas volições naturais, isto é, vontades», como está",
+     "nota": "Guarda os dois termos do grego, e «volição» fica só nesta frase; o resto do texto diz «vontade».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«duas vontades ou quereres naturais», como no Magistério temático",
+     "nota": "Usa uma palavra portuguesa corrente para θέλησις, mas «querer» é também o termo de Gregório de Nazianzo na citação do mesmo texto (τὸ θέλειν)."
+    },
+    {
+     "id": "c",
+     "texto": "«duas vontades naturais», sem distinguir os dois termos",
+     "nota": "É a leitura corrente nos manuais; perde o duplo termo do grego."
+    }
+   ]
+  },
+  {
+   "id": "o-que-entra",
+   "titulo": "Só a definição de fé, ou também a mensagem do imperador e as assinaturas?",
+   "ref": "A ação XVIII de Mansi traz, antes da definição, a mensagem do imperador Constantino aos Padres e a aclamação, e, depois dela, as assinaturas dos bispos.",
+   "contexto": "Em Calcedônia e em Niceia II entrou a definição com o que a introduz e as aclamações próprias; as assinaturas ficaram fora. Aqui a definição começa em «A santa, grande e ecumênica sínodo…» e vai até o último anátema, com os dois Símbolos que ela cita. Hoje no texto: só a definição.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Só a definição de fé (do primeiro «A santa, grande e ecumênica…» ao último anátema), como está",
+     "nota": "É o documento que se cita (DH 553-559, a definição); o resto são atos do concílio.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "A definição e a mensagem do imperador que a precede",
+     "nota": "Mostra como o imperador pede o texto e o põe em votação; é matéria histórica, não doutrinal."
+    },
+    {
+     "id": "c",
+     "texto": "A definição e as assinaturas dos bispos",
+     "nota": "Dá a lista dos Padres, longa (ações XVII e XVIII), sem texto doutrinal."
+    }
+   ]
+  }
+ ]
+}

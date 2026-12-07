@@ -69,6 +69,8 @@ notas do próprio documento, sem comentários. Os termos se fixam aqui, sem fila
 | συνείσακτος | mulher subintroduzida |
 | feriae (liturgia) | férias |
 | recol. mem. (recolendae memoriae) | de grata memória |
+| δεσπότης (Padres gregos, de Deus); κύριος | Soberano; Senhor |
+| στάσις (1 Clemente) | sedição |
 | respublica christiana | república cristã |
 | Dilecti Filii Nostri ac Venerabiles Fratres | Diletos Filhos Nossos e Veneráveis Irmãos |
 

@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-clemente-romano-aos-corintios",
+ "rotulo": "Carta de São Clemente aos Coríntios (c. 96)",
+ "url": "/biblioteca/igreja-catolica/clemente-romano-aos-corintios/",
+ "escolhas": [
+  {
+   "id": "epimone-44-2",
+   "titulo": "Cap. 44,2: os apóstolos «estabeleceram a continuidade» (ἐπιμονήν) ou «deram a norma» (ἐπινομήν)?",
+   "ref": "Cap. 44,2: «constituíram os que foram ditos e, entretanto, estabeleceram a continuidade, para que, quando eles adormecessem, outros homens provados lhes sucedessem no seu ministério»",
+   "contexto": "É a frase mais discutida da carta sobre a sucessão. O manuscrito Alexandrino tem ἐπινομήν («ordenação», «norma», que a _Lumen gentium_ 20 lê como regra de sucessão), o de Constantinopla ἐπιδομήν («acréscimo») e o siríaco «sob prova»; Lightfoot imprime a conjectura de Turner, ἐπιμονήν («permanência», «continuação»), e Lake o texto do Alexandrino. O _Magistério temático_ (eixo 8) traduziu «deram a norma», seguindo ἐπινομήν. Em qualquer das duas leituras fica o sentido central: os apóstolos dispuseram que outros homens provados sucedessem no ministério. Hoje no texto: «estabeleceram a continuidade», a leitura de Lightfoot, com a tradução do eixo 8 anotada nas notas do tradutor.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«estabeleceram a continuidade» (ἐπιμονήν, Lightfoot), como está",
+     "nota": "Segue o texto de base e a conjectura de Turner, que Lightfoot adota; a outra leitura fica nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«deram a norma» (ἐπινομήν, manuscrito Alexandrino)",
+     "nota": "Segue o único manuscrito grego antigo da carta e a tradução do _Magistério temático_; mas o texto de base passaria a ser Lake neste ponto."
+    },
+    {
+     "id": "c",
+     "texto": "«estabeleceram a continuidade», com uma nota que dê as três leituras",
+     "nota": "Mantém o texto e mostra o problema ao leitor; mas a Biblioteca não leva notas deste documento, e a página «Sobre» já avisa que a passagem é discutida."
+    }
+   ]
+  },
+  {
+   "id": "pais-servo",
+   "titulo": "παῖς de Cristo (caps. 59,2-4): «servo» ou «Filho»?",
+   "ref": "Cap. 59,2: «por meio do seu amado servo Jesus Cristo»; 59,3: «por Jesus Cristo, teu amado servo»; 59,4: «Jesus Cristo é teu servo»",
+   "contexto": "Na oração dos caps. 59-61 a carta chama Cristo ὁ ἠγαπημένος παῖς σου: παῖς pode ser «servo» (o Servo de Is 42 e 53, que a carta cita por extenso no cap. 16 e que At 3,13 aplica a Jesus), «menino» ou «filho». O grego tem υἱός onde diz «Filho» (36,4, 'Tu és o meu Filho'), e por isso a escolha é entre dois termos diferentes do mesmo original. Hoje no texto: «servo», a palavra do grego; «Filho» seria uma interpretação, correta na doutrina mas que apaga a imagem do Servo de Isaías.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«servo» (amado servo), como está",
+     "nota": "Segue o grego e a ligação com Is 53, citado no cap. 16; a Igreja antiga usou παῖς assim (Didaqué, At 3,13).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Filho» (amado Filho)",
+     "nota": "É o que muitas traduções modernas fazem; mas a carta distingue υἱός (36,4) de παῖς, e a página perderia a distinção."
+    },
+    {
+     "id": "c",
+     "texto": "«Servo», com maiúscula, em todos os casos",
+     "nota": "Realça o título messiânico, mas é uma escolha editorial que o grego não marca."
+    }
+   ]
+  }
+ ]
+}

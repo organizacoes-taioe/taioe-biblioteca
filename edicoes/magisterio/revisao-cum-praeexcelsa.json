@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-cum-praeexcelsa",
+ "rotulo": "Cum Praeexcelsa (Sisto IV, 1477)",
+ "url": "/biblioteca/igreja-catolica/cum-praeexcelsa/",
+ "escolhas": [
+  {
+   "id": "praerutilat",
+   "titulo": "Na frase de abertura: «resplandece» (_praerutilat_, de Friedberg) ou «resplandecendo» (_praerutilans_, das edições romanas)?",
+   "ref": "«os méritos com que a rainha dos céus, a Virgem gloriosa, Mãe de Deus, elevada acima das sedes etéreas, resplandece sobre os astros como a estrela da manhã»",
+   "contexto": "As edições romanas do Corpus (Veneza, 1591; Lião, 1613) trazem _praerutilans_, o particípio; com ele, a oração relativa «quibus regina… praerutilans» fica sem verbo. Friedberg imprime _praerutilat_ e anota que o particípio é erro de impressão das edições romanas. Hoje no texto: _praerutilat_, e a correção vem dita na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«resplandece» (_praerutilat_), como Friedberg e como está",
+     "nota": "A frase se constrói («os méritos com que… resplandece»); é a lição do editor crítico, que explica o particípio como erro.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«resplandecendo» (_praerutilans_), como as edições romanas",
+     "nota": "Fiel ao impresso mais antigo, mas a oração fica sem verbo e a tradução teria de inventar um."
+    }
+   ]
+  },
+  {
+   "id": "data",
+   "titulo": "Na data: «1476», como está impresso, ou «1477», pelo nosso calendário?",
+   "ref": "«Dado em Roma, junto de São Pedro, no ano da encarnação do Senhor de 1476, no terceiro dia antes das calendas de março, no ano sexto do Nosso Pontificado»",
+   "contexto": "O Corpus traz _anno incarnationis dominicae MCCCCLXXVI_ e _III. Kalendas Martii_ (27 de fevereiro). O ano da Encarnação começava em 25 de março, de modo que o 27 de fevereiro desse ano é, pelo nosso calendário, de 1477, como o sexto ano do pontificado de Sisto IV (agosto de 1476 a agosto de 1477) confirma. O título da página diz 1477. Hoje no texto: «1476», como o impresso, com o cômputo dito nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«1476», como o impresso, como está",
+     "nota": "Fiel ao original; o leitor acha em seguida, nas notas e no título da página, que vale 1477.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«1476 (1477 pelo nosso calendário)», com o esclarecimento no próprio texto",
+     "nota": "Clareia a data, mas acrescenta ao texto palavras que o original não tem."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-eius-exemplo",
+ "rotulo": "Eius exemplo (Inocêncio III, 1208)",
+ "url": "/biblioteca/igreja-catolica/eius-exemplo/",
+ "escolhas": [
+  {
+   "id": "conditionem",
+   "titulo": "*Diabolum non per conditionem, sed per arbitrium malum esse factum*: como traduzir *conditionem*?",
+   "ref": "11.º parágrafo: «Cremos que o diabo se fez mau não por condição, mas por arbítrio»",
+   "contexto": "A frase, contra os que viam no diabo (e no mal) um princípio por natureza, diz que ele não foi criado mau (*conditio*: o ser criado, o modo como foi feito), mas se fez mau pela livre escolha (*arbitrium*). Latrão IV, const. 1, diz o mesmo de outro modo: criados «bons por natureza», os demônios «se fizeram maus por si mesmos». O *Magistério temático* traduz «não por condição, mas por arbítrio». Hoje no texto: a mesma redação.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«não por condição, mas por arbítrio», como está",
+     "nota": "Guarda o par latino (*conditio*/*arbitrium*) e a redação do temático; «condição» tem aqui o sentido antigo de «o estado em que foi criado».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«não por natureza, mas por livre escolha»",
+     "nota": "Diz o sentido em palavras de hoje, mas troca *conditio* por «natureza», que em outros lugares da Biblioteca traduz *natura*."
+    }
+   ]
+  },
+  {
+   "id": "sacrificium",
+   "titulo": "*Sacrificium, id est panem et vinum*: seguir o impresso de 1208 ou a redação de 1210?",
+   "ref": "6.º parágrafo da confissão: «o sacrifício, isto é, o pão e o vinho, depois da consagração, é o verdadeiro corpo…»",
+   "contexto": "No Registro XI a oração não tem verbo próprio: *Sacrificium, id est panem et vinum, post consecrationem esse verum corpus…*, o que lido à letra diz que o «sacrifício» é o pão e o vinho. A redação de 1210 (Denzinger, n. LIII) é *In sacrificio eucharistiae, quae ante consecrationem erant panis et vinum, post consecrationem esse verum corpus…* («no sacrifício da eucaristia, o que antes da consagração era pão e vinho é, depois dela, verdadeiro corpo…»). Hoje no texto: a letra de 1208, «o sacrifício, isto é, o pão e o vinho, depois da consagração, é o verdadeiro corpo…».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "A letra de 1208, como está",
+     "nota": "Segue o impresso e o que se tem da carta; o sentido (a presença real após a consagração) fica claro, ainda que a frase seja seca.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Ajustar pela redação de 1210",
+     "nota": "Fica mais exato em teologia, mas traz para a carta de 1208 palavras que ela não tem."
+    }
+   ]
+  }
+ ]
+}

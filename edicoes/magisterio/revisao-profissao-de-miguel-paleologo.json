@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-profissao-de-miguel-paleologo",
+ "rotulo": "Profissão de fé de Miguel Paleólogo (Lyon II, 1274)",
+ "url": "/biblioteca/igreja-catolica/profissao-de-miguel-paleologo/",
+ "escolhas": [
+  {
+   "id": "filioque",
+   "titulo": "*Ex Patre Filioque procedentem*: acrescentar «como de um só princípio»?",
+   "ref": "3.º parágrafo: «o Espírito Santo… que procede do Pai e do Filho»",
+   "contexto": "A profissão diz só *ex Patre Filioque procedentem*, sem a fórmula que o próprio Concílio de Lyon II definiu na sessão seguinte (*tamquam ab uno principio et unica spiratione*, na *Laetentur caeli*). O Latrão IV diz «de um e de outro» (*ab utroque*), e o *Magistério temático* traduz «procede do Pai e do Filho». Hoje no texto: «que procede do Pai e do Filho», sem acréscimo.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«que procede do Pai e do Filho», como está",
+     "nota": "Segue o latim da profissão e o temático; nada se acrescenta ao texto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«que procede do Pai e do Filho como de um só princípio»",
+     "nota": "Diz o que Lyon definiu depois, mas põe na profissão palavras que ela não tem."
+    }
+   ]
+  },
+  {
+   "id": "fecho",
+   "titulo": "O que entra: só a profissão ou também o fecho da carta imperial?",
+   "ref": "Dois últimos parágrafos: «Suprascripta fidei veritate…» e «Hoc igitur non grave est…»",
+   "contexto": "Denzinger, como as coleções de textos de fé, dá só a profissão, até «semper salva». Mansi a imprime dentro da carta do imperador, que termina aceitando a profissão e o primado e pedindo que a Igreja grega diga o Símbolo como antes do cisma e guarde os seus ritos (o pedido de que se trata na união de Lyon). Hoje no texto: a profissão e o fecho, sem o começo da carta, a versão grega, o juramento do logoteta e as cartas dos prelados.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "A profissão e o fecho da carta, como está",
+     "nota": "Mostra a profissão como foi feita e entregue (a aceitação, o pedido dos ritos); o fecho é curto (~300 palavras).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Só a profissão, até «semper salva»",
+     "nota": "O que as coleções citam; fica mais enxuto, mas sem o pedido sobre o Símbolo e os ritos, que é a ressalva da união."
+    }
+   ]
+  }
+ ]
+}

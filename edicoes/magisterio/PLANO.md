@@ -255,6 +255,27 @@ Miguel Paleólogo (Lyon II).
 A decisão da XXIV sobre Ef 5,32 (*sacramentum*: «sacramento» ou «mistério») é a mesma da *Casti Connubii* § 80: a
 resposta vale para as duas.
 
+## Pedidos de 07/12
+
+Os 10 últimos da reserva (branch `pedido-apostolici-regiminis`, brief em `/mnt/arquivos/claude-tmp/magisterio-0712/`),
+mesmo método (fac-símile, releitura inteira por um segundo agente). **A reserva acabou**: o próximo lote pede um novo
+levantamento (`../../../anexos/sugestoes-pesquisa.md`).
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Apostolici Regiminis* | Concílio de Latrão V (Leão X) | 1513 | latim | ~0,6 mil | pronto (_Bullarium_ de Turim V + Mansi 32) |
+| *Cum Praeexcelsa* | Sisto IV | 1477 | latim | ~0,6 mil | pronto (_Extravagantes communes_, Friedberg 1881) |
+| *Exultate Deo* | Concílio de Florença (Eugênio IV) | 1439 | latim | ~3,8 mil | pronto (Turim V + Mansi 31; o Símbolo, o *Quicumque* e a *Laetentur Caeli* no «etc.» do impresso) |
+| *Fidei Catholicae* | Concílio de Vienne (Clemente V) | 1312 | latim | ~0,5 mil | pronto (_Clementinae_, Friedberg) |
+| Profissão de fé de Miguel Paleólogo | Concílio de Lyon II | 1274 | latim | ~1,0 mil | pronto (Mansi 24 + Denzinger 1900) |
+| *Eius Exemplo* | Inocêncio III | 1208 | latim | ~1,5 mil | pronto (Migne PL 215) |
+| Constantinopla III, definição | Concílio de Constantinopla III | 681 | grego | ~1,8 mil | pronto (Mansi 11) |
+| Constantinopla II, anátemas | Concílio de Constantinopla II | 553 | latim | ~2,1 mil | pronto (Mansi 9, com o fim da sentença) |
+| Fórmula de Hormisdas | São Hormisdas | 517/519 | latim | ~0,3 mil | pronto (Thiel 1868, forma de 517) |
+| 1 Clemente | São Clemente de Roma | c. 96 | grego | ~9,9 mil | pronto (Lightfoot-Harmer 1891, conferido com Lake 1912) |
+
+O *Magistério temático* omite o «não» na *Fidei Catholicae* (§ 1), o que inverte a proposição condenada: corrigir lá.
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

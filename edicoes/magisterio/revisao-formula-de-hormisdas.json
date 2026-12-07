@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-formula-de-hormisdas",
+ "rotulo": "Fórmula de Hormisdas (519)",
+ "url": "/biblioteca/igreja-catolica/formula-de-hormisdas/",
+ "escolhas": [
+  {
+   "id": "forma-do-texto",
+   "titulo": "Qual das formas da fórmula traduzir: a de 517 (Thiel), a de 515 ou a subscrita em 519?",
+   "ref": "Todo o documento",
+   "contexto": "A fórmula chegou até nós em seis formas, que diferem em algumas palavras. A de 515 (a que Hormisdas deu aos legados) não tem a cláusula final «se eu me desviar, sou cúmplice dos que condenei»; a de 519, subscrita por João de Constantinopla, é uma tradução do grego, com ordem e palavras próprias; a de 517, que Roma mandou aos bispos da Espanha, é a forma latina completa. Hoje no texto: a de 517, em Thiel, ep. 26.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "A de 517, completa, como está",
+     "nota": "É o latim romano mais completo (com a cláusula final) e o que Thiel dá como autêntico; as outras formas ficam citadas na página «Sobre».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "A de 515, sem a cláusula final",
+     "nota": "É a primeira e a que o Magistério temático traduziu; mais curta, mas deixa de fora a promessa final que os bispos assinavam."
+    },
+    {
+     "id": "c",
+     "texto": "A subscrita em Constantinopla em 519",
+     "nota": "É a que deu a data ao documento, mas é tradução do grego e leva o preâmbulo de João, que não é a fórmula."
+    }
+   ]
+  },
+  {
+   "id": "sem-mancha",
+   "titulo": "«Na Sé Apostólica a religião católica sempre se conservou sem mancha» (517) ou «imaculada» (515 e *Pastor aeternus*)?",
+   "ref": "1º bloco: *in sede apostolica citra maculam semper est catholica servata religio*",
+   "contexto": "A forma de 517 diz *citra maculam*, «sem mancha»; as de 515 e de 869, que a *Pastor aeternus* cita, dizem *immaculata*, e a tradução da *Pastor aeternus* na Biblioteca tem «imaculada». O sentido é o mesmo, mas a frase é a mais citada da fórmula. Hoje no texto: «sempre se conservou sem mancha».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sempre se conservou sem mancha», como está",
+     "nota": "Segue a letra do texto de base (*citra maculam*).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sempre se conservou imaculada», como na *Pastor aeternus*",
+     "nota": "Soa como a citação conhecida do Vaticano I, mas traduz uma palavra (*immaculata*) que não está neste texto."
+    }
+   ]
+  }
+ ]
+}

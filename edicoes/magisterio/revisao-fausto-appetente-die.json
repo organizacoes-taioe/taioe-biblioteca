@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-fausto-appetente-die",
+ "rotulo": "Fausto Appetente Die (Bento XV, 1921)",
+ "url": "/biblioteca/igreja-catolica/fausto-appetente-die/",
+ "escolhas": [
+  {
+   "id": "verissime-dominicus",
+   "titulo": "§ 2, o jogo com o nome, *homo Dei verissimeque Dominicus*: deixar *Dominicus* em latim ou traduzir o sentido?",
+   "ref": "§ 2",
+   "contexto": "O Papa abre o elogio: «Etenim ut is plane homo Dei verissimeque Dominicus, sic totus Ecclesiae sanctae fuit». *Dominicus* é o nome do santo e também quer dizer «do Senhor»; o jogo não passa com «Domingos». O Magistério não leva notas do tradutor. Hoje no site: «assim como foi plenamente homem de Deus e verdadeiramente _Dominicus_, assim também pertenceu inteiro à santa Igreja».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«verdadeiramente _Dominicus_», como está",
+     "nota": "Guarda o jogo para quem sabe latim e para quem olha o original ao lado; nada se acrescenta. Quem não sabe latim lê só o nome.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«verdadeiramente Domingos, isto é, do Senhor»",
+     "nota": "Explica o jogo, mas acrescenta palavras que o Papa não escreveu."
+    },
+    {
+     "id": "c",
+     "texto": "«verdadeiramente Domingos»",
+     "nota": "Simples, mas a frase fica sem sentido: perde o jogo inteiro."
+    }
+   ]
+  },
+  {
+   "id": "administra-et-arbitra",
+   "titulo": "§ 11, Maria *administra et arbitra* das graças: «dispensadora e árbitra» ou «ministra e árbitra»?",
+   "ref": "§ 11",
+   "contexto": "Domingos sabia que Maria tem tanto poder junto do Filho «ut is, quidquid gratiarum hominibus confert, illa semper administra et arbitra conferat». É a doutrina da mediação de Maria na distribuição das graças; na *Supremi apostolatus officio* traduzimos *administra gratiarum* por «dispensadora das graças», e na *Adiutricem* (Leão XIII, decisão paralela) *administra* da graça fica também «dispensadora». *Arbitra* diz que as graças passam pelo juízo dela. Hoje no site: «quantas graças ele concede aos homens, as concede sempre tendo-a por dispensadora e árbitra».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«dispensadora e árbitra», como está",
+     "nota": "Coerente com a *Supremi apostolatus officio* e a *Adiutricem* (e com a *Octobri mense*, que chama a Igreja «dispensadora» da salvação); «dispensadora» é o termo usual da mediação das graças em português.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ministra e árbitra»",
+     "nota": "Mais perto da forma latina (*administra*), mas «ministra» em português lembra cargo de governo e destoa dos outros documentos."
+    },
+    {
+     "id": "c",
+     "texto": "«distribuidora e árbitra»",
+     "nota": "Claro, mas «distribuidora» soa comercial e também destoa dos outros documentos."
+    }
+   ]
+  }
+ ]
+}

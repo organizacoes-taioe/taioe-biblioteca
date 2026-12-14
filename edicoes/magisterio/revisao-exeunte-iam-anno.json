@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-exeunte-iam-anno",
+ "rotulo": "Exeunte iam anno (Leão XIII, 1888)",
+ "url": "/biblioteca/igreja-catolica/exeunte-iam-anno/",
+ "escolhas": [
+  {
+   "id": "luenda",
+   "titulo": "No § 14, *iniuste facta aliquando esse luenda* (as *Acta*) ou *tuenda* (o site): as injustiças «hão de ser expiadas» ou «têm de ser defendidas»?",
+   "ref": "§ 14",
+   "contexto": "Falando dos povos que prosperam apesar dos seus pecados, o Papa diz: «Uma coisa queremos que se entenda, coisa de que a história está cheia de exemplos: que as injustiças cometidas hão de ser expiadas algum dia, e tanto mais gravemente quanto mais duradouros tiverem sido os delitos.» O site do Vaticano tem *tuenda* («defendidas»), erro de leitura; a página impressa das *Acta* tem *luenda* («pagas, expiadas»), que é o que pede o resto da frase (*eoque gravius*, «e tanto mais gravemente»). Na tradução está *luenda*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«hão de ser expiadas», como está (*luenda*, das *Acta*)",
+     "nota": "É o texto impresso e o único que dá sentido a «tanto mais gravemente quanto mais duradouros os delitos»; a correção fica registrada na página «Sobre».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "seguir o site (*tuenda*): «têm de ser defendidas»",
+     "nota": "Acompanha a versão digital mais difundida, mas faz o Papa dizer o contrário do que diz."
+    }
+   ]
+  },
+  {
+   "id": "res-publicae",
+   "titulo": "No § 8, *in rationem vitae resque publicas pervasere*: os venenos das doutrinas penetraram «na conduta da vida e nos Estados» ou «na vida privada e na pública»?",
+   "ref": "§ 8",
+   "contexto": "«Os venenos das doutrinas penetraram, em queda rápida, na conduta da vida e nos Estados: o racionalismo, o materialismo, o ateísmo geraram o socialismo, o comunismo, o niilismo.» Pelas convenções do Magistério, *res publica* é «Estado»; aqui, porém, o par *ratio vitae* / *res publicae* opõe a vida de cada um à vida pública, e o resto do parágrafo fala da sociedade civil inteira.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«na conduta da vida e nos Estados», como está",
+     "nota": "Segue a tabela das convenções e os outros documentos de Leão XIII; o plural «Estados» já sugere a vida política dos povos.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«na vida privada e na vida pública»",
+     "nota": "Mais natural em português e mais claro quanto ao contraste; mas afasta-se da regra de *res publica* e do texto literal (*ratio vitae* não é «vida privada»)."
+    }
+   ]
+  }
+ ]
+}

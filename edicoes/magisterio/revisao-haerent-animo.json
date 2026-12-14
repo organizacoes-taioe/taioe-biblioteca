@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-haerent-animo",
+ "rotulo": "Haerent Animo (São Pio X, 1908)",
+ "url": "/biblioteca/igreja-catolica/haerent-animo/",
+ "escolhas": [
+  {
+   "id": "abstinentia",
+   "titulo": "*Abstinentia*, a virtude que Leão XIII põe ao lado da humildade e da obediência: «abstinência» ou «mortificação»?",
+   "ref": "parágrafo «Iam sanctitas eiusmodi», na citação da *Testem benevolentiae*",
+   "contexto": "Pio X cita Leão XIII: os santos de outros tempos, «demissione animi, obedientia, abstinentia», foram poderosos em obras e em palavras; e logo comenta que o Papa fez bem em mencionar à parte a *abstinentia*, «quam evangelico verbo dicimus abnegationem sui». No latim a palavra é larga (abster-se de tudo o que agrada, não só da comida), e o próprio Pio X a explica. Em português, «abstinência» hoje lembra primeiro a de carne às sextas-feiras. Hoje no texto: «pela humildade, pela obediência, pela abstinência… fez menção especial da abstinência, a que, com a palavra do Evangelho, chamamos abnegação de si mesmo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«abstinência», como está",
+     "nota": "A palavra do latim, que o próprio Papa explica logo em seguida («a que chamamos abnegação de si mesmo»); a explicação só tem graça se o termo for outro que «abnegação».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«mortificação»",
+     "nota": "Diz de imediato o sentido largo, mas é termo de outra tradição ascética e tira a ponte com a palavra do Evangelho que o Papa traz depois."
+    },
+    {
+     "id": "c",
+     "texto": "«renúncia»",
+     "nota": "Clara e próxima do sentido; mas quase repete «abnegação de si mesmo», e a frase do Papa fica redundante."
+    }
+   ]
+  },
+  {
+   "id": "optimorum-corruptio",
+   "titulo": "*Optimorum corruptio, teterrimum*: «a corrupção dos melhores é a pior de todas» ou a forma proverbial «a corrupção do ótimo é a péssima»?",
+   "ref": "parágrafo «Haec Nos, dilecti filii»",
+   "contexto": "Depois do «Ai do sacerdote…», o Papa resume numa frase seca a gravidade da queda: *Optimorum corruptio, teterrimum* (eco do provérbio *corruptio optimi pessima*), e cita São Jerônimo sobre a «grande ruína» dos sacerdotes que pecam. *Teterrimum* é «o mais hediondo». Em português o provérbio corre às vezes na forma escolástica «a corrupção do ótimo é a péssima», que soa rara. Hoje no texto: «A corrupção dos melhores é a pior de todas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«A corrupção dos melhores é a pior de todas», como está",
+     "nota": "Clara, com o plural do latim (*optimorum*), e guarda a secura da sentença.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«A corrupção dos melhores é a mais hedionda»",
+     "nota": "Mais perto de *teterrimum* (horrendo, repugnante); um pouco mais forte, e menos proverbial."
+    },
+    {
+     "id": "c",
+     "texto": "«A corrupção do ótimo é a péssima»",
+     "nota": "A forma do provérbio escolástico; mas soa rara e muda o plural do texto."
+    }
+   ]
+  }
+ ]
+}

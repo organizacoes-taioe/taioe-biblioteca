@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-laetitiae-sanctae",
+ "rotulo": "Laetitiae Sanctae (Leão XIII, 1893)",
+ "url": "/biblioteca/igreja-catolica/laetitiae-sanctae/",
+ "escolhas": [
+  {
+   "id": "tres-males",
+   "titulo": "Os três males da sociedade (*modestae vitae et actuosae fastidium; horror patiendi; futurorum, quae speramus, oblivio*): como dizê-los?",
+   "ref": "§ 4",
+   "contexto": "É o eixo da encíclica: a cada mal o Papa opõe um grupo de mistérios (gozosos, dolorosos, gloriosos). *Fastidium* é enjoo, aversão; *modesta et actuosa vita* é a vida simples e de trabalho (Nazaré); *futura, quae speramus* são os bens do céu. Hoje no site: «o fastio da vida modesta e laboriosa; o horror ao sofrimento; o esquecimento das coisas futuras que esperamos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o fastio da vida modesta e laboriosa; o horror ao sofrimento; o esquecimento das coisas futuras que esperamos», como está",
+     "nota": "Colado ao latim, palavra por palavra; «fastio» guarda a ideia de enjoo, de quem já não suporta.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a aversão à vida simples e trabalhosa; o horror ao sofrimento; o esquecimento dos bens futuros que esperamos»",
+     "nota": "Mais corrente («aversão», «bens»), mas «bens» explica o que o latim deixa em «coisas futuras»."
+    }
+   ]
+  },
+  {
+   "id": "inventrix",
+   "titulo": "Maria, *Rosarii inventrix et magistra*: como dizer o *inventrix*?",
+   "ref": "§ 18",
+   "contexto": "No fecho, o Papa pede que a esperança se cumpra pela intercessão de Maria, *Rosarii inventrix et magistra, Dei et hominum Mater*. Segue a tradição, recordada na *Supremi apostolatus officio*, de que foi ela quem ensinou o Rosário a São Domingos. *Inventrix* é «a que achou, a que deu origem». Hoje no site: «a própria inventora e mestra do Rosário, a Mãe de Deus e dos homens, Maria».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«inventora e mestra do Rosário», como está",
+     "nota": "Literal; o título soa forte, mas é o do latim, e o leitor entende pela tradição de São Domingos.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«autora e mestra do Rosário»",
+     "nota": "Soa mais natural em português, mas «autora» puxa para quem escreveu as orações, o que o latim não diz."
+    },
+    {
+     "id": "c",
+     "texto": "«origem e mestra do Rosário»",
+     "nota": "Evita a palavra «inventora», mas troca a pessoa por uma coisa e afrouxa o paralelo com «mestra»."
+    }
+   ]
+  }
+ ]
+}

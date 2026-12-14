@@ -73,6 +73,10 @@ notas do próprio documento, sem comentários. Os termos se fixam aqui, sem fila
 | στάσις (1 Clemente) | sedição |
 | respublica christiana | república cristã |
 | Dilecti Filii Nostri ac Venerabiles Fratres | Diletos Filhos Nossos e Veneráveis Irmãos |
+| mysteria gaudiosa, dolorosa, gloriosa (também *gaudii, doloris, gloriae*) | mistérios gozosos, dolorosos e gloriosos |
+| Christianorum Adiutrix | Auxiliadora dos Cristãos (*Auxilium Christianorum*, o título da ladainha: Auxílio dos Cristãos) |
+| Monstra te esse Matrem (*Ave maris stella*) | Mostra que és nossa Mãe! |
+| administra (Maria, das graças) | dispensadora (das graças); na obra da redenção, cooperadora |
 
 Nos documentos antigos que não usam maiúscula no plural do autor (o *Tomus*), «nós» fica em minúscula.
 

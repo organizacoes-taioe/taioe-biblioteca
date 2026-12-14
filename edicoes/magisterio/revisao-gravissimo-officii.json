@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-gravissimo-officii",
+ "rotulo": "Gravissimo Officii Munere (São Pio X, 1906)",
+ "url": "/biblioteca/igreja-catolica/gravissimo-officii/",
+ "escolhas": [
+  {
+   "id": "cultuais",
+   "titulo": "*consociationes cultuales*: «associações cultuais» ou «associações de culto»?",
+   "ref": "título e § 3",
+   "contexto": "A encíclica inteira trata das _associations cultuelles_ que a lei francesa de separação (1905) mandava formar para receber os bens da Igreja e manter o culto. O título das _Acta_ diz «consociationibus cultualibus ex lege Gallica constituendis improbatis», e o § 3 descreve-as como «consociationibus civium, quales, divini cultus exercendi causa, lex constitui iubet». «Associações cultuais» é o nome técnico com que a história as conhece em português; «associações de culto» é mais transparente para quem não conhece a lei. Hoje no texto: «reprovadas as associações cultuais que a lei francesa manda constituir» e, no § 3, «as associações de cidadãos que a lei manda constituir para o exercício do culto divino».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«associações cultuais», como está",
+     "nota": "É o nome histórico das _associations cultuelles_ e decalca o latim _cultuales_; o § 3 já explica o que são.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«associações de culto»",
+     "nota": "Mais clara para o leitor comum, mas perde o termo técnico pelo qual o caso é citado."
+    }
+   ]
+  },
+  {
+   "id": "legitimum",
+   "titulo": "§ 4, outro gênero de associações *legitimum et canonicum*: «legal e canônico» ou «legítimo e canônico»?",
+   "ref": "§ 4 e § 5",
+   "contexto": "O Papa pergunta se seria lícito instituir, no lugar das associações cultuais, «aliquod aliud consociationum genus, quod simul legitimum sit et canonicum», e no § 5 exige que conste «legitime certoque» que os direitos da Igreja ficarão seguros. O par opõe a lei civil francesa (_legitimum_) ao direito da Igreja (_canonicum_): a associação teria de ser aceita pelas duas. «Legítimo» é o decalque, mas em português sugere «justo» e apaga a oposição; «legal» diz exatamente «conforme à lei do Estado». Hoje no texto: «algum outro gênero de associações, que seja ao mesmo tempo legal e canônico» e «enquanto não constar, de modo legal e certo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«legal e canônico», como está",
+     "nota": "Mostra a oposição entre a lei civil e o direito canônico, que é o ponto da frase.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«legítimo e canônico»",
+     "nota": "Mais próximo da letra, mas «legítimo» soa a «justo» e deixa ambígua a referência à lei francesa."
+    }
+   ]
+  }
+ ]
+}

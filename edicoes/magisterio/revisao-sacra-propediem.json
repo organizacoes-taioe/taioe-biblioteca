@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-sacra-propediem",
+ "rotulo": "Sacra Propediem (Bento XV, 1921)",
+ "url": "/biblioteca/igreja-catolica/sacra-propediem/",
+ "escolhas": [
+  {
+   "id": "tertiarii",
+   "titulo": "*Tertiarii* (os membros da Ordem Terceira): «terciários» ou sempre «membros da Ordem Terceira»?",
+   "ref": "§ 2 e seguintes",
+   "contexto": "A encíclica fala o tempo todo dos *Tertiarii* (e das *Tertiariae*, § 21), muitas vezes com *sodales* («Tertiarii sodales»). Na *Auspicato concessum*, de Leão XIII, sobre a mesma Ordem, a Biblioteca traduziu *sodales tertii ordinis* por «membros da Ordem Terceira», mas lá a palavra *Tertiarii* não aparece. Hoje no site: «terciários» quando o latim diz *Tertiarii* (com nota de vocabulário: «membro da Ordem Terceira…»), e «membros da Ordem Terceira» quando diz *Tertiarii sodales* ou *sodales huius Ordinis*; por exemplo, § 2, «recebemos devidamente o santo hábito dos terciários», e § 20, «Se os membros da Ordem Terceira considerarem com atenção estas coisas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«terciários», com nota de vocabulário, e «membros da Ordem Terceira» onde o latim junta *sodales*, como está",
+     "nota": "É o nome próprio deles em português e segue o latim, que alterna as duas formas; a nota explica a palavra a quem não a conhece.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "sempre «membros da Ordem Terceira»",
+     "nota": "Claro para todos e igual à *Auspicato concessum*, mas pesado nas frases em que a palavra se repete (são dez)."
+    },
+    {
+     "id": "c",
+     "texto": "sempre «terciários»",
+     "nota": "Curto e uniforme, mas apaga a diferença que o latim faz quando diz *sodales*."
+    }
+   ]
+  },
+  {
+   "id": "rem-communem",
+   "titulo": "§ 5, *ut religiosum vivendi genus rem communem faceret*: «fazer da vida religiosa um bem comum a todos» ou «tornar comum a todos o modo de vida religioso»?",
+   "ref": "§ 5",
+   "contexto": "É a frase central sobre a Ordem Terceira: «quod nullus unquam *regularis* familiae parens excogitarat, ut religiosum vivendi genus rem communem faceret, hic et invenit primus et effecit». O sentido é que Francisco abriu a todos, mesmo a quem vive no mundo, o gênero de vida que antes era só dos religiosos de claustro. Hoje no site: «aquilo que nenhum pai de família _religiosa_ jamais tinha imaginado, fazer da vida religiosa um bem comum a todos, ele foi o primeiro a descobri-lo e o realizou».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«fazer da vida religiosa um bem comum a todos», como está",
+     "nota": "Curto e guarda a imagem de *rem communem*, um bem de todos; o «a todos» deixa claro o sentido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«tornar comum a todos o modo de vida religioso»",
+     "nota": "Mais literal (*religiosum vivendi genus*), mas «modo de vida religioso» pode soar como qualquer vida piedosa, e não a dos religiosos."
+    },
+    {
+     "id": "c",
+     "texto": "«abrir a todos a vida religiosa»",
+     "nota": "Muito claro, mas perde a ideia de bem comum e soa como se todos fossem entrar no convento."
+    }
+   ]
+  }
+ ]
+}

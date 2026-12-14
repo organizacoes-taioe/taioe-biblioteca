@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ingravescentibus-malis",
+ "rotulo": "Ingravescentibus Malis (Pio XI, 1937)",
+ "url": "/biblioteca/igreja-catolica/ingravescentibus-malis/",
+ "escolhas": [
+  {
+   "id": "proterunt",
+   "titulo": "§ 7, *iura poterunt*: emendar para *proterunt* («calcam aos pés os direitos humanos e divinos») ou manter o impresso?",
+   "ref": "§ 7",
+   "contexto": "Na lista do que faz a seita dos que odeiam a Deus, todos os verbos estão no presente: *se iactant; quocumque irrepunt; … fidem detrectant ex animisque evellunt; humana denique divinaque iura poterunt*. As _Acta_ (p. 375, conferido na imagem) e o site trazem *poterunt*, futuro de *posse* sem infinitivo, que não dá sentido. Com um «r» a mais, *proterunt* (de *proterere*, «pisar, calcar») fecha a série. Hoje no texto: «calcam aos pés, enfim, os direitos humanos e divinos», com a emenda no original e nas notas do tradutor.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "emendar para *proterunt*: «calcam aos pés», como está",
+     "nota": "É o único verbo que cabe na gramática e no sentido; a correção é de uma letra e fica registrada nas notas e na página «Sobre».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "manter *poterunt* no original e traduzir por conjectura, com nota",
+     "nota": "Respeita o impresso à risca, mas deixa no latim uma forma sem sentido e obriga a explicar a tradução."
+    }
+   ]
+  },
+  {
+   "id": "numen",
+   "titulo": "§ 6, *rei publicae numen se maxime colere*: «cultuar a majestade do Estado» ou «cultuar o Estado como divindade»?",
+   "ref": "§ 6",
+   "contexto": "Do lado oposto ao comunismo, o Papa fala dos que *rei publicae numen se maxime colere atque efferre profiteantur*, mas renovam os erros e o modo de viver dos pagãos (a alusão é aos regimes que divinizavam o Estado). *Numen* é a palavra que o próprio documento usa para Deus (*aeterni Numinis hostes*, *sempiternum Numen renuunt*, traduzidos por «Deus eterno»). Hoje no texto: «homens que declaram cultuar e exaltar acima de tudo a majestade do Estado».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a majestade do Estado», como está",
+     "nota": "Diz o que o latim diz sem forçar: *numen* também é o poder soberano e sagrado, e «cultuar» já mostra a idolatria; o paralelo com os pagãos vem logo depois.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«cultuar e exaltar acima de tudo o Estado como uma divindade»",
+     "nota": "Deixa explícita a crítica ao Estado divinizado e o eco com o *Numen* de Deus, mas acrescenta uma comparação («como») que o texto não faz."
+    }
+   ]
+  }
+ ]
+}

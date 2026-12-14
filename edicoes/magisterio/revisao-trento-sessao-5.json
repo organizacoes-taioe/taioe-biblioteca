@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-trento-sessao-5",
+ "rotulo": "Concílio de Trento, Sessão V (1546)",
+ "url": "/biblioteca/igreja-catolica/trento-sessao-5/",
+ "escolhas": [
+  {
+   "id": "in-quo",
+   "titulo": "Cânones 2 e 4, Rm 5,12 *in quo omnes peccaverunt*: «no qual todos pecaram» ou «porque todos pecaram»?",
+   "ref": "Cânon 2: «pois contradiz o Apóstolo, que diz: Por um só homem o pecado entrou no mundo, e pelo pecado a morte, e assim a morte passou a todos os homens, no qual todos pecaram» (o mesmo versículo volta no cânon 4)",
+   "contexto": "O Concílio cita Romanos 5,12 pela Vulgata, *in quo omnes peccaverunt*, e lê o *in quo* como «em Adão»: é o apoio do decreto para dizer que o pecado passou a todos. O grego (*eph' hō*) costuma hoje ser traduzido «porque todos pecaram», e as Bíblias portuguesas dizem isso. A regra da Biblioteca é traduzir a Escritura como o documento a cita. O Magistério temático diz «no qual todos pecaram». Hoje no texto: «no qual todos pecaram», nas duas vezes.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«no qual todos pecaram», como está",
+     "nota": "É a letra que o Concílio cita e o sentido em que argumenta; o mesmo do temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«em quem todos pecaram»",
+     "nota": "Deixa claro que o pronome é Adão, como o Concílio o entende, mas se afasta da forma usual da citação."
+    },
+    {
+     "id": "c",
+     "texto": "«porque todos pecaram», como nas Bíblias de hoje",
+     "nota": "O leitor reconhece o versículo, mas o cânon perde o apoio que o Concílio tira dele."
+    }
+   ]
+  },
+  {
+   "id": "fomes",
+   "titulo": "Cânon 5, *concupiscentiam vel fomitem*: deixar _fomes_ em latim ou traduzir por «acendalha»?",
+   "ref": "Cânon 5: «Que nos batizados permanece a concupiscência, ou _fomes_, este santo Concílio o confessa e reconhece»",
+   "contexto": "*Fomes* é a acendalha, o que serve para atear o fogo; a teologia latina dá esse nome à inclinação ao pecado que fica depois do batismo, e o termo passou assim aos manuais e ao Catecismo em várias línguas (em português, às vezes «foco» ou «estímulo» do pecado). O Magistério temático deixa _fomes_ em itálico e o explica numa nota. Hoje no texto: «a concupiscência, ou _fomes_».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "_fomes_, em itálico, como está (com a explicação numa nota geral)",
+     "nota": "Guarda o termo técnico que a teologia usa e que o leitor vai encontrar em outros textos; é o mesmo do temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«acendalha»",
+     "nota": "Tradução exata da imagem, compreensível sem nota, mas palavra pouco usada, e o termo técnico se perde."
+    },
+    {
+     "id": "c",
+     "texto": "«foco do pecado»",
+     "nota": "Fórmula que aparece em textos portugueses, mas acrescenta «do pecado», que o latim não tem."
+    }
+   ]
+  }
+ ]
+}

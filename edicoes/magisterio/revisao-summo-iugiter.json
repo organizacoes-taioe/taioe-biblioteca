@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-summo-iugiter",
+ "rotulo": "Summo Iugiter Studio (Gregório XVI, 1832)",
+ "url": "/biblioteca/igreja-catolica/summo-iugiter/",
+ "escolhas": [
+  {
+   "id": "matrimonios-mistos",
+   "titulo": "*Mixtae nuptiae*, *matrimonium mixtum*, *mixta connubia*: tudo «matrimônios mistos», ou variar como o latim?",
+   "ref": "«omnimodam mixtarum nuptiarum libertatem», «mixta illa connubia», «libertatem matrimonii mixti» e as outras menções",
+   "contexto": "O Papa alterna três palavras para a mesma coisa (*nuptiae*, *matrimonium*, *connubium*), sempre com *mixtus*. A *Commissum divinitus* e a *Casti connubii*, já no site, dizem «matrimônios mistos», também para *mixtae nuptiae*. Hoje no texto: «matrimônio(s) misto(s)» em todas as menções com *mixtus*; sem o adjetivo, «núpcias» e «casamento» seguem o latim.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Matrimônios mistos» em todas, como está",
+     "nota": "É o termo corrente em português e o mesmo das outras traduções do site; o leitor reconhece logo o assunto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Variar como o latim: «núpcias mistas», «matrimônio misto», «uniões mistas»",
+     "nota": "Guarda a variação do original, mas faz parecer que se trata de coisas diferentes e destoa das outras traduções."
+    }
+   ]
+  },
+  {
+   "id": "doutrinas-irreformaveis",
+   "titulo": "*Irreformabiles doctrinas fidei*: «doutrinas irreformáveis da fé» ou «doutrinas imutáveis da fé»?",
+   "ref": "«ut … irreformabiles praedicare doctrinas fidei et tueri custodiam canonum … pergatis»: «continueis … a pregar as doutrinas irreformáveis da fé»",
+   "contexto": "Em 1832 o Papa já usa *irreformabilis* para as doutrinas da fé que os bispos devem pregar (aqui, a necessidade da Igreja para a salvação e a firmeza do vínculo matrimonial). Depois do Vaticano I (1870), «irreformável» ficou ligado às definições do Papa. Hoje no texto: «as doutrinas irreformáveis da fé».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«As doutrinas irreformáveis da fé», como está",
+     "nota": "É a palavra do Papa, que existe em português no mesmo sentido; guarda o eco que o termo tem na história da doutrina.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«As doutrinas imutáveis da fé»",
+     "nota": "Mais corrente para o leitor comum, mas perde o termo técnico que o latim usa."
+    }
+   ]
+  }
+ ]
+}

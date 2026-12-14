@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-grave-nimis",
+ "rotulo": "Grave Nimis (Sisto IV, 1483)",
+ "url": "/biblioteca/igreja-catolica/grave-nimis/",
+ "escolhas": [
+  {
+   "id": "decisum",
+   "titulo": "Na frase final da reprovação: «ainda não foi decidido» ou «ainda não foi definido» (_nondum sit… decisum_)?",
+   "ref": "«os que sustentam a opinião contrária… incorrem no crime de heresia ou em pecado mortal, visto que isso ainda não foi decidido pela Igreja Romana e pela Sé Apostólica»",
+   "contexto": "O latim diz _quum nondum sit a Romana ecclesia et apostolica sede decisum_. «Definido» é o termo técnico que se firmou depois (a definição de 1854); _decisum_ é mais largo, «decidido, resolvido». É a frase mais citada da constituição: a razão de nenhum dos dois lados poder chamar o outro de herege. Hoje no texto: «decidido», como o Magistério temático.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ainda não foi decidido», como está",
+     "nota": "Literal; não projeta no texto de 1483 o vocabulário da definição de 1854.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ainda não foi definido»",
+     "nota": "Soa mais técnico ao leitor de hoje, mas acrescenta um sentido que _decisum_ não tem por si."
+    }
+   ]
+  },
+  {
+   "id": "imaculada-conceicao",
+   "titulo": "No ofício que os pregadores atacavam: «o ofício da mesma imaculada conceição» ou «o ofício da mesma Imaculada Conceição»?",
+   "ref": "«e que os que celebram o ofício da mesma imaculada conceição e ouvem os sermões dos que afirmam que ela foi concebida sem tal mancha pecam gravemente»",
+   "contexto": "O latim diz _eiusdem immaculatae conceptionis officium_. Em 1483 a expressão ainda não era o nome fixo da festa (o texto chama a festa só «conceição», e o ofício, adiante, «ofício da conceição»); com maiúsculas, viraria o título de hoje. Hoje no texto: minúsculas, como o Magistério temático; a festa e o ofício ficam «conceição» em todo o documento.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«imaculada conceição», em minúsculas, como está",
+     "nota": "Lê _immaculatae_ como adjetivo, como no resto do texto («a gloriosa e imaculada Mãe de Deus»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Imaculada Conceição», com maiúsculas",
+     "nota": "Reconhece no ofício o nome da festa, mas antecipa o título que só se firmou depois."
+    }
+   ]
+  }
+ ]
+}

@@ -417,6 +417,35 @@ Branch `pedido-vineam-domini`, brief em `/mnt/arquivos/claude-tmp/magisterio-071
 | *Iam vos omnes* | Pio IX | 1868 | latim | ~1,1 mil | pronto (ASS 4) |
 | *Comma* joanino | Santo Ofício | 12/1/1897 | latim | ~0,2 mil | pronto (ASS 29) |
 
+## Pedidos de 14/12
+
+Branch `pedido-trento-sessao-5`, brief em `~/.cache/claude-magisterio/` (`BRIEF-3011.md` e `BRIEF-PARALELO.md`),
+20 tradutores em paralelo e um integrador. Grupo novo: «Santo Agatão». As Sessões 4, 6 e 13 de Trento
+ganharam a linha `FACSIMILE` (a edição de base de cada uma), como as 14–25.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Consideranti mihi* (carta aos imperadores) | Santo Agatão | 27/3/680 | latim | ~10 mil | pronto (PL 87 + Mansi 11) |
+| *Fideli ac devota* | Concílio de Lyon II | 1274 | latim | ~0,3 mil | pronto (Friedberg, *Liber Sextus* I,1 + Mansi 24) |
+| *Cum dudum* (117 artigos) | Bento XII | 1/8/1341 | latim | ~14 mil | pronto (Raynaldi/Theiner 25 + Roma 1652 + Mansi 25) |
+| *Super quibusdam* | Clemente VI | 29/9/1351 | latim | ~5,7 mil | pronto (Raynaldi/Theiner 25 + Roma 1652) |
+| *Grave nimis* | Sisto IV | 4/9/1483 | latim | ~0,8 mil | pronto (Friedberg, *Extrav. comm.* III,12,2 + Veneza 1591) |
+| *Cum postquam* | Leão X | 9/11/1518 | latim | ~0,8 mil | pronto (cópia de Linz, Lutero, *Tomus primus*, Jena 1612) |
+| Concílio de Trento, Sessão V | Concílio de Trento | 17/6/1546 | latim | ~0,9 mil | pronto (Roma 1564 + Leipzig 1854) |
+| Concílio de Trento, Sessão VII | Concílio de Trento | 3/3/1547 | latim | ~1,2 mil | pronto (Roma 1564, fol. 21r–23r + Leipzig 1854) |
+| *Summo iugiter studio* | Gregório XVI | 27/5/1832 | latim | ~1,8 mil | pronto (*Acta Gregorii XVI* 1 + Roskovány) |
+| *Grande munus* | Leão XIII | 30/9/1880 | latim | ~2,5 mil | pronto (ASS 13) |
+| *Auspicato concessum* | Leão XIII | 17/9/1882 | latim | ~3 mil | pronto (ASS 15) |
+| *Dall'alto dell'Apostolico seggio* | Leão XIII | 15/10/1890 | italiano | ~5,4 mil | pronto (ASS 23) |
+| *Octobri mense* | Leão XIII | 22/9/1891 | latim | ~3,5 mil | pronto (ASS 24) |
+| *Tametsi futura prospicientibus* | Leão XIII | 1/11/1900 | latim | ~4,2 mil | pronto (ASS 33) |
+| *Communium rerum* | São Pio X | 21/4/1909 | latim | ~8,7 mil | pronto (AAS 1) |
+| *Editae saepe* | São Pio X | 26/5/1910 | latim | ~6,7 mil | pronto (AAS 2) |
+| *Doctoris Angelici* | São Pio X | 29/6/1914 | latim | ~1,6 mil | pronto (AAS 6) |
+| As vinte e quatro teses tomistas | Congregação dos Estudos (São Pio X) | 27/7/1914 | latim | ~1,1 mil | pronto (AAS 6) |
+| *In praeclara summorum* | Bento XV | 30/4/1921 | latim | ~2,3 mil | pronto (AAS 13) |
+| *Rerum orientalium* | Pio XI | 8/9/1928 | latim | ~3,3 mil | pronto (AAS 20) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

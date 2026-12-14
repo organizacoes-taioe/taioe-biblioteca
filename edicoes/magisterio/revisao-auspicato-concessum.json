@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-auspicato-concessum",
+ "rotulo": "Auspicato Concessum (Leão XIII, 1882)",
+ "url": "/biblioteca/igreja-catolica/auspicato-concessum/",
+ "escolhas": [
+  {
+   "id": "auspicato",
+   "titulo": "§ 1, as palavras que dão nome à encíclica, *Auspicato concessum est*: «Por feliz auspício foi concedido» ou «Felizmente foi dado»?",
+   "ref": "§ 1",
+   "contexto": "A encíclica abre: «Auspicato concessum est populo christiano duorum virorum memoriam brevi temporis intervallo recolere», isto é, foi concedido ao povo cristão celebrar, com pouco intervalo, a memória de dois homens (São Bento e São Francisco). *Auspicato* é advérbio: «sob bom presságio», «em boa hora», «felizmente»; logo depois o Papa diz que vê nisso «um benigno desígnio da divina providência». As palavras dão o nome ao documento. Hoje no site: «Por feliz auspício foi concedido ao povo cristão celebrar, com breve intervalo de tempo, a memória de dois homens…».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Por feliz auspício foi concedido», como está",
+     "nota": "Guarda as duas palavras do título e o tom solene; «auspício» é palavra corrente e prepara o «desígnio da providência» que vem em seguida.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Felizmente foi dado»",
+     "nota": "Mais simples e direto, mas soa casual para a abertura de uma encíclica e perde o eco de presságio de *auspicato*."
+    },
+    {
+     "id": "c",
+     "texto": "«Em boa hora foi concedido»",
+     "nota": "Natural em português e sem palavra de sabor antigo; fica mais longe do latim do título."
+    }
+   ]
+  },
+  {
+   "id": "tuere-domum",
+   "titulo": "§ 17, a voz que Francisco ouve em São Damião, *I, labentem tuere domum meam*: «sustenta» ou «repara a minha casa»?",
+   "ref": "§ 17",
+   "contexto": "O Papa lembra que, junto à igreja de São Damião, Francisco ouviu «uma voz mais que humana»: «I, labentem tuere domum meam». *Tuere* é «protege», «sustenta», «guarda»; *labentem* é «que está caindo», «que ameaça ruína». Em português a frase corre na forma das biografias, «Francisco, vai e repara a minha casa, que está em ruínas», mas o Papa a dá com outro verbo, e em seguida conta a visão de Inocêncio III, em que Francisco sustenta nos ombros os muros da Basílica de Latrão. Hoje no site: «_Vai, sustenta a minha casa que está caindo_».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Vai, sustenta a minha casa que está caindo», como está",
+     "nota": "Fiel ao verbo que o Papa escolheu (*tuere*), que liga a voz à visão seguinte, a dos muros sustentados nos ombros.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Vai, repara a minha casa que ameaça ruína»",
+     "nota": "Mais perto da forma conhecida em português, mas «repara» vem das biografias (*vade, repara domum meam*), não do *tuere* desta carta."
+    },
+    {
+     "id": "c",
+     "texto": "«Vai, protege a minha casa que está caindo»",
+     "nota": "Também é sentido de *tuere*, mas «proteger» uma casa que cai fica menos concreto que «sustentar»."
+    }
+   ]
+  }
+ ]
+}

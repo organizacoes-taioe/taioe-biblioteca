@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-editae-saepe",
+ "rotulo": "Editae Saepe (São Pio X, 1910)",
+ "url": "/biblioteca/igreja-catolica/editae-saepe/",
+ "escolhas": [
+  {
+   "id": "instauratio",
+   "titulo": "*Instauratio*, *instaurator*: «restauração», «restaurador» ou «reforma», «reformador»?",
+   "ref": "o documento inteiro; o ponto mais delicado no § 9 («appellarunt instaurationem») e nos §§ 28-33 (a verdadeira e a falsa)",
+   "contexto": "A encíclica gira em torno da palavra: Pio X retoma o seu lema, «restaurar todas as coisas em Cristo» (_instaurare omnia in Christo_, Ef 1,10), diz que os protestantes chamaram à sua revolta _instauratio_ e se disseram «restauradores» da disciplina antiga, e opõe a eles os _veri nominis instauratores_, como São Carlos Borromeu. O latim evita _reformatio_; a versão inglesa do vatican.va põe «reform» e «reformers» em toda parte. Com «restauração», o leitor vê que é a mesma palavra do lema (como na nossa _E supremi_); com «reforma», reconhece de imediato a Reforma protestante e a Reforma católica, mas o elo com o lema se perde. Hoje no site: «restauração», «restauradores dignos desse nome».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«restauração», «restaurador», como está",
+     "nota": "A mesma palavra do lema e da _E supremi_; o jogo do documento (a falsa e a verdadeira restauração) fica visível.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«reforma», «reformador»",
+     "nota": "Mais imediato para quem pensa na Reforma e em Trento; separa o texto do lema «restaurar todas as coisas em Cristo»."
+    }
+   ]
+  },
+  {
+   "id": "exsomnis",
+   "titulo": "*Inimicus homo … haud sane exsomnis* (§ 19): pelo sentido, «sempre desperto», ou ao pé da letra, «de modo nenhum insone»?",
+   "ref": "§ 19 («Utriusque pestis origo eadem…»)",
+   "contexto": "O Papa diz que as duas pestes, a revolta protestante e o modernismo, vêm do mesmo «homem inimigo» que «semeou joio no meio do trigo» (Mt 13,25, onde o inimigo semeia enquanto os homens dormem). O latim das _Acta_ diz que esse inimigo, para a ruína do gênero humano, é _haud sane exsomnis_, literalmente «de modo nenhum sem sono», o que contradiz a imagem: tudo indica que se quis dizer o contrário (o inimigo que não dorme). Não há outra lição para corrigir o texto. Hoje no site: «_o homem inimigo_, sempre desperto para a ruína do gênero humano».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sempre desperto para a ruína do gênero humano», como está",
+     "nota": "Dá o sentido que a frase e a parábola pedem; o latim ao lado mostra a letra, e a nota do tradutor registra o ponto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«nada sonolento quando se trata da ruína do gênero humano»",
+     "nota": "Guarda a forma negativa do latim (_haud_), ainda pelo sentido."
+    },
+    {
+     "id": "c",
+     "texto": "«que de modo nenhum fica sem dormir», ao pé da letra",
+     "nota": "Fiel à letra, mas contraditório; o leitor estranhará."
+    }
+   ]
+  }
+ ]
+}

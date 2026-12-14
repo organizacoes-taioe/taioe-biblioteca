@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-octobri-mense",
+ "rotulo": "Octobri Mense (Leão XIII, 1891)",
+ "url": "/biblioteca/igreja-catolica/octobri-mense/",
+ "escolhas": [
+  {
+   "id": "fere-per-matrem",
+   "titulo": "A frase célebre sobre Maria e as graças (*ita fere, nisi per Matrem, accedere nemo possit ad Christum*): como dizer o *fere*?",
+   "ref": "§ 4",
+   "contexto": "É o trecho que o Denzinger recolhe (DH 3274): nada da graça nos é concedido «senão por Maria», e, assim como ninguém vai ao Pai senão pelo Filho, *ita fere* ninguém vai a Cristo senão pela Mãe. O *fere* («quase») atenua a comparação: a mediação de Maria não é igual à de Cristo. O Magistério temático (eixo 6) já traduziu o trecho com «assim, quase do mesmo modo», e a Biblioteca seguiu essa forma. Hoje no site: «assim como ninguém pode aproximar-se do Pai supremo senão pelo Filho, assim, quase do mesmo modo, ninguém pode aproximar-se de Cristo senão pela Mãe».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«assim, quase do mesmo modo», como está",
+     "nota": "Deixa clara a atenuação e é a forma do Magistério temático: a tradução fica uma só nos dois projetos.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«assim, de certo modo»",
+     "nota": "Mais curto, mas mais vago: perde a ideia de semelhança que o *fere* guarda («quase igual»)."
+    },
+    {
+     "id": "c",
+     "texto": "«assim também, por assim dizer»",
+     "nota": "Soa a figura de linguagem, o que enfraquece mais do que o latim quer; mudaria também o temático."
+    }
+   ]
+  },
+  {
+   "id": "monstra-te",
+   "titulo": "Os versos da *Ave maris stella* citados pelo Papa (*Monstra te esse matrem…*): em verso medido ou em prosa literal?",
+   "ref": "§ 6",
+   "contexto": "O Papa cita, no meio da prosa, uma estrofe do hino *Ave maris stella*: «Monstra te esse matrem, / sumat per te preces / qui pro nobis natus / tulit esse tuus», quatro versos de seis sílabas. Fizemos quatro versos de seis sílabas, conferidos no Versificador, escritos em linha corrida como no documento; para caber na medida, entram «nossa» (mãe) e «o Filho» (teu), que o latim deixa subentendidos. Hoje no site: «Mostra que és nossa mãe, por ti receba as preces o que por nós nascido quis ser o Filho teu».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "em verso de seis sílabas, como está",
+     "nota": "Segue a regra dos hinos (método do Versificador) e se pode cantar na melodia do hino; os dois acréscimos não mudam o sentido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "em prosa literal: «Mostra que és mãe; receba por ti as preces aquele que, nascido por nós, aceitou ser teu»",
+     "nota": "Mais colado ao latim, palavra por palavra, mas perde o verso, e a citação do hino vira frase comum."
+    }
+   ]
+  }
+ ]
+}

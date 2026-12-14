@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-in-praeclara-summorum",
+ "rotulo": "In Praeclara Summorum (Bento XV, 1921)",
+ "url": "/biblioteca/igreja-catolica/in-praeclara-summorum/",
+ "escolhas": [
+  {
+   "id": "falli-nescium",
+   "titulo": "§ 6, Pedro como *iudicem falli nescium*: «juiz infalível» ou «juiz que não pode enganar-se»?",
+   "ref": "§ 6",
+   "contexto": "O Papa resume o que Dante pensa do Papado: chama a Igreja Romana «mãe piedosíssima» e «Esposa do Crucificado», «Petrum autem, traditae a Deo veritatis iudicem falli nescium, cui … ab omnibus sit obedientissime obtemperandum». O latim não usa a palavra técnica *infallibilis*, mas uma perífrase («juiz que não sabe enganar-se»); quem fala é Bento XV, em 1921, depois do Vaticano I, resumindo Dante, que viveu antes da definição. Hoje no site: «e a Pedro, juiz infalível da verdade transmitida por Deus, a quem todos devem obedecer com toda a submissão».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«juiz infalível», como está",
+     "nota": "Claro e curto; o sentido é exatamente esse, e a frase é do Papa, não citação de Dante.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«juiz que não pode enganar-se»",
+     "nota": "Mais perto da perífrase latina e evita pôr o termo do Vaticano I na boca de Dante; mais longo."
+    },
+    {
+     "id": "c",
+     "texto": "«juiz que não erra»",
+     "nota": "Curto e próximo do latim, mas diz um fato e não uma impossibilidade, como *nescium*."
+    }
+   ]
+  },
+  {
+   "id": "omne-punctum",
+   "titulo": "§ 8, a frase de Horácio *omne ferre punctum … miscentes utile dulci*: «levar todos os votos» ou «agradar a todos»?",
+   "ref": "§ 8",
+   "contexto": "O Papa compara Dante aos outros bons poetas: «cum e nostris non pauci numerentur boni poetae qui omne ferre punctum, ut dicitur, videantur, miscentes utile dulci». É o verso da *Arte poética* de Horácio (343), «omne tulit punctum qui miscuit utile dulci»: o *punctum* era o ponto com que se marcava o voto, e a frase quer dizer «ganhou a aprovação de todos». O documento não dá nota. Hoje no site: «não poucos bons poetas que parecem, como se diz, levar todos os votos, misturando o útil ao agradável».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«levar todos os votos», como está",
+     "nota": "Guarda a imagem do voto, que o «como se diz» anuncia como frase feita; «misturando o útil ao agradável» é a forma corrente em português.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«conquistar a aprovação de todos»",
+     "nota": "Mais claro para quem não conhece Horácio, mas perde a imagem do voto."
+    },
+    {
+     "id": "c",
+     "texto": "«levar todos os votos» com nota do tradutor sobre Horácio",
+     "nota": "Explica a frase, mas o Magistério só leva as notas do próprio documento."
+    }
+   ]
+  }
+ ]
+}

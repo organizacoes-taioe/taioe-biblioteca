@@ -835,6 +835,85 @@ DOCS = {
         '28 de novembro de 1786', 1786, 'latim', 'la',
         'Bullarii Romani continuatio, t. VII (Roma, 1845), const. DCXXVIII, p. 671-677', None,
         'https://archive.org/details/BRC-Tomo-07'),
+    'trento-sessao-5': ('Concílio de Trento, Sessão V', 'Sobre o pecado original',
+        'Decretos', 'Concílio de Trento', '17 de junho de 1546', 1546, 'latim', 'la',
+        'Canones et decreta (Roma, 1564), p. 23-25', None,
+        'https://archive.org/details/bub_gb_r8JnbonCTFwC'),
+    'trento-sessao-7': ('Concílio de Trento, Sessão VII', 'Sobre os sacramentos em geral, o batismo e a confirmação',
+        'Decretos', 'Concílio de Trento', '3 de março de 1547', 1547, 'latim', 'la',
+        'Canones et decreta (Roma, 1564), fol. 21r-23r', None,
+        'https://archive.org/details/gri_canonesetdec00coun'),
+    'cum-dudum': ('Cum dudum', 'Os erros atribuídos aos armênios', 'Libelo',
+                  'Bento XII', '1º de agosto de 1341', 1341, 'latim', 'la',
+                  'Raynaldi, Annales ecclesiastici, ed. Theiner, t. 25 (Bar-le-Duc, 1872), ano 1341, nn. 48-69, p. 248-266', None,
+                  'https://archive.org/details/annalesecclesias25barouoft'),
+    'agatao-680': ('Consideranti mihi', 'Carta aos imperadores sobre as duas vontades e as duas operações de Cristo',
+        'Carta dogmática', 'Santo Agatão', '27 de março de 680', 680, 'latim', 'la',
+        'Patrologia Latina, vol. 87 (Paris, 1851), Agatão, ep. 1, col. 1161-1214', None,
+        'https://archive.org/details/patrologiaecursu0087mign'),
+    'fideli-ac-devota': (
+        'Fideli ac devota',
+        'A processão do Espírito Santo do Pai e do Filho, como de um só princípio',
+        'Constituição', 'Concílio de Lyon II', '1274 (publicada em 1º de novembro de 1274)', 1274, 'latim', 'la',
+        'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Liber Sextus I,1, col. 937', None,
+        'https://archive.org/details/BD1141952'),
+    'super-quibusdam': ('Super quibusdam', 'Perguntas ao católicos dos armênios sobre o primado, a fé e os sacramentos', 'Carta',
+                        'Clemente VI', '29 de setembro de 1351', 1351, 'latim', 'la',
+                        'Raynaldi, Annales ecclesiastici, ed. Theiner, t. 25 (Bar-le-Duc, 1872), ano 1351, nn. 2-17, p. 502-509', None,
+                        'https://archive.org/details/annalesecclesias25barouoft'),
+    'grave-nimis': ('Grave Nimis', 'Sobre as acusações de heresia na questão da Conceição da Virgem Maria',
+        'Constituição apostólica', 'Sisto IV', '4 de setembro de 1483', 1483, 'latim', 'la',
+        'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Extravagantes communes III,12,2, col. 1285-1286',
+        None, 'https://archive.org/details/BD1141952'),
+    'cum-postquam': ('Cum Postquam', 'Sobre as indulgências', 'Decretal', 'Leão X',
+        '9 de novembro de 1518', 1518, 'latim', 'la',
+        'Tomus primus omnium operum D. Martini Lutheri (Jena, 1612), fol. 178r-v', None,
+        'https://archive.org/details/bub_gb_f9jqMJXoWd4C'),
+    'summo-iugiter': ('Summo Iugiter Studio', 'Sobre os matrimônios mistos', 'Carta encíclica', 'Gregório XVI',
+        '27 de maio de 1832', 1832, 'latim', 'la', 'vol. 1 (1901), n. CXXXVIII, p. 140-142', None,
+        'https://archive.org/details/actagregoriipapa0001vinc'),
+    'tametsi-futura': ('Tametsi Futura Prospicientibus', 'Sobre Jesus Cristo Redentor', 'Carta encíclica', 'Leão XIII',
+        '1º de novembro de 1900', 1900, 'latim', 'la', 'ASS 33 (1900-1901), p. 273-285',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_01111900_tametsi-futura-prospicientibus.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-33-1900-1-ocr.pdf'),
+    'octobri-mense': ('Octobri Mense', 'Sobre o Rosário', 'Carta encíclica', 'Leão XIII',
+        '22 de setembro de 1891', 1891, 'latim', 'la', 'ASS 24 (1891-1892), p. 193-203',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_22091891_octobri-mense.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-24-1891-92-ocr.pdf'),
+    'dall-alto': ('Dall’alto dell’Apostolico seggio', 'Sobre a maçonaria na Itália', 'Carta encíclica', 'Leão XIII',
+        '15 de outubro de 1890', 1890, 'italiano', 'it', 'ASS 23 (1890-1891), p. 193-206',
+        'https://www.vatican.va/content/leo-xiii/it/encyclicals/documents/hf_l-xiii_enc_18901015_apostolico-seggio.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-23-1890-91-ocr.pdf'),
+    'auspicato-concessum': ('Auspicato Concessum', 'Sobre São Francisco de Assis e a Ordem Terceira', 'Carta encíclica',
+        'Leão XIII', '17 de setembro de 1882', 1882, 'latim', 'la', 'ASS 15 (1882), p. 145-153', None,
+        'https://www.vatican.va/archive/ass/documents/ASS-15-1882-ocr.pdf'),
+    'grande-munus': ('Grande Munus', 'Sobre os santos Cirilo e Metódio', 'Carta encíclica', 'Leão XIII',
+        '30 de setembro de 1880', 1880, 'latim', 'la', 'ASS 13 (1880), p. 145-153',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_30091880_grande-munus.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-13-1880-ocr.pdf'),
+    'communium-rerum': ('Communium Rerum', 'No oitavo centenário da morte de Santo Anselmo', 'Carta encíclica',
+        'São Pio X', '21 de abril de 1909', 1909, 'latim', 'la', 'AAS 1 (1909), p. 333-388', None,
+        'https://archive.org/details/sim_acta-apostolicae-sedis_1909-04-21_1_8'),
+    'editae-saepe': ('Editae Saepe', 'Sobre São Carlos Borromeu', 'Carta encíclica', 'São Pio X',
+        '26 de maio de 1910', 1910, 'latim', 'la', 'AAS 2 (1910), p. 357-380',
+        'https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_26051910_editae-saepe.html',
+        'https://www.vatican.va/archive/aas/documents/AAS-02-1910-ocr.pdf'),
+    # motu proprio; o site da Santa Sé não o tem: base no PDF das AAS (url do texto: None), conferido no microfilme
+    'doctoris-angelici': ('Doctoris Angelici', 'Sobre o estudo da doutrina de Santo Tomás de Aquino nas escolas católicas',
+        'Motu proprio', 'São Pio X', '29 de junho de 1914', 1914, 'latim', 'la', 'AAS 6 (1914), p. 336-341', None,
+        'https://www.vatican.va/archive/aas/documents/AAS-06-1914-ocr.pdf'),
+    'teses-tomistas-1914': ('As vinte e quatro teses tomistas', 'Os princípios maiores de Santo Tomás na filosofia',
+        'Decreto da Sagrada Congregação dos Estudos', 'São Pio X',
+        '27 de julho de 1914', 1914, 'latim', 'la', 'AAS 6 (1914), p. 383-386', None,
+        None),
+    'in-praeclara-summorum': ('In Praeclara Summorum', 'Sobre Dante Alighieri, no sexto centenário da sua morte',
+        'Carta encíclica', 'Bento XV', '30 de abril de 1921', 1921, 'latim', 'la', 'AAS 13 (1921), p. 209-217',
+        'https://www.vatican.va/content/benedict-xv/la/encyclicals/documents/hf_ben-xv_enc_30041921_in-praeclara-summorum.html',
+        'https://www.vatican.va/archive/aas/documents/AAS-13-1921-ocr.pdf'),
+    'rerum-orientalium': ('Rerum Orientalium', 'Sobre a promoção dos estudos orientais', 'Carta encíclica', 'Pio XI',
+        '8 de setembro de 1928', 1928, 'latim', 'la', 'AAS 20 (1928), p. 277-288',
+        'https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19280908_rerum-orientalium.html',
+        'https://www.vatican.va/archive/aas/documents/AAS-20-1928-ocr.pdf'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -904,6 +983,9 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'comissao-biblica-1911': 'De auctore, de tempore compositionis et de historica veritate Evangelii secundum Matthaeum',
     'comissao-biblica-1912': 'Commissio Pontificia de re Biblica',
     'flaviano-448': 'Ἡ ἐν Κωνσταντινουπόλει Σύνοδος (448)',
+    'trento-sessao-5': 'Concilium Tridentinum, Sessio V',
+    'trento-sessao-7': 'Concilium Tridentinum, Sessio VII',
+    'teses-tomistas-1914': 'Theses quaedam, in doctrina S. Thomae Aquinatis contentae, et a philosophiae magistris propositae, adprobantur',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
@@ -2062,6 +2144,116 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
         'achou outra edição em fac-símile para conferir. ',
         [{'nome': 'Bullarii Romani continuatio, t. VII (Roma, 1845), const. DCXXVIII, p. 671-677',
           'url': 'https://archive.org/details/BRC-Tomo-07', 'nota': 'o texto de base, em fac-símile'}]),
+    'trento-sessao-5': (
+        'O texto de base é o latim da edição oficial dos _Canones et decreta_ do Concílio (Roma, Paulo Manúcio, '
+        '1564, p. 23-25), transcrito das imagens do volume e conferido palavra a palavra com a edição de Leipzig '
+        '(Tauchnitz, 1854, que repete a romana de 1834); as palavras, a forma dos nomes e as maiúsculas são as de '
+        '1564, a grafia foi modernizada (_u_ e _v_, _ae_) e a pontuação é a de Leipzig. ',
+        [{'nome': 'Canones, et decreta sacrosancti oecumenici, et generalis Concilii Tridentini (Roma, 1564), p. 23-25',
+          'url': 'https://archive.org/details/bub_gb_r8JnbonCTFwC', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Canones et decreta sacrosancti oecumenici Concilii Tridentini (Leipzig, Tauchnitz, 1854), p. 18-20',
+          'url': 'https://archive.org/details/canonesetdecreta0000coun', 'nota': 'a edição usada na conferência'}]),
+    'trento-sessao-7': (
+        'O texto de base é o latim da edição oficial dos _Canones et decreta_ do Concílio (Roma, Paulo Manúcio, '
+        '1564, fol. 21r-23r), transcrito das imagens do volume e conferido palavra a palavra com a edição de Leipzig '
+        '(Tauchnitz, 1854, que repete a romana de 1834); as palavras, a forma dos nomes e as maiúsculas são as de '
+        '1564, a grafia foi modernizada (_u_ e _v_, _ae_) e a pontuação é a de Leipzig. ',
+        [{'nome': 'Canones et decreta sacrosancti oecumenici et generalis Concilii Tridentini (Roma, 1564), fol. 21r-23r',
+          'url': 'https://archive.org/details/gri_canonesetdec00coun', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Canones et decreta sacrosancti oecumenici Concilii Tridentini (Leipzig, Tauchnitz, 1854), p. 42-45',
+          'url': 'https://archive.org/details/canonesetdecreta0000coun', 'nota': 'a edição usada na conferência'}]),
+    'cum-dudum': (
+        'O texto de base é o latim dos _Annales ecclesiastici_ de Raynaldi, na edição de Theiner (t. 25, Bar-le-Duc, '
+        '1872, ano 1341, nn. 48-69, p. 248-266), que o copia do registro vaticano, transcrito e conferido nas imagens do '
+        'volume (o site da Santa Sé não tem o texto); nos pontos duvidosos, foi conferido com a primeira edição de '
+        'Raynaldi (t. XVI, Roma, 1652) e com as respostas do sínodo armênio de Sis, que repetem os artigos um a um '
+        '(Mansi, t. 25, col. 1185-1270); a grafia foi modernizada. ',
+        [{'nome': 'Raynaldi, Annales ecclesiastici, ed. Theiner, t. 25 (Bar-le-Duc, 1872), ano 1341, nn. 48-69, p. 248-266',
+          'url': 'https://archive.org/details/annalesecclesias25barouoft', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Raynaldi, Annales ecclesiastici, t. XVI (Roma, 1652), ano 1341',
+          'url': 'https://archive.org/details/bub_gb_eZk_yq2zYCUC',
+          'nota': 'a edição usada na conferência'},
+         {'nome': 'J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 25 (Veneza, 1782), col. 1185-1270',
+          'url': 'https://archive.org/details/sacrorumconcilio0025joan',
+          'nota': 'as respostas do sínodo armênio, que citam os artigos; usadas nas emendas'}]),
+    'agatao-680': (
+        'O texto de base é o latim da _Patrologia Latina_ de Migne (vol. 87, Paris, 1851, Agatão, ep. 1, '
+        'col. 1161-1214), que reimprime o texto da coleção de concílios de Mansi, transcrito das imagens do '
+        'volume (o site da Santa Sé não tem o texto) e conferido com a própria coleção de Mansi (t. 11, '
+        'Florença, 1765, col. 233-286, na ação IV de Constantinopla III); as duas edições dão ao lado a versão '
+        'grega lida no concílio, que fica de fora, e a grafia foi modernizada. ',
+        [{'nome': 'Patrologia Latina, vol. 87 (Paris, 1851), col. 1161-1214',
+          'url': 'https://archive.org/details/patrologiaecursu0087mign', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 11 (Florença, 1765; reimpressão de Paris, 1901), col. 233-286',
+          'url': 'https://archive.org/details/sacrorumconcilio0000vari_m7f6', 'nota': 'a edição usada na conferência'}]),
+    'fideli-ac-devota': (
+        'O texto de base é o latim do _Corpus iuris canonici_ na edição de Emil Friedberg (parte II, Leipzig, 1881, '
+        '_Liber Sextus_ I, 1, cap. único, col. 937), transcrito das imagens do volume (o site da Santa Sé não tem o '
+        'texto) e conferido com a coleção de concílios de Mansi (t. 24, Veneza, 1780, col. 81). ',
+        [{'nome': 'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Liber Sextus I, 1, col. 937',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'J. D. Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 24 (Veneza, 1780), col. 81',
+          'url': 'https://archive.org/details/sacrorumconcilio0024joan',
+          'nota': 'a edição usada na conferência'}]),
+    'super-quibusdam': (
+        'O texto de base é o latim dos _Annales ecclesiastici_ de Raynaldi, na edição de Theiner (t. 25, Bar-le-Duc, '
+        '1872, ano 1351, nn. 2-17, p. 502-509), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e '
+        'conferido com a primeira edição de Raynaldi (t. XVI, Roma, 1652); a grafia foi modernizada. ',
+        [{'nome': 'Raynaldi, Annales ecclesiastici, ed. Theiner, t. 25 (Bar-le-Duc, 1872), ano 1351, nn. 2-17, p. 502-509',
+          'url': 'https://archive.org/details/annalesecclesias25barouoft', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Raynaldi, Annales ecclesiastici, t. XVI (Roma, 1652), ano 1351',
+          'url': 'https://archive.org/details/bub_gb_eZk_yq2zYCUC',
+          'nota': 'a edição usada na conferência'}]),
+    'grave-nimis': (
+        'O texto de base é o latim do _Corpus iuris canonici_ na edição de Emil Friedberg (parte II, Leipzig, '
+        '1881, _Extravagantes communes_ III,12,2, col. 1285-1286), lido nas imagens do volume (o site da Santa '
+        'Sé não tem o texto) e conferido com a edição romana do _Corpus_ (Veneza, 1591). O _Corpus_ dá a '
+        'constituição sem a intitulação, mas com o «Nulli ergo» final. ',
+        [{'nome': 'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881; reimpressão de Graz, 1955), '
+                  'Extravagantes communes III,12,2, col. 1285-1286',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Liber sextus decretalium… Extravagantes tum viginti Ioannis XXII tum communes, t. II (Veneza, 1591), '
+                  'p. 227-228',
+          'url': 'https://archive.org/details/cualibersextusde02xxxx', 'nota': 'a edição romana usada na conferência'}]),
+    'cum-postquam': (
+        'O texto de base é o latim da cópia autêntica que o cardeal Caetano mandou fazer em Linz, a 13 de dezembro '
+        'de 1518, impressa no primeiro tomo das obras latinas de Lutero (Jena, 1612, fol. 178r-v) e lida nas imagens '
+        'do volume; o site da Santa Sé não tem o texto, e ele não está no _Bullarium Romanum_ nem nos _Annales_ de '
+        'Raynaldus. Foi conferido com a edição de Erlangen (1865) e com o texto parcial de Kidd (1911). Ficaram de '
+        'fora o instrumento do notário e a carta de Caetano aos bispos, que envolvem a decretal na cópia, e as '
+        'assinaturas. ',
+        [{'nome': 'Tomus primus omnium operum D. Martini Lutheri (Jena, 1612), fol. 178r-v',
+          'url': 'https://archive.org/details/bub_gb_f9jqMJXoWd4C', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'D. Martini Lutheri Opera latina varii argumenti, vol. II (Frankfurt e Erlangen, 1865), p. 429-432',
+          'url': 'https://archive.org/details/operalatinavari06schmgoog', 'nota': 'a edição usada na conferência'},
+         {'nome': 'B. J. Kidd, Documents illustrative of the Continental Reformation (Oxford, 1911), n. 19, p. 39-40',
+          'url': 'https://archive.org/details/docreform00kidd', 'nota': 'os dois parágrafos doutrinais, usados na conferência'}]),
+    'summo-iugiter': (
+        'O texto de base é o latim das _Acta Gregorii Papae XVI_ (vol. 1, Roma, 1901, n. CXXXVIII, p. 140-142), '
+        'lido nas imagens do volume e conferido com a edição de A. de Roskovány (_De matrimoniis mixtis_, t. II, '
+        'Pécs, 1842, n. 168, p. 212-218); o site da Santa Sé só tem o documento em italiano. ',
+        [{'nome': 'Acta Gregorii Papae XVI, vol. 1 (Roma, 1901), n. CXXXVIII, p. 140-142',
+          'url': 'https://archive.org/details/actagregoriipapa0001vinc', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'A. de Roskovány, De matrimoniis mixtis inter catholicos et protestantes, t. II (Pécs, 1842), n. 168, p. 212-218',
+          'url': 'https://archive.org/details/bub_gb_g76NNdGSBTgC',
+          'nota': 'outra edição do século XIX, em fac-símile, usada na conferência'}]),
+    'communium-rerum': (
+        'O texto de base é o latim oficial, publicado nas _Acta Apostolicae Sedis_ (AAS 1 (1909), p. 333-388), '
+        'transcrito das imagens das páginas do volume, onde a metade de baixo de cada página traz uma tradução '
+        'italiana, que fica de fora; o site da Santa Sé não tem a encíclica em latim. Foi conferido com a versão '
+        'digital do volume no site da Santa Sé, que segue outra composição, com algumas emendas. ',
+        [{'nome': 'Acta Apostolicae Sedis, AAS 1 (1909), p. 333-388',
+          'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1909-04-21_1_8',
+          'nota': 'o texto oficial, em fac-símile'},
+         {'nome': 'Acta Apostolicae Sedis, AAS 1 (1909), p. 333-388',
+          'url': 'https://www.vatican.va/archive/aas/documents/AAS-01-1909-ocr.pdf',
+          'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a imagem das páginas)'}]),
+    'teses-tomistas-1914': (
+        'O texto de base é o latim oficial, publicado nas _Acta Apostolicae Sedis_ (vol. 6, 1914, p. 383-386), transcrito '
+        'da imagem das páginas no fac-símile do Internet Archive (o site da Santa Sé não tem o decreto). ',
+        [{'nome': 'Acta Apostolicae Sedis, vol. 6 (1914), p. 383-386',
+          'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1914-08-03_6_11',
+          'nota': 'o texto de base, em fac-símile'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -2394,6 +2586,35 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                            'numeração seguimos nos outros documentos; por isso não há marca à margem.',
     'super-soliditate': 'Os números dos 26 parágrafos (§. 1 a §. 26) são os do próprio breve; o resto do texto não é '
                         'numerado. As notas à margem do editor do _Bullarium_ ficaram de fora.',
+    'trento-sessao-5': ('Os números à margem (1 a 5) são os dos cânones na edição de Leipzig, pelos quais se citam; '
+                        'na de 1564 os cânones não têm número. O proêmio e a declaração final sobre a Virgem Maria '
+                        'não têm número. O cânon 5, que nas edições é um parágrafo só, vai dividido em três.'),
+    'trento-sessao-7': ('Os cânones (I a XIII sobre os sacramentos em geral, I a XIV sobre o batismo e I a III sobre a '
+                        'confirmação) têm a numeração do próprio decreto, e é por ela que se cita; por isso não há '
+                        'marca à margem.'),
+    'cum-dudum': 'Os números dos 117 artigos (I a CXVII) são os do próprio libelo; o proêmio não é numerado, e por '
+                 'isso não há marca à margem (os nn. 48 a 69 de Raynaldi são do historiador).',
+    'agatao-680': 'A carta não tem numeração, e as edições a citam pelas colunas; por isso não há marca à margem. '
+                  'Os parágrafos longos das edições foram divididos em mais blocos, nos pontos em que o assunto muda; '
+                  'os títulos dos testemunhos dos Padres são os do original.',
+    'fideli-ac-devota': 'A constituição não tem numeração, e é um só parágrafo, dividido aqui em três blocos; por '
+                        'isso não há marca à margem.',
+    'super-quibusdam': 'A carta não numera os parágrafos, e o site da Santa Sé não a tem. A pequena marca à margem '
+                       '(2 a 17) dá os números dos _Annales_ de Raynaldi, ano 1351, que é como a carta se cita (o n. 1 '
+                       'é a introdução do historiador); dentro de cada número, os parágrafos são os da edição.',
+    'grave-nimis': 'A constituição não numera os parágrafos, e o site do Vaticano não a tem; por isso não há '
+                   'marca à margem. No _Corpus_ o texto corre num parágrafo só: a divisão em parágrafos e a data em '
+                   'bloco próprio são nossas.',
+    'cum-postquam': 'A decretal não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca à '
+                    'margem. Os parágrafos são os da edição de Jena, com a data em bloco próprio.',
+    'summo-iugiter': 'A carta não numera os parágrafos, e o site do Vaticano não a tem em latim nem em inglês; por '
+                     'isso não há marca à margem.',
+    'doctoris-angelici': ('O documento não numera os parágrafos, e o site do Vaticano não o tem em nenhuma língua; por '
+                          'isso não há marca à margem.'),
+    'teses-tomistas-1914': 'Os números das vinte e quatro teses (I a XXIV) são os do próprio decreto; o resto do texto não é '
+                           'numerado, e por isso não há marca à margem.',
+    'rerum-orientalium': 'O documento não numera os parágrafos nem tem títulos de seção, e o site do Vaticano não o tem '
+                          'em inglês, cuja numeração seguimos nos outros documentos; por isso não há marca à margem.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -3521,6 +3742,157 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                         'com os Padres e os concílios: o primado é de direito divino, o bispo recebe a sua porção do '
                         'rebanho por ordenação da Igreja, e o sucessor de Pedro tem todo o rebanho de Cristo. Condena o '
                         'livro em todas as línguas e proíbe lê-lo, retê-lo ou imprimi-lo.',
+    'trento-sessao-5': ('Decreto sobre o pecado original, aprovado na Sessão V do Concílio de Trento, celebrada em 17 '
+                        'de junho de 1546, no pontificado de Paulo III. Em cinco cânones com anátema, o Concílio '
+                        'ensina que Adão, ao pecar, perdeu a santidade e a justiça em que fora constituído, para si '
+                        'e para nós; que o seu pecado passa a todos por propagação, e não por imitação, e só se tira '
+                        'pelo mérito de Cristo, aplicado no batismo; que as crianças devem ser batizadas para a '
+                        'remissão dos pecados; e que o batismo tira tudo o que é propriamente pecado, ficando nos '
+                        'batizados a concupiscência, que vem do pecado e inclina a ele, mas não é pecado. No fim, '
+                        'declara que não quer incluir no decreto a Virgem Maria e renova as constituições de Sisto '
+                        'IV. O decreto de reforma da mesma sessão, sobre a leitura da Escritura e a pregação, ficou '
+                        'de fora.'),
+    'trento-sessao-7': ('Decreto sobre os sacramentos, aprovado na Sessão VII do Concílio de Trento, celebrada em 3 de '
+                        'março de 1547, no pontificado de Paulo III. Depois da justificação, o Concílio passa aos '
+                        'sacramentos, pelos quais a justiça começa, cresce ou se recupera. Não há capítulos de '
+                        'doutrina, só cânones com anátema: treze sobre os sacramentos em geral (são sete, todos '
+                        'instituídos por Cristo, necessários à salvação, e dão a graça que significam; três imprimem '
+                        'caráter; o ministro precisa da intenção de fazer o que faz a Igreja, e o seu pecado não '
+                        'impede o sacramento), catorze sobre o batismo e três sobre a confirmação. O decreto de '
+                        'reforma da mesma sessão, sobre os bispos e os benefícios, ficou de fora.'),
+    'cum-dudum': 'Libelo de Bento XII, enviado em agosto de 1341 com as cartas de 1º de agosto ao rei Leão da '
+                 'Armênia Menor e ao católicos (o patriarca) dos armênios. O rei pedira ajuda contra os sarracenos, e '
+                 'o Papa respondeu que antes era preciso tirar os erros que corriam entre os armênios. Para saber se '
+                 'eram verdade, ouvira sob juramento armênios e latinos que tinham vivido na Armênia e mandara '
+                 'traduzir livros armênios; o libelo reúne o que se apurou, em 117 artigos: a processão do Espírito '
+                 'Santo, uma só natureza em Cristo, a negação do pecado original, a sorte das almas antes do juízo e a '
+                 'visão de Deus, o purgatório, os sacramentos (sobretudo o batismo, o crisma e a eucaristia), o '
+                 'primado do Papa e a simonia. O Papa pedia que um concílio armênio examinasse e condenasse esses '
+                 'erros. Os armênios responderam no sínodo de Sis (1344 ou 1345), artigo por artigo, negando a '
+                 'maior parte deles. O texto expõe o que se atribuía aos armênios, e não o que a Igreja ensina; nem '
+                 'tudo era doutrina comum entre eles.',
+    'agatao-680': ('Carta dogmática de Santo Agatão aos imperadores Constantino IV, Heráclio e Tibério, de 27 de '
+                   'março de 680, enviada com os legados ao concílio que o imperador convocara e lida na ação IV de '
+                   'Constantinopla III, o sexto concílio ecumênico, em 15 de novembro de 680. O Papa expõe a fé da '
+                   'Igreja de Roma: na Trindade, uma só natureza e por isso uma só vontade e operação; em Cristo, '
+                   'duas naturezas e por isso duas vontades e duas operações naturais, a divina e a humana, pois a '
+                   'vontade é da natureza, e não da pessoa. Afirma que a Igreja apostólica, pela promessa de Cristo a '
+                   'Pedro, nunca se desviou da verdade; prova a doutrina pela Escritura e por testemunhos dos Padres '
+                   'gregos e latinos; mostra, com trechos de Apolinário, Severo, Nestório e Teodósio, de onde vem a '
+                   'doutrina de uma só vontade, e as contradições de Ciro, Teodoro de Faran, Sérgio, Pirro, Paulo e '
+                   'Pedro; e pede ao imperador liberdade de palavra no concílio. Os Padres a aclamaram dizendo que '
+                   'Pedro falava por Agatão, e a definição de 681 a segue de perto.'),
+    'fideli-ac-devota': 'Constituição do Concílio de Lyon II, o décimo quarto concílio ecumênico, reunido por Gregório X '
+        'em 1274 para a união com os gregos, publicada pelo Papa com as outras constituições do concílio em 1º de '
+        'novembro de 1274 e posta depois na abertura do _Liber Sextus_ das Decretais (1298). Confessa que o Espírito '
+        'Santo procede eternamente do Pai e do Filho, não como de dois princípios, mas como de um só, e por uma única '
+        'espiração; diz que esta é a fé da Igreja Romana e a sentença dos Padres latinos e gregos; e condena quem negar '
+        'que o Espírito procede do Pai e do Filho, ou disser que procede deles como de dois princípios.',
+    'super-quibusdam': 'Carta de Clemente VI a Mekhitar, chamado em latim Consolador, católicos (patriarca) dos '
+                       'armênios, de 29 de setembro de 1351 (Villeneuve, junto de Avinhão). O papa recebera, pelos seus '
+                       'legados, as respostas do católicos e da Igreja da Armênia Menor sobre a fé, e não conseguia '
+                       'saber por elas o que de fato criam. Por isso volta a cada capítulo com perguntas diretas: a '
+                       'Igreja Romana, única católica, e a salvação dentro dela; o poder pleno de Pedro e dos seus '
+                       'sucessores, que ninguém julga e que põe fim às dúvidas de fé; o Espírito Santo, que procede '
+                       'também do Filho; as duas naturezas de Cristo; o pecado original; a visão de Deus logo depois da '
+                       'morte e o purgatório; o batismo, a confirmação, a eucaristia, a extrema-unção e o matrimônio; o '
+                       'jejum, o calendário e os santos. Pede ainda que explique por que tirou dezesseis capítulos de '
+                       'uma lista de cinquenta e três, e que confirme as respostas sob juramento.',
+    'grave-nimis': 'Constituição de Sisto IV, de 4 de setembro de 1483, contra os pregadores que, nos sermões e em '
+                   'livros, chamavam hereges ou pecadores os que defendiam que a Virgem Maria foi concebida sem a '
+                   'mancha do pecado original, e pecadores os que celebravam o ofício da sua Conceição. O Papa '
+                   'reprova essas afirmações e pune com excomunhão quem as repetir; e pune do mesmo modo quem '
+                   'acusar de heresia ou de pecado mortal a opinião contrária, porque a questão ainda não fora '
+                   'decidida pela Sé Apostólica. O Concílio de Trento renovou a constituição em 1546. Não define a '
+                   'doutrina: proíbe que um lado condene o outro.',
+    'cum-postquam': 'Decretal de Leão X, de 9 de novembro de 1518, ao cardeal Tomás de Vio, dito Caetano, seu legado '
+                    'na Alemanha, sobre as indulgências. Um ano depois das teses de Lutero, e semanas depois de Caetano '
+                    'o ter ouvido em Augsburgo, o Papa declara o que a Igreja Romana ensina: o Romano Pontífice, pelo '
+                    'poder das chaves, pode conceder indulgências tiradas da superabundância dos méritos de Cristo e '
+                    'dos santos, aos vivos por modo de absolvição e aos defuntos por modo de sufrágio, e elas livram '
+                    'da pena temporal devida pelos pecados tanto quanto valem. Manda que todos o tenham e o preguem, '
+                    'sob pena de excomunhão, e que os bispos da Alemanha publiquem a decretal nas suas igrejas. '
+                    'Caetano a fez publicar em Linz, em dezembro de 1518.',
+    'summo-iugiter': ('Carta encíclica de Gregório XVI aos arcebispos e bispos da Baviera, de 27 de maio de 1832, '
+                      'sobre os matrimônios mistos. Contra os que, na Baviera, defendiam a plena liberdade desses '
+                      'casamentos e chegavam a negar que fora da Igreja não há salvação, o Papa lembra essa doutrina '
+                      'com Santo Inácio, Santo Agostinho, São Gregório Magno e o IV Concílio de Latrão; manda instruir '
+                      'os fiéis sobre os perigos dessas uniões e exigir, quando houver causa grave, a dispensa da Igreja '
+                      'e as cauções para a fé do cônjuge católico e a educação católica dos filhos; proíbe aos párocos '
+                      'assistir a esses casamentos, fazer os proclamas ou dar as cartas dimissórias sem essas condições; e declara '
+                      'nulo o casamento com quem tem ainda vivo o cônjuge de quem se divorciou, salvo se o primeiro '
+                      'casamento for declarado nulo em juízo eclesiástico.'),
+    'tametsi-futura': ('Carta encíclica de Leão XIII, de 1º de novembro de 1900, no fim do Ano Santo e às portas do '
+                       'novo século, sobre Jesus Cristo Redentor. O Papa lembra o que a redenção fez pelo gênero '
+                       'humano e mostra que Cristo continua a ser, para cada homem e para os Estados, o caminho, a '
+                       'verdade e a vida: o caminho, pela sua lei, que se recebe da Igreja; a verdade, pelo seu '
+                       'magistério, a que a razão deve submeter-se; a vida, pela graça e pela fé, sem as quais a '
+                       'moral e a sociedade se desfazem. No fim, pede aos bispos que façam conhecer Cristo, porque '
+                       'a multidão já ouviu falar bastante dos direitos do homem e precisa ouvir falar dos '
+                       'direitos de Deus.'),
+    'octobri-mense': 'Carta encíclica de Leão XIII a todos os Ordinários, de 22 de setembro de 1891, a terceira do '
+                      'Papa sobre o Rosário: diante dos males do tempo, ele pede de novo a oração pública e '
+                      'perseverante, mostra pelo exemplo da Igreja nascente e de Cristo no Getsêmani a força da '
+                      'oração, ensina que Deus quis dar todas as graças por Maria, como quis que o Filho se '
+                      'encarnasse com o consentimento dela, e recomenda o Rosário, que medita os mistérios de Jesus '
+                      'e da Mãe. Responde aos que deixam de rezar porque não veem o fruto, junta à oração a '
+                      'penitência e pede que o mês de outubro seja dedicado ao Rosário, com as indulgências já '
+                      'concedidas.',
+    'auspicato-concessum': 'Carta encíclica de Leão XIII, de 17 de setembro de 1882, no sétimo centenário do nascimento de '
+                           'São Francisco de Assis. O Papa, ele mesmo terciário franciscano, recorda a vida do santo, a '
+                           'pobreza, a caridade e os estigmas, e o bem que a sua Ordem Terceira, aberta a leigos de toda '
+                           'condição, fez à Europa e à Itália; vê no seu tempo males semelhantes aos do século XII, e '
+                           'exorta os bispos a dar a conhecer a Ordem Terceira e os cristãos a entrar nela.',
+    'grande-munus': 'Carta encíclica de Leão XIII, de 30 de setembro de 1880, sobre os santos Cirilo e Metódio, os '
+                    'irmãos de Tessalônica que levaram o Evangelho aos povos eslavos no século IX: o Papa conta a vida '
+                    'e a missão deles, lembra que essa missão foi aprovada pelos Papas, que em Roma os ouviram, os '
+                    'fizeram Bispos e permitiram a língua eslava na liturgia, recorda o cuidado dos seus Predecessores '
+                    'com os eslavos e estende a festa dos dois santos, no dia 5 de julho, à Igreja inteira.',
+    'communium-rerum': ('Carta encíclica de São Pio X, de 21 de abril de 1909, festa de Santo Anselmo, no oitavo '
+                        'centenário da sua morte. O Papa agradece as provas de união com a Sé Apostólica, apresenta '
+                        'Anselmo como modelo de santidade e de doutrina e como defensor da liberdade da Igreja contra '
+                        'os príncipes, denuncia a guerra movida à Igreja de fora e a de dentro, o modernismo, e '
+                        'propõe o método de Anselmo, a fé que procura entender, como caminho entre o racionalismo '
+                        'e o medo da razão.'),
+    'dall-alto': ('Carta encíclica de Leão XIII aos bispos, ao clero e ao povo da Itália, de 15 de outubro de 1890, '
+                  'escrita em italiano, sobre a guerra que a maçonaria movia à religião no novo Reino da Itália. O '
+                  'Papa recapitula os fatos: a queda do poder temporal dos Papas, a supressão das Ordens religiosas, '
+                  'o serviço militar dos clérigos, as leis sobre os bens da Igreja e as obras pias, o código penal de '
+                  '1889 e a escola sem religião, tudo segundo o programa das seitas. Protesta contra isso, pede aos '
+                  'bispos que instruam o povo sobre o perigo que corre a fé e aos católicos que a defendam unidos; e '
+                  'mostra que essa guerra também faz mal à Itália, na moral pública, diante do socialismo e na '
+                  'política, enquanto a liberdade da Igreja lhe daria paz e grandeza.'),
+    'editae-saepe': ('Carta encíclica de São Pio X, de 26 de maio de 1910, no terceiro centenário da canonização de '
+                     'São Carlos Borromeu, arcebispo de Milão: o santo como modelo do verdadeiro restaurador da Igreja, '
+                     'contra os falsos reformadores do século XVI e os modernistas de agora, e os meios que ele usou: '
+                     'a defesa da fé, o ensino da doutrina cristã, a pregação, os sacramentos e a obediência à Sé '
+                     'Apostólica.'),
+    'doctoris-angelici': ('Motu proprio de São Pio X, de 29 de junho de 1914, dado para a Itália e as ilhas adjacentes, '
+                          'sobre o estudo de Santo Tomás de Aquino nas escolas católicas. Em 1910, na _Sacrorum '
+                          'antistitum_, o Papa mandara seguir «sobretudo» a filosofia de Santo Tomás; como alguns '
+                          'entenderam que podiam seguir qualquer escolástico, mesmo contra os princípios dele, o '
+                          'documento declara que esses princípios são o fundamento da ciência das coisas naturais e '
+                          'divinas, e manda que nas faculdades de teologia a _Suma Teológica_ seja o texto das aulas, '
+                          'explicada em latim. Menos de um mês depois, a Congregação dos Estudos aprovou as 24 teses '
+                          'tomistas, que aplicam este documento; Pio X morreu em 20 de agosto.'),
+    'teses-tomistas-1914': 'Decreto da Sagrada Congregação dos Estudos, de 27 de julho de 1914, dado por mandato de São Pio X '
+                           'um mês depois do motu proprio _Doctoris Angelici_: mestres de filosofia de vários institutos '
+                           'propuseram vinte e quatro teses, e a Congregação responde que elas contêm os princípios e as '
+                           'sentenças maiores de Santo Tomás. As teses vão do ato e da potência à essência e ao ser, à '
+                           'matéria e à forma, à alma e ao conhecimento, e terminam nas provas da existência de Deus e na '
+                           'criação.',
+    'in-praeclara-summorum': 'Carta encíclica de Bento XV, de 30 de abril de 1921, aos professores e alunos das letras '
+                             'do mundo católico, no sexto centenário da morte de Dante Alighieri. O Papa mostra o '
+                             'poeta como filho fiel da Igreja, discípulo de Santo Tomás, que pôs na _Divina Comédia_ a '
+                             'doutrina católica inteira; recorda a sua reverência pela Escritura, pela Igreja e pelo '
+                             'Papa, explica as palavras duras contra os Papas do seu tempo, e pede que as escolas o '
+                             'leiam como poeta cristão, sem tirar a religião do ensino.',
+    'rerum-orientalium': ('Carta encíclica de Pio XI, de 8 de setembro de 1928, sobre a promoção dos estudos orientais. '
+                          'O Papa lembra o que os seus predecessores fizeram, desde a Idade Média, para conhecer melhor '
+                          'os cristãos do Oriente, conta como deu ao Pontifício Instituto Oriental, fundado por Bento XV, '
+                          'uma sede própria e a direção da Companhia de Jesus, e pede aos bispos que ao menos um '
+                          'professor de cada seminário ensine as coisas orientais, para preparar a volta dos orientais '
+                          'separados à unidade da Igreja.'),
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -3528,7 +3900,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -4285,6 +4657,117 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'super-soliditate': 'Dois erros evidentes de impressão foram corrigidos (_Pontifex_ por _Pontifices_, na citação de '
                         'Trento, e _Quae sumus_ por _Quaesumus_, na carta de Avito); nenhum muda o sentido. O breve não '
                         'tem notas de rodapé.',
+    'trento-sessao-5': ('A edição de 1564 não tem erro de impressão neste decreto. Onde as duas edições divergem, '
+                        'ficou a de 1564, sem mudança de sentido: no cânon 3, _propagatione, non imitatione_, onde a '
+                        'de Leipzig tem _et propagatione_; no 4, _etiam si_ e _in semet ipsis_ (_etiamsi_, '
+                        '_in semetipsis_); e no fim, _Xysti Papae Quarti_, onde a de Leipzig tem _Sixti Papae IV_. '
+                        'As notas da edição de Leipzig, que são do editor, ficaram de fora.'),
+    'trento-sessao-7': ('Um erro de impressão de 1564 foi corrigido pela edição de Leipzig: _Batizandum_ por '
+                        '_baptizandum_ (batismo, cân. XII). Onde as duas edições divergem, ficou a de 1564, sem '
+                        'mudança de sentido: por exemplo, _caerimoniae_ (Leipzig: _ceremoniae_), _spiritale_ '
+                        '(_spirituale_, cân. IX) e _sollenni_ (_solemni_, cân. XIII). As notas da edição de Leipzig, '
+                        'que são do editor, ficaram de fora.'),
+    'cum-dudum': 'Corrigiram-se os erros evidentes do impresso (por exemplo _pannis_ por _panis_, _sit_ por _si_, _Item_ '
+                 'por _Idem_ e, no art. LXXVIII, o segundo _Quarto_, que é _Quinto_), e as palavras que o editor supriu '
+                 'entre parênteses entram sem eles. Oito lições foram emendadas pelo texto dos artigos citado nas '
+                 'respostas armênias (Mansi). Duas mudam o sentido: no art. LVIII, os _adultos_ (_adulti_), e não «por '
+                 'fim» (_ad ultimum_), é que se batizam para a remissão dos pecados; e, no art. CXVII, «são pouquíssimos '
+                 'os homens» (_paucissimi sunt homines_) que sustentam a fé romana, onde Raynaldi tem uma lição sem '
+                 'sentido (_purissimi singuli_). As outras: _multum perfectorum_ (art. VIII), _ut_ (art. XLIV), _pueri_ '
+                 '(art. LVIII), _foco_ (art. LXXXVIII), _conferuntur_ (art. XCII) e _pro die_ (art. XXIII). Ficaram de '
+                 'fora as cartas que acompanhavam o libelo, os comentários de Raynaldi e uma glosa dele no art. LXXVI.',
+    'agatao-680': 'Três erros evidentes das duas edições foram corrigidos: _voluntariam_ por _voluntarium_ (a '
+                  'obediência «voluntária»), _unitarum_ por _unitatum_ («cada uma das naturezas unidas») e '
+                  '_divinitus_ por _divinite_ («embora de modo divino»), esta como as próprias edições propõem à '
+                  'margem. As variantes de Hardouin entre colchetes, as suas notas e as remissões bíblicas que o '
+                  'impresso põe entre parênteses ficaram de fora.',
+    'fideli-ac-devota': 'Não houve correção no texto de Friedberg. Onde Mansi diverge ficou Friedberg, sem mudança de '
+                        'sentido: por exemplo, Mansi não tem o «hoc» de «hoc sacro approbante concilio» («com a '
+                        'aprovação deste sagrado concílio»).',
+    'super-quibusdam': 'A transcrição foi conferida com as imagens de todas as páginas. Ficaram corrigidos alguns '
+                       'erros de impressão de Theiner (_si_ por _sit_, duas vezes; _recepiant_; _consilii_ por '
+                       '_concilii_; _comprehensos_ por _comprehensas_ e um _et_ que falta, como na edição de Roma). '
+                       'No n. 7, ficou a emenda que Theiner põe entre parênteses (_correspondens_, _mox_), que dá o '
+                       'sentido pedido pelo resto da carta. Ficaram de fora o comentário que Raynaldi intercala no n. 15 '
+                       'e as notas dele e de Mansi. O texto diz que o católicos tirou dezesseis capítulos, mas a lista '
+                       'tem catorze, nas duas edições.',
+    'grave-nimis': 'Não houve correção no texto de Friedberg; as diferenças da edição de Veneza são só de grafia '
+                   'e de pontuação.',
+    'cum-postquam': 'Três lições foram corrigidas; uma completa o sentido: o poder das chaves, «às quais cabe abrir o '
+                    'reino dos céus» (_aperire regnum coelorum_), como no Denzinger, onde as três edições têm só '
+                    '_aperire_, sem objeto. As outras duas (_assererent_ por _asserent_ e _rationabilibus_ por '
+                    '_rationalibus_) seguem a edição de Erlangen ou a de Kidd e não mudam o sentido.',
+    'summo-iugiter': ('O texto foi lido na imagem das páginas e conferido com a edição de Roskovány; corrigimos um '
+                      'erro do impresso, _averrucentur_ por _averruncentur_ («sejam afastados»), que está certo em '
+                      'Roskovány, sem mudança de sentido. As _Acta_ dão o documento como _Epistola encyclica_; '
+                      'Roskovány e o site da Santa Sé o chamam breve.'),
+    'tametsi-futura': ('A transcrição do site vem de um reconhecimento de texto das _Acta_ e tem uns trinta erros; '
+                       'todos foram corrigidos pela imagem das páginas. As referências, que o site põe entre '
+                       'parênteses no corpo do texto, voltaram a ser notas, como nas _Acta_, numeradas em sequência, '
+                       'e os parágrafos são os das _Acta_. Duas correções mudam o sentido: nos §§ 1 e 4, «males» '
+                       '(_malorum_), onde o site tem «antepassados» (_maiorum_).'),
+    'octobri-mense': 'A transcrição do site foi corrigida pelo fac-símile em uns vinte erros de leitura, alguns de '
+                      'sentido: _conflata_ (o site tem _connata_), _liberrima consensio_ (_Uberrima_), _a moriente Filio_ '
+                      '(_a monente_), _afflictosque_, _exhiberentur_, _reficit_ (_reiicit_), _polliceamur_ (_polliceantur_). '
+                      'Três erros do próprio impresso foram emendados: _videantur_ por _videatur_ (§ 2), _animos_ por '
+                      '_animus_ (§ 10) e _sanctificationem_ por _santificationem_; e, nas notas, Lc XXII, 43 por XIII, 5 e '
+                      '2Cor VII, 1 por «Corinth, VII, I». As referências, que o site põe entre parênteses no texto, '
+                      'voltaram a ser notas, como nas _Acta_, numeradas em sequência.',
+    'dall-alto': ('O texto do site vem de outra edição: além de modernizar a grafia, que ficou a dele, divide os '
+                  'parágrafos das _Acta_ onde elas têm travessão, tira os itálicos das citações e muda umas quinze '
+                  'palavras; seguimos as _Acta_ nos parágrafos, nos travessões, nos itálicos e nas palavras. A frase de '
+                  'São Gregório Magno (§ 1) está em latim nas _Acta_, e o site a dá em italiano; ficou o latim. As _Acta_ '
+                  'trazem «della Frammassoneria» (§ 5), e o site, «dalla»: ficou «dalla», que dá o sentido da frase.'),
+    'auspicato-concessum': 'O texto foi lido na imagem do fac-símile e comparado com o '
+                           'reconhecimento de texto do volume. As notas, que nas _Acta_ recomeçam em cada página, seguem '
+                           'aqui em sequência. Os erros do impresso foram corrigidos: _suaviter_ (com letras quebradas), '
+                           '_pauperculi_ por _paurpeculi_ e _seditiones_ por _sedictiones_, sem mudança de sentido; e, no '
+                           '§ 22, o erro dos albigenses que «tinha perturbado» o Estado (_perturbarat_, em par com '
+                           '_munierat_; o impresso tem _perturbaret_).',
+    'grande-munus': 'A transcrição do site vem do reconhecimento de texto das _Acta_ e traz uns vinte erros, '
+                    'corrigidos pelo fac-símile; dois erros do próprio impresso (_effussa_, _asservarant_) foram '
+                    'corrigidos pela gramática. Algumas correções mudam o sentido: os irmãos «progrediram» '
+                    '(_profecerunt_, não _proiecerunt_); Metódio repreende o príncipe «que faltava ao dever» (_officium '
+                    'deserentem_); os povos «levados» aos ritos cristãos (_traductis_); os Papas nunca permitiram que '
+                    '«se sentisse falta» da sua bondade (_desideraretur_); os bósnios «enganados pelo contágio» '
+                    '(_deceptos contagiis_); os Papas que procuraram «arrancar» o erro (_evellere_, não _evehere_).',
+    'communium-rerum': 'O reconhecimento de texto das imagens tem dezenas de erros de letra, resolvidos na página '
+                       'impressa. Do próprio impresso foram corrigidos catorze erros evidentes, todos já emendados '
+                       'na versão digital do site da Santa Sé; dois mudam o sentido: no § 16, a doutrina «sólida» '
+                       '(_solida_), onde o impresso tem _solita_; e no § 31, a época inclinada a este mau «costume» '
+                       '(_morem_), onde o impresso tem _amorem_. As outras emendas dessa versão, que acrescentam '
+                       'palavras, não foram adotadas. As notas, que no impresso recomeçam a cada página, vão '
+                       'numeradas em sequência.',
+    'editae-saepe': ('A transcrição do site vem de um reconhecimento de texto das _Acta_ e tem uns trinta erros, '
+                     'corrigidos pelo fac-símile; perdeu também uma linha inteira da citação de Paulo V (§ 4), aqui '
+                     'reposta. Algumas correções mudam o sentido: no § 9, a sociedade «precipitando-se» (_ruens_) para '
+                     'o pior, onde o site tem _mens_; no § 15, o restaurador «não fingido» (_fictus_), onde tem '
+                     '_rictus_; no § 19, a peste antiga «açulava» (_concitabat_) os partidos, onde tem _constabat_; no '
+                     '§ 29, os verdadeiros restauradores «alimentam» (_alunt_) a fé e a santidade, onde tem _aiunt_; e no '
+                     '§ 37, quem usa bem das coisas «há de ordená-las» (_conferet_) ao bem das almas, onde tem _conteret_. '
+                     'Nas _Acta_ só se corrigiu _Consilio_ por _Concilio_ (§ 12). As notas, que nas _Acta_ recomeçam a '
+                     'cada página e no site estão deslocadas a partir da 46, seguem o impresso, numeradas em sequência; '
+                     'os parágrafos e os itálicos também são os das _Acta_.'),
+    'doctoris-angelici': ('O texto das _Acta_ não tem erro que mude o sentido; a versão digital do site, sim (uns vinte '
+                          'erros de leitura, como _affirmant_ por _affirmarit_ e _induceret_ por _indiceret_), e foi '
+                          'corrigida pelo fac-símile. Nas notas, que nas _Acta_ recomeçam a cada página e aqui vão '
+                          'numeradas em sequência, só se acrescentou um ponto que faltava («a. I»).'),
+    'teses-tomistas-1914': 'Duas correções de pontuação: na tese XI, o ponto depois de «non potest» virou vírgula (a frase '
+                           'seguinte, em minúscula e sem verbo, completa «distinção numérica»), e na tese XIX faltava o '
+                           'ponto final. Nenhuma muda o sentido.',
+    'in-praeclara-summorum': ('O texto do site foi conferido com as _Acta_ no fac-símile do Internet Archive (o PDF do '
+                              'site da Santa Sé é só o texto da leitura automática, recomposto). Os erros de '
+                              'digitalização do site, uns sessenta, foram corrigidos pelas _Acta_, e também a saudação, '
+                              'que o site dirige aos «Veneráveis Irmãos» e as _Acta_ aos «Diletos filhos». Alguns mudam '
+                              'o sentido: no § 3, «dirigir-Nos» (_alloqui_) a todos vós, onde o site tem _alioqui_; no '
+                              '§ 4, Dante «no exílio» (_exul_), onde tem _exui_; e no § 11, «amai e estimai» (_carum '
+                              'habete_) este Poeta, onde tem _earum habete_. O documento não cita versos da _Comédia_: '
+                              'as palavras de Dante vêm das suas obras em latim ou, a do _Convívio_, já em latim.'),
+    'rerum-orientalium': ('Os erros de digitalização do site (uns cinquenta) foram corrigidos pelo fac-símile das '
+                          '_Acta_; dois mudam o sentido: «desde o começo do Nosso Pontificado» (_ab inito_, onde o site '
+                          'tinha _ab finito_) e a carta de 1922 (_MCMXXII_, que o site tinha ilegível). Um erro do '
+                          'próprio impresso foi corrigido: na citação de Lc 14,17, _ut venirent_ («que viessem») no '
+                          'lugar de _ut venireni_.'),
 }
 
 
@@ -4351,6 +4834,9 @@ FACSIMILE = {
     'singulari-nos': 'https://archive.org/details/actagregoriipapa0001vinc',
     'providas-romanorum': 'https://archive.org/details/bub_gb_utWTk6mywSIC',
     'quod-aliquantum': 'https://archive.org/details/10543872bsb',
+    'trento-sessao-4': 'https://archive.org/details/bub_gb_r8JnbonCTFwC',
+    'trento-sessao-6': 'https://archive.org/details/gri_canonesetdec00coun',
+    'trento-sessao-13': 'https://archive.org/details/bub_gb_r8JnbonCTFwC',
     'trento-sessao-14': 'https://archive.org/details/canonesetdecreta0000coun',
     'trento-sessao-21': 'https://archive.org/details/canonesetdecreta0000coun',
     'trento-sessao-23': 'https://archive.org/details/bub_gb_r8JnbonCTFwC',
@@ -4449,6 +4935,26 @@ FACSIMILE = {
     'ubi-primum-1824': 'https://archive.org/details/bub_gb_LyRTtyaBPxoC',
     'traditi-humilitati': 'https://archive.org/details/bub_gb_HesOxVqHSV4C',
     'super-soliditate': 'https://archive.org/details/BRC-Tomo-07',
+    'trento-sessao-5': 'https://archive.org/details/bub_gb_r8JnbonCTFwC',
+    'trento-sessao-7': 'https://archive.org/details/gri_canonesetdec00coun',
+    'cum-dudum': 'https://archive.org/details/annalesecclesias25barouoft',
+    'agatao-680': 'https://archive.org/details/patrologiaecursu0087mign',
+    'fideli-ac-devota': 'https://archive.org/details/BD1141952',
+    'super-quibusdam': 'https://archive.org/details/annalesecclesias25barouoft',
+    'grave-nimis': 'https://archive.org/details/BD1141952',
+    'cum-postquam': 'https://archive.org/details/bub_gb_f9jqMJXoWd4C',
+    'summo-iugiter': 'https://archive.org/details/actagregoriipapa0001vinc',
+    'tametsi-futura': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1900-1901_33',
+    'octobri-mense': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1891-1892_24',
+    'dall-alto': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1890-1891_23',
+    'auspicato-concessum': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1882_15',
+    'grande-munus': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1880_13',
+    'communium-rerum': 'https://archive.org/details/sim_acta-apostolicae-sedis_1909-04-21_1_8',
+    'editae-saepe': 'https://archive.org/details/sim_acta-apostolicae-sedis_1910-05-26_2_9',
+    'doctoris-angelici': 'https://archive.org/details/sim_acta-apostolicae-sedis_1914-07-06_6_10',
+    'teses-tomistas-1914': 'https://archive.org/details/sim_acta-apostolicae-sedis_1914-08-03_6_11',
+    'in-praeclara-summorum': 'https://archive.org/details/sim_acta-apostolicae-sedis_1921-05-06_13_6',
+    'rerum-orientalium': 'https://archive.org/details/sim_acta-apostolicae-sedis_1928-09-10_20_9',
 }
 
 

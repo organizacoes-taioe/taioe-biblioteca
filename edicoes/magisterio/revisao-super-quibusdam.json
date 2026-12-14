@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-super-quibusdam",
+ "rotulo": "Clemente VI, Super quibusdam (1351)",
+ "url": "/biblioteca/igreja-catolica/super-quibusdam/",
+ "escolhas": [
+  {
+   "id": "dezesseis-capitulos",
+   "titulo": "«Capitula XVI»: dizer «dezesseis capítulos», como o latim, ou «catorze», como a lista?",
+   "ref": "«subtrahis de LIII primis capitulis capitula XVI. Primum… Tertium… Sextum…» (n. 15)",
+   "contexto": "O papa diz que o católicos tirou dezesseis dos cinquenta e três capítulos, mas a lista que vem logo depois tem só catorze (1, 3, 6, 9, 12, 13, 15, 30, 32, 39, 40, 42, 45 e 46). As duas edições de Raynaldi (Roma, 1652, e Theiner, 1872) trazem «XVI», aqui e duas vezes no parágrafo seguinte; o *Magistério temático* traduziu «catorze». Hoje no texto: «dezesseis», com a diferença nas notas do tradutor.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«dezesseis», como está",
+     "nota": "É o que o texto diz três vezes; a lista pode ter sido abreviada por Raynaldi ou pelo copista.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«catorze», como a lista e o Magistério temático",
+     "nota": "Fica coerente com a lista, mas emenda o número nos três lugares sem apoio em nenhuma edição."
+    }
+   ]
+  },
+  {
+   "id": "felicidade-sem-demora",
+   "titulo": "N. 7: seguir a emenda de Theiner («se tem logo, sem demora») ou o texto impresso, que diz o contrário?",
+   "ref": "«quod vera felicitas sine dilatione correspondente (correspondens), faciali Dei visioni non (mox) habetur» (n. 7)",
+   "contexto": "O texto impresso diz «que a verdadeira felicidade não se tem sem uma demora correspondente à visão facial de Deus», o que contradiz a pergunta anterior e o n. 6. Theiner (ou Mansi) põe entre parênteses a emenda «correspondens» e «mox», que dá: «que a verdadeira felicidade, que corresponde à visão facial de Deus, se tem logo, sem demora». A edição de Roma tem o texto sem emenda. Hoje no texto: a emenda, no latim e na tradução.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "A emenda: «se tem logo, sem demora», como está",
+     "nota": "Dá o sentido que o resto da carta pede (a visão e a felicidade logo depois da morte).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "O texto impresso: «não se tem sem uma demora correspondente à visão»",
+     "nota": "Literal, mas faz o papa perguntar o contrário do que ensina no n. 6."
+    }
+   ]
+  }
+ ]
+}

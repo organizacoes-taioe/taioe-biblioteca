@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-il-fermo-proposito",
+ "rotulo": "Il fermo proposito (São Pio X, 1905)",
+ "url": "/biblioteca/igreja-catolica/il-fermo-proposito/",
+ "escolhas": [
+  {
+   "id": "acao-catolica",
+   "titulo": "«Ação católica» em minúscula, como no original, ou «Ação Católica» em maiúscula?",
+   "ref": "§ 2: «aquelas múltiplas obras de zelo […] comumente designadas com o nome de _ação católica_»; § 8: «se costuma chamar _ação católica_ ou _ação dos católicos_»",
+   "contexto": "Em 1905 o Papa usa *azione cattolica* em minúscula, como nome comum para o conjunto das obras dos leigos católicos (até «ação dos católicos», § 8), e não para uma organização determinada; a Ação Católica organizada, com maiúscula, é de Pio XI, e assim está na *Non abbiamo bisogno* e nos outros documentos dele na Biblioteca. Hoje no texto: «ação católica» em minúscula, em itálico onde o original a destaca (§ 2 e § 8).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ação católica», em minúscula, como o original, como está",
+     "nota": "Mostra que aqui é o nome geral das obras, não a instituição posterior.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Ação Católica», em maiúscula, como nos documentos de Pio XI",
+     "nota": "Uniforma a grafia na Biblioteca, mas sugere uma organização que ainda não existia com esse nome."
+    }
+   ]
+  },
+  {
+   "id": "instaurare-omnia",
+   "titulo": "O lema *Instaurare omnia in Christo*: «restaurar» ou «instaurar todas as coisas em Cristo»?",
+   "ref": "§ 6: «_Restaurar todas as coisas em Cristo_ foi sempre o lema da Igreja, e é particularmente o Nosso»",
+   "contexto": "Nas *Acta Sanctae Sedis* o lema está em latim, em itálico (o site do Vaticano o dá em italiano, «Restaurare tutto in Cristo»); logo depois o próprio Papa o explica com *ristorare*: «Ristorare ogni cosa, non in qualsivoglia modo, ma in Cristo». Na *E supremi* (1903), onde o lema aparece pela primeira vez, a nossa tradução diz «restaurar todas as coisas em Cristo». Em português corre também a forma decalcada do latim, «instaurar todas as coisas em Cristo». Hoje no texto: «Restaurar todas as coisas em Cristo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Restaurar todas as coisas em Cristo», como está",
+     "nota": "É o sentido que o próprio Papa dá ao lema na frase seguinte, e iguala a *E supremi*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Instaurar todas as coisas em Cristo»",
+     "nota": "Forma conhecida do lema em português, mas «instaurar» hoje quer dizer «começar», e a frase seguinte diz «restaurar»."
+    }
+   ]
+  }
+ ]
+}

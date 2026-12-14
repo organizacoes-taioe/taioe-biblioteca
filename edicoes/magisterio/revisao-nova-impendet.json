@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-nova-impendet",
+ "rotulo": "Nova Impendet (Pio XI, 1931)",
+ "url": "/biblioteca/igreja-catolica/nova-impendet/",
+ "escolhas": [
+  {
+   "id": "operum-vacatio",
+   "titulo": "*Operum vacatio* (*ab operibus vacatio*): «falta de trabalho», como o latim, ou «desemprego»?",
+   "ref": "Título e 1º e 4º parágrafos",
+   "contexto": "A carta trata da crise de 1929 e chama o desemprego de *operum vacatio*, «a falta (ou a cessação) de trabalho»: no título, *de lamentabili apud multos operum vacatione*; no 1º parágrafo, a crise que *ad formidolosam compellunt multos atque increbrescentem ab operibus vacationem*; no 4º, *ab operibus vacationis ulcus*. A *Divini Redemptoris* (1937) já traduz *operis vacatio* por «falta de trabalho», e a *Caritate Christi Compulsi* (1932) guarda o *otium* do latim («inatividade forçada»). Hoje no texto: «a lamentável falta de trabalho de muitos», «lançam muitos numa temível e crescente falta de trabalho», «a chaga da falta de trabalho».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«falta de trabalho», como está",
+     "nota": "Segue o latim, que não tem um nome técnico para o desemprego, e fica igual à *Divini Redemptoris*; o sentido é claro para o leitor de hoje.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«desemprego» («o lamentável desemprego de muitos», «a chaga do desemprego»)",
+     "nota": "Mais curto e é o que o tema pede hoje, mas põe na boca do Papa um termo moderno e destoa das outras encíclicas sociais já publicadas."
+    }
+   ]
+  },
+  {
+   "id": "contentio",
+   "titulo": "*Pia amoris ferendaeque opis contentio*: «piedoso esforço de amor e de socorro», ou «santa competição (emulação) de amor e de socorro»?",
+   "ref": "4º, 5º e 6º parágrafos",
+   "contexto": "O Papa convida todos *ad piam quamdam amoris ferendaeque opis contentionem*, e depois fala de *sacra eiusmodi contentio*, *pietatis caritatisque contentio* e *pientissima contentio*; no 6º parágrafo, de *studium aemulationemque* da virtude cristã. *Contentio* é o esforço tenso, e também a disputa entre vários; a *Caritate Christi Compulsi* (1932), que cita esta carta, já traduz a mesma frase por «um piedoso esforço de amor e de socorro». Hoje no texto: «um piedoso esforço de amor e de socorro», «esse santo esforço», «este esforço de piedade e de caridade», «este piedosíssimo esforço».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«esforço», como está",
+     "nota": "Fica igual à *Caritate Christi Compulsi*, que retoma esta frase palavra por palavra, e soa natural nas quatro passagens; a ideia de emulação aparece no 6º parágrafo, onde o latim diz *aemulatio*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«competição» (ou «emulação»): «uma piedosa competição de amor e de socorro», «essa santa competição»",
+     "nota": "Guarda a nuance de disputa entre muitos no bem, mas «competição» soa esportiva em português, e seria preciso mudar também a *Caritate Christi Compulsi*."
+    }
+   ]
+  }
+ ]
+}

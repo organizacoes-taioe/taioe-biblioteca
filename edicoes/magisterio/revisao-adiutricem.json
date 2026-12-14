@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-adiutricem",
+ "rotulo": "Adiutricem Populi (Leão XIII, 1895)",
+ "url": "/biblioteca/igreja-catolica/adiutricem/",
+ "escolhas": [
+  {
+   "id": "administra",
+   "titulo": "Maria *administra* da redenção e da graça: «dispensadora» ou «ministra»?",
+   "ref": "§ 7",
+   "contexto": "É a frase doutrinal da encíclica, citada pela *Lumen gentium*: depois da Assunção, Maria vela pela Igreja «ut quae sacramenti humanae redemptionis patrandi administra fuerat, eadem gratiae ex illo in omne tempus derivandae esset pariter administra». Na *Supremi apostolatus officio*, já no site, *administra gratiarum* ficou «dispensadora das graças», e na *Fausto appetente die* (Bento XV, decisão paralela) *administra et arbitra* fica «dispensadora e árbitra»; o Magistério temático (eixo 6) traduziu «ministra» nas duas vezes. Hoje no site: «tendo sido cooperadora na realização do mistério da redenção humana, fosse igualmente dispensadora da graça que dele havia de derivar para todos os tempos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«cooperadora» na redenção e «dispensadora» na graça, como está",
+     "nota": "Igual à *Supremi apostolatus officio* e à *Fausto appetente die* na graça, o termo usual da mediação de Maria; na redenção, «dispensadora» não faria sentido, e «cooperadora» diz o papel dela na obra.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ministra» nas duas vezes",
+     "nota": "Guarda a repetição do latim (*administra… pariter administra*) e é a forma do Magistério temático, mas destoa dos outros documentos, e «ministra» lembra cargo de governo."
+    },
+    {
+     "id": "c",
+     "texto": "«dispensadora» nas duas vezes",
+     "nota": "Repete a palavra como o latim, mas «dispensadora da realização do mistério da redenção» não faz sentido em português."
+    }
+   ]
+  },
+  {
+   "id": "monstra-te",
+   "titulo": "O verso do *Ave maris stella* com que o Papa fecha a carta (*Monstra te esse Matrem!*): com ou sem «nossa»?",
+   "ref": "§ 31 e § 33",
+   "contexto": "O Papa pede que todos supliquem à «Mãe de Deus e nossa»: *Monstra te esse Matrem!*, e repete o verso na última frase. Na *Octobri mense* a estrofe inteira do hino foi traduzida em versos de seis sílabas, e o primeiro ficou «Mostra que és nossa mãe», com «nossa» acrescentado para a medida. Hoje no site: «Mostra que és nossa Mãe!», nas duas vezes.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Mostra que és nossa Mãe!», como está",
+     "nota": "É o mesmo verso da *Octobri mense*, e o «nossa» já está na frase anterior («Mãe de Deus e nossa»): o hino fica igual nas duas encíclicas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Mostra que és Mãe!»",
+     "nota": "Mais colado ao latim, mas fica diferente do verso na *Octobri mense*."
+    }
+   ]
+  }
+ ]
+}

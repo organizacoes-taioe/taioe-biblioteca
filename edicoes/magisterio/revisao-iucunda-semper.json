@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-iucunda-semper",
+ "rotulo": "Iucunda Semper Expectatione (Leão XIII, 1894)",
+ "url": "/biblioteca/igreja-catolica/iucunda-semper/",
+ "escolhas": [
+  {
+   "id": "triplicem-processum",
+   "titulo": "A frase de São Bernardino sobre o caminho da graça (*Omnis gratia… triplicem habet processum*): como dizer *processum*?",
+   "ref": "§ 5",
+   "contexto": "É a frase central da encíclica, citada depois por outros papas: toda graça que se comunica ao mundo *triplicem habet processum*, porque é dispensada «de Deus para Cristo, de Cristo para a Virgem, da Virgem para nós». *Processus* é o avançar, o caminho que a graça faz descendo por três degraus (o Papa fala logo depois em *gradus*). Hoje no site: «Toda graça que se comunica a este mundo tem um tríplice percurso».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«tem um tríplice percurso», como está",
+     "nota": "Diz o movimento da graça, que desce em etapas, e combina com os «degraus» da frase seguinte.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«tem uma tríplice procedência»",
+     "nota": "Mais perto da palavra latina, mas «procedência» sugere três origens, quando a origem é uma só (Deus)."
+    },
+    {
+     "id": "c",
+     "texto": "«passa por três etapas»",
+     "nota": "Mais simples, mas perde a fórmula concisa da citação."
+    }
+   ]
+  },
+  {
+   "id": "conciliatrix",
+   "titulo": "*Conciliatrix salutis nostrae* e o *munus conciliandae nobis divinae gratiae*: «Conciliadora» ou «Medianeira»?",
+   "ref": "§ 2 e § 8",
+   "contexto": "A encíclica apoia tudo no ofício de Maria de *conciliare* a graça para nós e, na oração do § 8, chama-a *Conciliatrix salutis nostrae*; no § 11, com São Bernardo, chama-a *Mediatrix*. Nos outros documentos da Biblioteca, *conciliatrix* é «conciliadora» e *mediatrix* é «medianeira», e as duas palavras aparecem lado a lado («medianeira e conciliadora»). Hoje no site: «no ofício de nos conciliar a graça divina» (§ 2), «Conciliadora da nossa salvação» (§ 8) e «tal Medianeira» (§ 11).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Conciliadora» e «conciliar a graça», como está",
+     "nota": "Mantém a distinção do latim e o termo dos outros documentos; «conciliar» é obter, ganhar para nós o favor de Deus.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Medianeira da nossa salvação» e «ofício de nos obter a graça divina»",
+     "nota": "Mais familiar ao leitor, mas junta numa palavra só duas que o Papa distingue e destoa dos outros documentos."
+    }
+   ]
+  }
+ ]
+}

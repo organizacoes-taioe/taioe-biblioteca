@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ecclesiam-dei",
+ "rotulo": "Ecclesiam Dei (Pio XI, 1923)",
+ "url": "/biblioteca/igreja-catolica/ecclesiam-dei/",
+ "escolhas": [
+  {
+   "id": "oecumenica-unitas",
+   "titulo": "A _oecumenica unitas_ da Igreja, tema de toda a carta, fica «unidade ecumênica»?",
+   "ref": "Primeiro parágrafo e mais três vezes; a vida de Josafá («Igreja una, ecumênica ou católica»)",
+   "contexto": "Pio XI usa _oecumenicus_ no sentido antigo de «universal», do mundo inteiro, e chega a dizer _Ecclesia una oecumenica seu catholica_. Hoje «ecumênico» faz pensar no ecumenismo, o diálogo entre as confissões cristãs, que o mesmo Papa recusaria na _Mortalium animos_ (1928).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«unidade ecumênica», como está",
+     "nota": "A palavra do Papa, que o próprio texto explica («ecumênica ou católica»); é a mesma dos «Concílios ecumênicos».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«unidade universal» (e «Igreja una, universal ou católica»)",
+     "nota": "Evita a confusão com o ecumenismo de hoje, mas perde o termo que o Papa escolheu."
+    }
+   ]
+  },
+  {
+   "id": "raptor-animarum",
+   "titulo": "O apelido que os adversários davam a Josafá, _raptor animarum_, fica «ladrão de almas»?",
+   "ref": "Parágrafo «Feita, pois, tão diligente preparação…»",
+   "contexto": "Os inimigos da união com Roma chamavam assim Josafá pelas muitas conversões. _Raptor_ é quem arrebata ou rouba; o Papa cita o apelido como elogio involuntário.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ladrão de almas», como está",
+     "nota": "Tem o tom de insulto que o apelido tinha na boca dos adversários, e é a forma mais conhecida.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«arrebatador de almas»",
+     "nota": "Mais perto do latim e mais neutro; perde o tom de acusação."
+    }
+   ]
+  }
+ ]
+}

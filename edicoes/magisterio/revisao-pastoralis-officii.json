@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-pastoralis-officii",
+ "rotulo": "Pastoralis Officii (Leão XIII, 1891)",
+ "url": "/biblioteca/igreja-catolica/pastoralis-officii/",
+ "escolhas": [
+  {
+   "id": "data-do-fecho",
+   "titulo": "A data da carta: 22 de setembro, como imprimem as _Acta_, ou 12, como dão o Denzinger e o site da Santa Sé?",
+   "ref": "fecho",
+   "contexto": "No fecho, as *Acta Sanctae Sedis* imprimem «die XXII Septembris», o mesmo dia da *Octobri mense*, que vem logo antes no volume (pode ser repetição do tipógrafo). O site da Santa Sé repete XXII no latim, mas o endereço da página, a versão inglesa e o Denzinger (DH 3272) dão 12 de setembro, e o *Magistério temático* também (12-IX-1891). Não achamos outra edição para conferir. Hoje no site: o fecho diz «no dia 22 de setembro», e a apresentação explica as duas datas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "seguir o impresso (22) no fecho e explicar as duas datas na apresentação, como está",
+     "nota": "Não corrige o que não se pode conferir, que é a regra do texto de base; o leitor fica sabendo da divergência.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "emendar o fecho para 12 («die XII»), no original e na tradução",
+     "nota": "Fica igual ao Denzinger e ao temático, mas é uma emenda sem fonte impressa à vista."
+    }
+   ]
+  },
+  {
+   "id": "societates-non-honestae",
+   "titulo": "Os jovens que se proíbem *nomen dare societatibus non honestis*: como dizer as «sociedades não honestas»?",
+   "ref": "§ 9",
+   "contexto": "O Papa lembra que em alguns lugares os jovens católicos se comprometem a nunca *nomen dare societatibus non honestis* e propõe um compromisso semelhante contra o duelo. A alusão é às sociedades secretas (a maçonaria), mas ele não as nomeia. Hoje no site: «assim como em alguns lugares se recebeu o costume de os católicos, sobretudo os de idade florescente, se proibirem a si mesmos, espontaneamente e para sempre, inscrever-se em sociedades não honestas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«inscrever-se em sociedades não honestas», como está",
+     "nota": "Guarda a atenuação do Papa (*non honestis*) e não explica o que ele deixou subentendido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«inscrever-se em sociedades desonestas»",
+     "nota": "Mais corrente, mas mais forte que o latim, e soa a fraude ou crime comum."
+    },
+    {
+     "id": "c",
+     "texto": "«inscrever-se em sociedades ilícitas»",
+     "nota": "Diz o que o Papa quer dizer, mas é já uma interpretação: o latim fala de honestidade, não de lei."
+    }
+   ]
+  }
+ ]
+}

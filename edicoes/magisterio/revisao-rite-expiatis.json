@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-rite-expiatis",
+ "rotulo": "Rite Expiatis (Pio XI, 1926)",
+ "url": "/biblioteca/igreja-catolica/rite-expiatis/",
+ "escolhas": [
+  {
+   "id": "praeco-magni-regis",
+   "titulo": "O nome que Francisco deu a si mesmo, _Praeco magni Regis_, fica «Arauto do grande Rei»?",
+   "ref": "Primeiro parágrafo e outras duas passagens",
+   "contexto": "A frase vem das biografias antigas (Francisco a disse aos ladrões que o assaltaram: «Sou o arauto do grande Rei») e aparece três vezes na encíclica. _Praeco_ é quem anuncia em público uma ordem ou uma notícia; em português há «arauto» e «pregoeiro».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Arauto do grande Rei», como está",
+     "nota": "A forma das traduções portuguesas das biografias de São Francisco, que o leitor católico reconhece; «arauto» também é o mensageiro do rei.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Pregoeiro do grande Rei»",
+     "nota": "Mais perto do latim e da ideia de pregar, mas «pregoeiro» lembra hoje o leiloeiro e o pregão."
+    }
+   ]
+  },
+  {
+   "id": "chordigeri",
+   "titulo": "As crianças que ainda não podem entrar na Ordem Terceira, os _chordigeri candidati_, ficam «aspirantes que usam o cordão»?",
+   "ref": "Penúltimo parágrafo antes do fecho (pedido aos Terceiros)",
+   "contexto": "O papa pede que os que ainda não têm idade para a Ordem Terceira se inscrevam como _chordigeros candidatos_: candidatos que recebem o cordão de São Francisco. Em português existe o termo técnico «cordígero», mas quase ninguém o conhece.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«inscrevam-se entre os aspirantes que usam o cordão», como está",
+     "nota": "Diz o que é sem termo raro.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«inscrevam-se como candidatos cordígeros»",
+     "nota": "O termo técnico, mais curto; pediria uma nota no vocabulário."
+    }
+   ]
+  }
+ ]
+}

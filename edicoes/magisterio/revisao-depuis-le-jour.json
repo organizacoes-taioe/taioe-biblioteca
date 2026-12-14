@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-depuis-le-jour",
+ "rotulo": "Depuis le jour (Leão XIII, 1899)",
+ "url": "/biblioteca/igreja-catolica/depuis-le-jour/",
+ "escolhas": [
+  {
+   "id": "texto-de-base",
+   "titulo": "Texto de base: as palavras das *Acta* (com os erros de impressão corrigidos) ou as do site do Vaticano?",
+   "ref": "§ 25 e § 26 (a ordem dos parágrafos sobre a história da Igreja), § 22 («o livro por excelência»), § 4 («um testemunho público e paterno») e uns trinta outros lugares",
+   "contexto": "O francês do site do Vaticano não é o das *Acta Sanctae Sedis* (1899): inverte a ordem de dois parágrafos (o do historiador vem antes do da história como espelho), omite palavras (o *Catechismus ad parochos* no § 23; «pelos mestres e estudado» no § 25; «com cuidado» e «os hábitos» no § 38), acrescenta outras («doivent tout toujours», «public et paternel») e troca as notas por referências entre parênteses. As *Acta*, por sua vez, têm uns quinze erros de impressão evidentes («la vrai foi», «un grande nombre», «Concile du Trente», «N'écoutiez pas», «Iob XIII, 77»). Hoje no texto: a grafia do site e as palavras, a ordem e as 37 notas das *Acta*, conferidas no fac-símile; os erros evidentes das *Acta* corrigidos, quase sempre como no site; a lista está nas notas do tradutor.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "As palavras das *Acta*, com a grafia do site e os erros evidentes corrigidos, como está",
+     "nota": "As *Acta* são o texto oficial da época e a referência de toda a coleção; é a regra já seguida na *Au milieu des sollicitudes*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "O texto do site, como está lá",
+     "nota": "Igual ao que o leitor acha on-line, mas com dois parágrafos fora de ordem, omissões e sem as notas em latim."
+    }
+   ]
+  },
+  {
+   "id": "gesta-dei",
+   "titulo": "«Gesta Dei per Francos»: deixar em latim ou traduzir?",
+   "ref": "§ 1, última frase: «o instrumento das suas grandes obras: _Gesta Dei per Francos_»",
+   "contexto": "É o título da crônica da primeira cruzada de Guiberto de Nogent (século XII), que virou lema da missão da França cristã: «os feitos de Deus pelos francos». O Papa o cita em latim, em itálico, sem traduzir, porque o leitor francês o conhecia; as convenções do Magistério não admitem nota nossa. Hoje no texto: em latim, em itálico, como no original.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Em latim, em itálico, como está",
+     "nota": "Fiel ao original, que conta com a frase conhecida; o sentido se adivinha pelo que vem antes («o instrumento das suas grandes obras»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Traduzido: «_os feitos de Deus pelos francos_»",
+     "nota": "Claro para todo leitor, mas apaga a citação latina que o Papa quis deixar à vista."
+    }
+   ]
+  }
+ ]
+}

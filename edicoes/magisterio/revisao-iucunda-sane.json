@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-iucunda-sane",
+ "rotulo": "Iucunda Sane (São Pio X, 1904)",
+ "url": "/biblioteca/igreja-catolica/iucunda-sane/",
+ "escolhas": [
+  {
+   "id": "dum-vixit",
+   "titulo": "§ 32, *dum dixit* das _Acta_: emendar para *dum vixit* («enquanto viveu») ou seguir o impresso («quando falou»)?",
+   "ref": "§ 32",
+   "contexto": "Depois de citar a queixa de Gregório («o mundo está cheio de sacerdotes, mas raro é o operário»), o Papa diz: «Huiusmodi in agendo alacritatem naviter excitavit Gregorius, *dum dixit*, suoque impulsu effecit ut posterioribus temporibus eadem vigeret». Assim está no impresso das _Acta Sanctae Sedis_ e no site do Vaticano. Mas *dum dixit* («enquanto disse») quase não faz sentido; o par da frase é tempo: o que Gregório despertou na sua vida e o que o seu impulso manteve vivo «nos tempos seguintes». *Dum vixit* («enquanto viveu») difere de *dixit* por uma letra, e a tradução inglesa do próprio site do Vaticano entende assim («in his own times»). Hoje no texto: emendado para *dum vixit*: «Gregório despertou com empenho este ardor na ação enquanto viveu, e com o seu impulso fez que ele permanecesse vivo nos tempos seguintes».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "emendar para *dum vixit*, «enquanto viveu», como está",
+     "nota": "Dá o par «no seu tempo / nos tempos seguintes» que a frase pede; a emenda é de uma letra e fica registrada na página «Sobre».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "seguir o impresso, *dum dixit*: «Gregório, ao dizer isto, despertou…»",
+     "nota": "Fiel à letra das _Acta_, mas a frase fica forçada e perde o contraste com «os tempos seguintes»."
+    }
+   ]
+  },
+  {
+   "id": "iustitia-socialis",
+   "titulo": "§ 3, *publicus iustitiae socialis adsertor*: «defensor público da justiça social» ou «da justiça na sociedade»?",
+   "ref": "§ 3",
+   "contexto": "Na lista das obras de Gregório, o Papa diz que ele resistiu aos imperadores bizantinos, quebrou a audácia dos exarcas e refreou a avareza dos funcionários, «publicus iustitiae socialis adsertor». A expressão *iustitia socialis* vinha de autores católicos do século XIX (Taparelli) e depois ganhou sentido técnico na doutrina social (Pio XI, _Quadragesimo anno_). Aqui o contexto é a defesa dos súditos contra os abusos do poder imperial. Hoje no texto: «defensor público da justiça social».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«defensor público da justiça social», como está",
+     "nota": "As mesmas palavras do latim; o leitor vê que o Papa já usa a expressão que a doutrina social tornaria corrente.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«defensor público da justiça na sociedade»",
+     "nota": "Evita ler no texto o sentido técnico posterior, mas esconde a expressão que o Papa escolheu."
+    }
+   ]
+  }
+ ]
+}

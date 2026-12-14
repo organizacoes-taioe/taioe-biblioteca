@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-rerum-omnium-perturbationem",
+ "rotulo": "Rerum Omnium Perturbationem (Pio XI, 1923)",
+ "url": "/biblioteca/igreja-catolica/rerum-omnium-perturbationem/",
+ "escolhas": [
+  {
+   "id": "mansuetudo",
+   "titulo": "A _mansuetudo_, a virtude que o papa põe como marca própria de São Francisco de Sales, fica «mansidão»?",
+   "ref": "Parágrafos 6, 7, 10, 11 e 28",
+   "contexto": "É o termo-chave da encíclica: a virtude que Francisco conquistou domando o gênio colérico e que o papa manda propor à imitação dos fiéis. O latim é o mesmo de «Bem-aventurados os mansos» (_mites_) e de «manso e humilde de coração», que o texto cita. Em português, a tradição de Francisco de Sales fala muito da sua «doçura» (o francês _douceur_); o papa usa _dulcedo_ («doçura») em outro sentido, na frase «do forte saiu a doçura», e _lenitas_ («brandura»).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«mansidão», como está",
+     "nota": "Liga a virtude às palavras de Cristo citadas no texto («mansos», «manso») e deixa «doçura» para _dulcedo_.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«doçura»",
+     "nota": "A palavra mais usada em português ao falar do Santo, mas confunde-se com _dulcedo_ e perde o laço com «Bem-aventurados os mansos»."
+    }
+   ]
+  },
+  {
+   "id": "novatores",
+   "titulo": "A _Novatorum haeresis_, a que Deus teria oposto Francisco de Sales, fica «a heresia dos inovadores»?",
+   "ref": "Parágrafo 4",
+   "contexto": "_Novatores_ é o nome que os documentos católicos da época davam aos reformadores protestantes do século XVI; o papa não diz «protestantes». Dessa heresia, diz ele, nasceu o afastamento da sociedade em relação à Igreja.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a heresia dos inovadores», como está",
+     "nota": "Fiel à palavra do papa; o contexto (o século de Francisco, a Igreja «reformada» das _Controvérsias_) deixa claro de quem se trata.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a heresia protestante»",
+     "nota": "Mais claro para o leitor de hoje, mas troca o nome que o papa usa por outro."
+    }
+   ]
+  }
+ ]
+}

@@ -914,6 +914,85 @@ DOCS = {
         '8 de setembro de 1928', 1928, 'latim', 'la', 'AAS 20 (1928), p. 277-288',
         'https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19280908_rerum-orientalium.html',
         'https://www.vatican.va/archive/aas/documents/AAS-20-1928-ocr.pdf'),
+    'exeunte-iam-anno': ('Exeunte iam anno', 'Sobre a vida cristã', 'Carta encíclica', 'Leão XIII',
+        '25 de dezembro de 1888', 1888, 'latim', 'la', 'ASS 21 (1888), p. 323-334',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_25121888_exeunte-iam-anno.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-21-1888-ocr.pdf'),
+    'pastoralis-officii': ('Pastoralis Officii', 'Sobre o duelo', 'Carta encíclica', 'Leão XIII',
+        '12 de setembro de 1891', 1891, 'latim', 'la', 'ASS 24 (1891-1892), p. 203-207',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_12091891_pastoralis-officii.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-24-1891-92-ocr.pdf'),
+    'magnae-dei-matris': ('Magnae Dei Matris', 'Sobre o Rosário', 'Carta encíclica', 'Leão XIII',
+        '8 de setembro de 1892', 1892, 'latim', 'la', 'ASS 25 (1892-1893), p. 139-148',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_08091892_magnae-dei-matris.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-25-1892-93-ocr.pdf'),
+    'laetitiae-sanctae': ('Laetitiae Sanctae', 'Sobre o Rosário', 'Carta encíclica', 'Leão XIII',
+        '8 de setembro de 1893', 1893, 'latim', 'la', 'ASS 26 (1893-1894), p. 193-199',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_08091893_laetitiae-sanctae.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-26-1893-94-ocr.pdf'),
+    'iucunda-semper': ('Iucunda Semper Expectatione', 'Sobre o Rosário', 'Carta encíclica', 'Leão XIII',
+        '8 de setembro de 1894', 1894, 'latim', 'la', 'ASS 27 (1894-1895), p. 177-184',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_08091894_iucunda-semper-expectatione.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-27-1894-95-ocr.pdf'),
+    'adiutricem': ('Adiutricem Populi', 'Sobre o Rosário e a unidade cristã', 'Carta encíclica', 'Leão XIII',
+        '5 de setembro de 1895', 1895, 'latim', 'la', 'ASS 28 (1895-1896), p. 129-136',
+        None,
+        'https://www.vatican.va/archive/ass/documents/ASS-28-1895-96-ocr.pdf'),
+    'depuis-le-jour': ('Depuis le jour', 'Aos bispos e ao clero da França, sobre a formação do clero', 'Carta encíclica',
+        'Leão XIII', '8 de setembro de 1899', 1899, 'francês', 'fr', 'ASS 32 (1899-1900), p. 193-213',
+        'https://www.vatican.va/content/leo-xiii/fr/encyclicals/documents/hf_l-xiii_enc_08091899_depuis-le-jour.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-32-1899-900-ocr.pdf'),
+    'iucunda-sane': ('Iucunda Sane', 'No décimo terceiro centenário da morte de São Gregório Magno', 'Carta encíclica',
+        'São Pio X', '12 de março de 1904', 1904, 'latim', 'la', 'ASS 36 (1903-1904), p. 513-529',
+        'https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_12031904_iucunda-sane.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-36-1903-4-ocr.pdf'),
+    'il-fermo-proposito': ('Il fermo proposito', 'Sobre a ação católica na Itália', 'Carta encíclica', 'São Pio X',
+        '11 de junho de 1905', 1905, 'italiano', 'it', 'ASS 37 (1904-1905), p. 741-767',
+        'https://www.vatican.va/content/pius-x/it/encyclicals/documents/hf_p-x_enc_11061905_il-fermo-proposito.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-37-1904-5-ocr.pdf'),
+    'gravissimo-officii': ('Gravissimo Officii Munere', 'Sobre as associações cultuais da lei francesa', 'Carta encíclica', 'São Pio X',
+        '10 de agosto de 1906', 1906, 'latim', 'la', 'ASS 39 (1906), p. 385-390',
+        'https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_10081906_gravissimo-officii-munere.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-39-1906-ocr.pdf'),
+    'haerent-animo': ('Haerent Animo', 'Sobre a santidade da vida sacerdotal', 'Exortação apostólica', 'São Pio X',
+        '4 de agosto de 1908', 1908, 'latim', 'la', 'ASS 41 (1908), p. 555-577',
+        'https://www.vatican.va/content/pius-x/la/apost_exhortations/documents/hf_p-x_exh_19080804_haerent-animo.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-41-1908-ocr.pdf'),
+    'principi-apostolorum-petro': ('Principi Apostolorum Petro', 'Sobre Santo Efrém, o Sírio, proclamado Doutor da Igreja',
+        'Carta encíclica', 'Bento XV', '5 de outubro de 1920', 1920, 'latim', 'la', 'AAS 12 (1920), p. 457-471',
+        'https://www.vatican.va/content/benedict-xv/la/encyclicals/documents/hf_ben-xv_enc_05101920_principi-apostolorum-petro.html',
+        'https://www.vatican.va/archive/aas/documents/AAS-12-1920-ocr.pdf'),
+    'sacra-propediem': ('Sacra Propediem', 'Sobre a Ordem Terceira de São Francisco, no sétimo centenário da sua fundação',
+        'Carta encíclica', 'Bento XV', '6 de janeiro de 1921', 1921, 'latim', 'la', 'AAS 13 (1921), p. 33-41', None,
+        'https://www.vatican.va/archive/aas/documents/AAS-13-1921-ocr.pdf'),
+    'fausto-appetente-die': ('Fausto Appetente Die', 'Sobre São Domingos, no sétimo centenário da sua morte',
+        'Carta encíclica', 'Bento XV', '29 de junho de 1921', 1921, 'latim', 'la', 'AAS 13 (1921), p. 329-335',
+        None,
+        'https://www.vatican.va/archive/aas/documents/AAS-13-1921-ocr.pdf'),
+    'rerum-omnium-perturbationem': ('Rerum Omnium Perturbationem', 'Sobre São Francisco de Sales', 'Carta encíclica', 'Pio XI',
+        '26 de janeiro de 1923', 1923, 'latim', 'la', 'AAS 15 (1923), p. 49-63',
+        'https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_26011923_rerum-omnium-perturbationem.html',
+        'https://www.vatican.va/archive/aas/documents/AAS-15-1923-ocr.pdf'),
+    'ecclesiam-dei': ('Ecclesiam Dei', 'No terceiro centenário do martírio de São Josafá', 'Carta encíclica', 'Pio XI',
+        '12 de novembro de 1923', 1923, 'latim', 'la', 'AAS 15 (1923), p. 573-582',
+        'https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19231112_ecclesiam-dei.html',
+        'https://www.vatican.va/archive/aas/documents/AAS-15-1923-ocr.pdf'),
+    'rite-expiatis': ('Rite Expiatis', 'Sobre São Francisco de Assis', 'Carta encíclica', 'Pio XI',
+        '30 de abril de 1926', 1926, 'latim', 'la', 'AAS 18 (1926), p. 153-175',
+        'https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19260430_rite-expiatis.html',
+        'https://www.vatican.va/archive/aas/documents/AAS-18-1926-ocr.pdf'),
+    'mens-nostra': ('Mens Nostra', 'Sobre os Exercícios Espirituais', 'Carta encíclica', 'Pio XI',
+        '20 de dezembro de 1929', 1929, 'latim', 'la', 'AAS 21 (1929), p. 689-706',
+        'https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19291220_mens-nostra.html',
+        'https://www.vatican.va/archive/aas/documents/AAS-21-1929-ocr.pdf'),
+    'nova-impendet': ('Nova Impendet', 'Sobre a crise econômica, a falta de trabalho e a corrida aos armamentos',
+        'Carta encíclica', 'Pio XI', '2 de outubro de 1931', 1931, 'latim', 'la', 'AAS 23 (1931), p. 393-397',
+        'https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19311002_nova-impendet.html',
+        'https://www.vatican.va/archive/aas/documents/AAS-23-1931-ocr.pdf'),
+    'ingravescentibus-malis': ('Ingravescentibus Malis', 'Sobre o santo Rosário', 'Carta encíclica', 'Pio XI',
+        '29 de setembro de 1937', 1937, 'latim', 'la', 'AAS 29 (1937), p. 373-380',
+        'https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19370929_ingravescentibus-malis.html',
+        'https://www.vatican.va/archive/aas/documents/AAS-29-1937-ocr.pdf'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -2254,6 +2333,24 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
         [{'nome': 'Acta Apostolicae Sedis, vol. 6 (1914), p. 383-386',
           'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1914-08-03_6_11',
           'nota': 'o texto de base, em fac-símile'}]),
+    'adiutricem': (
+        'O texto de base é o latim oficial, publicado nas _Acta Sanctae Sedis_ (vol. 28, 1895-1896, p. 129-136), '
+        'transcrito das imagens das páginas impressas (o site da Santa Sé não tem o texto latino, só traduções). ',
+        [{'nome': 'Acta Sanctae Sedis, vol. 28 (1895-1896), p. 129-136',
+          'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1895-1896_28',
+          'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Acta Sanctae Sedis, vol. 28 (1895-1896), p. 129-136',
+          'url': 'https://www.vatican.va/archive/ass/documents/ASS-28-1895-96-ocr.pdf',
+          'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a imagem das páginas)'}]),
+    'fausto-appetente-die': (
+        'O texto de base é o latim oficial, publicado nas _Acta Apostolicae Sedis_ (vol. 13, 1921, p. 329-335), '
+        'transcrito das imagens das páginas impressas (o site da Santa Sé não tem o texto latino, só traduções). ',
+        [{'nome': 'Acta Apostolicae Sedis, vol. 13 (1921), n. 9, p. 329-335',
+          'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1921-07-07_13_9',
+          'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Acta Apostolicae Sedis, vol. 13 (1921), p. 329-335',
+          'url': 'https://www.vatican.va/archive/aas/documents/AAS-13-1921-ocr.pdf',
+          'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a imagem das páginas)'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -2615,6 +2712,21 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                            'numerado, e por isso não há marca à margem.',
     'rerum-orientalium': 'O documento não numera os parágrafos nem tem títulos de seção, e o site do Vaticano não o tem '
                           'em inglês, cuja numeração seguimos nos outros documentos; por isso não há marca à margem.',
+    'gravissimo-officii': ('A pequena marca à margem dá a numeração dos parágrafos mais usada nas citações, a da versão '
+                           'inglesa do site do Vaticano. As três notas que as _Acta_ acrescentam (o telegrama dos bispos '
+                           'franceses, os artigos da lei e uma explicação da redação) não fazem parte da encíclica e '
+                           'ficaram de fora.'),
+    'haerent-animo': ('O documento não numera os parágrafos, e o site do Vaticano só o tem em latim e em italiano; '
+                      'por isso não há marca à margem.'),
+    'sacra-propediem': ('A pequena marca à margem dá a numeração dos parágrafos da versão inglesa do site do Vaticano, a '
+                        'mais usada nas citações. Lá o primeiro parágrafo não leva número, o segundo leva o 1 e o 2 '
+                        'falta; aqui eles são o 1 e o 2, e dali em diante vale a numeração inglesa.'),
+    'ecclesiam-dei': ('O documento não numera os parágrafos nem tem títulos de seção, e o site do Vaticano não o tem '
+                      'em inglês, cuja numeração seguimos nos outros documentos; por isso não há marca à margem.'),
+    'rite-expiatis': ('O documento não numera os parágrafos, e o site do Vaticano não o tem em inglês, cuja '
+                      'numeração seguimos nos outros documentos; por isso não há marca à margem.'),
+    'nova-impendet': ('O documento não numera os parágrafos, e o site do Vaticano não o tem em inglês, cuja numeração '
+                      'seguimos nos outros documentos; por isso não há marca à margem.'),
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -3893,6 +4005,131 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                           'uma sede própria e a direção da Companhia de Jesus, e pede aos bispos que ao menos um '
                           'professor de cada seminário ensine as coisas orientais, para preparar a volta dos orientais '
                           'separados à unidade da Igreja.'),
+    'exeunte-iam-anno': 'Carta encíclica de Leão XIII a todos os bispos e fiéis, do Natal de 1888, no fim do ano do seu '
+                        'jubileu sacerdotal. O Papa agradece as felicitações do ano e vê nelas um despertar da fé; '
+                        'depois, como pai que fala aos filhos, mostra como os costumes do tempo se afastam do '
+                        'Evangelho e ensina o remédio: a luta constante contra as paixões, a oração e a fé. No fim, '
+                        'exorta os sacerdotes a serem luz pelo exemplo e lembra que a Igreja, atacada, não é vencida.',
+    'pastoralis-officii': ('Carta encíclica de Leão XIII aos arcebispos e bispos da Alemanha e da Áustria-Hungria, de '
+                           'setembro de 1891 (o Denzinger e o site da Santa Sé dão o dia 12; as _Acta_ imprimem no fecho '
+                           'o dia 22, o mesmo da _Octobri mense_, que vem logo antes no volume), em resposta à carta em '
+                           'que os bispos lhe contavam que o duelo era frequente nos seus povos, também entre católicos. '
+                           'O Papa mostra que a lei natural e a revelada proíbem matar ou ferir fora da causa pública, '
+                           'a não ser em defesa da própria vida, e expor a vida sem razão; lembra as penas da Igreja, '
+                           'de Alexandre III a Pio IX; responde aos que defendem o duelo pela honra, pelo medo de passar '
+                           'por covarde ou pela virtude militar; e pede aos bispos que formem os jovens, que poderiam até '
+                           'comprometer-se entre si a nunca se bater em duelo.'),
+    'magnae-dei-matris': 'Carta encíclica de Leão XIII, de 8 de setembro de 1892, a quarta do Papa sobre o Rosário, '
+                         'escrita às vésperas dos cinquenta anos da sua sagração episcopal. Ele conta a devoção que '
+                         'tem a Maria desde a infância, lembra a vitória sobre os albigenses e mostra no Rosário três '
+                         'bens: a oração à Mãe de Misericórdia, a fé guardada pela meditação dos mistérios e o exemplo '
+                         'de Cristo e da Virgem para a vida. Recomenda o Rosário à Associação da Sagrada Família, '
+                         'confirma as indulgências de outubro e pede orações pela Igreja e pelo próprio Papa.',
+    'laetitiae-sanctae': 'Carta encíclica de Leão XIII aos bispos do mundo, de 8 de setembro de 1893, escrita no ano do '
+                         'seu jubileu episcopal, uma das que dedicou ao Rosário. O Papa aponta três males que corroem a '
+                         'sociedade, o fastio da vida simples e de trabalho, o horror ao sofrimento e o esquecimento '
+                         'da vida futura, e propõe para cada um o remédio de um grupo de mistérios: os gozosos, com o '
+                         'exemplo da casa de Nazaré; os dolorosos, com a paciência de Cristo e da Mãe; os gloriosos, '
+                         'que mostram o céu sem desprezar a terra. No fim, recomenda as confrarias do Rosário.',
+    'iucunda-semper': 'Carta encíclica de Leão XIII aos bispos e Ordinários, de 8 de setembro de 1894, mais uma do '
+                      'Papa sobre o Rosário: em vez de repetir o que já disse, ele mostra por que o Rosário dá confiança '
+                      'a quem reza e move a misericórdia de Maria. Percorre os mistérios gozosos, dolorosos e gloriosos, '
+                      'em que aparece o papel da Virgem na salvação, e a oração vocal, em que a graça desce de Deus a '
+                      'Cristo, de Cristo à Virgem e da Virgem a nós; elogia o Rosário como modo de rezar ao alcance '
+                      'de todos. No fim, lamenta as ofensas feitas a Cristo nos teatros da Itália e pede outubro '
+                      'dedicado ao Rosário, com as indulgências já concedidas.',
+    'adiutricem': 'Carta encíclica de Leão XIII, de 5 de setembro de 1895, mais uma do Papa sobre o Rosário, '
+                  'dedicada à volta dos cristãos separados, sobretudo os do Oriente. Mostra Maria como mãe que Cristo '
+                  'deu aos homens na cruz, mãe da Igreja desde o Cenáculo e dispensadora das graças depois da Assunção, '
+                  'que sempre guardou a fé e a unidade (lembra o Concílio de Éfeso e a devoção dos orientais a ela). '
+                  'Pede o Rosário de outubro pela unidade, recorda os Papas que o levaram ao Oriente e anuncia a '
+                  'pedra fundamental do templo do Rosário em Patras, na Grécia.',
+    'depuis-le-jour': 'Carta encíclica de Leão XIII, de 8 de setembro de 1899, aos arcebispos, bispos e clero da França, '
+                      'escrita em francês, sobre a formação do clero: os Seminários Menores e Maiores, o latim e as '
+                      'belas-letras, a filosofia (contra um subjetivismo «de origem protestante»), a teologia escolástica, '
+                      'a Escritura, a história da Igreja e o direito canônico; depois, aos sacerdotes, o zelo com '
+                      'discrição, a obediência aos Bispos, a santidade de vida e a prudência diante das novidades; no '
+                      'fim, trechos da carta pastoral que o Papa, então bispo de Perúgia, escrevera ao seu clero em 1866.',
+    'iucunda-sane': ('Carta encíclica de São Pio X, de 12 de março de 1904, festa de São Gregório Magno, no décimo '
+                     'terceiro centenário da sua morte: o Papa recorda a obra de Gregório num tempo de ruína e a sua '
+                     'confiança na força divina da Igreja; denuncia a negação do sobrenatural, que corrompe a ciência, '
+                     'a crítica histórica e os costumes; e pede aos bispos pregação firme, caridade e grande cuidado na '
+                     'escolha e na formação do clero.'),
+    'il-fermo-proposito': ('Carta encíclica de São Pio X aos bispos da Itália, de 11 de junho de 1905, festa de '
+                           'Pentecostes, escrita em italiano, sobre a ação católica, isto é, o conjunto das obras dos '
+                           'leigos católicos. O Papa mostra que a Igreja, ao restaurar todas as coisas em Cristo, '
+                           'restaura também a civilização cristã; pede que os que se dedicam à ação católica sejam '
+                           'católicos a toda prova e que ela se aplique sobretudo à questão social, com a _União '
+                           'popular_ e as obras econômicas; admite, em casos particulares e a pedido dos Bispos, '
+                           'dispensa da proibição de os católicos italianos participarem do poder legislativo; '
+                           'subordina as obras à autoridade '
+                           'da Igreja e dos Bispos; e adverte o clero contra o perigo de se perder nos interesses materiais.'),
+    'gravissimo-officii': 'Carta encíclica de São Pio X, de 10 de agosto de 1906, aos Arcebispos e Bispos da França, seis '
+                          'meses depois da _Vehementer Nos_: ouvida a assembleia dos bispos, o Papa declara que as '
+                          'associações cultuais, que a lei de separação de 1905 mandava formar para o culto, não podem '
+                          'constituir-se sem violar os direitos da Igreja, e proíbe também tentar outro tipo de '
+                          'associação enquanto a lei não garantir a autoridade do Papa e dos bispos sobre os bens e os '
+                          'templos; aos bispos manda organizar o culto com os meios que o direito comum permite, e aos '
+                          'católicos pede união, constância e nenhuma violência.',
+    'haerent-animo': ('Exortação de São Pio X ao clero católico, de 4 de agosto de 1908, no quinquagésimo aniversário '
+                      'da sua ordenação sacerdotal. O Papa lembra que o sacerdote não é santo só para si, mas para o '
+                      'povo, e que sem santidade de vida nada valem a doutrina e a atividade; aponta os meios de '
+                      'guardá-la: a oração, a meditação de cada dia, a leitura dos livros piedosos, o exame de '
+                      'consciência e a confissão; e recomenda os retiros, anual e mensal, e as associações de '
+                      'sacerdotes.'),
+    'principi-apostolorum-petro': ('Carta encíclica de Bento XV, de 5 de outubro de 1920, que declara Santo Efrém, o '
+                                   'Sírio, Doutor da Igreja universal. O Papa parte do primado de Pedro, centro da fé '
+                                   'e da caridade, ao qual os Padres do Oriente recorriam; conta a vida do diácono de '
+                                   'Edessa, mestre da Escritura, poeta e músico que pôs a doutrina em hinos, e cita os '
+                                   'seus versos sobre a Missa, sobre Maria e sobre Pedro; propõe-no como exemplo aos '
+                                   'povos do Oriente e aos que ensinam, e pede a volta dos orientais separados à '
+                                   'unidade com Roma.'),
+    'sacra-propediem': 'Carta encíclica de Bento XV, de 6 de janeiro de 1921, festa da Epifania, no sétimo centenário da '
+                       'Ordem Terceira de São Francisco. O Papa, terciário franciscano desde 1882, defende o verdadeiro '
+                       'rosto do santo contra a imagem dos modernistas, lembra como Francisco abriu aos leigos a vida '
+                       'religiosa e mostra no espírito da Ordem Terceira, de caridade, paz, pobreza e penitência, o '
+                       'remédio para a ânsia de riqueza e de prazer do seu tempo, com palavras sobre as modas e as danças; '
+                       'pede aos bispos que a façam crescer e concede indulgências para o centenário.',
+    'fausto-appetente-die': ('Carta encíclica de Bento XV, de 29 de junho de 1921, festa de São Pedro e São Paulo, no '
+                             'sétimo centenário da morte de São Domingos. O Papa, que tinha sido arcebispo de Bolonha, '
+                             'onde está o túmulo do santo, mostra as três marcas da pregação dominicana: a doutrina '
+                             'sólida (as disputas com os albigenses, as casas junto das universidades, Santo Tomás), a '
+                             'obediência à Sé Apostólica (o sonho de Inocêncio III, Santa Catarina de Sena, São Pio V e '
+                             'Lepanto) e a piedade para com Maria, pelo Rosário. Pede aos dominicanos que preguem, aos '
+                             'Terceiros que ensinem a doutrina cristã ao povo, e a todos que espalhem o Rosário.'),
+    'rerum-omnium-perturbationem': ('Carta encíclica de Pio XI, de 26 de janeiro de 1923, no terceiro centenário da morte de '
+                                    'São Francisco de Sales: a santidade é dever de todos, e não de poucos, e o Santo a '
+                                    'mostrou possível no meio do mundo, pela vida, pela mansidão e pelos livros (a _Filoteia_, '
+                                    'o _Tratado do amor de Deus_, as _Controvérsias_). O Papa pede que o centenário se celebre '
+                                    'até 28 de dezembro e dá São Francisco de Sales por Padroeiro dos escritores católicos.'),
+    'ecclesiam-dei': ('Carta encíclica de Pio XI, de 12 de novembro de 1923, no terceiro centenário do martírio de São '
+                      'Josafá, arcebispo de Polotsk, de rito oriental, morto em 1623 pela união dos rutenos com Roma. '
+                      'O Papa lembra a unidade da Igreja sob Pedro, a separação dos bizantinos e as tentativas de união '
+                      'com os eslavos orientais, até a de Brest (1596); conta a vida e a morte de Josafá, fala das '
+                      'desgraças dos povos eslavos depois da guerra e pede, para a volta dos separados, caridade, '
+                      'conhecimento mútuo entre latinos e orientais, oração, a Eucaristia e a devoção a Maria.'),
+    'rite-expiatis': 'Carta encíclica de Pio XI, de 30 de abril de 1926, no sétimo centenário da morte de São Francisco '
+                     'de Assis. Descreve a época difícil em que ele viveu, as suas virtudes (a pobreza, a humildade, a '
+                     'obediência à Igreja, a castidade e a penitência, a caridade) e a reforma que trouxe à sociedade, '
+                     'sobretudo pela Ordem Terceira. Recusa a imagem de um Francisco só poeta e amigo da natureza, ou '
+                     'rebelde à Igreja, e pede às três Ordens franciscanas e aos bispos que o façam imitar.',
+    'mens-nostra': ('Carta encíclica de Pio XI, de 20 de dezembro de 1929, no dia em que completava cinquenta anos de '
+                    'sacerdócio, para deixar como lembrança do Jubileu daquele ano o uso dos Exercícios Espirituais. '
+                    'O Papa mostra o que os retiros fazem pelo homem e pelo apóstolo, conta a sua história, de Cristo '
+                    'e do Cenáculo a Santo Inácio de Loyola e a São Carlos Borromeu, recomenda-os à Cúria, aos bispos, '
+                    'aos sacerdotes, aos religiosos, à Ação Católica e aos operários, pede que se façam em retiro, com '
+                    'tempo bastante e pelo método de Santo Inácio, e aconselha o recolhimento mensal.'),
+    'nova-impendet': ('Carta encíclica de Pio XI, de 2 de outubro de 1931, festa dos Santos Anjos da Guarda, a todo o '
+                      'episcopado, diante da crise econômica de 1929: o Papa pede a todos um esforço de caridade para '
+                      'socorrer os pobres, os desempregados e sobretudo as crianças no inverno que chega, repete a '
+                      'advertência contra a corrida aos armamentos, que agrava a crise, e manda que se façam nas igrejas '
+                      'três dias de preces na festa de Cristo Rei.'),
+    'ingravescentibus-malis': 'Carta encíclica de Pio XI, de 29 de setembro de 1937, festa de São Miguel Arcanjo, a '
+                              'todo o episcopado, sobre o Rosário. Diante do comunismo, do culto pagão do Estado e '
+                              'da propaganda ateia, o Papa lembra o socorro de Maria na história da Igreja, explica '
+                              'as orações e os mistérios do Rosário, responde aos que o desprezam como repetição, '
+                              'pede que em outubro se reze por toda parte e recomenda o Rosário em família. No fim, '
+                              'agradece a sua cura e repara uma injúria feita à Virgem na Polônia.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -3900,7 +4137,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -4768,6 +5005,137 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                           'tinha _ab finito_) e a carta de 1922 (_MCMXXII_, que o site tinha ilegível). Um erro do '
                           'próprio impresso foi corrigido: na citação de Lc 14,17, _ut venirent_ («que viessem») no '
                           'lugar de _ut venireni_.'),
+    'exeunte-iam-anno': 'A transcrição do site foi corrigida pelo fac-símile em uns quarenta erros de leitura, vários de '
+                        'sentido: _luenda_ (o site tem _tuenda_: as injustiças «hão de ser expiadas», não «defendidas», '
+                        '§ 14), _profecerunt_ (_proiecerunt_), _facere_ (_iacere_), _iudicantis_ (_iudicandis_), '
+                        '_fluentibus_ (_fruentibus_), _conspiciantur_, _familiarique_, _apparatos_, _distinctus_, '
+                        '_domitis_, _illustrantis_. Cinco erros do próprio impresso foram emendados: _munere_ por '
+                        '_munera_ (§ 1), _mirabilis_ por _mirabiliis_ (§ 1), _turpitudini_ por _turpidini_ (§ 6), '
+                        '_cupiditatibus_ por _cupititatibus_ (§ 11) e _Christus_, _Christi_ por _Cristus_, _Cristi_ '
+                        '(§ 11); e, no § 14, um ponto que faltava antes da citação de Crisóstomo. As referências, que o '
+                        'site põe entre parênteses no texto, voltaram a ser notas, como nas _Acta_, numeradas em '
+                        'sequência.',
+    'pastoralis-officii': ('A transcrição do site foi corrigida pelo fac-símile em uns dez erros de leitura, alguns de '
+                           'sentido: _rudioris aevi_ (o site tem _maioris_), _humaniore cultu_ (_humaniora_), _perscriptis_ '
+                           '(_perscriptio_), _interimat_ (_intefimat_), _proiiciat_ (_proficiat_), _Tridentinas sanctiones_ '
+                           '(_Tridentinis_). Um erro do próprio impresso foi emendado: _defendendae_ por _deferendae_ '
+                           '(§ 2: «defender a própria vida»).'),
+    'magnae-dei-matris': 'A transcrição do site foi corrigida pelo fac-símile em oito erros de leitura: _improbitati_ (o '
+                         'site tem _improbitas_), _acris_ (_aeris_), _praestantis meriti_ (_praestantia_), _distinetur_ '
+                         '(_destinetur_), _liberiore_ (_uberiore_), _Servator_ (_Servatur_), _reducendos_ (_reducendus_) '
+                         'e, no § 11, _communicarit, Deum vocandi patrem_, onde o site tem _communicant_ e acrescenta '
+                         '_et habendi_. A pontuação seguiu as _Acta_ em poucos lugares. As referências, que o site põe '
+                         'entre parênteses no texto, voltaram a ser notas, como nas _Acta_, numeradas em sequência.',
+    'laetitiae-sanctae': 'A transcrição do site foi corrigida pelo fac-símile em uns trinta erros de leitura, vários de '
+                         'sentido: _si tam rite colatur_ (o site tem _tamen_), _bonorum_ (_honorum_, três vezes), '
+                         '_succumbant_ (_succurabant_), _Hinc illud_ (_Hic_), _non ut altera alteri_ (falta _altera_), '
+                         '_semper cum Domino_ (_cura_), _multis_ (_inultis_); a pontuação das _Acta_ voltou onde muda a '
+                         'leitura (_patriae terrestris reique publicae_, § 12). Os parágrafos que o site parte voltaram '
+                         'a ser um só, e as referências, que ele põe entre parênteses no texto, voltaram a ser notas, '
+                         'como nas _Acta_, numeradas em sequência; na nota de Hb 13,14, «XIII» por «XII».',
+    'iucunda-semper': 'A transcrição do site foi corrigida pelo fac-símile em uns vinte erros de leitura, alguns de '
+                      'sentido: _partimque ingravescere_ (o site tem _parumque_), _Accedit_ (_Recedit_), _commoriens_ '
+                      '(_commonens_), _contemplamur_ (_contemplantur_), _indoctorum_ (_inductorum_), _infimos_ '
+                      '(_intimos_), _polliceamur_ (_polliceantur_), _totum nos habere_ (_totam_); a palavra _formulam_, '
+                      'que o site deslocou de um parágrafo para outro, voltou ao lugar. As referências, que o site põe '
+                      'entre parênteses no texto, voltaram a ser notas, como nas _Acta_, numeradas em sequência.',
+    'adiutricem': 'Foram emendados '
+                  'quatro erros do próprio impresso: _debita omni virtutis constantia_ (o impresso tem _omnia_, § 5), '
+                  '_divinae Matris_ (_divinis_, § 13), _maternitatis_ (_moternitatis_, § 27) e _beneficentissimi_ '
+                  '(_benificentissimi_, § 32); no § 28, um ponto que deixava solta a frase _Sodalium eiusdem Ordinis '
+                  'contendente sollertia_ virou vírgula; nas notas, _Ἀκάθιστος_ por _Ἀκάτιστος_ e 1Cor I, 13 por '
+                  '«Cor. I, 13». As notas, que as _Acta_ numeram por página, vão numeradas em sequência.',
+    'depuis-le-jour': 'O PDF das _Acta_ no site da Santa Sé é só o texto da leitura automática, recomposto; o fac-símile '
+                      'é o do Internet Archive. A grafia moderna do site ficou; as '
+                      'palavras, a ordem dos parágrafos e as notas voltaram a ser as das _Acta_: o site inverte dois '
+                      'parágrafos (§ 25 e 26), omite ou muda palavras em uns vinte lugares (no § 23 o _Catechismus ad '
+                      'parochos_, no § 25 «pelos mestres e estudado», no § 38 «com cuidado» e «os hábitos») e põe só '
+                      'as referências bíblicas, entre parênteses, no lugar das 37 notas. Uns vinte erros de impressão '
+                      'evidentes das _Acta_ foram corrigidos, quase sempre como no site (por exemplo «Concile du Trente» '
+                      'e «N\'écoutiez pas»); em duas notas, a correção é nossa: _dediscitur_ por _didiscitur_ (nota 6) '
+                      'e Jó 13, 7 por 13, 77 (nota 17).',
+    'iucunda-sane': ('A transcrição do site vem do reconhecimento de texto das _Acta_ e repete os erros dele; os '
+                     'evidentes (uns trinta) foram corrigidos pelo fac-símile. As referências, que o site põe entre '
+                     'parênteses no corpo do texto, voltaram a ser notas, como nas _Acta_, numeradas em sequência. '
+                     'Algumas correções mudam o sentido: no § 4, a Idade Média «respirava» o espírito de Gregório '
+                     '(_ducebat_, onde o site tem _elucebat_); no § 10, o reino terrestre «sirva» ao celeste '
+                     '(_famuletur_, como em Gregório, onde o site tem _formuletur_); no § 11, «até com a morte» '
+                     '(_moriendo_, onde o site tem _monendo_); no § 17, «conclusões» falsas (_concludenda_, onde o site '
+                     'tem _concedenda_); no § 21, o operário de condição «mais humilde» (_infimae_, onde o site tem '
+                     '_intimae_); e no § 29, «cobiçar» o alheio (_cupienda_, onde o site tem _capienda_). Dois erros do '
+                     'próprio impresso foram emendados: _Pontificis_ (o impresso tem _Prontificis_, § 10) e, no § 32, '
+                     'Gregório despertou este ardor «enquanto viveu» (_dum vixit_; o impresso e o site têm _dum dixit_).'),
+    'il-fermo-proposito': ('O texto do site é de outra composição, descuidada: além de modernizar a grafia, que ficou a '
+                           'dele, perde e troca palavras, põe entre aspas o que as _Acta_ dão em itálico e traduz para o '
+                           'italiano duas citações latinas; seguimos as _Acta_ nas palavras, na pontuação, nos itálicos '
+                           'e nas notas, que voltaram ao pé do texto, numeradas em sequência. Correções que mudam o '
+                           'sentido: no § 4, a Igreja «difundiu» a civilização (_la diffuse_; o site, _la diffusione_); '
+                           'no § 6, a Igreja terá «tribulação» no mundo (_pressura_; o site, _premura_); no § 22, as '
+                           'obras se subordinam «à autoridade da Igreja e, portanto, também à autoridade dos Bispos» (o '
+                           'site salta a primeira parte). A versão latina que as _Acta_ imprimem junto, feita pela '
+                           'redação, não faz parte da carta e ficou de fora.'),
+    'gravissimo-officii': ('A transcrição do site foi conferida com o fac-símile, e os seus poucos erros de leitura foram '
+                           'corrigidos; quatro mudam o sentido: no § 4 e no § 10, _malorum_ («males»), onde o site tem '
+                           '_maiorum_ («antepassados»); no § 11, _contendent_ («hão de lutar»), onde tem _contendens_; e no '
+                           '§ 12, _civitati_ («ao Estado»), onde tem _ei vitati_.'),
+    'haerent-animo': ('A transcrição do site vem de uma leitura por máquina que erra muito, sobretudo nas citações em '
+                      'itálico; parte e junta os parágrafos e põe as referências no meio do texto. Aqui as palavras, a '
+                      'pontuação, os parágrafos, os itálicos e as notas são os das _Acta_, e as notas, que lá recomeçam '
+                      'a cada página, vão numeradas em sequência. Duas leituras do site mudariam o sentido: «arrancar» '
+                      '(_evellere_) as ervas enganadoras, onde o site tem _evehere_; e as legiões de santos insignes '
+                      '«pelo número e pelos méritos» (_meritisque_), onde o site tem _mentisque_. Do impresso só se '
+                      'corrigiu um erro de grafia (_comtemptibilia_).'),
+    'principi-apostolorum-petro': ('Os erros de '
+                                   'digitalização do site, uns quarenta no texto e quinze nas notas, foram corrigidos '
+                                   'pelas _Acta_; alguns mudam o sentido, como _inducit_ por _induca_, _vocavi_ por '
+                                   '_votavi_ e _ratione_ por _catione_, e o site deixava cair o «I» de _Innocentius I_. '
+                                   'O site junta num só os §§ 13 e 14, que as _Acta_ separam. Foram emendados dois '
+                                   'erros do próprio impresso: _Patriarcha Syrorum_ (_Patriarca_) e, no § 17, as aspas '
+                                   'de fecho sem abertura depois de _definiit_. As notas, que as _Acta_ numeram por '
+                                   'página, vão numeradas em sequência.'),
+    'sacra-propediem': 'A leitura foi conferida palavra a palavra na imagem das páginas; o impresso não tem '
+                       'erros a corrigir. As notas, que nas _Acta_ recomeçam em cada '
+                       'página, seguem aqui em sequência.',
+    'fausto-appetente-die': ('A leitura automática da imagem foi conferida palavra por palavra. O impresso não tem '
+                             'erro que precise de emenda; só se tirou o espaço antes da pontuação, que era uso '
+                             'tipográfico da época.'),
+    'rerum-omnium-perturbationem': ('Os erros de digitalização do site (uns vinte) foram corrigidos pelas _Acta_. Em alguns a '
+                                    'palavra muda o sentido: no § 3, «ninguém pense» (_putet_), onde o site tem _patet_; no '
+                                    '§ 9, «manso e humilde de coração», onde o site omite _humilis_; no § 15, «assentado» '
+                                    '(_posito_), onde tem _polito_; no § 22, «o primeiro» (_primus_), onde tem _primis_; no '
+                                    '§ 33, «caridade» (_caritate_), onde tem _cantate_.'),
+    'ecclesiam-dei': ('Os erros de digitalização do site foram corrigidos pelo fac-símile das _Acta_; dois mudam o '
+                      'sentido: o ano da carta (o site tinha 1918, _MDCCCCXVIII_, por 1923) e o título de uma das obras '
+                      'de Josafá, «sobre o primado de São Pedro» (_de primatu s. Petri_, onde o site tinha _de primatus '
+                      'Petri_). O site perdeu também uma chamada de nota (a de At 10,34), e as notas seguintes vão na '
+                      'numeração das _Acta_. Um erro do próprio impresso foi corrigido: a nota de _nihil discrevit inter '
+                      'nos et illos_ remete a At 15,9 (o impresso tem _XIV, 9_).'),
+    'rite-expiatis': ('Os erros de digitalização do site (uns setenta) foram corrigidos pelas _Acta_, que também deram '
+                      'dois pontos de interrogação que faltavam, umas aspas que o site não fechava e alguns números das '
+                      'notas (3, 6, 12, 18 e 31). Um _consuitum_ do próprio impresso foi emendado para _consultum_; os '
+                      'acentos que o impresso põe em alguns ablativos (_naturâ_, _gratiâ_) saíram. As notas, que as '
+                      '_Acta_ numeram por página, vão numeradas em sequência.'),
+    'mens-nostra': ('Os erros de digitalização do site (uns quarenta) foram corrigidos pelo fac-símile das _Acta_; '
+                    'três mudam o sentido: _praecellentis pietatis inceptis_ («empreendimentos de uma piedade tão '
+                    'excelente», § 8; o site perdeu _pietatis_), _ardenti studio ac favore_ («com ardente zelo e '
+                    'favor», § 12; o site tinha _lavore_) e a saudação, que nas _Acta_ é só «Veneráveis Irmãos» (o '
+                    'site acrescenta «e amados filhos»). Os títulos à margem seguem as _Acta_, com os números I a IV '
+                    'e as letras das subdivisões; o site perdeu quase todos, deu «II» à primeira parte e omitiu o '
+                    'título «Na Idade Média». Erros do próprio impresso foram corrigidos: _flagrantissimis studiis_ '
+                    '(o impresso tem _flagrantissimus_, § 16), a página da _Summorum Pontificum_ nas _Acta_ (421, '
+                    'onde a nota 35 repete o ano, 1922), o capítulo da _Imitação de Cristo_ (I, 20, 6, onde o impresso '
+                    'tem «c. 206») e Jo XIV, 27 (o impresso tem XVI). As notas, que as _Acta_ numeram por página, vão '
+                    'numeradas em sequência.'),
+    'nova-impendet': ('Os erros de digitalização do site (uns sessenta) foram corrigidos pelo fac-símile das _Acta_, que '
+                      'também deu o cabeçalho, na ordem do impresso, e duas pequenas emendas: «in festo» no fecho, onde o '
+                      'site tem _in festa_, e uma vírgula no lugar de ponto e vírgula na bênção. Nenhum erro do próprio '
+                      'impresso.'),
+    'ingravescentibus-malis': 'Os poucos erros de digitalização do site (_unite_, _cantate_, _tordi_, _truce '
+                              'signatorum_ e outros) foram corrigidos pelas _Acta_, e a nota 1, que o site dava '
+                              'como a referência da própria encíclica, voltou a remeter à _Divini Redemptoris_. '
+                              'Do próprio impresso só uma forma foi emendada, no § 7: _proterunt_ («calcam aos '
+                              'pés»), onde as _Acta_ têm _poterunt_, que não dá sentido. As notas, que nas _Acta_ '
+                              'recomeçam a cada página, vão numeradas em sequência.',
 }
 
 
@@ -4955,6 +5323,26 @@ FACSIMILE = {
     'teses-tomistas-1914': 'https://archive.org/details/sim_acta-apostolicae-sedis_1914-08-03_6_11',
     'in-praeclara-summorum': 'https://archive.org/details/sim_acta-apostolicae-sedis_1921-05-06_13_6',
     'rerum-orientalium': 'https://archive.org/details/sim_acta-apostolicae-sedis_1928-09-10_20_9',
+    'exeunte-iam-anno': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1888_21',
+    'pastoralis-officii': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1891-1892_24',
+    'magnae-dei-matris': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1892-1893_25',
+    'laetitiae-sanctae': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1893-1894_26',
+    'iucunda-semper': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1894-1895_27',
+    'adiutricem': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1895-1896_28',
+    'depuis-le-jour': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1899-1900_32',
+    'iucunda-sane': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1903-1904_36',
+    'il-fermo-proposito': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1904-1905_37',
+    'gravissimo-officii': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1906_39',
+    'haerent-animo': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1908_41',
+    'principi-apostolorum-petro': 'https://archive.org/details/sim_acta-apostolicae-sedis_1920-11-02_12_12',
+    'sacra-propediem': 'https://archive.org/details/sim_acta-apostolicae-sedis_1921-01-24_13_2',
+    'fausto-appetente-die': 'https://archive.org/details/sim_acta-apostolicae-sedis_1921-07-07_13_9',
+    'rerum-omnium-perturbationem': 'https://archive.org/details/sim_acta-apostolicae-sedis_1923-02-01_15_2',
+    'ecclesiam-dei': 'https://archive.org/details/sim_acta-apostolicae-sedis_1923-12-01_15_12',
+    'rite-expiatis': 'https://archive.org/details/sim_acta-apostolicae-sedis_1926-05-03_18_5',
+    'mens-nostra': 'https://archive.org/details/sim_acta-apostolicae-sedis_1929-12-31_21_16',
+    'nova-impendet': 'https://archive.org/details/sim_acta-apostolicae-sedis_1931-10-03_23_11',
+    'ingravescentibus-malis': 'https://archive.org/details/sim_acta-apostolicae-sedis_1937-10-07_29_12',
 }
 
 

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-magnae-dei-matris",
+ "rotulo": "Magnae Dei Matris (Leão XIII, 1892)",
+ "url": "/biblioteca/igreja-catolica/magnae-dei-matris/",
+ "escolhas": [
+  {
+   "id": "vocandi-patrem",
+   "titulo": "O direito de chamar a Deus pai (*Deum vocandi patrem*): seguir as *Acta* ou o site do Vaticano, que acrescenta *et habendi* («e de tê-lo por pai»)?",
+   "ref": "§ 11",
+   "contexto": "O Papa compara dois direitos: devemos a Cristo o de chamar a Deus pai, e a ele também o de «chamar a Maria mãe e de tê-la por mãe» (*Mariam vocandi et habendi matrem*). O impresso das *Acta* (fac-símile conferido) traz, na primeira parte, só *Deum vocandi patrem*; o site do Vaticano traz *Deum vocandi et habendi patrem*, o que deixa as duas metades simétricas. Seguimos as *Acta*, que são o texto oficial. Hoje no site: «se devemos a Cristo que tenha partilhado de certo modo conosco o direito, que lhe é próprio, de chamar a Deus pai, a ele também devemos o direito, partilhado com imenso amor, de chamar a Maria mãe e de tê-la por mãe».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "seguir as *Acta*: «de chamar a Deus pai», como está",
+     "nota": "É o texto oficial impresso em 1892; o acréscimo do site não tem apoio no fac-símile, e a assimetria não muda o sentido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "seguir o site: «de chamar a Deus pai e de tê-lo por pai»",
+     "nota": "Dá a simetria das duas metades, mas acrescenta ao texto oficial palavras que ele não tem."
+    }
+   ]
+  },
+  {
+   "id": "vitam-praesta",
+   "titulo": "A estrofe da *Ave maris stella* citada pelo Papa (*Vitam praesta puram…*): em verso medido ou em prosa literal?",
+   "ref": "§ 27",
+   "contexto": "Depois de um trecho da *Salve Regina* (prosa, traduzido em prosa), o Papa cita uma estrofe do hino *Ave maris stella*: «Vitam praesta puram, / iter para tutum: / ut videntes Iesum, / semper collaetemur», quatro versos de seis sílabas. Como na *Octobri mense* (decisão do mesmo tipo), fizemos quatro versos de seis sílabas, conferidos no Versificador, escritos em linha corrida como no documento. Hoje no site: «Concede vida pura, dá caminho seguro, que nós, vendo a Jesus, sempre nos alegremos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "em verso de seis sílabas, como está",
+     "nota": "Segue a regra dos hinos e a solução da *Octobri mense*; diz o mesmo que o latim, sem acréscimos.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "em prosa literal: «Concede uma vida pura, prepara um caminho seguro, para que, vendo Jesus, nos alegremos juntos para sempre»",
+     "nota": "Guarda o *col-* de *collaetemur* («juntos»), mas perde o verso, e a citação do hino vira frase comum."
+    }
+   ]
+  }
+ ]
+}

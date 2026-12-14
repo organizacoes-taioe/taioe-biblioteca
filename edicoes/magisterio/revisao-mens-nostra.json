@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-mens-nostra",
+ "rotulo": "Mens Nostra (Pio XI, 1929)",
+ "url": "/biblioteca/igreja-catolica/mens-nostra/",
+ "escolhas": [
+  {
+   "id": "clausa",
+   "titulo": "_Exercitia… in secreto peracta, quae «clausa» vocant_ fica «feitos em retiro, que chamam “fechados”»?",
+   "ref": "IV, a), § 13",
+   "contexto": "O papa louva as meditações pregadas ao povo, mas insiste sobretudo nos Exercícios _in secreto peracta, quae «clausa» vocant_, em que o homem se afasta do trato com as criaturas. _In secreto_ é o lugar à parte, longe da gente (é a mesma palavra do retiro de Jerônimo e do _beato illo secreto_ do § 4); _clausa_ é o nome técnico, entre aspas no latim. Hoje no texto: «insistimos sobretudo nos Exercícios Espirituais feitos em retiro, que chamam “fechados”».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«feitos em retiro, que chamam “fechados”», como está",
+     "nota": "«Fechados» guarda o termo técnico, que o papa põe entre aspas; «em retiro» diz o lugar sem o ar de clandestino que «em segredo» teria.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«feitos em recolhimento, que chamam “internos”»",
+     "nota": "«Exercícios internos» também se usou no Brasil para os de casa de retiro, mas não traduz _clausa_ e se confunde com o sentido de «interior»."
+    }
+   ]
+  },
+  {
+   "id": "recollectio",
+   "titulo": "_Recollectio menstrua_ fica «recolhimento mensal»?",
+   "ref": "IV, d), § 17",
+   "contexto": "Para guardar o fruto dos Exercícios, o papa aconselha _piam consuetudinem… recollectionem scilicet menstruam vel saltem tertio quoque mense_, «como uma breve repetição dos Exercícios». No resto da carta, _secessus_ e _recessus_ são «retiro», e _recollectio_ aparece também no § 4 (_ad piam Exercitiorum spiritualium recollectionem_), traduzido por «piedoso recolhimento». Hoje no texto: «o recolhimento mensal, ou ao menos de três em três meses» e, no título à margem, «O recolhimento mensal».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«recolhimento mensal», como está",
+     "nota": "Traduz a palavra do latim e a distingue de _secessus_ («retiro»), como faz o papa; é também o nome tradicional da prática em português.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«retiro mensal»",
+     "nota": "É o nome mais comum hoje nas paróquias e nos movimentos, mas apaga a diferença que o latim faz entre _recollectio_ e _secessus_."
+    }
+   ]
+  }
+ ]
+}

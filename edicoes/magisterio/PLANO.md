@@ -446,6 +446,39 @@ ganharam a linha `FACSIMILE` (a edição de base de cada uma), como as 14–25.
 | *In praeclara summorum* | Bento XV | 30/4/1921 | latim | ~2,3 mil | pronto (AAS 13) |
 | *Rerum orientalium* | Pio XI | 8/9/1928 | latim | ~3,3 mil | pronto (AAS 20) |
 
+## Pedidos de 14/12 (2º)
+
+Branch `pedido-exeunte-iam-anno` (lote 13), mesmo brief, 20 tradutores em paralelo e um integrador. Tipo
+novo: «Exortação apostólica» (*Haerent animo*; o tipo só entra na apresentação). Coerência fixada pelo
+integrador (CONVENCOES § 3): *administra* das graças «dispensadora» (*Adiutricem* e *Fausto appetente die*,
+como a *Supremi apostolatus officio*), «mistérios gozosos, dolorosos e gloriosos», «Auxiliadora dos Cristãos»
+e «Mostra que és nossa Mãe!». *Pastoralis officii*: data do site e do Denzinger (12/9) em `DOCS`; o fecho
+segue as *Acta* (22), e a apresentação explica. *Adiutricem* e *Fausto appetente die* não têm latim no
+site da Santa Sé (`BASE`, transcritos da imagem); *Sacra propediem*, também sem página (url None).
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Exeunte iam anno* | Leão XIII | 25/12/1888 | latim | ~3,8 mil | pronto (ASS 21) |
+| *Pastoralis officii* | Leão XIII | 12/9/1891 | latim | ~1,2 mil | pronto (ASS 24) |
+| *Magnae Dei Matris* | Leão XIII | 8/9/1892 | latim | ~3,2 mil | pronto (ASS 25) |
+| *Laetitiae sanctae* | Leão XIII | 8/9/1893 | latim | ~2,2 mil | pronto (ASS 26) |
+| *Iucunda semper expectatione* | Leão XIII | 8/9/1894 | latim | ~2,3 mil | pronto (ASS 27) |
+| *Adiutricem populi* | Leão XIII | 5/9/1895 | latim | ~2,6 mil | pronto (ASS 28, transcrito da imagem) |
+| *Depuis le jour* | Leão XIII | 8/9/1899 | francês | ~8 mil | pronto (ASS 32) |
+| *Iucunda sane* | São Pio X | 12/3/1904 | latim | ~5,2 mil | pronto (ASS 36) |
+| *Il fermo proposito* | São Pio X | 11/6/1905 | italiano | ~5,2 mil | pronto (ASS 37) |
+| *Gravissimo officii munere* | São Pio X | 10/8/1906 | latim | ~1 mil | pronto (ASS 39) |
+| *Haerent animo* | São Pio X | 4/8/1908 | latim | ~5,9 mil | pronto (ASS 41) |
+| *Principi Apostolorum Petro* | Bento XV | 5/10/1920 | latim | ~4,1 mil | pronto (AAS 12) |
+| *Sacra propediem* | Bento XV | 6/1/1921 | latim | ~2,2 mil | pronto (AAS 13) |
+| *Fausto appetente die* | Bento XV | 29/6/1921 | latim | ~1,7 mil | pronto (AAS 13, transcrito da imagem) |
+| *Rerum omnium perturbationem* | Pio XI | 26/1/1923 | latim | ~3,7 mil | pronto (AAS 15) |
+| *Ecclesiam Dei* | Pio XI | 12/11/1923 | latim | ~2,6 mil | pronto (AAS 15) |
+| *Rite expiatis* | Pio XI | 30/4/1926 | latim | ~6,2 mil | pronto (AAS 18) |
+| *Mens nostra* | Pio XI | 20/12/1929 | latim | ~4,7 mil | pronto (AAS 21) |
+| *Nova impendet* | Pio XI | 2/10/1931 | latim | ~1,1 mil | pronto (AAS 23) |
+| *Ingravescentibus malis* | Pio XI | 29/9/1937 | latim | ~2,1 mil | pronto (AAS 29) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

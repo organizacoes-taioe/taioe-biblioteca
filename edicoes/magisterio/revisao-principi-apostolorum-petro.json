@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-principi-apostolorum-petro",
+ "rotulo": "Principi Apostolorum Petro (Bento XV, 1920)",
+ "url": "/biblioteca/igreja-catolica/principi-apostolorum-petro/",
+ "escolhas": [
+  {
+   "id": "potior-principalitas",
+   "titulo": "§ 21, a frase de Santo Ireneu *propter potiorem principalitatem*: «preeminência mais poderosa», «origem mais excelente» ou «principalidade mais poderosa»?",
+   "ref": "§ 21",
+   "contexto": "O Papa cita Ireneu (_Contra as heresias_ III, 3) sobre a Igreja Romana: «quacum … propter potiorem principalitatem necesse est omnem convenire Ecclesiam, hoc est eos qui sunt undique fideles». É uma das frases mais discutidas dos Padres: *principalitas* pode ser primazia, autoridade ou origem (a fundação por Pedro e Paulo); aqui o Papa a cita como prova do primado. Hoje no site: «com a qual … “por causa da sua preeminência mais poderosa, é necessário que toda Igreja concorde, isto é, os fiéis de toda parte”».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«por causa da sua preeminência mais poderosa», como está",
+     "nota": "Palavra comum, que diz primazia sem fechar o sentido; guarda o comparativo *potior*, e cabe no uso que o Papa faz da frase.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«por causa da sua origem mais excelente»",
+     "nota": "Segue a leitura de alguns estudiosos (a fundação apostólica); afasta-se do sentido de autoridade com que o Papa cita a frase."
+    },
+    {
+     "id": "c",
+     "texto": "«por causa da sua principalidade mais poderosa»",
+     "nota": "Decalque exato do latim, como em traduções antigas; palavra rara em português, que pede nota."
+    }
+   ]
+  },
+  {
+   "id": "praesidens-caritati",
+   "titulo": "§ 2, Santo Inácio chama a Igreja Romana *universo coetui caritatis Praesidentem*: «a que preside a toda a assembleia da caridade» ou «a que preside à caridade»?",
+   "ref": "§ 2",
+   "contexto": "O Papa cita a saudação da _Carta aos Romanos_ de Santo Inácio de Antioquia, na forma latina «universo coetui caritatis Praesidentem», e tira dela as duas notas da autoridade pontifícia: a Igreja universal como imagem da caridade, e a caridade de Pedro herdada pela Sé Romana. A forma corrente da frase (do grego) é «a que preside à caridade»; o latim do Papa acrescenta *universo coetui*. Hoje no site: «quando a chamou “a que preside a toda a assembleia da caridade”».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a que preside a toda a assembleia da caridade», como está",
+     "nota": "Traduz o latim que o Papa dá, com *universo coetui*, que é o apoio do comentário dele sobre a Igreja universal.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a que preside à caridade»",
+     "nota": "A forma conhecida da frase de Inácio; mais curta, mas deixa de fora palavras que estão no latim do documento."
+    },
+    {
+     "id": "c",
+     "texto": "«a que preside a toda a comunidade do amor»",
+     "nota": "Mais clara para o leitor de hoje; perde a palavra «caridade», que o Papa retoma em todo o parágrafo."
+    }
+   ]
+  }
+ ]
+}

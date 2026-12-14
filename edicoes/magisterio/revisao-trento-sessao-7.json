@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-trento-sessao-7",
+ "rotulo": "Concílio de Trento, Sessão VII (1547)",
+ "url": "/biblioteca/igreja-catolica/trento-sessao-7/",
+ "escolhas": [
+  {
+   "id": "ex-opere-operato",
+   "titulo": "Cânon VIII dos sacramentos em geral, *ex opere operato*: fica em latim ou se traduz?",
+   "ref": "Cânon VIII: «Se alguém disser que pelos próprios sacramentos da Nova Lei não se confere a graça _ex opere operato_, mas que, para alcançar a graça, basta só a fé na promessa divina: seja anátema»",
+   "contexto": "É a fórmula que resume a doutrina católica dos sacramentos: a graça vem pelo próprio rito realizado (a «obra operada»), por força de Cristo, e não pela fé de quem recebe nem pela santidade de quem ministra. A teologia, o Catecismo (n. 1128) e os documentos dos Papas a citam em latim; a *Sacra Tridentina Synodus* e a *Ad catholici sacerdotii*, já na Biblioteca, também a deixam em latim. Traduzida, fica clara para quem não sabe latim, mas o leitor não reconhece a fórmula. O Magistério temático deixa em latim. Hoje no texto: em latim, em itálico.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "*ex opere operato*, em latim e em itálico, como está",
+     "nota": "A fórmula que todos citam, igual nos outros documentos da Biblioteca e no temático; o latim ao lado não ajuda a explicá-la, mas o vocabulário pode.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«pela própria ação realizada»",
+     "nota": "Dá o sentido a qualquer leitor, mas perde o termo técnico e destoa dos outros documentos."
+    },
+    {
+     "id": "c",
+     "texto": "«_ex opere operato_, isto é, pela própria ação realizada»",
+     "nota": "Junta os dois, mas acrescenta ao texto do Concílio o que ele não diz."
+    }
+   ]
+  },
+  {
+   "id": "votum",
+   "titulo": "Cânon IV dos sacramentos em geral, *sine eis aut eorum voto*: «sem o desejo deles» ou «sem o voto deles»?",
+   "ref": "Cânon IV: «e que sem eles, ou sem o desejo deles, os homens alcançam de Deus só pela fé a graça da justificação»",
+   "contexto": "*Votum* aqui é o desejo, a vontade de receber o sacramento, que basta quando não se pode recebê-lo de fato (é o «batismo de desejo» da Sessão VI, cap. IV, onde a Biblioteca já diz «ou o seu desejo»). Em português, «voto» faz pensar na promessa feita a Deus (os votos religiosos, que aparecem no cân. IX do batismo, *vota omnia*) ou no voto de eleição. O Magistério temático diz «sem o desejo deles». Hoje no texto: «sem o desejo deles».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sem o desejo deles», como está",
+     "nota": "O sentido certo e a palavra que o leitor entende; igual ao temático e à Sessão VI.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sem o voto deles»",
+     "nota": "Mais perto da letra e do termo dos manuais, mas confunde-se com os votos do cân. IX do batismo."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-cum-postquam",
+ "rotulo": "Cum Postquam (Leão X, 1518)",
+ "url": "/biblioteca/igreja-catolica/cum-postquam/",
+ "escolhas": [
+  {
+   "id": "regnum",
+   "titulo": "O poder das chaves: acrescentar «o reino dos céus», como o Denzinger?",
+   "ref": "bloco doutrinal («Et ne de caetero…»)",
+   "contexto": "As três edições que conferimos (Jena, 1612; Erlangen, 1865; Kidd, 1911) trazem: *potestate clavium, quarum est aperire tollendo illius in Christi fidelibus impedimenta*, «pelo poder das chaves, às quais cabe abrir, tirando os impedimentos *dele* nos fiéis». Falta o objeto de «abrir», e o «dele» (*illius*) fica sem referência. O Denzinger (DH 1447) lê *aperire regnum coelorum*, e o *Magistério temático* traduziu assim. Hoje no texto: «às quais cabe abrir o reino dos céus, tirando dos fiéis de Cristo os impedimentos que a ele se opõem».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "acrescentar *regnum coelorum*, como está",
+     "nota": "É o que a frase pede (o *illius* aponta para o reino) e o que se cita desde o Denzinger; igual ao *Magistério temático*. A correção vai nas notas e na apresentação.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "seguir as edições: «às quais cabe abrir, tirando nos fiéis de Cristo os impedimentos para isso»",
+     "nota": "Fiel às três edições antigas, mas a frase fica truncada e destoa do *Magistério temático*."
+    }
+   ]
+  },
+  {
+   "id": "modo",
+   "titulo": "*Per modum absolutionis* e *per modum suffragii*: «por modo de» ou «a modo de»?",
+   "ref": "bloco doutrinal",
+   "contexto": "É a fórmula que a decretal fixou e que se repete desde então (Pio VI, Paulo VI): o Papa confere a indulgência aos vivos *per modum absolutionis* e a transfere aos defuntos *per modum suffragii*. O *Magistério temático* traduziu «por modo de absolvição» e «por modo de sufrágio». Hoje no texto: «e conferir a própria indulgência por modo de absolvição, ou transferi-la por modo de sufrágio».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«por modo de absolvição», «por modo de sufrágio», como está",
+     "nota": "Decalque já corrente na teologia em português; mantém a fórmula reconhecível e igual ao *Magistério temático*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«em forma de absolvição», «em forma de sufrágio»",
+     "nota": "Mais natural para quem não conhece a fórmula, mas perde o termo técnico e destoa do *Magistério temático*."
+    }
+   ]
+  }
+ ]
+}

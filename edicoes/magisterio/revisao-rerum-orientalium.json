@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-rerum-orientalium",
+ "rotulo": "Rerum Orientalium (Pio XI, 1928)",
+ "url": "/biblioteca/igreja-catolica/rerum-orientalium/",
+ "escolhas": [
+  {
+   "id": "discidium",
+   "titulo": "_Discidium_, a ruptura entre o Oriente e Roma, fica «separação»?",
+   "ref": "Primeiro parágrafo",
+   "contexto": "O papa fala de _miserrimum illud discidium_ que arrancou tantas Igrejas da raiz da unidade e, logo depois, da parte do rebanho arrancada a Roma _lacrimabili discidio_ (no tempo de Fócio). Hoje no texto: «aquela tristíssima separação» e «por lamentável separação». Para os cristãos do Oriente o texto diz _dissidentes_, «dissidentes», como na _Mortalium animos_ e na _Lux veritatis_; a palavra «cismáticos» só aparece uma vez, entre aspas no próprio latim.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«separação», como está",
+     "nota": "Traduz _discidium_ ao pé da letra (rasgão, separação) e guarda o tom do papa, que evita o termo técnico; «cisma» fica para quando o latim diz _schisma_.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«cisma»",
+     "nota": "É o nome corrente do fato histórico, mas o latim não diz _schisma_, e o papa reserva «cismáticos», entre aspas, para a citação de Lúlio."
+    }
+   ]
+  },
+  {
+   "id": "consuetudo",
+   "titulo": "_Ad pristinam cum Romana Ecclesia consuetudinem_ fica «ao antigo convívio com a Igreja Romana»?",
+   "ref": "Penúltimo parágrafo",
+   "contexto": "O papa espera saudar os filhos dos gregos, dos eslavos e dos romenos _ad pristinam cum Romana Ecclesia consuetudinem restitutos_. _Consuetudo_ é trato, intimidade, convivência. Hoje no texto: «restituídos ao antigo convívio com a Igreja Romana».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ao antigo convívio», como está",
+     "nota": "Literal; guarda a imagem familiar que o papa desenvolve logo depois (o pai de família, a casa paterna, os irmãos e filhos que voltam).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«à antiga comunhão»",
+     "nota": "Mais teológico e mais comum nos textos sobre a unidade, mas o latim não diz _communio_, palavra que o papa usa no endereço (_pacem et communionem_)."
+    }
+   ]
+  }
+ ]
+}

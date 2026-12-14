@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-teses-tomistas-1914",
+ "rotulo": "As vinte e quatro teses tomistas (Congregação dos Estudos, 1914)",
+ "url": "/biblioteca/igreja-catolica/teses-tomistas-1914/",
+ "escolhas": [
+  {
+   "id": "esse-ser",
+   "titulo": "*Esse* (o ato de ser) e *ens* (o que é): traduzir *esse* por «ser» ou por «existência»?",
+   "ref": "teses III, IV, V, VII, IX, XVI, XXIII, XXIV",
+   "contexto": "As teses distinguem sempre *ens* (o que é) de *esse* (o ser, o ato pelo qual algo é): «Ens, quod denominatur ab esse» (IV); «essentia et esse constant» (III); «compositio duplex: essentiae cum esse» (VII); «actum essendi» (XVI); «ipsum Esse subsistens» (XXIII). Muitos manuais em português dizem «essência e existência». Hoje no texto: *ens* = «ente», *esse* = «ser» (itálico onde o latim põe itálico), *actus essendi* = «ato de ser», *ipsum Esse subsistens* = «o próprio Ser subsistente»; é também a escolha do Magistério temático (eixo 1).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ente» e «ser», como está",
+     "nota": "Guarda o par do latim (*ens* vem de *esse*, IV: «o ente, que recebe o nome do ser») e não reduz o *esse* tomista a simples fato de existir.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ente» e «existência» (onde *esse* se opõe a *essentia*)",
+     "nota": "É o uso de muitos manuais escolásticos em português; mas quebra a ligação da tese IV e muda de palavra de uma tese para outra."
+    },
+    {
+     "id": "c",
+     "texto": "«ser», com o latim *esse* entre parênteses na primeira vez",
+     "nota": "Ajuda o leitor de filosofia; mas acrescenta ao texto o que o decreto não tem."
+    }
+   ]
+  },
+  {
+   "id": "tese-xi-pontuacao",
+   "titulo": "Tese XI: o impresso põe ponto depois de «non potest», e a frase final fica solta; emendar para vírgula?",
+   "ref": "tese XI",
+   "contexto": "As *Acta* (p. 385, conferido na imagem) imprimem: «principium est individuationis, id est, numericae distinctionis, quae in puris spiritibus esse non potest. unius individui ab alio in eadem natura specifica.» Depois do ponto, «unius individui…» começa em minúscula e não tem verbo: é o complemento de *numericae distinctionis* («distinção numérica de um indivíduo em relação a outro»), separado por um ponto que é gralha. Hoje no texto: vírgula no original, e a tradução reordena: «isto é, da distinção numérica de um indivíduo em relação a outro na mesma natureza específica, distinção que não pode existir nos puros espíritos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Emendar o ponto para vírgula e traduzir com a frase reordenada, como está",
+     "nota": "A minúscula e a falta de verbo mostram que é gralha; a emenda é de um sinal e não muda o sentido da tese, só o deixa legível.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Manter o ponto no original e traduzir a frase final solta, como no impresso",
+     "nota": "Respeita o impresso à letra, mas a tradução terminaria com um fragmento sem verbo."
+    }
+   ]
+  }
+ ]
+}

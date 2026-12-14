@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-tametsi-futura",
+ "rotulo": "Tametsi Futura Prospicientibus (Leão XIII, 1900)",
+ "url": "/biblioteca/igreja-catolica/tametsi-futura/",
+ "escolhas": [
+  {
+   "id": "iura-hominis",
+   "titulo": "A frase mais citada da encíclica, *De iis, quae appellantur iura hominis, satis audiit multitudo: audiat aliquando de iuribus Dei*: «direitos do homem» ou «direitos humanos»?",
+   "ref": "§ 13",
+   "contexto": "Leão XIII põe *iura hominis* em itálico e diz «os chamados», apontando para a fórmula da Revolução Francesa (*Déclaration des droits de l'homme*, 1789), que em português se diz «direitos do homem». «Direitos humanos» é a forma de hoje, depois da Declaração da ONU (1948). Hoje no site: «Dos chamados _direitos do homem_ a multidão já ouviu bastante; ouça alguma vez falar dos direitos de Deus.»",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«direitos do homem», como está",
+     "nota": "É a fórmula que o Papa tinha em mente (1789) e guarda o paralelo exato com «direitos de Deus».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«direitos humanos»",
+     "nota": "Soa atual, mas põe na boca de Leão XIII uma expressão de 1948 e desfaz o paralelo «do homem» / «de Deus»."
+    }
+   ]
+  },
+  {
+   "id": "obsequium",
+   "titulo": "*In obsequium Christi* (2Cor 10, 5, que o Papa retoma três vezes): «em obediência a Cristo» ou «em obséquio a Cristo»?",
+   "ref": "§§ 6 e 9",
+   "contexto": "No § 6, lutar contra as paixões *in obsequium Christi*; no § 9, a mente deve dobrar-se *in obsequium Christi*, com a citação *In captivitatem redigentes omnem intellectum in obsequium Christi*, e logo depois *Tale prorsus obsequium est, quod Christus sibi tributum vult*. Na *Annum Sacrum*, no ar, *obsequium* é «obséquio», mas lá no sentido de homenagem; aqui é a submissão da vontade e da inteligência. Hoje no site: «a mente deve dobrar-se, humilde e submissa, _em obediência a Cristo_… _Reduzindo ao cativeiro todo entendimento em obediência a Cristo_. Tal é precisamente a obediência que Cristo quer que se lhe preste».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«obediência», como está",
+     "nota": "É o sentido aqui, e é como o versículo de Paulo costuma ser lido em português.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«obséquio» («em obséquio a Cristo», «Tal é precisamente o obséquio»)",
+     "nota": "Mais perto do latim e igual à *Annum Sacrum*, mas «obséquio» hoje soa a gentileza, não a submissão."
+    }
+   ]
+  }
+ ]
+}

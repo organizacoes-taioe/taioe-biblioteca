@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-doctoris-angelici",
+ "rotulo": "Doctoris Angelici (São Pio X, 1914)",
+ "url": "/biblioteca/igreja-catolica/doctoris-angelici/",
+ "escolhas": [
+  {
+   "id": "pronuntiata-maiora",
+   "titulo": "*Principia et pronuntiata maiora* de Santo Tomás: «os princípios e as sentenças maiores» ou outra forma?",
+   "ref": "parágrafo «Itaque omnes…» (o que é afastar-se de Santo Tomás)",
+   "contexto": "É a fórmula-chave do motu proprio: quem interpreta falsamente ou despreza «os princípios e as _pronuntiata maiora_» da filosofia de Santo Tomás se desvia dele. O decreto das 24 teses tomistas (1914) cita a fórmula duas vezes, e o Magistério temático e a nossa tradução das teses já a dão como «os princípios e as sentenças maiores». _Pronuntiatum_ é o enunciado, a proposição afirmada; «sentenças maiores» soa um pouco estranho, mas guarda o «maiora» do latim. Hoje no site: «os princípios e as sentenças maiores».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«os princípios e as sentenças maiores», como está",
+     "nota": "Igual ao Magistério temático e às 24 teses, que citam este motu proprio; o leitor reconhece a fórmula nos dois documentos.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os princípios e as afirmações principais»",
+     "nota": "Mais natural em português; exige mudar também as 24 teses e o Magistério temático."
+    },
+    {
+     "id": "c",
+     "texto": "«os princípios e os enunciados maiores»",
+     "nota": "Mais perto do sentido técnico de _pronuntiatum_; soa mais escolar, e também exige mudar as teses."
+    }
+   ]
+  },
+  {
+   "id": "praecipue-non-unice",
+   "titulo": "*Praecipue … non unice*: «sobretudo, e não unicamente» ou «principalmente, e não exclusivamente»?",
+   "ref": "parágrafo «Iam vero…» (o equívoco que o motu proprio corrige)",
+   "contexto": "O documento parte de uma palavra: em 1910, na _Sacrorum antistitum_, o Papa mandou seguir «sobretudo» (_praecipue_) a filosofia de Santo Tomás, e alguns entenderam que, não sendo «unicamente» (_unice_), podiam seguir qualquer escolástico, mesmo contra os princípios dele. O latim põe as duas palavras em itálico. A citação da _Sacrorum antistitum_, logo antes, segue a nossa tradução desse documento, que dá _praecipue intelligimus_ como «entendemos sobretudo»; por isso o mesmo «sobretudo» aqui. Hoje no site: «que se devia seguir _sobretudo_ a filosofia do Aquinate, e não _unicamente_».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«_sobretudo_ … e não _unicamente_», como está",
+     "nota": "A mesma palavra da citação da _Sacrorum antistitum_ (na nossa tradução), de modo que o leitor vê qual palavra foi mal entendida.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«_principalmente_ … e não _exclusivamente_»",
+     "nota": "Contraste mais marcado; obriga a trocar «sobretudo» por «principalmente» também na citação e na tradução da _Sacrorum antistitum_."
+    }
+   ]
+  }
+ ]
+}

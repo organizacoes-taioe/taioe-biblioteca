@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-dall-alto",
+ "rotulo": "Dall’alto dell’Apostolico seggio (Leão XIII, 1890)",
+ "url": "/biblioteca/igreja-catolica/dall-alto/",
+ "escolhas": [
+  {
+   "id": "dalla-frammassoneria",
+   "titulo": "«Dalla» ou «della Frammassoneria»: quem fez o monumento a Giordano Bruno?",
+   "ref": "§ 5: «promovida, querida, realizada, com a ajuda e o favor dos governantes, pela franco-maçonaria»",
+   "contexto": "As *Acta Sanctae Sedis* (1890) imprimem «coll’aiuto e il favore dei governanti *della* Framassoneria»; o site do Vaticano, «*dalla* Frammassoneria». Com «della», a frase perde o agente de «promovida, querida, realizada» e fala de «governantes da maçonaria»; com «dalla», a maçonaria fez o monumento com a ajuda dos governantes, e é ela que logo depois «não corou de confessar o seu fim». A versão inglesa do site também lê assim. No resto, seguimos as *Acta*. Hoje no texto: «dalla» no original, «pela franco-maçonaria» na tradução.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«pela franco-maçonaria» (o «dalla» do site), como está",
+     "nota": "Dá o sentido que a frase pede; o «della» das *Acta* parece erro de impressão.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«com a ajuda e o favor dos governantes da franco-maçonaria» (o «della» das *Acta*)",
+     "nota": "Fiel à letra do texto oficial, mas a frase fica sem quem promoveu o monumento."
+    }
+   ]
+  },
+  {
+   "id": "gregorio-latim",
+   "titulo": "A frase de São Gregório Magno: em latim, como nas *Acta*, ou em italiano, como no site?",
+   "ref": "§ 1: «_Se o cativeiro da minha terra não crescesse a cada momento, eu me calaria, contente, sobre o desprezo e a zombaria que me fazem_»",
+   "contexto": "Nas *Acta Sanctae Sedis*, o Papa cita a carta de Gregório ao imperador Maurício no latim original, em itálico (*Si terrae meae captivitas per quotidiana momenta non excresceret, de despectione mea atque irrisione laetus tacerem*); o site do Vaticano a dá traduzida para o italiano («Se la schiavitù della mia terra non crescesse di giorno in giorno, rimarrei muto…»). Hoje no texto: o latim das *Acta* no original ao lado, e a nossa tradução feita do latim.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "O latim das *Acta* no original, traduzido do latim, como está",
+     "nota": "É o texto oficial de 1890 e o que o Papa de fato escreveu; a regra de toda a coleção.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "O italiano do site no original, traduzido do italiano",
+     "nota": "Igual ao que o leitor acha on-line, mas é uma tradução posterior que não está nas *Acta*."
+    }
+   ]
+  }
+ ]
+}

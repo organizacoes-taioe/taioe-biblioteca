@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-grande-munus",
+ "rotulo": "Grande Munus (Leão XIII, 1880)",
+ "url": "/biblioteca/igreja-catolica/grande-munus/",
+ "escolhas": [
+  {
+   "id": "slavonia",
+   "titulo": "*Slavonia* (os povos e as terras eslavas): «mundo eslavo, povos eslavos» ou «Eslavônia»?",
+   "ref": "§ 1, 2, 16, 17",
+   "contexto": "O Papa usa *Slavonia* para o conjunto dos povos eslavos (boêmios, morávios, croatas, búlgaros, sérvios, poloneses…): «Slavoniae populos», «celebrare Slavonia tota», «Slavoniae magistros». Em português, «Eslavônia» é hoje o nome de uma região da Croácia. Hoje no texto: «os povos eslavos», «em todo o mundo eslavo», «mestres dos eslavos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«mundo eslavo», «povos eslavos», «eslavos», como está",
+     "nota": "Diz o que o Papa quer dizer, sem confundir com a região croata; perde só o nome próprio do latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Eslavônia», decalcando o latim",
+     "nota": "Fiel à palavra do texto e ao uso do século XIX; mas o leitor de hoje entende a região da Croácia, e o Papa fala de todos os eslavos."
+    }
+   ]
+  },
+  {
+   "id": "munus",
+   "titulo": "As palavras do título, *Grande munus christiani nominis propagandi*: «A grande missão», «O grande encargo» ou «O grande múnus»?",
+   "ref": "§ 1",
+   "contexto": "É a frase que dá nome à encíclica (e que o Vaticano II retoma na *Lumen gentium*, n. 23): o dever de propagar o nome cristão, «confiado de modo singular ao bem-aventurado Pedro e aos seus Sucessores». *Munus* é ao mesmo tempo dever, cargo e serviço. Hoje no texto: «A grande missão de propagar o nome cristão».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«A grande missão de propagar o nome cristão», como está",
+     "nota": "Claro e natural, e combina com o assunto (os missionários enviados pelos Papas); só que «missão» também traduz, mais adiante, a *expeditio* da Morávia.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«O grande encargo de propagar o nome cristão»",
+     "nota": "Marca melhor que é um dever confiado a Pedro, e deixa «missão» só para as viagens dos santos; um pouco mais seco."
+    },
+    {
+     "id": "c",
+     "texto": "«O grande múnus de propagar o nome cristão»",
+     "nota": "Decalque usado em textos eclesiásticos e próximo do latim, mas palavra rara para o leitor comum."
+    }
+   ]
+  }
+ ]
+}

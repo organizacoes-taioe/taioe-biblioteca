@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-cum-dudum",
+ "rotulo": "Cum dudum (Bento XII, 1341): os erros atribuídos aos armênios",
+ "url": "/biblioteca/igreja-catolica/cum-dudum/",
+ "escolhas": [
+  {
+   "id": "art-117",
+   "titulo": "No último artigo, seguir a emenda pela citação armênia («são pouquíssimos os homens…») ou ficar com Raynaldus?",
+   "ref": "Art. CXVII: «et purissimi singuli (purissimos fingunt) omnes in minori Armenia, praeter regem et aliquos nobiles, qui tenent fidem Romanae Ecclesiae» × Mansi: «et paucissimi sunt homines in maiori Armenia praeter regem et nobiles, qui teneant fidem…»",
+   "contexto": "Raynaldus, nas duas edições, tem «purissimi singuli», que não dá sentido; o editor propõe à margem «purissimos fingunt» («fingem-se puríssimos»). As respostas do sínodo armênio de Sis, em Mansi, repetem a frase do libelo com «paucissimi sunt homines»: são pouquíssimos os que, além do rei e de alguns nobres, sustentam a fé romana, o que fecha bem a queixa do artigo. Hoje no texto: a lição de Mansi, com «Armênia Menor» e «alguns nobres» de Raynaldus: «e são pouquíssimos os homens na Armênia Menor, além do rei e de alguns nobres, que sustentam a fé da Igreja Romana».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "A emenda por Mansi, como está",
+     "nota": "Dá o sentido claro, e vem do outro testemunho do libelo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "A conjectura do editor de Raynaldus: «e todos na Armênia Menor se fingem puríssimos, exceto o rei e alguns nobres…»",
+     "nota": "Fica mais perto da letra de Raynaldus, mas é conjectura e o sentido é forçado."
+    }
+   ]
+  },
+  {
+   "id": "catholicon",
+   "titulo": "Como chamar o patriarca armênio (o latim «catholicon»): «católicos», «católico» ou «catolicós»?",
+   "ref": "Art. I: «ubi fuerunt Catholicon et episcopi ac magistri Armenorum» → «em que estiveram o católicos, os bispos e os mestres dos armênios» (e em mais de quarenta artigos)",
+   "contexto": "O título armênio vem do grego katholikós e aparece no texto em quase todos os artigos. Hoje no texto: «o católicos», invariável no plural («os católicos»), como no Magistério temático e na carta Super quibusdam, de Clemente VI, já na Biblioteca. A forma pode confundir com o plural de «católico», mas o artigo no singular desfaz a dúvida.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o católicos», invariável, como está",
+     "nota": "É a forma dos livros de história em português e a que a Biblioteca já usa.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o catolicós», com acento",
+     "nota": "Evita a confusão com o plural de «católico», mas é forma rara e mudaria também a Super quibusdam."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-fideli-ac-devota",
+ "rotulo": "Fideli ac devota (Concílio de Lyon II, 1274)",
+ "url": "/biblioteca/igreja-catolica/fideli-ac-devota/",
+ "escolhas": [
+  {
+   "id": "irrefragabilis",
+   "titulo": "*Irrefragabilis veritas*: «a incontestável verdade» ou «a irrefragável verdade», como no *Magistério temático*?",
+   "ref": "3º parágrafo: *propter irrefragabilis praemissae veritatis ignorantiam*",
+   "contexto": "*Irrefragabilis* é a verdade que não se pode refutar. O português tem «irrefragável», que calca o latim mas é palavra rara; o *Magistério temático* a usa neste trecho. Hoje no texto: «por ignorância da incontestável verdade acima exposta».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«incontestável», como está, e o temático passa a usar o mesmo",
+     "nota": "Diz o mesmo com palavra corrente; evita a palavra rara.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«irrefragável», como no temático",
+     "nota": "Mais perto do latim e já usado lá, mas pouca gente conhece a palavra."
+    }
+   ]
+  },
+  {
+   "id": "spiratio",
+   "titulo": "*Unica spiratione*: «por uma única espiração» ou «por um único sopro»?",
+   "ref": "1º parágrafo: *non duabus spirationibus, sed unica spiratione procedit*",
+   "contexto": "*Spiratio* é o termo técnico da teologia para o ato pelo qual o Pai e o Filho dão origem ao Espírito (o «sopro», de onde vem o nome *Spiritus*). «Espiração» é o termo da teologia em português e o que a Biblioteca já usa em Florença (*Laetentur caeli*) e o temático aqui; «sopro» é mais claro ao leitor comum, mas perde o termo técnico. Hoje no texto: «não por duas espirações, mas por uma única espiração».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«espiração», como está",
+     "nota": "Termo fixo da doutrina, igual em Florença e no temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sopro» («não por dois sopros, mas por um único sopro»)",
+     "nota": "Mais claro, mas desfaz o termo técnico e destoa de Florença."
+    }
+   ]
+  }
+ ]
+}

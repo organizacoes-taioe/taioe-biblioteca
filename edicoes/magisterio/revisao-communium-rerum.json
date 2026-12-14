@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-communium-rerum",
+ "rotulo": "Communium Rerum (São Pio X, 1909)",
+ "url": "/biblioteca/igreja-catolica/communium-rerum/",
+ "escolhas": [
+  {
+   "id": "humanitas",
+   "titulo": "*Humanitas*: «civilização» ou «humanidade»?",
+   "ref": "§ 1, § 13, § 15, § 18, § 45",
+   "contexto": "A encíclica usa *humanitas* para o que a Igreja leva aos povos: a cultura, os costumes, a vida civil, por oposição à barbárie («veteris immanitatis nondum obliti», § 18). Aparece em frases-chave: «id omne humanitati a Christo illatae debetur» (§ 1), «illatae ab Ecclesia humanitatis abundantior amnis» (§ 13), os modernistas deslumbrados «recentioris cuiusdam humanitatis» (§ 15), os inimigos que dizem agir «studio provehendae humanitatis» (§ 13). A tradução italiana das AAS diz «civiltà». Hoje no texto: «civilização» em todos os lugares, como em «tudo se deve à civilização trazida por Cristo» e «o rio da civilização trazida pela Igreja».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«civilização», como está",
+     "nota": "É o sentido que o texto dá à palavra (o contrário de barbárie) e o da tradução italiana oficial; um só termo em todo o documento.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«humanidade» (no sentido de humanização, cultura humana)",
+     "nota": "Mais perto da palavra latina, mas em português «humanidade» lê-se como «gênero humano» ou «bondade», e frases como «o rio da humanidade trazida pela Igreja» ficam obscuras."
+    },
+    {
+     "id": "c",
+     "texto": "«cultura»",
+     "nota": "Diz bem o lado intelectual, mas perde o da vida civil e dos costumes, e soa moderno."
+    }
+   ]
+  },
+  {
+   "id": "morem",
+   "titulo": "§ 31, *in pravum hunc amorem* do impresso: emendar para *morem* («este mau costume»)?",
+   "ref": "§ 31",
+   "contexto": "O fac-símile das AAS diz: «curare pro viribus ut in pravum hunc *amorem* prona aetas omittat… turpi socordia torpescere, neutris in partibus esse», isto é, a época «inclinada a este mau amor». Nada antes fala de um «amor»; a frase descreve um hábito: a indolência e o não tomar partido. O PDF do vatican.va, que segue outra composição do volume, com emendas, traz *morem*. Hoje no texto (latim e tradução): *morem*, «que a nossa época, inclinada a este mau costume, deixe… de entorpecer-se numa indolência vergonhosa, de não tomar partido por nenhum dos lados». A emenda está nas notas do tradutor.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "emendar para *morem*, «inclinada a este mau costume», como está",
+     "nota": "Dá sentido claro à frase e tem o apoio do texto emendado do vatican.va.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "manter *amorem* do impresso: «inclinada a este amor perverso»",
+     "nota": "Fiel à letra do fac-símile; o «amor» seria o gosto pela comodidade e pela neutralidade, mas o leitor não tem a que o referir."
+    }
+   ]
+  }
+ ]
+}

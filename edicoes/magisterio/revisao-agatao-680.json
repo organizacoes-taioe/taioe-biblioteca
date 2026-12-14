@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-agatao-680",
+ "rotulo": "Carta de Agatão aos imperadores (680)",
+ "url": "/biblioteca/igreja-catolica/agatao-680/",
+ "escolhas": [
+  {
+   "id": "dispensatio",
+   "titulo": "*dispensatio* (o mistério da encarnação): «dispensação» ou «economia»?",
+   "ref": "«o mistério da sua adorável dispensação segundo a carne»; «Mas, se se reporta à dispensação a sua humanidade…»; «mas apressava-se a levar a dispensação até o fim»",
+   "contexto": "A carta usa *dispensatio* umas dez vezes, sempre para o plano da salvação realizado na encarnação (é a palavra latina para o grego οἰκονομία). O *Sínodo de Latrão (649)*, já publicado, traduziu-a por «dispensação»; a *definição de Constantinopla III*, traduzida do grego, diz «economia encarnada», e o *Magistério temático* usa «economia» no trecho desta carta que traz. Hoje no texto: «dispensação», com nota no vocabulário.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«dispensação», como está",
+     "nota": "Segue o latim e o *Sínodo de Latrão*, também em latim; a palavra é pouco usada hoje, e a nota do vocabulário a explica.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«economia» em todas as ocorrências",
+     "nota": "O termo técnico da teologia de hoje, igual ao de Constantinopla III; mas o leitor comum entende «economia» como dinheiro, e o *Sínodo de Latrão* teria de mudar também."
+    }
+   ]
+  },
+  {
+   "id": "suggestio",
+   "titulo": "*suggestio* (o nome que a carta dá a si mesma): «relatório» ou «súplica»?",
+   "ref": "«juntamos a este humílimo relatório, para evitar o fastio, poucos testemunhos»; «Cuidamos de juntar estas coisas ao nosso humílimo relatório»",
+   "contexto": "*Suggestio* era, na corte bizantina, o nome do escrito que um súdito dirigia ao imperador para expor um assunto; Agatão o usa quatro vezes para a própria carta, e *suggestiones* para as exposições que os legados farão. A *definição de Constantinopla III*, já publicada, chama esta mesma carta ἀναφορά, traduzido «relatório». «Sugestão», a palavra portuguesa da mesma raiz, hoje quer dizer outra coisa. Hoje no texto: «relatório» para a carta e «exposições» para as falas dos legados.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«relatório», como está",
+     "nota": "A mesma palavra com que Constantinopla III se refere à carta; o leitor reconhece o documento nos dois textos.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«súplica» (ou «humilde exposição»)",
+     "nota": "Guarda o tom de quem escreve de baixo para o imperador; perde a ligação com o nome que o concílio deu à carta."
+    }
+   ]
+  }
+ ]
+}

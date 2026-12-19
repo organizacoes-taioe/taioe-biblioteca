@@ -94,3 +94,10 @@ Sevilha com a ortografia atualizada (ver `original/LEIAME.md`).
 
 Versos citados (há poucos) vão pelo método do Versificador (`edicoes/santa-teresinha/CONVENCOES.md`,
 § 7), conferidos no `molde.mjs` sem ✗ nem ≠.
+
+## Revisão de 2026-12
+
+Em 2026-12-19 o livro inteiro foi revisado pela regra que o Gere acertou no *Livro da Vida* (§ 8 de
+`edicoes/livro-da-vida/CONVENCOES.md`): mexer pouco, guardar a estranheza de livro antigo e tirar só o
+muito estranho (ênclises de verbo flexionado → próclise, que pode abrir a frase; «querer» = amar →
+«amar»; decalques; «pena» do inferno → «castigo»). Vale também para o que se traduzir de novo aqui.

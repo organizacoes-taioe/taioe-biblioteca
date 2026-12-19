@@ -172,3 +172,64 @@ onde a edição as tem. Números como ela escreve (por extenso, em geral).
 `## n. …` traduzido, as marcas iguais no começo dos parágrafos. `trechos.py conferir <cap>` confere
 blocos, marcas, tamanho e mesóclise; `trechos.py juntar` grava `traducao/parte-*.txt`.
 Notas do tradutor em `traducao/notas-<caps>.md` (termos novos, passagens difíceis, leituras).
+
+## 8. Revisão de 2026-12: o ponto do Gere
+
+A 1.ª tradução (nov/2026) ficou colada ao castelhano. O Gere pediu uma revisão do livro inteiro, acertada
+com ele no parágrafo [1.4] (ver o antes e o depois abaixo). **Mexer pouco**: guardar «um pouco de
+estranheza, para lembrarmos que estamos lendo um livro antigo», e tirar só o que fica muito estranho em
+português. Uma 1.ª prova mais solta, com frases partidas e palavras trocadas por outras mais comuns, ele
+recusou («Foi demais»).
+
+**Tirar**
+- Ênclise que soa de Portugal ou de livro velho, com verbo flexionado: «Juntávamo-nos», «parecia-me»,
+  «acontecia-nos», «espantava-nos», «aflige-me», «lembro-me», «supliquei-lhe», «tratava-a», «fazemo-nos»,
+  «determinamo-nos» → próclise. **O pronome pode abrir a frase** («Me parece», «Nos juntávamos»). Na
+  locução, o pronome solto antes do verbo principal: «começou a me despertar», «vou me queixar», «havendo
+  de me fazer». Ênclise no infinitivo solto ou no gerúndio pode ficar quando soa natural («ofendê-lo»,
+  «sê-lo», «servi-lo»); «a amar-vos», «a dar-nos» → «a vos amar», «a nos dar».
+- «lhe» que não se usa assim no Brasil: «ter-lhe amor» → «ter amor por ele»; «ir-nos» → «ir».
+- «Querer» no sentido de «amar» → «amar» (ou «querer bem», se soar melhor). «Querer» = desejar fica.
+- Decalques: infinitivo com artigo que soa estranho («o ir gozar de Deus» → «para ir gozar de Deus»),
+  «ver dito» → «ler», «acontecia-nos passar» → «passávamos», «tratar de que meio» → «pensar que meio»,
+  «embaraço» (= obstáculo) → «estorvo», «a pena» (do inferno) → «o castigo». Tempo verbal copiado do
+  castelhano que não faz sentido em português («nos dava ânimo… se víssemos» → «nos daria ânimo»).
+- Ordem de palavras **só** quando estranha: «começou a despertar-me na idade, a meu parecer, de seis ou
+  sete anos» → «começou a me despertar, a meu parecer, na idade de seis ou sete anos»; «nunca se
+  conseguiu dele que tivesse» → «nunca conseguiram que ele tivesse».
+
+**Deixar** (é o sabor do livro antigo)
+- As frases longas dela, emendadas por «;», «e», «porque», «que», os parênteses e as voltas: não partir
+  frase, não trocar «;» por ponto.
+- Fórmulas e construções antigas que se entendem: «foi o Senhor servido», «em tão tenra idade», «lia
+  haver no céu», «este meu irmão», «de quão mal», «Vossa Mercê», «Sua Majestade», o «Vós» a Deus
+  («Ó Senhor, quanto vos devo»).
+- Os termos fixos das §§ 3 e 3a (mercê, arroubamento, recolhimento, regalos de Deus, letrado,
+  trabalhos…) e todas as outras regras deste arquivo. Nunca mesóclise; nunca «mo», «lho».
+- Palavra que só é mais formal ou menos comum, mas soa natural: fica. Na dúvida, fica.
+
+**O [1.4], antes e depois**
+- Antes: «Tinha um quase da minha idade. Juntávamo-nos os dois para ler vidas de santos, e era ele o que
+  eu mais queria, embora tivesse grande amor a todos, e eles a mim. Como via os martírios que as santas
+  passavam por Deus, parecia-me que compravam muito barato o ir gozar de Deus, e eu desejava muito
+  morrer assim; não por amor que eu entendesse ter-lhe, mas para gozar tão depressa dos grandes bens que
+  lia haver no céu; e juntava-me com este meu irmão para tratarmos de que meio haveria para isso.
+  Combinávamos ir-nos para terra de mouros, pedindo esmola por amor de Deus, para que lá nos cortassem a
+  cabeça; e parece-me que o Senhor nos dava ânimo, em tão tenra idade, se víssemos algum meio; só que ter
+  pais nos parecia o maior embaraço. Espantava-nos muito ver dito, no que líamos, que a pena e a glória
+  eram para sempre. Acontecia-nos passar muito tempo tratando disto, e gostávamos de dizer muitas vezes:
+  «Para sempre, sempre, sempre!». Repetindo isto por muito tempo, foi o Senhor servido que me ficasse
+  impresso nesta infância o caminho da verdade.»
+- Depois: «Tinha um irmão quase da minha idade. Nos juntávamos os dois para ler vidas de santos, e era
+  ele o que eu mais amava, embora tivesse grande amor a todos, e eles a mim. Como via os martírios que as
+  santas passavam por Deus, me parecia que pagavam muito barato para ir gozar de Deus, e eu desejava
+  muito morrer assim; não por amor que eu entendesse ter por ele, mas para gozar tão depressa dos
+  grandes bens que lia haver no céu; e me juntava com este meu irmão para pensarmos que meio haveria
+  para isso. Combinávamos ir para terra de mouros, pedindo esmola por amor de Deus, para que lá nos
+  cortassem a cabeça; e me parece que o Senhor nos daria ânimo, em tão tenra idade, se víssemos algum
+  meio; só que ter pais nos parecia o maior estorvo. Nos espantava muito ler que o castigo e a glória
+  eram para sempre. Passávamos muito tempo tratando disto, e gostávamos de dizer muitas vezes: «Para
+  sempre, sempre, sempre!». Repetindo isto por muito tempo, foi o Senhor servido que, já nessa infância,
+  me ficasse impresso o caminho da verdade.»
+
+O capítulo 1 inteiro já está revisado neste ponto (`traducao/01.txt`): é o modelo.

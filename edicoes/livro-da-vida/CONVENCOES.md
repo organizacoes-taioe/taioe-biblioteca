@@ -182,12 +182,14 @@ português. Uma 1.ª prova mais solta, com frases partidas e palavras trocadas p
 recusou («Foi demais»).
 
 **Tirar**
-- Ênclise que soa de Portugal ou de livro velho, com verbo flexionado: «Juntávamo-nos», «parecia-me»,
-  «acontecia-nos», «espantava-nos», «aflige-me», «lembro-me», «supliquei-lhe», «tratava-a», «fazemo-nos»,
-  «determinamo-nos» → próclise. **O pronome pode abrir a frase** («Me parece», «Nos juntávamos»). Na
-  locução, o pronome solto antes do verbo principal: «começou a me despertar», «vou me queixar», «havendo
-  de me fazer». Ênclise no infinitivo solto ou no gerúndio pode ficar quando soa natural («ofendê-lo»,
-  «sê-lo», «servi-lo»); «a amar-vos», «a dar-nos» → «a vos amar», «a nos dar».
+- Ênclise **só quando soa estranha** (correção do Gere, 2026-12-20: «só deve acontecer quando o
+  original estiver estranho na tradução»; «mandou-lhe» e «Parecia-me que era eu» ficam). Estranha:
+  a 1.ª do plural que perde o «s» («Juntávamo-nos», «Fazemo-nos», «determinarmo-nos») e a ênclise
+  depois de palavra que puxa o pronome («que», «não», «nem», «como», «tudo»…) → próclise. A ênclise
+  comum de verbo flexionado («parecia-me», «disse-lhe», «lembro-me», «tratava-a») fica, também no
+  começo da frase; a próclise que o tradutor já pôs também fica. Na locução e no infinitivo, as duas
+  valem: fica a que está. Em 2026-12-20 voltaram à ênclise 1.004 trocas da 1.ª revisão (aqui e no
+  *Castelo interior*); ficaram na próclise 17, das estranhas.
 - «lhe» que não se usa assim no Brasil: «ter-lhe amor» → «ter amor por ele»; «ir-nos» → «ir».
 - «Querer» no sentido de «amar» → «amar» (ou «querer bem», se soar melhor). «Querer» = desejar fica.
 - Decalques: infinitivo com artigo que soa estranho («o ir gozar de Deus» → «para ir gozar de Deus»),
@@ -232,4 +234,5 @@ recusou («Foi demais»).
   sempre, sempre, sempre!». Repetindo isto por muito tempo, foi o Senhor servido que, já nessa infância,
   me ficasse impresso o caminho da verdade.»
 
-O capítulo 1 inteiro já está revisado neste ponto (`traducao/01.txt`): é o modelo.
+O capítulo 1 inteiro já está revisado neste ponto (`traducao/01.txt`): é o modelo. O «depois» acima é
+o de 19/12; com a correção de 20/12, voltaram «parecia-me», «juntava-me» e «parece-me».

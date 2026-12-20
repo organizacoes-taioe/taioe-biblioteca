@@ -99,5 +99,5 @@ Versos citados (há poucos) vão pelo método do Versificador (`edicoes/santa-te
 
 Em 2026-12-19 o livro inteiro foi revisado pela regra que o Gere acertou no *Livro da Vida* (§ 8 de
 `edicoes/livro-da-vida/CONVENCOES.md`): mexer pouco, guardar a estranheza de livro antigo e tirar só o
-muito estranho (ênclises de verbo flexionado → próclise, que pode abrir a frase; «querer» = amar →
+muito estranho (ênclise só quando soa estranha: desde 20/12, a comum de verbo flexionado fica; «querer» = amar →
 «amar»; decalques; «pena» do inferno → «castigo»). Vale também para o que se traduzir de novo aqui.

@@ -19,7 +19,9 @@ jogos de palavras (quando não passam, registre nas notas a solução e a perda)
   grep -n -E -o "[A-Za-zÀ-ÿ]+-(lo|la|los|las|o|a|os|as|me|te|se|lhe|lhes|nos|vos|no|na)-(ei|as|á|ás|emos|eis|ão|ia|ias|íamos|íeis|iam)\b" <arquivos>
   ```
   Não pode sair nada.
-- Colocação pronominal brasileira culta: próclise onde soa natural, ênclise no começo de frase.
+- Colocação pronominal brasileira culta: próclise onde soa natural, ênclise no começo de frase. A
+  ênclise comum de verbo flexionado («disse-lhe», «parecia-me») não é erro: na revisão, só se troca a
+  que soa estranha (o Gere, 2026-12-20; § 8 de `livro-da-vida/CONVENCOES.md`).
 - Citações da Escritura: traduza o texto como o autor o cita (de memória, da Vetus Latina, da
   Vulgata, da Septuaginta, da King James...), não copie uma Bíblia portuguesa. Referências no
   formato do autor; se ele não dá referência, não acrescente.

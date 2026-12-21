@@ -1,59 +1,177 @@
 {
  "obra": "doctoris-angelici",
  "palavras": [
-  {"lema": "angélico", "formas": ["angélico"], "classe": "adjetivo",
+  {
+   "lema": "angélico",
+   "formas": [
+    "angélico"
+   ],
+   "classe": "adjetivo",
    "def": "o Doutor Angélico, título de Santo Tomás de Aquino",
-   "exemplo": "Nenhum católico sincero ousaria pôr em dúvida esta sentença do Doutor Angélico", "capitulo": 1},
-  {"lema": "escolástico", "formas": ["escolástica", "escolásticos"], "classe": "adjetivo",
+   "exemplo": "Nenhum católico sincero ousaria pôr em dúvida esta sentença do Doutor Angélico",
+   "capitulo": 1
+  },
+  {
+   "lema": "escolástico",
+   "formas": [
+    "escolástica",
+    "escolásticos"
+   ],
+   "classe": "adjetivo",
    "def": "das escolas de filosofia e teologia da Idade Média, como a de Santo Tomás",
-   "exemplo": "que a filosofia escolástica seja posta como fundamento dos estudos sagrados", "capitulo": 1},
-  {"lema": "opúsculo", "formas": ["opúsculo"], "classe": "substantivo masculino",
+   "exemplo": "que a filosofia escolástica seja posta como fundamento dos estudos sagrados",
+   "capitulo": 1
+  },
+  {
+   "lema": "opúsculo",
+   "formas": [
+    "opúsculo"
+   ],
+   "classe": "substantivo masculino",
    "def": "obra curta, pequeno tratado",
-   "exemplo": "Opúsculo Contra os que impugnam o culto de Deus e a religião", "capitulo": 1},
-  {"lema": "Aquinate", "formas": ["aquinate"], "classe": "substantivo masculino",
+   "exemplo": "Opúsculo Contra os que impugnam o culto de Deus e a religião",
+   "capitulo": 1
+  },
+  {
+   "lema": "Aquinate",
+   "formas": [
+    "aquinate"
+   ],
+   "classe": "substantivo masculino",
    "def": "o natural de Aquino; nome que se dá a Santo Tomás",
-   "exemplo": "que se devia seguir sobretudo a filosofia do Aquinate", "capitulo": 1},
-  {"lema": "consecução", "formas": ["consecução"], "classe": "substantivo feminino",
+   "exemplo": "que se devia seguir sobretudo a filosofia do Aquinate",
+   "capitulo": 1
+  },
+  {
+   "lema": "consecução",
+   "formas": [
+    "consecução"
+   ],
+   "classe": "substantivo feminino",
    "def": "o ato de alcançar, de conseguir",
-   "exemplo": "sobre a ordem moral e a consecução do fim último da vida", "capitulo": 1},
-  {"lema": "monismo", "formas": ["monismo"], "classe": "substantivo masculino",
+   "exemplo": "sobre a ordem moral e a consecução do fim último da vida",
+   "capitulo": 1
+  },
+  {
+   "lema": "monismo",
+   "formas": [
+    "monismo"
+   ],
+   "classe": "substantivo masculino",
    "def": "doutrina que reduz tudo a uma só realidade, só matéria ou só espírito",
-   "exemplo": "do Materialismo, do Monismo, do Panteísmo", "capitulo": 1},
-  {"lema": "panteísmo", "formas": ["panteísmo"], "classe": "substantivo masculino",
+   "exemplo": "do Materialismo, do Monismo, do Panteísmo",
+   "capitulo": 1
+  },
+  {
+   "lema": "panteísmo",
+   "formas": [
+    "panteísmo"
+   ],
+   "classe": "substantivo masculino",
    "def": "doutrina que confunde Deus com o mundo, como se tudo fosse Deus",
-   "exemplo": "do Monismo, do Panteísmo, do Socialismo", "capitulo": 1},
-  {"lema": "repugnar", "formas": ["repugnam", "repugnava"], "classe": "verbo",
-   "def": "ser contrário, ser incompatível com algo",
-   "exemplo": "ou ao menos não lhes repugnam", "capitulo": 1},
-  {"lema": "decretal", "formas": ["decretal"], "classe": "substantivo feminino",
+   "exemplo": "do Monismo, do Panteísmo, do Socialismo",
+   "capitulo": 1
+  },
+  {
+   "lema": "decretal",
+   "formas": [
+    "decretal"
+   ],
+   "classe": "substantivo feminino",
    "def": "lei ou decisão do Papa ou de um concílio, recolhida no direito da Igreja",
-   "exemplo": "Decretal 2ª, Damnamus ergo etc.", "capitulo": 1},
-  {"lema": "secular", "formas": ["secular"], "classe": "adjetivo",
+   "exemplo": "Decretal 2ª, Damnamus ergo etc.",
+   "capitulo": 1
+  },
+  {
+   "lema": "secular",
+   "formas": [
+    "secular"
+   ],
+   "classe": "adjetivo",
    "def": "clero secular: os padres diocesanos, que vivem no mundo e não numa ordem religiosa",
-   "exemplo": "todos os do clero, tanto secular como regular", "capitulo": 1},
-  {"lema": "regular", "formas": ["regular", "regulares"], "classe": "adjetivo",
+   "exemplo": "todos os do clero, tanto secular como regular",
+   "capitulo": 1
+  },
+  {
+   "lema": "regular",
+   "formas": [
+    "regular",
+    "regulares"
+   ],
+   "classe": "adjetivo",
    "def": "que vive sob uma regra religiosa (clero regular: os religiosos), em oposição ao secular",
-   "exemplo": "todos os do clero, tanto secular como regular", "capitulo": 1},
-  {"lema": "ateneu", "formas": ["ateneus"], "classe": "substantivo masculino",
+   "exemplo": "todos os do clero, tanto secular como regular",
+   "capitulo": 1
+  },
+  {
+   "lema": "ateneu",
+   "formas": [
+    "ateneus"
+   ],
+   "classe": "substantivo masculino",
    "def": "escola de estudos superiores",
-   "exemplo": "nas Universidades de estudos e nos grandes Ateneus", "capitulo": 1},
-  {"lema": "consistório", "formas": ["consistório"], "classe": "substantivo masculino",
+   "exemplo": "nas Universidades de estudos e nos grandes Ateneus",
+   "capitulo": 1
+  },
+  {
+   "lema": "consistório",
+   "formas": [
+    "consistório"
+   ],
+   "classe": "substantivo masculino",
    "def": "reunião solene dos cardeais presidida pelo Papa",
-   "exemplo": "Alocução pronunciada no Consistório, no ano de 1318", "capitulo": 1},
-  {"lema": "orbe", "formas": ["orbe"], "classe": "substantivo masculino",
+   "exemplo": "Alocução pronunciada no Consistório, no ano de 1318",
+   "capitulo": 1
+  },
+  {
+   "lema": "orbe",
+   "formas": [
+    "orbe"
+   ],
+   "classe": "substantivo masculino",
    "def": "o mundo, a terra inteira",
-   "exemplo": "por cujos méritos o orbe da terra é cada dia livrado de erros pestíferos", "capitulo": 1},
-  {"lema": "cátedra", "formas": ["cátedra"], "classe": "substantivo feminino",
+   "exemplo": "por cujos méritos o orbe da terra é cada dia livrado de erros pestíferos",
+   "capitulo": 1
+  },
+  {
+   "lema": "cátedra",
+   "formas": [
+    "cátedra"
+   ],
+   "classe": "substantivo feminino",
    "def": "o cargo de professor de uma matéria numa escola superior",
-   "exemplo": "os que ocupam a cátedra de sagrada teologia", "capitulo": 1},
-  {"lema": "liceu", "formas": ["liceus"], "classe": "substantivo masculino",
+   "exemplo": "os que ocupam a cátedra de sagrada teologia",
+   "capitulo": 1
+  },
+  {
+   "lema": "liceu",
+   "formas": [
+    "liceus"
+   ],
+   "classe": "substantivo masculino",
    "def": "escola de estudos superiores",
-   "exemplo": "nas Universidades, grandes Liceus, Colégios", "capitulo": 1},
-  {"lema": "indulto", "formas": ["indulto"], "classe": "substantivo masculino",
+   "exemplo": "nas Universidades, grandes Liceus, Colégios",
+   "capitulo": 1
+  },
+  {
+   "lema": "indulto",
+   "formas": [
+    "indulto"
+   ],
+   "classe": "substantivo masculino",
    "def": "concessão especial da Santa Sé que dispensa de uma lei geral",
-   "exemplo": "que tenham, por indulto apostólico, o poder de conferir os graus", "capitulo": 1},
-  {"lema": "láurea", "formas": ["láurea"], "classe": "substantivo feminino",
+   "exemplo": "que tenham, por indulto apostólico, o poder de conferir os graus",
+   "capitulo": 1
+  },
+  {
+   "lema": "láurea",
+   "formas": [
+    "láurea"
+   ],
+   "classe": "substantivo feminino",
    "def": "o grau de doutor dado por uma universidade",
-   "exemplo": "o poder de conferir os graus acadêmicos e a láurea nessa disciplina", "capitulo": 1}
+   "exemplo": "o poder de conferir os graus acadêmicos e a láurea nessa disciplina",
+   "capitulo": 1
+  }
  ]
 }

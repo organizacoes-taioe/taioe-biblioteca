@@ -302,6 +302,11 @@ for (const d of fs.existsSync(DIR_VOCAB) ? fs.readdirSync(DIR_VOCAB).filter((x) 
    letra logo depois do «apos» e o texto na lista do fim da parte, como nas obras comentadas. */
 const NOTAS_GERAIS = {};   // obra → parte (1, 2…) → [notas]
 const DIR_NOTAS = path.join(RAIZ, 'edicoes', 'notas');
+/* aviso no topo do índice de cada obra: o texto já foi revisado por um humano? (o Gere, 21/12/2026) */
+const REVISADAS = new Set(JSON.parse(fs.readFileSync(path.join(RAIZ, 'edicoes', 'revisao-humana.json'), 'utf8')).revisadas);
+const avisoRevisao = (o) => REVISADAS.has(o.id)
+  ? '<p class="aviso-revisao revisado">Texto revisado por um humano.</p>'
+  : '<p class="aviso-revisao">Texto ainda não revisado por um humano.</p>';
 for (const d of fs.existsSync(DIR_NOTAS) ? fs.readdirSync(DIR_NOTAS).filter((x) => x.endsWith('.json')).sort() : []) {
   const v = JSON.parse(fs.readFileSync(path.join(DIR_NOTAS, d), 'utf8'));
   for (const n of v.notas || []) {
@@ -1105,7 +1110,7 @@ function jsonObra(a, o) {
 
 function paginaObra(a, o) {
   const d = o.divisao || { singular: 'parte', plural: 'partes' };
-  let html = '<div class="folha"><header class="rosto"><p class="rosto-autor">' + esc(a.nome) + '</p><h1>' + esc(o.titulo) + '</h1>' +
+  let html = '<div class="folha">' + avisoRevisao(o) + '<header class="rosto"><p class="rosto-autor">' + esc(a.nome) + '</p><h1>' + esc(o.titulo) + '</h1>' +
     (o.subtitulo ? '<p class="subtitulo-obra">' + inline(o.subtitulo) + '</p>' : '') +
     '<p class="meta">' + (o.coletanea && o.coletanea.titulo !== o.titulo ? '<em>' + esc(o.coletanea.titulo) + '</em>' + (o.coletanea.ano ? ', ' + esc(o.coletanea.ano) : '') + ' · '
       : o.poema && o.ano ? esc(o.ano) + ' · ' : '') + esc(fichaObra(o)) + '</p>' +
@@ -1149,6 +1154,8 @@ function trilhaDentro(a, o, x) {
   delete passos[passos.length - 1].href;
   return comArea(a, passos);
 }
+/* os mesmos passos no topo da página, só com a direção (pedido do Gere, 21/12/2026) */
+const navTopo = (ant, seg) => '<nav class="passos passos-topo" aria-label="Anterior e seguinte">' + ant + (seg || '') + '</nav>';
 const passo = (cls, rel, dir, href, alvo) => '<a class="passo ' + cls + '" href="' + href + '" rel="' + rel + '"><span class="dir">' + dir + '</span><span class="alvo">' + alvo + '</span></a>';
 function paginaParte(a, o, f) {
   const fs_ = folhasDe(o), i = f.k + 1, total = fs_.length, poema = !!o.poema, conto = !!o.coletanea || poema || !!o.documento;
@@ -1235,6 +1242,7 @@ function paginaParte(a, o, f) {
   const html = '<p class="aviso-outro" id="aviso-outro" hidden></p>' +
     '<article class="folha leitura' + (poema && !o.prosa ? ' de-poema' : '') + (p.glossario ? ' com-notas' : '') + (bilingue ? ' bilingue ' + (comPt ? 'ver-orig' : 'ver-trad') : '') + '"' +
     (lingua ? ' data-lingua="' + esc(lingua) + '"' : '') + (comPt ? ' data-abre="orig"' : '') + '>' +
+    (umaParte(o) ? avisoRevisao(o) : '') + navTopo(navAnt, navSeg) +
     '<header class="cabeca-parte' + (conto && i === 1 ? ' conto' : '') + '">' + cabeca +
     (comentada ? '<p class="faixa-st">' + esc(p.folhas) + '</p>' + (temComentarios(p) ? '<p class="ver-coment"><a class="botao secundario" href="' + f.url + 'comentarios/">Comentários sobre esta parte</a></p>' : '') : '') +
     (vocab ? '<p class="publicacao dica-glossario">As palavras sublinhadas têm nota: toque para ver o sentido.</p>' : '') +
@@ -1370,7 +1378,7 @@ function paginaIndice(a, o, x) {
     : '<p class="num-parte">' + esc([rotuloParte(o, x.parte)].concat(x.cadeia.slice(0, -1).map(curto)).join(' · ')) + '</p><h1>' + inline(p.cab) + '</h1>';
   const pre = ehParte && p.preambulo ? '<div class="preambulo">' + blocos(p.preambulo) + '</div>' : '';
   const nome = contaFilhos(p.filhos).replace(/^\d+ /, '');
-  let html = '<p class="aviso-outro" id="aviso-outro" hidden></p><div class="folha indice-parte"><header class="cabeca-parte">' + cabeca + pre + '</header>' +
+  let html = '<p class="aviso-outro" id="aviso-outro" hidden></p><div class="folha indice-parte">' + navTopo(navAnt, navSeg) + '<header class="cabeca-parte">' + cabeca + pre + '</header>' +
     '<p class="acoes"><a class="botao" id="comecar" href="' + primeira.url + '">Começar a ler</a></p>' +
     '<div class="estado-leitura" id="estado-leitura" data-alvo="' + (ehParte ? 'parte' : 'capitulo') + '" hidden></div>' +
     '<p class="secao-titulo">' + esc(nome.charAt(0).toUpperCase() + nome.slice(1)) + '</p>' +

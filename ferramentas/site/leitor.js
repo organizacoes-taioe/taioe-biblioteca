@@ -63,6 +63,97 @@
     if (link) { ev.preventDefault(); location.href = link.getAttribute('href'); }
   });
 
+  /* passar de página como no app Leituras (pedido do Gere, 21/12/2026): deslizar para os lados ou
+     tocar na faixa de 20% de cada borda (a direita avança); o meio não faz nada. Toque em link,
+     botão, palavra com nota ou texto selecionado não passa página. */
+  function irPara(rel) {
+    var l = document.querySelector('a[rel="' + rel + '"]');
+    if (l) { location.href = l.getAttribute('href'); return true; }
+    return false;
+  }
+  if (document.querySelector('a[rel="prev"], a[rel="next"]')) {
+    var INTERATIVO = 'a, button, input, select, textarea, label, summary, details, [role="button"], [role="dialog"], .pal, .nota-painel, .topo, [contenteditable]';
+    var painelAberto = false;
+    document.addEventListener('pointerdown', function () { var pn = $('nota-painel'); painelAberto = !!(pn && !pn.hidden); }, true);
+    document.addEventListener('click', function (ev) {
+      if (ev.defaultPrevented || ev.button !== 0 || ev.altKey || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+      if (ev.target.closest && ev.target.closest(INTERATIVO)) return;
+      var sel = window.getSelection && window.getSelection();
+      if (sel && String(sel).length) return;
+      if (painelAberto) return;
+      var w = document.documentElement.clientWidth, x = ev.clientX;
+      if (x < w * 0.2) irPara('prev');
+      else if (x > w * 0.8) irPara('next');
+    });
+    var toque = null;
+    var rolaDeLado = function (el) {
+      for (; el && el !== document.body; el = el.parentElement) {
+        if (el.scrollWidth > el.clientWidth + 2 && /(auto|scroll)/.test(getComputedStyle(el).overflowX)) return true;
+      }
+      return false;
+    };
+    document.addEventListener('touchstart', function (ev) {
+      var t = ev.touches[0];
+      toque = ev.touches.length === 1 && !rolaDeLado(ev.target) ? { x: t.clientX, y: t.clientY, t: Date.now() } : null;
+    }, { passive: true });
+    document.addEventListener('touchmove', function (ev) { if (ev.touches.length > 1) toque = null; }, { passive: true });
+    document.addEventListener('touchend', function (ev) {
+      if (!toque) return;
+      var t = ev.changedTouches[0], dx = t.clientX - toque.x, dy = t.clientY - toque.y, dt = Date.now() - toque.t;
+      toque = null;
+      if (dt > 800 || Math.abs(dx) < 70 || Math.abs(dx) < 2 * Math.abs(dy)) return;
+      var sel = window.getSelection && window.getSelection();
+      if (sel && String(sel).length) return;
+      irPara(dx < 0 ? 'next' : 'prev');
+    }, { passive: true });
+  }
+
+  /* cada página guarda o ponto em que ficou e volta a ele quando se abre de novo (21/12/2026):
+     o parágrafo do topo da tela e a distância dele ao topo, só neste navegador; o navegador
+     cuida sozinho do «voltar» e do recarregar. Chave biblioteca:posicoes, as 400 mais recentes. */
+  var CHAVE_POS = 'biblioteca:posicoes';
+  var celulasTexto = function () { return document.querySelectorAll('.leitura .texto [data-i], .leitura .texto > p'); };
+  var marcarPosicao = function () {
+    var P = lerJson(CHAVE_POS, {}), cels = celulasTexto(), r = null;
+    for (var j = 0; j < cels.length; j++) {
+      var b = cels[j].getBoundingClientRect();
+      if (b.bottom > 80) { r = [j, Math.round(b.top)]; break; }
+    }
+    P[location.pathname] = window.scrollY < 40 ? [-1, 0, Date.now()] : r ? [r[0], r[1], Date.now()] : [-2, Math.round(window.scrollY), Date.now()];
+    var ks = Object.keys(P);
+    if (ks.length > 400) ks.sort(function (x, y) { return P[x][2] - P[y][2]; }).slice(0, ks.length - 400).forEach(function (k) { delete P[k]; });
+    guardar(CHAVE_POS, JSON.stringify(P));
+  };
+  var voltarPosicao = function () {
+    var nav = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+    if (location.hash.length > 1 || (nav && nav.type !== 'navigate')) return;
+    var q = lerJson(CHAVE_POS, {})[location.pathname];
+    if (!q && D.pagina === 'parte') {
+      var r = leituras()[D.obra];
+      if (r && r.url === location.pathname && r.par > 0) q = [r.par, 80];
+    }
+    if (!q || q[0] === -1) return;
+    var mexeu = false, aplicar = function () {
+      if (mexeu) return;
+      if (q[0] === -2) { window.scrollTo(0, q[1]); return; }
+      var c = celulasTexto()[q[0]];
+      if (c) window.scrollBy(0, c.getBoundingClientRect().top - q[1]);
+    };
+    ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (t) {
+      window.addEventListener(t, function () { mexeu = true; }, { once: true, passive: true });
+    });
+    aplicar();
+    /* as fontes chegam depois e mudam a altura do cabeçalho: acerta de novo */
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(aplicar);
+    window.addEventListener('load', aplicar);
+  };
+  if (D.pagina === 'parte' || D.pagina === 'no' || D.pagina === 'obra') {
+    voltarPosicao();
+    var tPos = null;
+    window.addEventListener('scroll', function () { clearTimeout(tPos); tPos = setTimeout(marcarPosicao, 400); }, { passive: true });
+    window.addEventListener('pagehide', marcarPosicao);
+  }
+
   /* as notas (as palavras com nota e as letras da Não-ficção) ficam em js/notas.js, o mesmo
      arquivo da Bíblia Taioé (pedido do Gere, 31/10/2026) */
 

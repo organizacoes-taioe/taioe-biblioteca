@@ -369,6 +369,11 @@ main { padding: 0 1rem 5rem; }
 .passo .dir { display: block; font-family: var(--sans); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--realce); }
 .passo .alvo { display: block; font-size: .92rem; line-height: 1.35; margin-top: .2rem; color: var(--tinta-suave); }
 
+/* os passos repetidos no topo: só a direção, numa linha */
+.passos.passos-topo { margin: 0 0 1.6rem; }
+.passos-topo .passo { padding: .4rem .7rem; }
+.passos-topo .passo .alvo { display: none; }
+
 .posicao { text-align: center; font-family: var(--sans); font-size: .78rem; color: var(--tinta-tenue); margin: 1.4rem 0 0; }
 .posicao a { color: var(--tinta-tenue); }
 
@@ -404,6 +409,9 @@ main { padding: 0 1rem 5rem; }
   .passos { grid-template-columns: 1fr; }
   .passo.seg { text-align: left; }
   .passo.vazio { display: none; }
+  .passos.passos-topo { grid-template-columns: 1fr 1fr; }
+  .passos-topo .passo.seg { text-align: right; }
+  .passos-topo .passo.vazio { display: block; }
   .indice .num { width: 3.4rem; }
   .variantes { font-size: .85rem; }
 }
@@ -429,6 +437,14 @@ main { padding: 0 1rem 5rem; }
   font-family: var(--sans); font-size: .85rem; line-height: 1.5;
   color: var(--tinta-tenue); margin: .4rem 0 1.4rem;
 }
+
+/* aviso de revisão humana, no topo do índice da obra */
+.aviso-revisao {
+  font-family: var(--sans); font-size: .8rem; line-height: 1.4; text-align: center;
+  color: var(--tinta-suave); margin: .8rem auto 1.4rem; padding: .45rem .8rem; max-width: 28rem;
+  border: 1px solid var(--linha); border-radius: var(--raio); background: var(--papel-2);
+}
+.aviso-revisao.revisado { color: var(--tinta-tenue); background: transparent; }
 
 /* "Você parou no Capítulo XII em outro aparelho" */
 .aviso-outro {

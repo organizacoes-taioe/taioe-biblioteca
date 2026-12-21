@@ -66,9 +66,5 @@ própria: `C:\Users\geren\AppData\Local\Temp\claude\<obra>-<trecho>\`.
    `livro-da-vida/CONVENCOES.md` («mexer pouco»). Ênclise só sai quando soa estranha (1.ª do plural
    sem «s», depois de «que»/«não», «mo», «lho», «no-lo», forma ambígua); a comum e o hortativo ficam.
    Critério e formato: `taioe/tradutes/BRIEF.md` e `BRIEF-OBRA.md` (fora do repositório).
-6. **Revisão de ambiguidades** (padrão desde 21/12/2026, método do piloto): primeiro só o
-   português, anotando onde o leitor hesita (referência, ligação, alcance, palavra, pontuação,
-   frase obscura); depois cada ponto contra o original, com a troca mínima que desfaz a dúvida sem
-   trair o autor. Ambiguidade que já está no original fica. Brief: `taioe/tradutes/BRIEF-AMBIG.md`.
-7. Erro de sentido achado nas revisões 5 e 6: claro, corrige-se; delicado (termo-chave, doutrina),
+6. Erro de sentido achado na revisão 5: claro, corrige-se; delicado (termo-chave, doutrina),
    vai ao Gere como decisão.

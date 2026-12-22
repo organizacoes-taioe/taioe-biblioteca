@@ -1,0 +1,405 @@
+{
+ "obra": "livro-da-vida",
+ "notas": [
+  {
+   "id": "c0-garcia-de-toledo",
+   "parte": 1,
+   "apos": "esta relação que os meus confessores",
+   "texto": "O confessor a quem Teresa dirige o livro é o frade dominicano García de Toledo. É a ele que se refere o «Vossa Mercê» ao longo do texto.",
+   "lote": "revisao-app",
+   "porque": "destinatário do livro, sem nome no texto"
+  },
+  {
+   "id": "c2-cavalaria",
+   "parte": 3,
+   "apos": "livros de cavalaria",
+   "texto": "Os livros de cavalaria, como o _Amadis de Gaula_, eram narrativas de aventuras e amores, a leitura de entretenimento mais popular do tempo.",
+   "lote": "revisao-app",
+   "porque": "livro/costume que o leitor de hoje não conhece"
+  },
+  {
+   "id": "c2-mosteiro-da-graca",
+   "parte": 3,
+   "apos": "mosteiro que havia neste lugar",
+   "texto": "Era o mosteiro agostiniano de Nossa Senhora da Graça, em Ávila, que recebia como internas moças de boas famílias. Teresa entrou ali em 1531, com uns dezesseis anos.",
+   "lote": "revisao-app",
+   "porque": "lugar e instituição"
+  },
+  {
+   "id": "c3-castellanos",
+   "parte": 4,
+   "apos": "morava numa aldeia",
+   "texto": "A aldeia é Castellanos de la Cañada, perto de Ávila, onde morava a irmã mais velha, dona María de Cepeda.",
+   "lote": "revisao-app",
+   "porque": "lugar e parente sem nome"
+  },
+  {
+   "id": "c4-encarnacao",
+   "parte": 5,
+   "apos": "ao mosteiro onde estava aquela minha amiga",
+   "texto": "É o mosteiro carmelita da Encarnação, em Ávila. Teresa tomou o hábito ali em 1535, aos vinte anos, e viveu nele por quase trinta.",
+   "lote": "revisao-app",
+   "porque": "lugar central do livro"
+  },
+  {
+   "id": "c4-becedas",
+   "parte": 5,
+   "apos": "levar-me a um lugar",
+   "texto": "O lugar é Becedas, pequena aldeia perto de Béjar, onde havia fama de uma curandeira.",
+   "lote": "revisao-app",
+   "porque": "lugar pouco conhecido"
+  },
+  {
+   "id": "c4-terceiro-abecedario",
+   "parte": 5,
+   "apos": "chama-se _Terceiro Abecedário_",
+   "texto": "Livro do frade franciscano Francisco de Osuna, publicado em 1527, muito lido na Espanha como guia de oração.",
+   "lote": "revisao-app",
+   "porque": "livro citado"
+  },
+  {
+   "id": "c5-jesuitas",
+   "parte": 6,
+   "apos": "os da Companhia de Jesus",
+   "texto": "A Companhia de Jesus, fundada por Santo Inácio de Loyola e aprovada em 1540, era uma ordem nova. Os jesuítas chegaram a Ávila em 1553.",
+   "lote": "revisao-app",
+   "porque": "instituição da época"
+  },
+  {
+   "id": "c5-morais",
+   "parte": 6,
+   "apos": "nos _Morais_ de São Gregório",
+   "texto": "Os _Morais_ são o comentário de São Gregório Magno, papa do século VI, ao livro de Jó, muito lido nos mosteiros.",
+   "lote": "revisao-app",
+   "porque": "livro citado"
+  },
+  {
+   "id": "c6-sao-jose",
+   "parte": 7,
+   "apos": "senhor o glorioso São José",
+   "texto": "No tempo de Teresa a devoção a São José ainda era pouco difundida na Igreja. Ela foi uma de suas grandes propagadoras, e deu o nome dele ao primeiro mosteiro que fundou.",
+   "lote": "revisao-app",
+   "porque": "fato histórico: devoção recente"
+  },
+  {
+   "id": "c7-clausura",
+   "parte": 8,
+   "apos": "não estar num mosteiro de clausura",
+   "texto": "Na Encarnação a clausura era branda: as monjas recebiam visitas no locutório e algumas saíam por temporadas. Só mais tarde Teresa fundaria mosteiros de clausura estrita.",
+   "lote": "revisao-app",
+   "porque": "costume/instituição"
+  },
+  {
+   "id": "c7-vicente-barron",
+   "parte": 8,
+   "apos": "o seu confessor, que era dominicano",
+   "texto": "Era frei Vicente Barrón, dominicano do convento de Santo Tomás, em Ávila. Passou a ser confessor de Teresa depois da morte do pai dela.",
+   "lote": "revisao-app",
+   "porque": "pessoa sem nome no texto"
+  },
+  {
+   "id": "c9-confissoes",
+   "parte": 10,
+   "apos": "me deram as _Confissões_ de Santo Agostinho",
+   "texto": "Nas _Confissões_, Santo Agostinho (354-430) conta a vida desregrada da juventude e a sua conversão. Teresa as leu na tradução castelhana publicada em 1554.",
+   "lote": "revisao-app",
+   "porque": "livro citado"
+  },
+  {
+   "id": "c9-tolle-lege",
+   "parte": 10,
+   "apos": "aquela voz no horto",
+   "texto": "No jardim de uma casa em Milão, Agostinho ouviu uma voz de criança que repetia «toma e lê». Abriu as cartas de São Paulo ao acaso, leu o primeiro trecho que viu, e isso o converteu.",
+   "lote": "revisao-app",
+   "porque": "história que o leitor não conhece"
+  },
+  {
+   "id": "c10-sao-jose-de-avila",
+   "parte": 11,
+   "apos": "por estar em casa pobre",
+   "texto": "É o mosteiro de São José, em Ávila, que Teresa fundou em 1562, o primeiro do Carmelo reformado. Sem renda, as monjas viviam de esmolas e do trabalho das mãos, como a fiação.",
+   "lote": "revisao-app",
+   "porque": "instituição: mosteiro sem renda"
+  },
+  {
+   "id": "c11-sao-jeronimo",
+   "parte": 12,
+   "apos": "São Jerônimo",
+   "texto": "São Jerônimo (século IV) viveu como eremita no deserto da Síria. Contava que, mesmo ali, a imaginação o assaltava com lembranças dos prazeres de Roma.",
+   "lote": "revisao-app",
+   "porque": "santo e história que o leitor de hoje talvez não conheça"
+  },
+  {
+   "id": "c12-arte-de-servir",
+   "parte": 13,
+   "apos": "Arte de Servir a Deus",
+   "texto": "Livro de Frei Alonso de Madrid, franciscano, publicado em 1521 e muito lido na Espanha do tempo.",
+   "lote": "revisao-app",
+   "porque": "livro que ela cita"
+  },
+  {
+   "id": "c13-agostinho-confissoes",
+   "parte": 14,
+   "apos": "mandai o que quiserdes",
+   "texto": "Palavras das _Confissões_ de Santo Agostinho (livro 10), obra que Teresa leu e que a marcou.",
+   "lote": "revisao-app",
+   "porque": "citação de livro dela; a Confissões vem do cap. 9, mas esta é a citação em si"
+  },
+  {
+   "id": "c15-panelas-do-egito",
+   "parte": 16,
+   "apos": "panelas do Egito",
+   "texto": "Alusão ao povo de Israel no deserto, que tinha saudade da carne e do pão que comia no Egito, apesar da escravidão (Êxodo 16,3).",
+   "lote": "revisao-app",
+   "porque": "alusão bíblica que passaria despercebida"
+  },
+  {
+   "id": "c16-conventiculos",
+   "parte": 17,
+   "apos": "tramar maldades e heresias",
+   "texto": "Alude aos protestantes, cujos grupos clandestinos foram descobertos na Espanha em 1558, em Valladolid e Sevilha, e duramente perseguidos pela Inquisição.",
+   "lote": "revisao-app",
+   "porque": "contexto histórico da época"
+  },
+  {
+   "id": "c17-jaco-lia-raquel",
+   "parte": 18,
+   "apos": "Jacó com Lia",
+   "texto": "Jacó serviu sete anos para casar com Raquel, a mais amada, mas foi enganado e recebeu primeiro Lia, a irmã mais velha. Teve de suportá-la para ter Raquel também (Gênesis 29).",
+   "lote": "revisao-app",
+   "porque": "alusão bíblica pouco conhecida"
+  },
+  {
+   "id": "c20-sao-vicente-ferrer",
+   "parte": 21,
+   "apos": "furores de que fala São Vicente",
+   "texto": "São Vicente Ferrer (1350-1419), frade dominicano e grande pregador, escreveu um tratado sobre a vida espiritual, em que fala dos falsos arroubos.",
+   "lote": "revisao-app",
+   "porque": "pessoa citada sem nome completo; identificação corrente nas edições"
+  },
+  {
+   "id": "c23-subida-do-monte",
+   "parte": 24,
+   "apos": "Subida do Monte",
+   "texto": "Livro de espiritualidade de frei Bernardino de Laredo, franciscano, publicado em 1535: _Subida do Monte Sião_.",
+   "lote": "revisao-app",
+   "porque": "livro que ela cita"
+  },
+  {
+   "id": "c23-salcedo-daza",
+   "parte": 24,
+   "apos": "cavaleiro santo que há neste lugar",
+   "texto": "O cavaleiro é Francisco de Salcedo, casado, e o clérigo letrado é Gaspar Daza; ambos de Ávila.",
+   "lote": "revisao-app",
+   "porque": "pessoas sem nome no texto"
+  },
+  {
+   "id": "c23-cetina",
+   "parte": 24,
+   "apos": "Tratando com aquele servo de Deus",
+   "texto": "É o padre Diego de Cetina, jesuíta, confessor dela a partir de 1555.",
+   "lote": "revisao-app",
+   "porque": "confessor sem nome"
+  },
+  {
+   "id": "c24-borja",
+   "parte": 25,
+   "apos": "tinha sido duque de Gandia",
+   "texto": "São Francisco de Borja (1510-1572): viúvo, deixou o ducado de Gandia, entrou na Companhia de Jesus em 1546 e foi depois seu superior-geral. Esteve em Ávila em 1557.",
+   "lote": "revisao-app",
+   "porque": "pessoa que o leitor pode não conhecer"
+  },
+  {
+   "id": "c24-guiomar",
+   "parte": 25,
+   "apos": "uma senhora viúva",
+   "texto": "Dona Guiomar de Ulloa, viúva de Ávila e amiga íntima de Teresa.",
+   "lote": "revisao-app",
+   "porque": "pessoa sem nome"
+  },
+  {
+   "id": "c24-baltasar-alvarez",
+   "parte": 25,
+   "apos": "Este padre começou",
+   "texto": "É o jesuíta Baltasar Álvarez, muito jovem, que foi confessor dela por vários anos a partir de 1559.",
+   "lote": "revisao-app",
+   "porque": "confessor sem nome"
+  },
+  {
+   "id": "c24-veni-creator",
+   "parte": 25,
+   "apos": "hino _Veni Creator",
+   "texto": "Hino latino ao Espírito Santo, «Vinde, Espírito Criador», atribuído a Rábano Mauro (século IX).",
+   "lote": "revisao-app",
+   "porque": "frase em latim traduzida"
+  },
+  {
+   "id": "c26-indice-1559",
+   "parte": 27,
+   "apos": "tiraram muitos livros em castelhano",
+   "texto": "Em 1559, o Índice de livros proibidos do inquisidor-geral Fernando de Valdés vetou muitos livros espirituais em castelhano.",
+   "lote": "revisao-app",
+   "porque": "Inquisição e livros proibidos em 1559"
+  },
+  {
+   "id": "c27-limbo",
+   "parte": 29,
+   "apos": "descestes ao limbo",
+   "texto": "Aqui é o limbo dos justos: onde esperavam os que morreram antes de Cristo, a quem Ele desceu depois da morte.",
+   "lote": "revisao-app",
+   "porque": "evita confundir com o limbo das crianças"
+  },
+  {
+   "id": "c27-pedro-alcantara",
+   "parte": 28,
+   "apos": "chamado frei Pedro de Alcântara",
+   "texto": "Franciscano espanhol (1499-1562), reformador da sua Ordem e de vida muito austera. Teresa o conheceu em Ávila, em 1560. Foi canonizado em 1669.",
+   "lote": "revisao-app",
+   "porque": "pessoa de que ela fala sem apresentar"
+  },
+  {
+   "id": "c27-pes",
+   "parte": 28,
+   "apos": "quatro pés e meio",
+   "texto": "Cerca de 1,25 metro; o pé castelhano media uns 28 cm.",
+   "lote": "revisao-app",
+   "porque": "medida da época"
+  },
+  {
+   "id": "c32-mitigacao",
+   "parte": 33,
+   "apos": "Bula de mitigação",
+   "texto": "A Regra do Carmo é do início do século XIII, de Santo Alberto, patriarca de Jerusalém. Em 1432 o papa Eugênio IV a mitigou, suavizando sobretudo o jejum e a abstinência de carne.",
+   "lote": "revisao-app",
+   "porque": "Contexto da Regra mitigada, que sustenta a reforma"
+  },
+  {
+   "id": "c32-provincial",
+   "parte": 33,
+   "apos": "o provincial concordou muito bem",
+   "texto": "Frei Ângelo de Salazar, provincial dos carmelitas de Castela. Era o superior de Teresa na Ordem.",
+   "lote": "revisao-app",
+   "porque": "Identifica o provincial"
+  },
+  {
+   "id": "c32-ibanez",
+   "parte": 33,
+   "apos": "da Ordem de São Domingos",
+   "texto": "Frei Pedro Ibáñez, dominicano do convento de Santo Tomás, em Ávila. Foi confessor de Teresa e a ajudou muito na fundação.",
+   "lote": "revisao-app",
+   "porque": "Identifica o letrado dominicano; fato seguro"
+  },
+  {
+   "id": "c33-breve",
+   "parte": 34,
+   "apos": "nem para o Breve",
+   "texto": "Breve é uma carta do papa, mais simples que a bula. O deste caso, de Pio IV (7 de fevereiro de 1562), autorizou a fundação do mosteiro.",
+   "lote": "revisao-app",
+   "porque": "Documento papal e data; fato seguro"
+  },
+  {
+   "id": "c33-irma",
+   "parte": 34,
+   "apos": "uma irmã minha",
+   "texto": "Juana de Ahumada, irmã de Teresa, casada com Juan de Ovalle. Moravam em Ávila, e a casa foi comprada em nome dela.",
+   "lote": "revisao-app",
+   "porque": "Identifica a irmã"
+  },
+  {
+   "id": "c33-reitor",
+   "parte": 34,
+   "apos": "trouxe aqui outro muito espiritual",
+   "texto": "Gaspar de Salazar, jesuíta, reitor do colégio da Companhia em Ávila.",
+   "lote": "revisao-app",
+   "porque": "Identifica o reitor jesuíta"
+  },
+  {
+   "id": "c33-bispo",
+   "parte": 34,
+   "apos": "se desse a obediência ao bispo",
+   "texto": "O bispo de Ávila era Dom Álvaro de Mendoza. Dar-lhe a obediência significava que o mosteiro ficava sob a autoridade dele, e não da Ordem do Carmo.",
+   "lote": "revisao-app",
+   "porque": "Identifica o bispo e o alcance da decisão"
+  },
+  {
+   "id": "c34-toledo",
+   "parte": 35,
+   "apos": "num lugar grande",
+   "texto": "Toledo. Teresa chegou lá no início de 1562 e ficou até junho, na casa de Dona Luísa de la Cerda, irmã do duque de Medinaceli e viúva de Arias Pardo.",
+   "lote": "revisao-app",
+   "porque": "Lugar e identidade da senhora; datas pelo texto do capítulo seguinte"
+  },
+  {
+   "id": "c34-garcia",
+   "parte": 35,
+   "apos": "vir um religioso",
+   "texto": "Frei García de Toledo, dominicano: o confessor a quem Teresa escreve este livro.",
+   "lote": "revisao-app",
+   "porque": "Identifica o religioso"
+  },
+  {
+   "id": "c35-beata",
+   "parte": 36,
+   "apos": "uma beata da nossa Ordem",
+   "texto": "María de Jesús, de Granada, carmelita que vivia como beata, sem ser monja. Foi a pé a Roma e fundou depois o mosteiro de Alcalá de Henares.",
+   "lote": "revisao-app",
+   "porque": "Identifica a beata; Alcalá aparece em 36.28"
+  },
+  {
+   "id": "c36-dote",
+   "parte": 37,
+   "apos": "não se tomavam com dote",
+   "texto": "Era costume as moças levarem um dote ao entrar no convento, para o seu sustento. Aqui Teresa as recebe sem ele.",
+   "lote": "revisao-app",
+   "porque": "Costume da época"
+  },
+  {
+   "id": "c36-baniez",
+   "parte": 37,
+   "apos": "Só um Presentado da Ordem de São Domingos",
+   "texto": "Frei Domingo Báñez, dominicano, então professor em Ávila. Mais tarde foi confessor de Teresa.",
+   "lote": "revisao-app",
+   "porque": "Identifica o Presentado"
+  },
+  {
+   "id": "c36-jejum",
+   "parte": 37,
+   "apos": "há jejum de oito meses",
+   "texto": "Pela Regra do Carmo, o jejum ia de 14 de setembro até a Páscoa.",
+   "lote": "revisao-app",
+   "porque": "Costume da Regra"
+  },
+  {
+   "id": "c38-cartuxo",
+   "parte": 39,
+   "apos": "comecei a ler num Cartuxo",
+   "texto": "É a _Vida de Cristo_ de Ludolfo da Saxônia, monge cartuxo do século XIV, muito lida na Espanha em tradução castelhana.",
+   "lote": "revisao-app",
+   "porque": "Livro que ela cita"
+  },
+  {
+   "id": "c38-sabatina",
+   "parte": 39,
+   "apos": "lhe tinham valido as Bulas da Ordem",
+   "texto": "Alude à tradição carmelita do chamado privilégio sabatino: a Virgem livraria do purgatório, no primeiro sábado depois da morte, os que morressem vestidos com o hábito do Carmo.",
+   "lote": "revisao-app",
+   "porque": "Costume e crença da Ordem; formulado como tradição"
+  },
+  {
+   "id": "c39-quicumque",
+   "parte": 40,
+   "apos": "rezando o salmo _Quicumque vult_",
+   "texto": "Não é um salmo. É o Símbolo «Quicumque», tradicionalmente atribuído a Santo Atanásio, que expõe a fé na Trindade. Começa assim: «Todo aquele que quer ser salvo».",
+   "lote": "revisao-app",
+   "porque": "Frase em latim traduzida; corrige o termo salmo"
+  },
+  {
+   "id": "cepi-avila",
+   "parte": 42,
+   "apos": "padre mestre Ávila",
+   "texto": "São João de Ávila (1499-1569), grande pregador da Andaluzia, muito respeitado como diretor espiritual. Teresa queria o parecer dele sobre a sua oração.",
+   "lote": "revisao-app",
+   "porque": "Quem é o mestre Ávila"
+  }
+ ]
+}

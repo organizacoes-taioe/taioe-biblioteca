@@ -59,3 +59,10 @@ node ferramentas/notas.mjs aplicar <respostas.json> aprovar/alterar → revista;
    `APRENDIZADO.md`, `gerar.mjs` e `conferir.mjs`, PR, merge; `revisao` de novo (a página fica só
    com o que falta), Catálogo e `bash ../rotinas/respostas.sh notas marcar <…aplicadas.json>`.
 5. Lote seguinte só depois das respostas do anterior (pedido dele: calibrar a cada lote).
+
+## Pelo app Revisão (desde 22/12/2026)
+O Gere revisa as notas também no app Revisão (`Software MEU/celular/revisao`), lendo o livro inteiro no
+celular: cada nota aparece no texto e ele confirma (com o texto que quiser) ou rejeita. Livro que ele
+começa a ler no app ganha as suas notas na hora (`"lote": "revisao-app"`, sem `revista`); o vigia aplica
+as respostas: confirmar → `revista: true` (com o texto dele, conferido); rejeitar → a nota sai. Essas notas
+não passam por `/admin/notas/`. Lições das respostas vão para o `APRENDIZADO.md`, como nos lotes.

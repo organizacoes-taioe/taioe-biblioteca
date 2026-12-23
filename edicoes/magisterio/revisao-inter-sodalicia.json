@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-inter-sodalicia",
+ "rotulo": "Inter Sodalicia (Bento XV, 1918)",
+ "url": "/biblioteca/igreja-catolica/inter-sodalicia/",
+ "escolhas": [
+  {
+   "id": "sodalitas",
+   "titulo": "*Sodalitas Nostrae Dominae a bona morte*: «Sodalício», «Confraria» ou «Pia União»?",
+   "ref": "1º parágrafo",
+   "contexto": "O nome da associação é o centro da carta. Em latim é *sodalitas* (e *sodalicium*, na primeira palavra); o direito canônico distingue as associações de fiéis em *confraternitates*, *sodalitates* e *piae uniones*. O *Magistério temático* diz «Confraria». Hoje no site: «Sodalício de Nossa Senhora da Boa Morte», com «membros» e «inscritos» para *sodales* e *adscripti*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Sodalício», como está",
+     "nota": "Segue a letra e não aplica à associação um nome canônico («confraria») que o texto não usa; o termo é raro, mas o leitor o entende pelo contexto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Confraria»",
+     "nota": "Mais familiar e já usado no *Magistério temático*, mas «confraria» é o nome de *confraternitas* e apaga a diferença entre *sodalitas* e *confraternitas*."
+    }
+   ]
+  },
+  {
+   "id": "rhythmus",
+   "titulo": "*Rhythmus* (*Ave, Mater dolorosa*): «Ritmo» ou «hino»?",
+   "ref": "anexo II",
+   "contexto": "A carta chama de *Rhythmus* o poema de nove estrofes em honra de Nossa Senhora da Boa Morte, que os fiéis recitam todos os dias para ganhar a indulgência. *Rhythmus* é o nome medieval de um poema rimado, em ritmo acentual, como o *Stabat Mater*; o texto não o chama de *hymnus*. Hoje no site: «o Ritmo _Ave, Mater dolorosa_».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Ritmo», como está",
+     "nota": "Mantém o termo do documento e o uso litúrgico antigo; pede que o leitor saiba que se trata de um poema.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«hino»",
+     "nota": "Entendido logo por todos, mas troca a palavra do Papa por outra, que em liturgia tem sentido próprio."
+    }
+   ]
+  }
+ ]
+}

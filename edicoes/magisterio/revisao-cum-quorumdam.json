@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-cum-quorumdam",
+ "rotulo": "Cum quorumdam hominum (Paulo IV, 1555)",
+ "url": "/biblioteca/igreja-catolica/cum-quorumdam/",
+ "escolhas": [
+  {
+   "id": "resipuisse",
+   "titulo": "§ 1 a 3: *resipuisse* / *resipuerint*, «tenham cessado de» ou «tenham voltado a si (arrependido-se)»?",
+   "ref": "§ 1: «ab eorum assertione, dogmatibus et credulitate… resipuisse et ad unitatem Ecclesiae redeundo… abiurasse»",
+   "contexto": "*Resipiscere* é «voltar a si, emendar-se, arrepender-se». O texto o usa três vezes (§ 1, § 2 e § 3, «non resipuerint») para a mudança interior que precede a abjuração formal. Hoje no texto: «tenham cessado de afirmar, ensinar e crer…», que faz da emenda um simples parar, em vez de um arrependimento.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«tenham cessado de…», como está",
+     "nota": "Soa natural nas três ocorrências e deixa o arrependimento para a abjuração que vem logo depois.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«tenham-se emendado de…» ou «tenham voltado a si, deixando…»",
+     "nota": "Mais fiel ao verbo (mudança de ânimo), mas pesa a frase, já muito longa, e se repete em três lugares."
+    }
+   ]
+  },
+  {
+   "id": "subversi",
+   "titulo": "§ 3: *subversi atque immanes*, «subvertidos e monstruosos», ou «perversos e desumanos»?",
+   "ref": "§ 3: «subversi potius atque immanes quam haeretici merito dici possint»",
+   "contexto": "O papa diz que quem cai nestes erros não tem desculpa e deve chamar-se antes *subversus* (termo do direito inquisitorial, que depois entra em «tidos por subvertidos e relapsos») e *immanis* do que herege. Como *subversi* retorna logo adiante, convém a mesma palavra nos dois lugares. Hoje no texto: «subvertidos e monstruosos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«subvertidos e monstruosos», como está",
+     "nota": "Mantém a mesma palavra para *subversi* nas duas ocorrências e dá a força de *immanes*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«perversos e desumanos»",
+     "nota": "Mais corrente em português, mas perde o termo técnico *subversus* quando o texto o retoma («tidos por subvertidos e relapsos»)."
+    }
+   ]
+  }
+ ]
+}

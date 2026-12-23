@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quanta-fraternitati",
+ "rotulo": "Quanta fraternitati (São Leão Magno, 446)",
+ "url": "/biblioteca/igreja-catolica/quanta-fraternitati/",
+ "escolhas": [
+  {
+   "id": "ordo-generalis",
+   "titulo": "Cap. 11: _non est tamen ordo generalis_, «a ordem não é a mesma para todos», ou «o grau»?",
+   "ref": "cap. 11: «Embora a dignidade lhes seja comum, a ordem, contudo, não é a mesma para todos»",
+   "contexto": "É a frase com que Leão distingue a igualdade da dignidade episcopal e a desigualdade dos graus (apóstolos, metropolitas, sé de Pedro). Os Ballerini imprimem _Quibus cum dignitas sit communis, non est tamen ordo generalis_ e dizem na nota que _ordo_ é aqui a ordem hierárquica; Quesnel e o Denzinger têm _Quibus etsi dignitas sit communis_ (o sentido concessivo é o mesmo). O _Magistério temático_ (eixo 8) traduziu «o grau não é o mesmo para todos». Hoje no texto: «a ordem, contudo, não é a mesma para todos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a ordem, contudo, não é a mesma para todos», como está",
+     "nota": "Guarda _ordo_ como «ordem», a palavra da carta no cap. 4 («nesta ordem, que é a quarta a contar da cabeça»); o leitor decide o alcance.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o grau não é o mesmo para todos», como no _Magistério temático_",
+     "nota": "Diz de pronto o que a frase quer dizer, mas é glosa: o latim não tem _gradus_ aqui."
+    }
+   ]
+  },
+  {
+   "id": "viduam-copularit",
+   "titulo": "Cap. 3: a exclusão de quem «desposou uma viúva» (_sed quam sibi viduam copularit_) ou de quem não desposou (_sed nec…_)?",
+   "ref": "cap. 3: «nem quem tenha uma só, ou a tenha tido, mas a desposou viúva»",
+   "contexto": "Os Ballerini imprimem _aut qui unam quidem habeat, vel habuerit, sed quam sibi viduam copularit_ (excluído é o que casou com viúva). Alguns manuscritos trazem _vel habuerit, sed nec qui sibi viduam copularit_ ou _sed nec quam…_ e um códice do Vaticano, _sed quam sibi viduam non copularit_: a negação muda a ligação com o que vem antes. A nota dos Ballerini discute a emenda de Quesnel e fica com a lição acima. Hoje no texto: a lição dos Ballerini.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "A lição dos Ballerini, sem _nec_, como está",
+     "nota": "Coerente com o resto do capítulo (nem leigo, nem neófito, nem bígamo, nem quem casou com viúva) e com a sinopse de Dionísio («non viduarum mariti»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "A lição com _nec_ («mas não quem… »)",
+     "nota": "Apoiada por alguns códices de coleções antigas e pelas edições anteriores a Quesnel; dá um sentido difícil de encaixar nas outras exclusões."
+    }
+   ]
+  }
+ ]
+}

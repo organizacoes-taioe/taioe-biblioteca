@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ut-nobis-gratulationem",
+ "rotulo": "Ut nobis gratulationem (São Leão Magno, 443)",
+ "url": "/biblioteca/igreja-catolica/ut-nobis-gratulationem/",
+ "escolhas": [
+  {
+   "id": "dissimilatio",
+   "titulo": "Proêmio: os membros não concordam por «dessemelhança» (_dissimilationem_) ou por «dissimulação» (_dissimulationem_)?",
+   "ref": "proêmio: «já que a estrutura dos membros, por causa da dessemelhança, não concorda consigo mesma»",
+   "contexto": "Os Ballerini imprimem _cum ipsa sibi membrorum per dissimilationem compago non congruat_, emenda de Quesnel; as edições anteriores têm _per dissimulationem_ («por dissimulação», isto é, por conivência), e uma nota marginal antiga, _per dissimilitudinem_. Hoje no texto: «por causa da dessemelhança».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«por causa da dessemelhança» (_dissimilationem_), como está",
+     "nota": "A lição dos Ballerini (emenda de Quesnel); a imagem é a do corpo cujos membros não se ajustam.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«por dissimulação» (_dissimulationem_)",
+     "nota": "A lição das edições antigas; combina com _permittentes… fœdari_ (deixar que o mal entre por conivência), mas os Ballerini a trocam, porque o sentido pedia outra palavra."
+    }
+   ]
+  },
+  {
+   "id": "vindicante",
+   "titulo": "Cap. 2: de quem é o «reivindicando» (_vindicante_) o cuidado desta apuração?",
+   "ref": "cap. 2: «reivindicando a autoridade para nós, de modo especial, o cuidado desta apuração, para que, se algo se cometeu…»",
+   "contexto": "O impresso diz _hujus discussionis curam nobis specialiter vindicante ut si qua forsitan…_, um ablativo absoluto sem sujeito expresso, logo depois de _apostolicæ sedis auctoritate jubemus arceri_. A tradução subentende «a autoridade» dessa oração. Outra leitura seria emendar para _vindicantes_ («reivindicando nós»); o aparato dos Ballerini não traz variante, só remete a uma nota de Quesnel. Hoje no texto: sujeito «a autoridade».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Sujeito subentendido «a autoridade [da Sé Apostólica]», como está",
+     "nota": "Não muda o impresso e dá sentido claro.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Emendar para _vindicantes_: «reivindicando nós, de modo especial, o cuidado desta apuração»",
+     "nota": "Gramática mais regular, mas é emenda sem apoio em códice nem edição."
+    }
+   ]
+  }
+ ]
+}

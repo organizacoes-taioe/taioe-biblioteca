@@ -609,6 +609,19 @@ Dâmaso, *Confidimus quidem* inteira e o fragmento I da ep. II (*Ea gratia*).
 | *Epistula tractoria* (fragmentos) | São Zósimo | 418 | latim | ~0,3 mil | pronto (Migne PL 20) |
 | *Confidimus quidem* e *Ea gratia* | São Dâmaso | c. 371–374 | latim | ~1,0 mil | pronto (Migne PL 13) |
 
+## Pedidos de 2026-12-23 (contínuo, L11)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-ut-nobis-gratulationem`, brief em
+`/mnt/arquivos/claude-tmp/mag-cont-L11/`. As cinco cartas de São Leão Magno, todas da edição dos Ballerini (Migne PL 54).
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Ut nobis gratulationem* (aos bispos da Campânia, Piceno e Toscana) | São Leão Magno | 443 | latim | ~0,9 mil | pronto (PL 54, ep. 4) |
+| *Quanta fraternitati* (a Anastásio de Tessalônica) | São Leão Magno | 446 | latim | ~2,5 mil | pronto (PL 54, ep. 14) |
+| *Sollicitudinis quidem tuae* (a Teodoro de Fréjus) | São Leão Magno | 452 | latim | ~0,9 mil | pronto (PL 54, ep. 108) |
+| *Regressus ad nos* (a Nicetas de Aquileia) | São Leão Magno | 458 | latim | ~0,9 mil | pronto (PL 54, ep. 159) |
+| *Magna indignatione* (aos bispos da Campânia, Sâmnio e Piceno) | São Leão Magno | 459 | latim | ~0,5 mil | pronto (PL 54, ep. 168) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

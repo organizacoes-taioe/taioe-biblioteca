@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-regressus-ad-nos",
+ "rotulo": "Leão Magno, Regressus ad nos (458)",
+ "url": "/biblioteca/igreja-catolica/regressus-ad-nos/",
+ "escolhas": [
+  {
+   "id": "re-excusabili",
+   "titulo": "Cap. 4: as mulheres escolheram o crime «por uma situação desculpável» (Ballerini) ou o fizeram «inescusavelmente» (vulgata antiga)?",
+   "ref": "Cap. 4: «quæ de re excusabili contaminationem criminis elegerunt» (Ballerini) / «quid inexcusabiliter contaminationem criminis elegerunt» (vulgata antiga e alguns códices)",
+   "contexto": "Trata das mulheres que preferem ficar com o segundo marido a voltar ao primeiro. A lição dos Ballerini (emenda de Quesnel, confirmada por dezessete exemplares) faz o Papa dizer que elas trocaram uma situação desculpável (o segundo casamento, nascido da necessidade) por um crime (recusar o primeiro); a lição antiga diz que escolheram a contaminação do crime «sem desculpa». Hoje no texto: «de uma situação desculpável, escolheram a contaminação de um crime», com a variante nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de uma situação desculpável», como os Ballerini, como está",
+     "nota": "É a lição da edição de base e a que combina com o resto do capítulo: o segundo casamento era desculpável, a recusa de voltar não.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«inescusavelmente», como a vulgata antiga",
+     "nota": "Lição de menos códices, que perde o contraste entre o que a necessidade desculpava e o que a vontade escolheu."
+    }
+   ]
+  },
+  {
+   "id": "abolendum",
+   "titulo": "Cap. 5: o que «deve ser abolido» nos alimentos imolados: «a falta», «a contaminação» ou «o pecado»?",
+   "ref": "Cap. 5: «Et sive hoc terror extorserit, sive fames suaserit, non dubitetur abolendum, cum hujusmodi cibis pro metu aut indigentia, non pro religionis veneratione sit sumptus»",
+   "contexto": "O latim não diz o que é «abolendum»: o sujeito fica subentendido, e o contexto traz «polluti» (contaminados) e «purgentur». A tradução tem de escolher um substantivo, e ele decide se o Papa fala da culpa moral ou apenas da mácula ritual. Hoje no texto: «a falta deve ser abolida».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a falta», como está",
+     "nota": "Lê a frase como perdão da culpa pela penitência, que combina com «purgentur» e com o motivo dado (medo ou necessidade, não veneração religiosa).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a contaminação»",
+     "nota": "Repete o «polluti» do começo do capítulo, mais perto da letra, mas dá ao texto um tom de impureza ritual."
+    },
+    {
+     "id": "c",
+     "texto": "deixar sem substantivo («não se duvide de que seja abolido»)",
+     "nota": "Preserva a elipse do latim, ao custo de uma frase mais vaga em português."
+    }
+   ]
+  }
+ ]
+}

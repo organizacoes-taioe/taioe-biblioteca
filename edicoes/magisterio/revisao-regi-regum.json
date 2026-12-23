@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-regi-regum",
+ "rotulo": "Carta de São Leão II ao imperador Constantino (682)",
+ "url": "/biblioteca/igreja-catolica/regi-regum/",
+ "escolhas": [
+  {
+   "id": "honorio",
+   "titulo": "Na condenação de Honório: «tentou subverter a fé imaculada» ou «permitiu que fosse manchada»?",
+   "ref": "«não iluminou esta Igreja apostólica com a doutrina da tradição apostólica, mas, por profana traição, tentou subverter a fé imaculada»",
+   "contexto": "No latim de Mansi e de Migne (*immaculatam fidem subvertere conatus est*), Honório *tentou subverter* a fé. Mas a versão grega lida no concílio diz, e a margem de Hardouin guarda essa variante (*immaculatam maculari permisit*), que ele *permitiu que a fé imaculada fosse manchada*: uma culpa de omissão, e não de ação. As duas leituras pesam na discussão sobre o caso de Honório, e o *Magistério temático* anota a do grego. Hoje no texto: o latim das duas edições, com «profana» no lugar do *persana* impresso (corrigido pelo grego).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«tentou subverter a fé imaculada» (o latim), como está",
+     "nota": "É o texto das duas edições, e o original da carta é o latim; a variante grega fica registrada nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«permitiu que a fé imaculada fosse manchada» (o grego)",
+     "nota": "É a leitura mais branda e a da versão que o concílio leu; mas é a versão, e não o original, e as duas edições antigas imprimem o outro texto no corpo."
+    }
+   ]
+  },
+  {
+   "id": "vobis",
+   "titulo": "No começo, *ita in nobis terrenum contulit regnum*: «em nós» ou «a vós»?",
+   "ref": "«porque deu a vós um reino terreno»",
+   "contexto": "Os dois impressos (Mansi, Migne) têm *in nobis*: «deu em nós», o que não faz sentido ao lado de «concedesse que vós amásseis mais as coisas celestes». O grego diz «a vós» (*εἰς ὑμᾶς*), e o incipit da carta, repetido em Mansi na folha seguinte do volume, tem *vobis*. Hoje no texto: *vobis*, «deu a vós um reino terreno», corrigido, com registro nas notas. A emenda muda o sentido da frase de abertura.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "*vobis*: «deu a vós um reino terreno», como está",
+     "nota": "Segue o grego e o incipit de Mansi; é uma letra só de diferença no latim (*nobis*, *vobis*).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "*nobis*, como impresso: «deu a nós um reino terreno»",
+     "nota": "Guarda o texto das duas edições; o sentido seria o do Papa agradecendo, em nome da Igreja, um reino que beneficia a Igreja («em nosso favor»), mas a frase seguinte, sobre o imperador, fica sem apoio."
+    }
+   ]
+  }
+ ]
+}

@@ -1126,6 +1126,26 @@ DOCS = {
         '25 de fevereiro de 1204', 1204, 'latim', 'la',
         'Patrologia Latina 215 (Paris, 1855), Registro de Inocêncio III, livro VII, carta 3, col. 282-288', None,
         'https://archive.org/details/patrologiaecursu0215mign_f2r4'),
+    'regi-regum': ('Regi regum', 'Sobre a confirmação do Concílio de Constantinopla III', 'Carta', 'São Leão II',
+        '7 de maio de 682', 682, 'latim', 'la',
+        'Mansi, Sacrorum conciliorum collectio, t. 11 (Florença, 1765), col. 725-736', None,
+        'https://archive.org/details/sacrorumconcilio0000vari_m7f6'),
+    'sicut-aqua': ('Sicut aqua', 'Sobre a ciência humana de Cristo, contra os agnoetas', 'Carta', 'São Gregório Magno',
+        'agosto de 600', 600, 'latim', 'la',
+        'Hartmann, Gregorii I Registrum epistolarum, t. II, pars II (MGH, Berlim, 1895), livro X, ep. 21, p. 256-258', None,
+        'https://archive.org/details/gregoriiipapaer00greggoog'),
+    'dilectionis-vestrae': ('Dilectionis vestrae', 'Sobre a unidade da Igreja e os Três Capítulos, aos bispos da Ístria', 'Carta',
+        'Pelágio II', '585 ou 586', 585, 'latim', 'la',
+        'Hartmann, Gregorii I Registrum epistolarum, t. II, pars II (MGH, Berlim, 1895), apêndice III, ep. 2, p. 445-449', None,
+        'https://archive.org/details/gregoriiipapaer00greggoog'),
+    'si-tamen-licet': ('Si Tamen Licet', 'Contra o adocionismo de Elipando e Félix', 'Carta', 'Adriano I',
+        '793 ou 794', 793, 'latim', 'la',
+        'Werminghoff, Concilia aevi Karolini, t. I, pars 1 (MGH, Concilia II/1, 1906), n. 19 C, p. 122-130', None,
+        'https://archive.org/details/conciliaaevikaro2pt1werm'),
+    'institutio-universalis': ('Institutio Universalis', 'Contra o adocionismo de Elipando e as novidades da Igreja espanhola', 'Carta', 'Adriano I',
+        'entre 785 e 791', 785, 'latim', 'la',
+        'Jaffé, Monumenta Carolina (Bibliotheca rerum Germanicarum IV, Berlim, 1867), Codex Carolinus, ep. 99, p. 292-306', None,
+        'https://archive.org/details/monumentacaroli00unkngoog'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -1235,6 +1255,9 @@ DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolo
     'quilibet-tyrannus': 'Concílio de Constança, sessão XV (6 de julho de 1415)',
     'apostolicam-sedem': 'Inocêncio II, 1130-1143',
     'sicut-universitatis-conditor': 'Inocêncio III, 1198 e 1204',
+    'dilectionis-vestrae': 'Pelágio II, 585-586',
+    'si-tamen-licet': 'Adriano I, 793-794',
+    'institutio-universalis': 'Adriano I, 785-791',
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego', 'fr': 'francês'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -2788,6 +2811,53 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
                   'X 1.15.1, col. 131-134',
           'url': 'https://archive.org/details/BD1141952',
           'nota': 'o texto das Decretais, usado na conferência'}]),
+    'regi-regum': (
+        'O texto de base é o latim da coleção de Mansi (_Sacrorum conciliorum nova et amplissima collectio_, '
+        't. 11, Florença, 1765; reimpressão de Paris, 1901, col. 725-736), onde a carta vem no fim das atas de '
+        'Constantinopla III, transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido '
+        'com a _Patrologia Latina_ de Migne (vol. 96, ep. 3, col. 399-412); as duas edições dão ao lado a versão '
+        'grega, que fica de fora, e a grafia foi modernizada. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 11 (Florença, 1765; reimpressão de Paris, 1901), col. 725-736',
+          'url': 'https://archive.org/details/sacrorumconcilio0000vari_m7f6', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Patrologia Latina, vol. 96 (Paris, 1862), Leão II, ep. 3, col. 399-412',
+          'url': 'https://archive.org/details/patrologiaecursu0096mign', 'nota': 'a edição usada na conferência'}]),
+    'sicut-aqua': (
+        'O texto de base é o latim da edição crítica de Ludovicus M. Hartmann, _Gregorii I papae Registrum '
+        'epistolarum_ (t. II, parte 2, livros X a XIV, Berlim, 1895, livro X, ep. 21, p. 256-258), no fac-símile do '
+        'volume (o site da Santa Sé não tem o texto), conferido com o texto da _Patrologia Latina_ de Migne '
+        '(vol. 77, col. 1097-1100, ep. 39 do livro X), que reproduz a edição dos beneditinos de São Mauro. ',
+        [{'nome': 'L. M. Hartmann, Gregorii I papae Registrum epistolarum, t. II, pars II (Berlim, 1895), livro X, ep. 21, '
+                  'p. 256-258',
+          'url': 'https://archive.org/details/gregoriiipapaer00greggoog', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Patrologia Latina, vol. 77 (Paris, 1849), col. 1097-1100 (ep. 39 do livro X)',
+          'url': 'https://archive.org/details/patrologiaecur77mign', 'nota': 'a edição usada na conferência'}]),
+    'dilectionis-vestrae': (
+        'O texto de base é o latim da edição crítica de Ludovicus M. Hartmann, _Gregorii I papae Registrum '
+        'epistolarum_ (t. II, parte 2, Berlim, 1895, apêndice III, ep. 2, p. 445-449), que o toma do único códice '
+        '(Paris, lat. 1682, séc. IX), no fac-símile do volume (o site da Santa Sé não tem o texto), conferido com a '
+        '_Patrologia Latina_ de Migne (vol. 72, col. 711-716). ',
+        [{'nome': 'L. M. Hartmann, Gregorii I papae Registrum epistolarum, t. II, pars II (Berlim, 1895), apêndice III, ep. 2, '
+                  'p. 445-449',
+          'url': 'https://archive.org/details/gregoriiipapaer00greggoog', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Patrologia Latina, vol. 72 (Paris, 1849), col. 711-716',
+          'url': 'https://archive.org/details/patrologiaecur72mign', 'nota': 'a edição usada na conferência'}]),
+    'si-tamen-licet': (
+        'O texto de base é o latim da edição crítica de Albert Werminghoff, _Concilia aevi Karolini_ (t. I, parte 1, '
+        'Monumenta Germaniae Historica, Hannover e Leipzig, 1906, n. 19 C, p. 122-130), feita sobre os manuscritos de '
+        'Munique (lat. 14468, de 821), de Reims (385) e de Paris (lat. 1568), transcrito das imagens do volume (o site '
+        'da Santa Sé não tem o texto). Mansi (t. XIII) e a _Patrologia Latina_ (vol. 98) trazem a carta, mas sem a '
+        'colação dos manuscritos. ',
+        [{'nome': 'A. Werminghoff, Concilia aevi Karolini, t. I, pars 1 (MGH, Concilia II/1, 1906), p. 122-130',
+          'url': 'https://archive.org/details/conciliaaevikaro2pt1werm', 'nota': 'o texto de base, em fac-símile'}]),
+    'institutio-universalis': (
+        'O texto de base é o latim de Philipp Jaffé, _Monumenta Carolina_ (_Bibliotheca rerum Germanicarum_, t. IV, '
+        'Berlim, 1867, Codex Carolinus, ep. 99, p. 292-306), que edita o _Codex Carolinus_ de Viena, transcrito das '
+        'imagens do volume (o site da Santa Sé não tem o texto) e conferido com a _Patrologia Latina_ de Migne '
+        '(vol. 98, col. 385 ss.). ',
+        [{'nome': 'P. Jaffé, Monumenta Carolina (Bibliotheca rerum Germanicarum IV, 1867), p. 292-306',
+          'url': 'https://archive.org/details/monumentacaroli00unkngoog', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Patrologia Latina, vol. 98 (Paris, 1851), col. 385 ss. (Cod. Car. 96)',
+          'url': 'https://archive.org/details/patrologiaecursu0098mign', 'nota': 'a edição usada na conferência'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -3229,6 +3299,18 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                         'à margem. Nas edições o texto corre num parágrafo só: os parágrafos são nossos.',
     'cum-venisset': 'A carta não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca à '
                      'margem. Nas edições o texto corre contínuo: os parágrafos são nossos.',
+    'regi-regum': 'A carta não tem numeração, e as edições a imprimem em um só parágrafo; por isso não há marca à '
+                  'margem. O parágrafo foi dividido em blocos nos pontos em que o assunto muda.',
+    'sicut-aqua': 'A carta não tem numeração própria, e o site do Vaticano não a tem em outra língua; por isso '
+                   'não há marca à margem. Os parágrafos são os da edição de Hartmann, salvo o mais longo, que '
+                   'aqui vai dividido em quatro.',
+    'dilectionis-vestrae': 'A carta não tem numeração própria, e o site do Vaticano não a tem em outra língua; por isso '
+                            'não há marca à margem. Os parágrafos são os da edição de Hartmann, salvo dois dos mais '
+                            'longos, que aqui vão divididos.',
+    'si-tamen-licet': 'A carta não é numerada nem tem versão inglesa no site da Santa Sé; por isso não há marca à '
+                       'margem.',
+    'institutio-universalis': 'A carta não é numerada nem tem versão inglesa no site da Santa Sé; por isso não há '
+                               'marca à margem.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -4867,6 +4949,43 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                      'só o bispo deve conferir, porque só dos apóstolos se lê que davam o Espírito pela imposição '
                      'das mãos. Manda por fim que o arcebispo também seja ungido e unja os seus bispos, e envia-lhe '
                      'as insígnias pontificais.',
+    'regi-regum': 'Carta de São Leão II ao imperador Constantino IV, datada das nonas de maio (7 de maio) de 682, '
+                   'em que o Papa confirma o sexto concílio ecumênico, Constantinopla III. Recebidos os legados e as atas, '
+                   'o Papa louva o zelo do imperador e declara que o concílio, de acordo com o que o seu predecessor '
+                   'Agatão tinha escrito, ensina uma só pessoa de Cristo em duas naturezas, com duas vontades e duas '
+                   'operações naturais; aprova-o e confirma-o com a autoridade de São Pedro, põe-no ao lado dos cinco '
+                   'concílios anteriores e anatematiza os hereges que ele condenou, entre eles Honório, que «tentou '
+                   'subverter a fé imaculada». Termina chamando o imperador de novo Davi, vencedor de Golias, e convidando a '
+                   'Igreja a exultar.',
+    'sicut-aqua': 'Carta de São Gregório Magno a Eulógio, patriarca de Alexandria, de agosto de 600, conhecida pelas '
+                   'primeiras palavras, tiradas de Pr 25,25: «Como água fria para a alma sedenta». Eulógio lhe enviara '
+                   'um escrito contra os agnoetas, os que diziam que Cristo, enquanto homem, ignorava o dia do juízo. '
+                   'O Papa aprova o escrito, explica as palavras de Mc 13,32 («nem o Filho») e mostra, com os casos de '
+                   'Caná e de Lázaro, que quem não é nestoriano não pode ser agnoeta. Fala ainda de uma dúvida do diácono Anatólio, da '
+                   'falta de bons tradutores do grego em Roma e de madeiras que não pôde enviar. É o texto sobre a '
+                   'ciência da alma de Cristo que o Catecismo cita (n. 474).',
+    'dilectionis-vestrae': 'Carta do papa Pelágio II a Elias, bispo de Aquileia, e aos demais bispos da Ístria, de 585 ou 586, '
+                            'a segunda das três que lhes escreveu depois de condenados os Três Capítulos, quando eles se '
+                            'tinham separado de Roma. O Papa responde a um escrito deles, mostra que os testemunhos de '
+                            'Leão Magno que citavam nada têm a ver com os Três Capítulos, e lhes lembra, com Agostinho e '
+                            'Cipriano, que a Igreja está onde estão as sés apostólicas e que o cisma é pior crime que '
+                            'a apostasia na perseguição. Pede que voltem à unidade, e propõe enviados a Roma ou um sínodo '
+                            'em Ravena. É o texto do DH sobre a Igreja constituída pelas sés apostólicas.',
+    'si-tamen-licet': 'Carta do papa Adriano I aos bispos da Espanha, de 793 ou 794, em resposta a Carlos Magno, '
+                       'que lhe mandara o escrito de Elipando, arcebispo de Toledo, e dos bispos espanhóis; '
+                       'levada à França e, depois do sínodo de Frankfurt de 794, enviada à Espanha. O Papa condena como blasfêmia '
+                       'nestoriana a doutrina de que Cristo, enquanto homem, é filho adotivo de Deus, e prova que '
+                       'ele é Filho próprio com a palavra do Senhor («meu Pai e vosso Pai»), com Paulo («não '
+                       'poupou o seu próprio Filho»), com a confissão de Pedro e com Atanásio, Gregório '
+                       'Nazianzeno, Agostinho, Ambrósio e Gregório Magno; no fim, oferece aos que erram a '
+                       'volta à Igreja e, se resistirem, os declara separados da comunhão.',
+    'institutio-universalis': 'Carta do papa Adriano I a todos os bispos ortodoxos da Espanha, de data incerta entre 785 e '
+                               '791, conhecida pelas palavras iniciais («A instituição universal…»). O Papa condena como '
+                               'blasfêmia nestoriana a doutrina de Elipando, arcebispo de Toledo, e de Ascárico, de que '
+                               'o Filho de Deus é adotivo, e a prova com Pedro e Paulo, com Atanásio, Gregório Nazianzeno, '
+                               'Anfilóquio, Gregório de Nissa, Crisóstomo, Agostinho, Hilário e Leão Magno; adverte contra '
+                               'o presbítero Egila e Mingêncio, seu mestre, e trata ainda da data da Páscoa, do uso do '
+                               'sangue dos animais, da predestinação, da convivência com judeus e pagãos e do casamento.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -4874,7 +4993,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -5981,6 +6100,26 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                      '«poterit edoceri», lido «edocere» (o cardeal é quem ensina). Onde o Registro e as _Decretais_ divergem e ambos fazem '
                      'sentido, ficou o Registro (por exemplo, «mistério da unção», não «ministério»), e as diferenças '
                      'estão nas notas.',
+    'regi-regum': 'Dois erros evidentes das duas edições foram corrigidos: _nobis_ por _vobis_ («deu a vós um reino '
+                   'terreno», como pede o grego) e _persana_ por _profana_ («por profana traição»); e um só de Mansi, '
+                   '_narraverrant_ por _narraverant_. A data do impresso (indicção décima) não combina com o resto da carta, que fala dos '
+                   'legados recebidos em julho da mesma indicção, e Baronio duvidava da autenticidade; ficou o impresso. '
+                   'As notas dos editores, as variantes das margens e as remissões bíblicas ficaram de fora.',
+    'sicut-aqua': 'No texto de Hartmann não houve correção. Onde Hartmann e Migne divergem, ficou Hartmann, que segue os '
+                   'manuscritos; nenhuma diferença muda o sentido. Uma variante dos manuscritos é de peso: em «conheceu '
+                   'na natureza da humanidade» (_in natura quidem humanitatis_), alguns códices têm _divinitatis_, '
+                   'que o contexto exclui.',
+    'dilectionis-vestrae': 'No texto de Hartmann não houve correção. Onde Hartmann e Migne divergem, ficou Hartmann, que '
+                            'segue o manuscrito. Uma passagem é corrompida no próprio manuscrito: a leitura «nem se exige glorioso» '
+                            '(_nec exigitur gloriosus_), sem sentido, que em Cipriano, de quem é citada, e nas edições antigas se lê '
+                            '«nem [é] uma saída gloriosa» (_nec exitus gloriosus_); a tradução segue Cipriano.',
+    'si-tamen-licet': 'No texto de Werminghoff não houve correção; ficam as grafias dos manuscritos («fidaei», '
+                       '«saedis», «scribtura»). As citações dos Padres (Atanásio, Gregório Nazianzeno, Agostinho, '
+                       'Gregório Magno), que Werminghoff imprime em corpo menor, vão como texto corrido.',
+    'institutio-universalis': 'Uma correção: «uiusmodi» (p. 305) lido «huiusmodi»; fica a lacuna que Jaffé assinala em «a '
+                               'sancta nostra catholica et apostolica…» (a tradução diz «Sé»). Mantidas as grafias '
+                               'carolíngias do códice e as passagens que Jaffé completa da ep. 78. Os trechos citados dos '
+                               'Padres, que Jaffé imprime em itálico, vão em itálico.',
 }
 
 
@@ -6221,6 +6360,11 @@ FACSIMILE = {
     'sicut-universitatis-conditor': 'https://archive.org/details/patrologiaecurs202unkngoog',
     'quanto-te-magis': 'https://archive.org/details/BD1141952',
     'cum-venisset': 'https://archive.org/details/patrologiaecursu0215mign_f2r4',
+    'regi-regum': 'https://archive.org/details/sacrorumconcilio0000vari_m7f6',
+    'sicut-aqua': 'https://archive.org/details/gregoriiipapaer00greggoog',
+    'dilectionis-vestrae': 'https://archive.org/details/gregoriiipapaer00greggoog',
+    'si-tamen-licet': 'https://archive.org/details/conciliaaevikaro2pt1werm',
+    'institutio-universalis': 'https://archive.org/details/monumentacaroli00unkngoog',
 }
 
 

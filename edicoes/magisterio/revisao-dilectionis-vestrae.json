@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-dilectionis-vestrae",
+ "rotulo": "Dilectionis vestrae (Pelágio II, 585-586)",
+ "url": "/biblioteca/igreja-catolica/dilectionis-vestrae/",
+ "escolhas": [
+  {
+   "id": "non-numeraberis",
+   "titulo": "Citação de Agostinho: manter entre colchetes «[não serás contado]», que o códice não tem?",
+   "ref": "Agostinho, «Positus foris… inter membra Christi [non numeraberis]»",
+   "contexto": "Pelágio cita Agostinho: «Posto fora, ainda que morras pelo nome de Cristo, inter membra Christi…». O códice termina a frase sem verbo; Hartmann a completa entre colchetes com *non numeraberis*, tirado das edições antigas, e sem isso a frase diria o contrário do que quer (que o morto fora da Igreja *não* é contado entre os membros de Cristo). Hoje no texto e na tradução: «[não serás contado]», entre colchetes, como em Hartmann.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«[não serás contado] entre os membros de Cristo», com os colchetes de Hartmann, como está",
+     "nota": "Mostra que o verbo falta no códice e foi suprido; o sentido é o único possível no contexto (a frase seguinte, «combate pela cabeça»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "omitir o verbo e deixar a frase em suspenso: «ainda que morras pelo nome de Cristo, entre os membros de Cristo…»",
+     "nota": "Fiel ao códice, mas dá uma frase truncada e ilegível em português."
+    }
+   ]
+  },
+  {
+   "id": "expressisset",
+   "titulo": "§ 1: quem «exprimiu como julgado o que por nós devia ser feito»: a carta dos bispos ou os próprios bispos?",
+   "ref": "§ 1, *sed velut iudicatum, quid a nobis fieret, expressisset*",
+   "contexto": "Pelágio diz que na carta dos bispos não se lê pedido de satisfação alguma, «mas, como coisa já julgada, [a carta] exprimiu o que deveria ser feito por nós». O texto de Hartmann tem *a nobis fieret… expressisset*, com um verbo no subjuntivo sem sujeito claro; as edições antigas leem *quid nobis expressisse*, e Mommsen conjecturou *vobis, vos expressisse*, que dá «que vós exprimistes». Hoje no texto: a carta é o sujeito.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a carta exprimiu, como coisa já julgada, o que por nós devia ser feito», como está",
+     "nota": "Segue Hartmann e a frase anterior («In qua… quaesisse vos legitur»), cujo sujeito é a carta; o sentido é o mesmo da conjectura de Mommsen.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«vós exprimistes, como coisa já julgada, o que por nós devia ser feito» (conjectura de Mommsen)",
+     "nota": "Mais direto contra os bispos, mas lê o que o códice não tem (*vos*)."
+    }
+   ]
+  }
+ ]
+}

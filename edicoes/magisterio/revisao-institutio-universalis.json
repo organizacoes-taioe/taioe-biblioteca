@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-institutio-universalis",
+ "rotulo": "Institutio Universalis (Adriano I, 785-791)",
+ "url": "/biblioteca/igreja-catolica/institutio-universalis/",
+ "escolhas": [
+  {
+   "id": "adoptavi",
+   "titulo": "Citação de Agostinho: *Audite filii lucis, adoptavi in regnum Dei*: «eu vos adotei» ou «adotados»?",
+   "ref": "Parágrafo «Unde et beatus Augustinus»",
+   "contexto": "Adriano cita o sermão de Agostinho sobre o Natal (sermão 194). O texto de Jaffé, e do códice, traz *adoptavi* (primeira pessoa: «eu adotei»); a Patrologia Latina tem *adoptati* («adotados»), que é o particípio que o sentido pede (filhos da luz, adotados para o reino). Hoje no texto: «Ouvi, filhos da luz: eu vos adotei para o reino de Deus.»",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«eu vos adotei para o reino de Deus», como está",
+     "nota": "Segue o impresso e o códice, sem emendar; o sentido é aceitável (o pregador, em nome de Deus, diz a adoção), embora a frase de Agostinho não o pareça.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Ouvi, filhos da luz, adotados para o reino de Deus»",
+     "nota": "Segue Migne e o texto de Agostinho; muda a lição do impresso por conjectura."
+    }
+   ]
+  },
+  {
+   "id": "eruditionis",
+   "titulo": "Parágrafo «Verum etiam»: quem come sangue de animal sufocado é «alheio a toda erudição» ou «alheio a toda consolação»?",
+   "ref": "Parágrafo «Verum etiam et hoc»",
+   "contexto": "O códice traz *totius est consolationis alienus* (e a Patrologia Latina também); Jaffé emenda para *eruditionis*, que ecoa o «rudis aut ineruditus» da frase anterior. Hoje no texto: «não só é alheio a toda erudição, mas também totalmente estranho à própria inteligência comum».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«alheio a toda erudição», como está",
+     "nota": "Segue a emenda de Jaffé, que faz o paralelo com «rudis aut ineruditus» e com «intellegentiae communis».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«alheio a toda consolação»",
+     "nota": "Segue o códice e Migne, sem emenda; o sentido é mais fraco ao lado de «inteligência comum»."
+    }
+   ]
+  }
+ ]
+}

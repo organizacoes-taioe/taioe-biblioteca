@@ -582,6 +582,19 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-regi-re
 | *Sicut aqua* (a Eulógio, contra os agnoetas) | São Gregório Magno | 600 | latim | ~1,4 mil | pronto (Hartmann, MGH Ep. II, X 21; Migne PL 77) |
 | *Dilectionis vestrae* (aos bispos da Ístria, Três Capítulos) | Pelágio II | 585 | latim | ~2,0 mil | pronto (Hartmann, MGH Ep. II, apêndice III, 2; Migne PL 72) |
 
+## Pedidos de 2026-12-23 (contínuo, L9)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-per-filium-nostrum`, brief em
+`/mnt/arquivos/claude-tmp/mag-cont-L9/`. A fila trocava os destinatários das duas cartas de Hormisdas; valem os incipits.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Per filium nostrum* (a Cesário de Arles, confirmando Orange II) | Bonifácio II | 531 | latim | ~1,0 mil | pronto (Mansi VIII) |
+| *Olim quidem* (aos senadores de Constantinopla, «um da Trindade padeceu») | João II | 534 | latim | ~1,7 mil | pronto (Mansi VIII) |
+| *Inter ea quae* (ao imperador Justino) | São Hormisdas | 521 | latim | ~1,4 mil | pronto (Thiel I) |
+| *Sicut rationi* (ao bispo Possessor, sobre Fausto de Riez) | São Hormisdas | 520 | latim | ~1,0 mil | pronto (Thiel I) |
+| *Exordium pontificatus mei* (ao imperador Anastásio) | Anastásio II | 496 | latim | ~1,8 mil | pronto (Thiel I) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

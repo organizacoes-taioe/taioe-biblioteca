@@ -1064,6 +1064,27 @@ DOCS = {
         'Urbano IV', '11 de agosto de 1264', 1264, 'latim', 'la',
         'Bullarium Taurinense, t. III (Turim, 1858), Urbano IV, const. XIX, p. 705-708', None,
         'https://archive.org/details/bullarumdiplomat03cath_0'),
+    'sub-catholicae-professione': ('Sub Catholicae Professione',
+        'Sobre os ritos dos gregos de Chipre e a união com a Igreja Romana', 'Carta',
+        'Inocêncio IV', '6 de março de 1254', 1254, 'latim', 'la',
+        'Bullarium Romanum, ed. de Turim, t. III (1858), const. XXXV, p. 580-583',
+        None, 'https://archive.org/details/bullarumdiplomat03cath'),
+    'gloriosam-ecclesiam': ('Gloriosam Ecclesiam', 'Contra os fraticelos e os seus cinco erros', 'Constituição apostólica',
+        'João XXII', '23 de janeiro de 1318', 1318, 'latim', 'la',
+        'Bullarium Romanum, t. IV (Turim, 1859), const. XIII de João XXII, p. 261-268', None,
+        'https://archive.org/details/BR-Tomo-04'),
+    'licet-iuxta-doctrinam': ('Licet iuxta doctrinam', 'Contra os erros de Marsílio de Pádua e João de Jandun', 'Constituição apostólica',
+        'João XXII', '23 de outubro de 1327', 1327, 'latim', 'la',
+        'Raynaldus, Annales ecclesiastici, ano 1327, n. 28-35 (ed. Baronius-Theiner, t. XXIV, Bar-le-Duc, 1872, p. 322-329)', None,
+        'https://archive.org/details/annalesecclesias24barouoft'),
+    'antiquorum-habet': ('Antiquorum habet', 'Sobre o primeiro jubileu: a indulgência plenária do ano 1300', 'Bula',
+        'Bonifácio VIII', '22 de fevereiro de 1300', 1300, 'latim', 'la',
+        'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Extravagantes communes V,9,1, col. 1303-1304',
+        None, 'https://archive.org/details/BD1141952'),
+    'ex-gravi-ad-nos': ('Ex gravi ad nos', 'Sobre a usura: os estatutos usurários e o erro de quem a tem por lícita', 'Constituição',
+        'Concílio de Vienne', '6 de maio de 1312', 1312, 'latim', 'la',
+        'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Clementinae V,5,un., col. 1184',
+        None, 'https://archive.org/details/BD1141952'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -2572,6 +2593,51 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
                   'col. 1175-1178',
           'url': 'https://archive.org/details/BD1141952',
           'nota': 'o texto da bula nas Clementinas, usado na conferência'}]),
+    'sub-catholicae-professione': (
+        'O texto de base é o latim do _Bullarium Romanum_ na edição de Turim (t. III, 1858, Inocêncio IV, '
+        'const. XXXV, p. 580-583), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e '
+        'conferido, nos parágrafos 4 a 21, com o trecho que Raynaldus publica nos _Annales ecclesiastici_ '
+        '(ano 1254, n. 7-8). ',
+        [{'nome': 'Bullarium diplomatum et privilegiorum sanctorum Romanorum pontificum, ed. de Turim, t. III '
+                  '(Turim, 1858), Inocêncio IV, const. XXXV, p. 580-583',
+          'url': 'https://archive.org/details/bullarumdiplomat03cath', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'O. Raynaldus, Annales ecclesiastici, ano 1254, n. 7-8, em Baronius, Annales ecclesiastici, '
+                  'ed. Theiner, t. 21 (Bar-le-Duc, 1870), p. 455-457',
+          'url': 'https://archive.org/details/annalesecclesias21barouoft',
+          'nota': 'o trecho dos parágrafos 4 a 21, com cortes e variantes, usado na conferência'}]),
+    'gloriosam-ecclesiam': (
+        'O texto de base é o latim do _Bullarium Romanum_ (edição de Turim, t. IV, 1859, const. XIII de João XXII, '
+        'p. 261-268), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido com o '
+        '_Bullarium Franciscanum_ (t. V, ed. C. Eubel, Roma, 1898, n. 302), que dá o texto do registro vaticano, '
+        'menos a cláusula final. ',
+        [{'nome': 'Bullarium Romanum, t. IV (Turim, 1859), const. XIII de João XXII, p. 261-268',
+          'url': 'https://archive.org/details/BR-Tomo-04', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarium Franciscanum, t. V, ed. C. Eubel (Roma, 1898), n. 302, p. 138-142',
+          'url': 'https://archive.org/details/bwb_W9-CWU-973_5', 'nota': 'o texto do registro, usado na conferência'}]),
+    'licet-iuxta-doctrinam': (
+        'O texto de base é o latim da bula como a recolhe Odoricus Raynaldus nos _Annales ecclesiastici_ (ano de 1327, '
+        'n. 28-35, na edição de Theiner, t. XXIV, Bar-le-Duc, 1872, p. 322-329), transcrito das imagens do volume '
+        '(o site da Santa Sé não tem o texto); Raynaldus a cita entre aspas, e termina a bula em «etc.», sem a cláusula '
+        'final. Não houve outra edição para conferir. ',
+        [{'nome': 'Raynaldus, Annales ecclesiastici, ano 1327, n. 28-35 (ed. Theiner, t. XXIV, Bar-le-Duc, 1872), p. 322-329',
+          'url': 'https://archive.org/details/annalesecclesias24barouoft', 'nota': 'o texto de base, em fac-símile'}]),
+    'antiquorum-habet': (
+        'O texto de base é o latim do _Corpus iuris canonici_ na edição de Emil Friedberg (parte II, Leipzig, '
+        '1881, _Extravagantes communes_ V,9,1, col. 1303-1304), transcrito das imagens do volume (o site da '
+        'Santa Sé não tem o texto), conferido com o _Bullarium Romanum_ de Turim (t. IV, 1859, p. 156-157). ',
+        [{'nome': 'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881; reimpressão de Graz, 1955), '
+                  'Extravagantes communes V,9,1, col. 1303-1304',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarium Romanum, ed. de Turim, t. IV (1859), const. XV, p. 156-157',
+          'url': 'https://archive.org/details/BR-Tomo-04', 'nota': 'o texto da conferência, com o proêmio'}]),
+    'ex-gravi-ad-nos': (
+        'O texto de base é o latim do _Corpus iuris canonici_ na edição de Emil Friedberg (parte II, Leipzig, '
+        '1881, _Clementinae_ V,5,un., col. 1184), transcrito das imagens do volume (o site da Santa Sé não tem '
+        'o texto). É a forma que o decreto tem nas _Clementinas_, publicadas por João XXII em 1317; a coleção '
+        'de Mansi só remete a elas. ',
+        [{'nome': 'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881; reimpressão de Graz, 1955), '
+                  'Clementinae V,5,un., col. 1184',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -2984,6 +3050,18 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'transiturus': 'A bula não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca à '
                     'margem. O _Bullarium_ numera quatro «§» que são dos editores, e o texto corre sem a divisão em '
                     'que o apresentamos: os parágrafos são nossos.',
+    'sub-catholicae-professione': 'Os números à margem (1 a 21) são os dos parágrafos que o _Bullarium_ de Turim '
+                                   'numera; o preâmbulo e os três parágrafos do fecho não têm número. Outras '
+                                   'edições, e o Denzinger, dividem o texto de outro modo.',
+    'gloriosam-ecclesiam': 'Os números à margem (1 a 32) são os dos parágrafos no _Bullarium_ de Turim; o proêmio '
+                            'não tem número.',
+    'licet-iuxta-doctrinam': 'Os números à margem (28 a 35) são os de Raynaldus, nos _Annales_: o 28 é o exórdio e a '
+                              'narração; do 29 ao 33, os cinco artigos condenados, cada um com a refutação; o 34, as '
+                              'citações dos dois autores; o 35, a sentença. A bula não tem numeração própria.',
+    'antiquorum-habet': 'A bula não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca à '
+                         'margem. Nas edições o texto corre de um fôlego só: os parágrafos são nossos.',
+    'ex-gravi-ad-nos': 'O decreto não é numerado, mas o impresso marca dois parágrafos finais («§ 1» e «§ 2»), '
+                        'pelos quais se cita; ficaram no texto, e por isso não há marca à margem.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -4509,6 +4587,45 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                     'como tem a de Todos os Santos; manda celebrá-la e concede indulgências aos que assistirem aos '
                     'ofícios. Clemente V a confirmou no Concílio de Vienne (1311) e a inseriu na constituição «Si Dominum», '
                     'que entrou nas Clementinas (1317), e é por elas que a festa entrou no direito comum da Igreja.',
+    'sub-catholicae-professione': 'Carta de Inocêncio IV ao bispo de Túsculo, legado da Sé Apostólica junto aos '
+                                   'gregos, de 6 de março de 1254, conhecida pelas palavras iniciais. Responde '
+                                   'a uma consulta sobre as divergências entre o arcebispo latino de Nicósia e '
+                                   'os bispos gregos de Chipre e fixa os pontos em que se tolera o rito grego e '
+                                   'aqueles em que se exige o uso da Igreja Romana: unções do Batismo e '
+                                   'crisma, Eucaristia, horas da missa, confissão por sacerdotes casados, '
+                                   'ordens menores, segundas núpcias e graus de parentesco. Contém também a '
+                                   'doutrina do Purgatório (com o nome, que se pede aos gregos que adotem), do '
+                                   'castigo imediato dos que morrem em pecado mortal e da entrada imediata no '
+                                   'céu das almas sem culpa nem pena.',
+    'gloriosam-ecclesiam': 'Constituição de João XXII, de 23 de janeiro de 1318, dada em Avinhão a todos os patriarcas, '
+                            'arcebispos e bispos, contra os fraticelos, franciscanos que se separaram da Ordem e da '
+                            'obediência aos seus superiores e se refugiaram na Sicília, sob Henrique de Ceva. O Papa conta '
+                            'como Nicolau IV e Clemente V os tinham tratado, e enumera cinco erros: que há duas Igrejas, '
+                            'uma carnal e rica, governada pelo Papa, e outra espiritual e pobre, que seria só a deles; que '
+                            'os sacerdotes e ministros da Igreja não têm jurisdição nem podem conferir os sacramentos; que '
+                            'jurar é sempre pecado, como diziam os valdenses; que sacerdotes em pecado não confeccionam os '
+                            'sacramentos; e que o Evangelho só neles está cumprido. Refuta cada um, declara nulos os atos '
+                            'deles e manda aos prelados que os prendam, examinem e punam, com o auxílio do braço secular.',
+    'licet-iuxta-doctrinam': 'Constituição de João XXII, de 23 de outubro de 1327, dada em Avinhão, contra Marsílio de '
+                              'Pádua e João de Jandun, autores do _Defensor pacis_, protegidos de Luís da Baviera. O Papa '
+                              'recolhe cinco artigos do livro e refuta cada um: que Cristo pagou o tributo por obrigação e '
+                              'que os bens da Igreja estão sujeitos ao imperador; que Pedro não foi mais cabeça da Igreja '
+                              'que os outros Apóstolos, e Cristo não deixou vigário; que ao imperador cabe instituir, '
+                              'corrigir e depor o papa; que todos os sacerdotes têm, por instituição de Cristo, igual '
+                              'autoridade, e a diferença vem do imperador; que a Igreja não pode punir ninguém com pena '
+                              'coativa sem a concessão do imperador. No fim, narra a citação dos dois, declara-os hereges '
+                              'e heresiarcas, condena os artigos e o livro e proíbe aos fiéis acolher ou ajudar os autores.',
+    'antiquorum-habet': 'Bula de Bonifácio VIII, de 22 de fevereiro de 1300, que institui o primeiro jubileu. '
+                         'O Papa confirma as antigas indulgências de quem visita a basílica dos Apóstolos em '
+                         'Roma e concede perdão plenísimo de todos os pecados, no ano de 1300 e em cada ano '
+                         'centésimo seguinte, aos penitentes e confessados que visitarem as basílicas de São '
+                         'Pedro e de São Paulo: ao menos trinta dias, contínuos ou intercalados, os romanos; '
+                         'quinze, os peregrinos e forasteiros.',
+    'ex-gravi-ad-nos': 'Decreto do Concílio de Vienne (XV ecumênico), de 6 de maio de 1312, hoje nas '
+                        '_Clementinas_ (V,5,un.). Condena os estatutos de certas comunidades que permitiam '
+                        'exigir usuras e impediam a sua devolução, e excomunga os oficiais que os fizerem, '
+                        'escreverem ou aplicarem; manda exibir os livros de contas dos usurários; e decreta '
+                        'que seja punido como herege quem afirmar pertinazmente que exercer usuras não é pecado.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -4516,7 +4633,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -5573,6 +5690,27 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                     '(o _Bullarium_ imprime _escam_, «comida», e a emenda muda o sentido), _legitur_ (no lugar de '
                     '_loquitur_), _homini_ (no lugar de _homo_) e _de_ omnipotentis Dei misericordia (no lugar de '
                     '_in_); uma letra do impresso está emendada (_ipsius_ por _ipius_).',
+    'sub-catholicae-professione': 'Dois erros do impresso foram corrigidos. No § 7, _trasgrediantur_ passou a '
+                                   '_transgrediantur_ (letra caída). No § 18, onde o _Bullarium_ imprime «se em '
+                                   'vida foram perdoados» (_si in vita fuerunt relaxata_), que contradiz a frase, '
+                                   'leu-se _non fuerint_, como em Raynaldus: «se em vida não foram perdoados».',
+    'gloriosam-ecclesiam': 'Nove lições do impresso foram corrigidas pelo registro (Eubel) e pelas notas do próprio '
+                            'editor de Turim; as de sentido: no § 9, _Cena_ por _Ceva_ (Henrique de Ceva); no § 12, '
+                            '_percolendum_ («que as nações devem venerar»), no lugar de _percellendum_; no § 14, _deliciis_ '
+                            'no lugar de _divitiis_, repetido; e no § 23, _invictae_ no lugar de _munere_ («com a firmeza '
+                            'de uma virtude invicta»). Onde Turim tem uma frase que o registro não tem (§ 15, sobre o navio '
+                            'da Igreja), ficou a de Turim. A cláusula final vem inteira em Turim, e o registro a abrevia.',
+    'licet-iuxta-doctrinam': 'Três lições do impresso foram corrigidas, sem mudar o sentido do documento: no n. 31, '
+                              'acrescentou-se _Si autem dicatur quod_ a uma frase que ficou sem a oração principal da '
+                              'objeção, _Audiant_ no lugar de _Audeant_ («ouçam») e _meruerunt_ no lugar de _merurerunt_.',
+    'antiquorum-habet': 'O _Bullarium_ de Turim dá a bula com o proêmio («Bonifácio, bispo, servo dos servos de '
+                         'Deus, para perpétua memória»), que o _Corpus_ não tem; e difere dele em dois pontos que '
+                         'tocam o sentido: lê _fide relatio_ (o _Corpus_, _fida relatio_) e omite _continuis_ em '
+                         '_diebus continuis seu interpolatis_. Nenhuma das duas lições foi adotada: ficou o texto '
+                         'de Friedberg.',
+    'ex-gravi-ad-nos': 'Friedberg imprime o texto da edição romana do _Corpus_ e, em um lugar, uma lição sua '
+                        '(_ad solvendas eas_, onde os manuscritos dão _ad solvendum … easdem_); ficou como no '
+                        'impresso, sem mudança de sentido.',
 }
 
 
@@ -5798,6 +5936,11 @@ FACSIMILE = {
     'mirabilis-illa-constantia': 'https://archive.org/details/archivfurkathol01verigoog',
     'ab-aegyptiis': 'https://archive.org/details/chartulariumuniv01univuoft',
     'transiturus': 'https://archive.org/details/bullarumdiplomat03cath_0',
+    'sub-catholicae-professione': 'https://archive.org/details/bullarumdiplomat03cath',
+    'gloriosam-ecclesiam': 'https://archive.org/details/BR-Tomo-04',
+    'licet-iuxta-doctrinam': 'https://archive.org/details/annalesecclesias24barouoft',
+    'antiquorum-habet': 'https://archive.org/details/BD1141952',
+    'ex-gravi-ad-nos': 'https://archive.org/details/BD1141952',
 }
 
 

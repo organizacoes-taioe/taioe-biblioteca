@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-sub-catholicae-professione",
+ "rotulo": "Inocêncio IV, Sub catholicae professione (1254)",
+ "url": "/biblioteca/igreja-catolica/sub-catholicae-professione/",
+ "escolhas": [
+  {
+   "id": "non-fuerint",
+   "titulo": "§ 18, o Purgatório: «se em vida não foram perdoados» (emenda) ou «se em vida foram perdoados» (o impresso)?",
+   "ref": "§ 18: «os pecados pequenos e leves, que pesam também depois da morte, se em vida não foram perdoados»",
+   "contexto": "O Bullarium de Turim, nosso texto de base, imprime *si in vita fuerunt relaxata*, sem o «não», o que faria a frase dizer que os pecados já perdoados em vida pesam depois da morte. Raynaldus, que dá o trecho com cortes, traz *si in vita non fuerint relaxata*, e é o sentido do resto da carta. Hoje no texto: emendado com «não», no latim e na tradução, com a correção dita nas notas e na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«se em vida não foram perdoados», com a emenda no latim, como está",
+     "nota": "É o que o sentido exige e o que Raynaldus imprime; o erro do Bullarium (uma palavra caída) fica dito na página «Sobre».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«se em vida foram perdoados», como o impresso",
+     "nota": "Fiel à letra da edição de base, mas põe na carta uma frase sem sentido, que nenhuma outra edição traz."
+    }
+   ]
+  },
+  {
+   "id": "in-charitate",
+   "titulo": "§ 20, o destino das almas: «os adultos que morrem na caridade» (Bullarium) ou «na Cristandade» (Raynaldus)?",
+   "ref": "§ 20: «as almas das crianças, depois do banho do Batismo, e também as dos adultos que morrem na caridade [...] voam logo para a pátria sempiterna»",
+   "contexto": "O Bullarium de Turim, nosso texto de base, traz *adultorum etiam in charitate decedentium*; Raynaldus traz *in Christianitate decedentium*. A primeira lição fala do estado de graça; a segunda, da comunhão dos cristãos, e dá à frase um sentido mais largo. Hoje no texto: «na caridade», a lição do Bullarium, que também é a do Magistério temático, com a variante dita nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«na caridade», como o Bullarium, como está",
+     "nota": "A leitura da edição de base e a que o Magistério temático já usa; a variante de Raynaldus fica dita nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«na Cristandade», como Raynaldus",
+     "nota": "Alarga a frase a todos os que morrem na comunhão da Igreja, o que o contexto (o estado da alma, nos §§ 18 a 20) não pede."
+    }
+   ]
+  }
+ ]
+}

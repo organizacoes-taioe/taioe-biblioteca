@@ -530,6 +530,19 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-singula
 | *Ab Aegyptiis argentea* | Gregório IX | 1228 | latim | ~0,9 mil | pronto (*Chartularium Univ. Paris.* I, n. 59); *contenti* confirmado em Bulaeus |
 | *Transiturus de hoc mundo* | Urbano IV | 1264 | latim | ~1,6 mil | pronto (*Bullarium Taurinense* 3, com cinco lições de Friedberg, Clementinas); parágrafos nossos |
 
+## Pedidos de 2026-12-23 (contínuo, L5)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-sub-catholicae-professione`, brief em
+`/mnt/arquivos/claude-tmp/mag-cont-L5/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Sub catholicae professione* (gregos de Chipre) | Inocêncio IV | 1254 | latim | ~1,8 mil | pronto (*Bullarium* de Turim III); § 18 com o «non» de Raynaldus |
+| *Gloriosam Ecclesiam* (fraticelli) | João XXII | 1318 | latim | ~3,5 mil | pronto (*Bullarium* de Turim IV); *percolendum* emendado |
+| *Licet iuxta doctrinam* (Marsílio de Pádua) | João XXII | 1327 | latim | ~5 mil | pronto (Raynaldus, ed. Theiner XXIV); lacuna do impresso no § 31 mantida |
+| *Antiquorum habet* (1º jubileu) | Bonifácio VIII | 1300 | latim | ~0,4 mil | pronto (Friedberg II, *Extrav. comm.* V,9,1) |
+| *Ex gravi ad nos* (usura) | Concílio de Vienne | 1312 | latim | ~0,5 mil | pronto (Friedberg II, *Clem.* V,5,un.) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

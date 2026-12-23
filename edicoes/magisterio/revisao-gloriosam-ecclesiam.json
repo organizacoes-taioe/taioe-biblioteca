@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-gloriosam-ecclesiam",
+ "rotulo": "Gloriosam Ecclesiam (João XXII, 1318)",
+ "url": "/biblioteca/igreja-catolica/gloriosam-ecclesiam/",
+ "escolhas": [
+  {
+   "id": "praesul",
+   "titulo": "*Praesul Romanus* (§ 14 e 17): «Prelado romano» ou «Pontífice romano»?",
+   "ref": "§ 14 e 17, o Papa como *Praesul Romanus*",
+   "contexto": "O documento chama o Papa de *Romanus Praesul* nos dois lugares em que o nomeia (a «Igreja carnal» que ele governaria, no § 14; a autoridade que permanece junto a ele, no § 17), enquanto *Romanorum Pontificum* aparece só no § 10. As CONVENCOES fixam *Romanus Pontifex* = «Romano Pontífice», mas *praesul* («o que preside») não está na tabela. Hoje no texto: «Prelado romano», com maiúscula, para marcar o Papa e manter a palavra que o documento escolheu.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Prelado romano», como está",
+     "nota": "Fiel à palavra do latim e distinta de «Romano Pontífice»; porém «prelado» também nomeia bispos (os «outros prelados inferiores», no mesmo § 14), o que pode confundir.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Pontífice romano»",
+     "nota": "Mais claro ao leitor; perde a diferença entre *Praesul* e *Pontifex* e faz o texto dizer o que o latim não diz."
+    },
+    {
+     "id": "c",
+     "texto": "«Presidente romano»/«Presidente da Igreja Romana»",
+     "nota": "Literal, mas soa estranho em português."
+    }
+   ]
+  },
+  {
+   "id": "invicta",
+   "titulo": "A virtude do Espírito nos Apóstolos (§ 23): «virtude invicta» (registro) ou a leitura de Turim, *munere*?",
+   "ref": "§ 23, fim do segundo período",
+   "contexto": "Turim imprime «*ut eosdem contra omnem tentationem munere virtutis firmitate muniret*», que não se constrói bem (o *munere* soa corrupção de *invictae*). Eubel, pelo registro, tem «*contra omnem tentationem invictae virtutis firmitate muniret*». Hoje no texto, com *invictae*: «que os fortaleceu contra toda tentação com a firmeza de uma virtude invicta». A mudança está listada nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "*invictae*, pelo registro: «com a firmeza de uma virtude invicta»",
+     "nota": "Dá construção limpa e é a leitura do registro; *munere* parece letra mal lida.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "*munere*, como Turim: «com o dom da firmeza da virtude»",
+     "nota": "Fica na edição de base, mas lê-se com esforço e traz ao texto uma palavra que o registro não tem."
+    }
+   ]
+  }
+ ]
+}

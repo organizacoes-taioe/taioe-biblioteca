@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-antiquorum-habet",
+ "rotulo": "Antiquorum habet (1300)",
+ "url": "/biblioteca/igreja-catolica/antiquorum-habet/",
+ "escolhas": [
+  {
+   "id": "fida-fide",
+   "titulo": "Primeira frase: fida relatio («o fiel relato», Friedberg) ou fide relatio (a lição do registro e do Bullarium)?",
+   "ref": "«Antiquorum habet fida relatio, quod accedentibus ad honorabilem basilicam principis Apostolorum de Urbe concessae sunt magnae remissiones et indulgentiae peccatorum»",
+   "contexto": "O texto de base, o Corpus iuris canonici de Friedberg, imprime fida (nominativo, concorda com relatio: «fiel relato»), a lição da edição romana e das citações correntes. O aparato do próprio Friedberg diz que o registro original traz fide, e o Bullarium de Turim imprime fide; um manuscrito dá fidei. Fide relatio não se ajusta bem à sintaxe (seria «por fé», ablativo), e por isso fida é a leitura que se cita e se traduz. Hoje no texto: fida, «o fiel relato dos antigos diz que…».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "fida relatio: «o fiel relato dos antigos diz que…», como está",
+     "nota": "A lição de Friedberg e da tradição de citar a bula; dá sentido corrente. A variante fide fica dita nas notas e na página «Sobre».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "fide relatio, a lição do registro e do Bullarium",
+     "nota": "Segue o registro original, mas a frase fica sem sentido claro («relato por/da fé dos antigos»), e o texto deixa de ser o que a Igreja cita."
+    }
+   ]
+  },
+  {
+   "id": "continuis",
+   "titulo": "Condição para os romanos: trinta dias «contínuos ou intercalados» (continuis seu interpolatis) ou só «trinta dias, ou intercalados»?",
+   "ref": "«si fuerint Romani, ad minus XXX. diebus continuis seu interpolatis, et saltem semel in die»",
+   "contexto": "O Corpus de Friedberg traz diebus continuis seu interpolatis, sem variante no aparato, e a leitura tradicional da condição do jubileu é «trinta dias, seguidos ou não». O Bullarium de Turim imprime triginta diebus seu interpolatis, sem continuis, e o editor anota ao pé «Addendum forsan continuis». Hoje no texto: «contínuos ou intercalados».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«contínuos ou intercalados», como Friedberg",
+     "nota": "É a lição do texto de base, sem variante no aparato, e a única com sentido completo; o próprio editor do Bullarium suspeita da omissão.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«trinta dias, ou intercalados», sem continuis, como o Bullarium",
+     "nota": "Segue o impresso de Turim, mas dá uma frase truncada que o próprio editor pede para completar."
+    }
+   ]
+  }
+ ]
+}

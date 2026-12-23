@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-licet-per-nostros",
+ "rotulo": "Licet per nostros (São Leão Magno, 449)",
+ "url": "/biblioteca/igreja-catolica/licet-per-nostros/",
+ "escolhas": [
+  {
+   "id": "verus-homo-vero",
+   "titulo": "No § 3, «Verus homo vero unitus est Deo»: «ao verdadeiro Deus» ou «verdadeiramente a Deus»?",
+   "ref": "§ 3: «Verus homo vero unitus est Deo, nec secundum existentem prius animam deductus est e cœlo»",
+   "contexto": "O latim admite duas leituras: *vero* como adjetivo, concordando com *Deo* («o verdadeiro homem foi unido ao verdadeiro Deus»: a simetria homem verdadeiro / Deus verdadeiro, ao gosto de Leão), ou como advérbio («foi verdadeiramente unido a Deus»: a união real, contra os que a tornam aparente). A frase seguinte, sobre a alma e a carne, serve às duas. Hoje no texto: «Verdadeiro homem, foi unido ao verdadeiro Deus».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Verdadeiro homem, foi unido ao verdadeiro Deus»",
+     "nota": "Lê *vero* como adjetivo, na simetria das duas naturezas verdadeiras, que é o tema do capítulo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«O verdadeiro homem foi verdadeiramente unido a Deus»",
+     "nota": "Lê *vero* como advérbio, e destaca a realidade da união; mas deixa o «Deus» sem o adjetivo que a simetria pede."
+    }
+   ]
+  },
+  {
+   "id": "ex-spiritu-sancto",
+   "titulo": "No § 3, a concepção de Cristo: «de uma Virgem inviolada, sem concupiscência» (Ballerini) ou com «pelo Espírito Santo» (códices calcedônicos e versão grega)?",
+   "ref": "§ 3: «sive quod solus ab inviolata Virgine sine concupiscentia est conceptus et natus»",
+   "contexto": "Todos os manuscritos da coleção de Calcedônia, a versão grega e edições antigas acrescentam *ex Spiritu sancto* depois de *solus*, e algumas, *carnis* depois de *concupiscentia*; os Ballerini omitem as duas coisas, com outros códices, e o DH põe *ex Spiritu Sancto* entre colchetes. O sentido de fundo não muda (a doutrina é a de todo o Símbolo), mas a frase leva ou não a menção do Espírito. Hoje no texto: sem a menção, como os Ballerini.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Sem «pelo Espírito Santo» nem «da carne», como os Ballerini",
+     "nota": "Segue o texto de base e dá a lição que os editores julgam mais antiga; a variante fica dita nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Com «pelo Espírito Santo», como os códices de Calcedônia e o grego",
+     "nota": "Lição de uma família antiga e bem atestada, e que o DH registra; mas amplia o texto de base com uma lição de outras coleções."
+    }
+   ]
+  }
+ ]
+}

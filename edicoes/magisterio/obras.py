@@ -1207,6 +1207,28 @@ DOCS = {
         'Carta', 'São Leão Magno', '6 de março de 459', 459, 'latim', 'la',
         'Ballerini (Veneza, 1753), na Patrologia Latina, vol. 54, ep. 168, col. 1209-1211', None,
         'https://archive.org/details/patrologiaecursu0054mign'),
+    'si-instituta': ('Si Instituta Ecclesiastica',
+        'Sobre vários usos litúrgicos: a paz, os nomes, a confirmação, o jejum do sábado e a unção dos enfermos',
+        'Carta', 'Santo Inocêncio I', '19 de março de 416', 416, 'latim', 'la',
+        'Migne, Patrologia Latina, t. 20 (Paris, 1845), col. 551-561 (ep. 25)', None,
+        'https://archive.org/details/patrologiaecursu20mign'),
+    'inter-ceteras': ('Inter Ceteras',
+        'Resposta ao Concílio de Milevi: o recurso a Pedro e a condenação de Pelágio e Celéstio',
+        'Carta', 'Santo Inocêncio I', '27 de janeiro de 417', 417, 'latim', 'la',
+        'Migne, Patrologia Latina, t. 20 (Paris, 1845), col. 589-594 (ep. 30)', None,
+        'https://archive.org/details/patrologiaecursu20mign'),
+    'directa-ad-decessorem': ('Directa ad decessorem', 'Sobre o batismo, a penitência e a continência do clero', 'Carta decretal',
+        'São Sirício', '11 de fevereiro de 385', 385, 'latim', 'la',
+        'Migne, Patrologia Latina, t. 13 (Paris, 1845), ep. 1, col. 1132-1147', None,
+        'https://archive.org/details/patrologiaecur13mign'),
+    'optarem-semper': ('Optarem semper', 'Contra Joviniano e os seus companheiros, que o Papa e o presbitério condenaram', 'Carta',
+        'São Sirício', 'c. 390', 390, 'latim', 'la',
+        'Migne, Patrologia Latina, t. 13 (Paris, 1845), ep. 7, col. 1168-1172', None,
+        'https://archive.org/details/patrologiaecur13mign'),
+    'licet-per-nostros': ('Licet per nostros', 'Sobre a verdade da carne de Cristo, contra a fórmula de Eutiques',
+        'Carta', 'São Leão Magno', '13 de junho de 449', 449, 'latim', 'la',
+        'Ballerini (Veneza, 1753), na Patrologia Latina, vol. 54, ep. 35, col. 803-809', None,
+        'https://archive.org/details/patrologiaecursu0054mign'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -1286,6 +1308,7 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'quilibet-tyrannus': 'Concilium Constantiense, sessio XV: condemnatio illius propositionis, Quilibet tyrannus',
     'sicut-universitatis-conditor': 'Sicut universitatis conditor; Novit ille',
     'confidimus-quidem': 'Confidimus quidem; Ea gratia',
+    'inter-ceteras': 'Inter Caeteras',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
@@ -1321,6 +1344,7 @@ DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolo
     'si-tamen-licet': 'Adriano I, 793-794',
     'institutio-universalis': 'Adriano I, 785-791',
     'confidimus-quidem': 'São Dâmaso I, c. 371 e c. 374',
+    'optarem-semper': 'São Sirício, c. 390',
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego', 'fr': 'francês'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -3044,6 +3068,43 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
         'o texto digital do mesmo volume. ',
         [{'nome': 'Patrologia Latina, vol. 54 (Paris, Garnier, 1881), ep. 168, col. 1209-1211',
           'url': 'https://archive.org/details/patrologiaecursu0054mign', 'nota': 'o texto de base, em fac-símile'}]),
+    'si-instituta': (
+        'O texto de base é o latim da _Patrologia Latina_ de Migne (vol. 20, Paris, 1845, ep. 25 de Inocêncio I, '
+        'col. 551-561), que reimprime a edição crítica de Pierre Coustant (1721), transcrito das imagens do volume '
+        '(o site da Santa Sé não tem o texto). ',
+        [{'nome': 'Patrologia Latina, vol. 20 (Paris, 1845), col. 551-561 (ep. 25)',
+          'url': 'https://archive.org/details/patrologiaecursu20mign', 'nota': 'o texto de base, em fac-símile'}]),
+    'inter-ceteras': (
+        'O texto de base é o latim da _Patrologia Latina_ de Migne (vol. 20, Paris, 1845, ep. 30 de Inocêncio I, '
+        'col. 589-594), que reimprime a edição crítica de Pierre Coustant (1721), transcrito das imagens do volume '
+        '(o site da Santa Sé não tem o texto). ',
+        [{'nome': 'Patrologia Latina, vol. 20 (Paris, 1845), col. 589-594 (ep. 30)',
+          'url': 'https://archive.org/details/patrologiaecursu20mign', 'nota': 'o texto de base, em fac-símile'}]),
+    'directa-ad-decessorem': (
+        'O texto de base é o latim da _Patrologia Latina_ de Migne (t. 13, Paris, 1845, ep. 1 de Sirício, col. '
+        '1132-1147), que reproduz o de Coustant (_Epistolae Romanorum pontificum_, 1721), transcrito das imagens do '
+        'volume (o site da Santa Sé não tem o texto) e conferido com Mansi, _Sacrorum conciliorum nova et '
+        'amplissima collectio_ (t. III). ',
+        [{'nome': 'Patrologia Latina, t. 13 (Paris, 1845), ep. 1, col. 1132-1147',
+          'url': 'https://archive.org/details/patrologiaecur13mign', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Mansi, Sacrorum conciliorum collectio, t. III (Florença, 1759), col. 655 ss.',
+          'url': 'https://archive.org/details/sacrorumconcilio0003phil', 'nota': 'a edição usada na conferência'}]),
+    'optarem-semper': (
+        'O texto de base é o latim da _Patrologia Latina_ de Migne (t. 13, Paris, 1845, ep. 7 de Sirício, col. '
+        '1168-1172), que reproduz o de Coustant (_Epistolae Romanorum pontificum_, 1721), transcrito das imagens do '
+        'volume (o site da Santa Sé não tem o texto) e conferido com Mansi, _Sacrorum conciliorum nova et '
+        'amplissima collectio_ (t. III). ',
+        [{'nome': 'Patrologia Latina, t. 13 (Paris, 1845), ep. 7, col. 1168-1172',
+          'url': 'https://archive.org/details/patrologiaecur13mign', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Mansi, Sacrorum conciliorum collectio, t. III (Florença, 1759), col. 663-664',
+          'url': 'https://archive.org/details/sacrorumconcilio0003phil', 'nota': 'a edição usada na conferência'}]),
+    'licet-per-nostros': (
+        'O texto de base é o latim da edição dos irmãos Pedro e Jerônimo Ballerini (_S. Leonis Magni opera_, '
+        'Veneza, 1753-1757, ep. 35), reproduzida por Migne na _Patrologia Latina_ (vol. 54, col. 803-809), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o texto) e comparado palavra a palavra com '
+        'o texto digital do mesmo volume, cada divergência decidida na imagem. ',
+        [{'nome': 'Patrologia Latina, vol. 54 (Paris, Garnier, 1881), ep. 35, col. 803-809',
+          'url': 'https://archive.org/details/patrologiaecursu0054mign', 'nota': 'o texto de base, em fac-símile'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -3534,6 +3595,19 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                         'capítulo foi dividido em mais blocos.',
     'magna-indignatione': 'Os números à margem (1 e 2) são os dos capítulos na edição dos Ballerini, pelos quais a '
                            'carta se cita; o sumário e as notas dos editores ficaram de fora.',
+    'si-instituta': 'Os números à margem (1 a 12) são os dos parágrafos na edição de Coustant (Migne), pelos quais '
+                     'a carta se cita. Os sumários e as notas do editor ficaram de fora.',
+    'inter-ceteras': 'Os números à margem (1 a 6) são os dos parágrafos na edição de Coustant (Migne), pelos quais '
+                      'a carta se cita. O sumário e as notas do editor ficaram de fora.',
+    'directa-ad-decessorem': 'Os números à margem (1 a 20) são os dos parágrafos na edição de Coustant (Migne), pelos quais '
+                              'a carta se cita. Os capítulos, os sumários e as notas do editor ficaram de fora.',
+    'optarem-semper': 'Os números à margem (1 a 4) são os dos parágrafos na edição de Coustant (Migne), pelos quais '
+                       'a carta se cita. O título, o sumário e as notas do editor ficaram de fora. A carta não tem '
+                       'endereço nem data no texto de Migne.',
+    'licet-per-nostros': 'Os números à margem (1 a 3) são os dos capítulos na edição dos Ballerini, pelos quais a '
+                         'carta se cita; a sinopse e as notas dos editores ficaram de fora, e os colchetes com que '
+                         'eles assinalam o que falta na antiga versão grega foram tirados. Os capítulos foram '
+                         'divididos em mais blocos.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -5310,6 +5384,34 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                            'mártires, sem necessidade nem preparação (o batismo só se concede em outros tempos em caso '
                            'de doença grave ou de perigo); e ler em público a lista escrita dos pecados de quem pede a '
                            'penitência, quando basta a confissão secreta ao sacerdote.',
+    'si-instituta': 'Carta de Santo Inocêncio I a Decêncio, bispo de Gubbio, de 19 de março de 416. Respondendo a uma '
+                     'consulta, o Papa manda seguir em tudo o costume da Igreja Romana, de onde as Igrejas do Ocidente '
+                     'receberam o princípio, e trata do beijo da paz, da leitura dos nomes, de quem assinala os batizados '
+                     'com o crisma, do jejum do sábado, do fermento, dos possessos, da reconciliação dos penitentes e '
+                     'da unção dos enfermos.',
+    'inter-ceteras': 'Carta de Santo Inocêncio I a Silvano, a Valentino e aos demais bispos reunidos no concílio de Milevi, '
+                      'de 27 de janeiro de 417, em resposta à relação em que os africanos lhe submetiam a causa de Pelágio e '
+                      'de Celéstio. O Papa louva o recurso a Pedro quando se discute a fé, ensina a necessidade da graça e do '
+                      'batismo das crianças e priva da comunhão os dois chefes da doutrina, até que se arrependam.',
+    'directa-ad-decessorem': 'Carta decretal de São Sirício a Himério, bispo de Tarragona, de 11 de fevereiro de 385, a '
+                              'primeira decretal que se conserva. O Papa responde às consultas que Himério enviara a seu '
+                              'predecessor Dâmaso: os batizados pelos arianos, os dias do batismo, a apostasia, a '
+                              'velação conjugal, a penitência, os monges e monjas que caem, e a castidade e as idades '
+                              'exigidas ao clero (a continência de bispos, presbíteros e diáconos, os graus de acesso à ordem, '
+                              'os casados duas vezes e os que se casaram com viúva).',
+    'optarem-semper': 'Carta de São Sirício aos bispos, de cerca de 390 (as edições a endereçam também à Igreja de '
+                       'Milão). O Papa avisa que Joviniano e os seus companheiros espalhavam '
+                       'uma doutrina nova, dissimulada sob o nome cristão: um escrito deles foi levado a Sirício, que '
+                       'reuniu o presbitério e os condenou. A carta dá os nomes dos nove condenados, que ficam fora '
+                       'da Igreja, e manda a sentença por três presbíteros.',
+    'licet-per-nostros': 'Carta de São Leão Magno a Juliano, bispo de Cós, de 13 de junho de 449, escrita no mesmo dia do '
+                         '_Tomo a Flaviano_ e em resposta a uma carta de Juliano levada a Roma pelo diácono Basílio. O Papa '
+                         'junta uma página ao Tomo para que o bispo e os seus resistam aos que corrompem o Evangelho: '
+                         'mostra que quem nega a verdade da carne de Cristo cai em Apolinário, Valentino e Mani; que, '
+                         'na união das duas naturezas, o Verbo não se converteu em carne nem a carne no Verbo, mas '
+                         'um só está em ambos, sem divisão e sem mistura; e que a fórmula de Eutiques, duas naturezas antes '
+                         'da encarnação e uma só depois, supõe uma alma de Cristo preexistente ao corpo, erro '
+                         'condenado já em Orígenes: a nossa natureza foi criada pela própria assunção.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -5317,7 +5419,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -6501,6 +6603,24 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                            '«mauente» por «manente» (§ 1) e «erubeseere» por «erubescere» (§ 2). Entre as lições dos '
                            'códices que os Ballerini registram, ficaram as do texto deles; a cláusula «De pœnitentia '
                            'scilicet quæ a fidelibus postulatur» (§ 2), que Quesnel cortara, foi mantida.',
+    'si-instituta': 'No texto de Coustant não houve correção. As variantes que ele anota, de manuscritos e de edições '
+                     'antigas, não foram adotadas; a que mais pesa está no § 6: _secundi_ («sacerdotes de segundo grau»), '
+                     'que falta nas edições correntes, está no manuscrito de Corbie e fica.',
+    'inter-ceteras': 'No texto de Coustant não houve correção. As variantes que ele anota, de manuscritos e de edições '
+                      'antigas, não foram adotadas; as que mais pesam estão no § 2 (_honoris arcana_, que alguns manuscritos '
+                      'leem _oneris_) e no § 3 (_Advertens tandem_, que outras edições leem _Adverte tandem_).',
+    'directa-ad-decessorem': 'No texto de Migne não houve correção. Onde Migne e Mansi divergem, ficou Migne; as diferenças '
+                              'que mais pesam estão no § 5 («velação» no impresso, «violação» nas edições dos concílios) e '
+                              'no § 19 («bígamo» em Migne, «digamo» em Mansi). O «Appendix» do códice de Corbie, que Migne '
+                              'imprime depois da data, não é da carta e ficou de fora.',
+    'optarem-semper': 'No texto de Migne não houve correção. Onde Migne e Mansi divergem, ficou Migne; a diferença que mais '
+                       'pesa está no § 3: Migne lê «os eleitos» (_electi_), onde Mansi e manuscritos antigos têm «os '
+                       'seduzidos» (_illecti_) e o próprio editor propõe «os descobertos» (_detecti_).',
+    'licet-per-nostros': 'Dois erros de impressão da _Patrologia Latina_ foram corrigidos, sem mudança de sentido: '
+                         '«judico» por «judicio» (§ 3) e «iu» por «in» (§ 2). Entre as lições dos códices que os '
+                         'Ballerini registram, ficaram as do texto deles; por exemplo, no § 3 não há «pelo Espírito '
+                         'Santo» depois de «só ele» (_solus_), que os manuscritos da coleção de Calcedônia e a '
+                         'versão grega trazem.',
 }
 
 
@@ -6761,6 +6881,11 @@ FACSIMILE = {
     'sollicitudinis-quidem': 'https://archive.org/details/patrologiaecursu0054mign',
     'regressus-ad-nos': 'https://archive.org/details/patrologiaecursu0054mign',
     'magna-indignatione': 'https://archive.org/details/patrologiaecursu0054mign',
+    'si-instituta': 'https://archive.org/details/patrologiaecursu20mign',
+    'inter-ceteras': 'https://archive.org/details/patrologiaecursu20mign',
+    'directa-ad-decessorem': 'https://archive.org/details/patrologiaecur13mign',
+    'optarem-semper': 'https://archive.org/details/patrologiaecur13mign',
+    'licet-per-nostros': 'https://archive.org/details/patrologiaecursu0054mign',
 }
 
 

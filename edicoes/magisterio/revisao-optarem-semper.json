@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-optarem-semper",
+ "rotulo": "São Sirício, Optarem semper (c. 390)",
+ "url": "/biblioteca/igreja-catolica/optarem-semper/",
+ "escolhas": [
+  {
+   "id": "velamine",
+   "titulo": "§ 3: *quibus velamine intersumus*: como dizer o «véu» das núpcias?",
+   "ref": "§ 3",
+   "contexto": "Sirício diz que não despreza o casamento: *nuptiarum vota non aspernantes accipimus, quibus velamine intersumus*. O *velamen* é o véu da bênção nupcial, que o sacerdote estendia sobre os noivos; *intersumus* pode ser «assistimos» (estamos presentes) ou «tomamos parte». Hoje no texto: «a que assistimos com o véu».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a que assistimos com o véu», fiel à letra",
+     "nota": "Não decide por quem lê o que o véu significa; a nota da página explica que é a bênção nupcial.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a que assistimos para a bênção do véu nupcial»",
+     "nota": "Diz o sentido do rito, mas acrescenta ao texto palavras que ele não tem."
+    }
+   ]
+  },
+  {
+   "id": "electi",
+   "titulo": "§ 3: *Verum electi blasphemias suas…*: «os eleitos», «os seduzidos» ou «os descobertos»?",
+   "ref": "§ 3",
+   "contexto": "Depois de dizer que os hereges espalhavam o seu veneno em segredo, Sirício continua: *Verum electi blasphemias suas conscriptione temeraria publice prodiderunt*. Migne imprime *electi* («os eleitos», os escolhidos da seita) e anota que os dois manuscritos de Colbert e um de Pithou leem *illecti* («os seduzidos», lido também por Mansi), e que o sentido pede antes *detecti* («descobertos»: já não podiam conter o que escondiam). Hoje no texto: «Mas os eleitos publicaram, em escrito temerário, as suas blasfêmias».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«os eleitos», como em Migne",
+     "nota": "É a letra do texto de base; o editor reconhece que a lição é discutível, mas é a que o impresso traz.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os seduzidos» (*illecti*), como em Mansi e nos manuscritos mais antigos",
+     "nota": "Dá bom sentido (os enganados deles) e tem apoio de manuscritos antigos, mas foge do impresso de base."
+    },
+    {
+     "id": "c",
+     "texto": "«os descobertos» (*detecti*), a emenda proposta por Migne",
+     "nota": "Casa melhor com o contexto, mas é conjectura do editor, sem manuscrito."
+    }
+   ]
+  }
+ ]
+}

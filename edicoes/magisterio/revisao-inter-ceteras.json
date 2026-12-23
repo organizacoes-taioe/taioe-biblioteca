@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-inter-ceteras",
+ "rotulo": "Inter Ceteras (Santo Inocêncio I, 417)",
+ "url": "/biblioteca/igreja-catolica/inter-ceteras/",
+ "escolhas": [
+  {
+   "id": "honoris-arcana",
+   "titulo": "§ 2: «os arcanos da honra apostólica» (*honoris arcana*) ou, como em um manuscrito, «os arcanos do encargo» (*oneris arcana*)?",
+   "ref": "§ 2: «Diligenter ergo et congrue apostolici consulitis honoris arcana (honoris, inquam, illius, quem praeter illa quae sunt extrinsecus, sollicitudo manet omnium ecclesiarum)»",
+   "contexto": "É a frase em que o Papa diz o que os africanos fizeram ao consultá-lo. Coustant imprime *honoris*, e a explicação entre parênteses («daquela honra, digo, …») o confirma; as edições antigas leem *apostolico consulitis honori*, a coleção de Isidoro *honores arcani* e um manuscrito do Vaticano *oneris arcana* («os arcanos do encargo»). O *Magistério temático*, pelo DH, traduz «arcanos da honra». Hoje no texto: «os arcanos da honra apostólica».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«os arcanos da honra apostólica», como está",
+     "nota": "Segue o impresso de Coustant, apoiado no resto da frase («daquela honra, digo…») e no uso de Bonifácio I (*arcanum*).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os arcanos do encargo apostólico», como o manuscrito do Vaticano",
+     "nota": "Lição isolada, que desfaz o paralelismo com «honra» na frase seguinte e com «sui nominis et honoris auctorem»."
+    }
+   ]
+  }
+ ]
+}

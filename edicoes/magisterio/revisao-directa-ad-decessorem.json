@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-directa-ad-decessorem",
+ "rotulo": "São Sirício, Directa ad decessorem (385)",
+ "url": "/biblioteca/igreja-catolica/directa-ad-decessorem/",
+ "escolhas": [
+  {
+   "id": "desponsatam",
+   "titulo": "§ 5: *desponsatam alii puellam*: a moça «prometida em casamento» ou a já «desposada» e velada?",
+   "ref": "§ 5",
+   "contexto": "Himério perguntou se uma *desponsata alii puella* pode ser recebida em matrimônio por outro; Sirício proíbe, porque a bênção que o sacerdote impõe à noiva (*illa benedictio, quam nupturae sacerdos imponit*) é, entre os fiéis, quase um sacrilégio se for violada. Migne lembra que *desponsare* diz tanto o noivado quanto o casamento já celebrado (Jerônimo chama esposa a prometida; Tertuliano, ao contrário, põe o véu nas «desposadas» na própria cerimônia) e conclui que talvez Sirício fale da moça que já recebeu o véu e a bênção do sacerdote. As edições dos concílios leem *violatione* no lugar de *velatione* (contra os manuscritos), o que aponta para o mesmo caso. Hoje no texto: «moça prometida em casamento a outro».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«moça prometida em casamento a outro», como está",
+     "nota": "É o sentido corrente de *desponsata* e o de Graciano e dos glosadores; a bênção do sacerdote protegeria o compromisso já assumido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«moça já desposada (velada e abençoada) por outro»",
+     "nota": "Lê o caso como o de uma moça já casada com a bênção do véu, que outro quereria receber; casa com *velatione* e com a frase seguinte, mas faz Sirício dizer o que o texto não diz."
+    }
+   ]
+  },
+  {
+   "id": "dioecesi",
+   "titulo": "§ 20: *qui in tua sunt dioecesi constituti*: «diocese» é a sede de Himério ou a circunscrição civil das Espanhas?",
+   "ref": "§ 20",
+   "contexto": "Sirício pede que a carta chegue aos bispos «que estão na tua *dioecesis*» e, além deles, aos da Cartaginense, da Bética, da Lusitânia e da Galícia e das províncias vizinhas. No latim de 385, *dioecesis* ainda é sobretudo a circunscrição civil que reúne várias províncias (a diocese das Espanhas), e não a sede de um bispo; a lista de províncias que vem logo depois parece distinguir as Tarraconense, de Himério, das demais. Hoje no texto: «na tua diocese».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«na tua diocese», como está",
+     "nota": "Mantém o termo do latim, igual ao de «diocese» nas CONVENCOES; o leitor pode entender a circunscrição da sua jurisdição metropolitana.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«na tua circunscrição» (a diocese civil das Espanhas)",
+     "nota": "Deixa claro que não é a diocese no sentido atual de sede episcopal, mas perde a identidade com o termo latino."
+    }
+   ]
+  }
+ ]
+}

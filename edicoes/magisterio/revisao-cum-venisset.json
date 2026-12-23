@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-cum-venisset",
+ "rotulo": "Inocêncio III, Cum venisset (1204)",
+ "url": "/biblioteca/igreja-catolica/cum-venisset/",
+ "escolhas": [
+  {
+   "id": "base",
+   "titulo": "O texto de base: a carta como saiu no Registro de Inocêncio III (Migne) ou como as Decretais de Gregório IX a conservam?",
+   "ref": "«a vinda do qual se designa pelo mistério da unção»; «como mentem alguns»; «a todo aquele que a pedir»",
+   "contexto": "O Registro (Migne, pelo apógrafo de Conti) dá a carta inteira. As Decretais (X 1.15.1, que o Denzinger cita) guardam quase toda ela, com o começo abreviado e retoques de Raimundo de Peñafort: «ministério da unção» no lugar de «mistério», «os antigos mentem» no lugar de «alguns mentem», «petenti» no lugar de «poscenti», «vel presbyter» no lugar de «id est presbyter», e mais umas dez diferenças menores. Hoje no texto: o Registro, que é a carta como foi escrita e dá o documento inteiro; as diferenças vão nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "O Registro (Migne), como está",
+     "nota": "Tem a carta toda, com a exposição do bispo de Brandizuber, e é a que Inocêncio III expediu; as notas dizem onde o Denzinger, que cita as Decretais, difere.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "As Decretais (Friedberg) onde elas existem, e o Registro no resto",
+     "nota": "Põe o leitor no texto que passou ao direito da Igreja e que o Denzinger cita, mas mistura duas redações num mesmo documento."
+    }
+   ]
+  },
+  {
+   "id": "edocere",
+   "titulo": "«Quod idem cardinalis… poterit edoceri»: o cardeal explica a razão do báculo, ou é ele quem a ouvirá?",
+   "ref": "«por razão mística, que o mesmo cardeal, conforme a recebeu de Nós, poderá explicar»",
+   "contexto": "Migne imprime «poterit edoceri» (passivo: «poderá ser instruído»), que não se encaixa na frase: o cardeal é quem recebeu a explicação do Papa e quem a levará a Basílio. As Decretais (Friedberg) trazem «edocere» («poderá explicar»), e é o que dá sentido; o Registro, aqui, parece erro de impressão ou de cópia. Hoje no texto: «poderá explicar» (lição das Decretais), dito nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«poderá explicar» (edocere, das Decretais), como está",
+     "nota": "Dá sentido à frase e concorda com o resto da passagem (o cardeal leva a explicação, recebida do Papa).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«poderá ser instruído» (edoceri, como está impresso em Migne)",
+     "nota": "Segue o Registro à letra, mas o sujeito, que já recebeu a explicação, ficaria sem sentido; manteria o texto como o editor o deu."
+    }
+   ]
+  }
+ ]
+}

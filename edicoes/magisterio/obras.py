@@ -1105,6 +1105,27 @@ DOCS = {
         'Carta decretal', 'Inocêncio III', '1201', 1201, 'latim', 'la',
         'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Decretales Gregorii IX, X 4.19.8, col. 723-724',
         None, 'https://archive.org/details/BD1141952'),
+    'debitum-officii': ('Debitum officii pontificalis', 'Sobre o batismo de quem se batiza a si mesmo e a bigamia dos candidatos ao sacerdócio',
+        'Carta decretal', 'Inocêncio III', '28 de agosto de 1206', 1206, 'latim', 'la',
+        'Inocêncio III, Registro IX, 159, em Migne, Patrologia Latina, t. 215 (Paris, 1855), col. 985-987', None,
+        'https://archive.org/details/patrologiaecur215mign'),
+    'apostolicam-sedem': ('Apostolicam Sedem', 'Sobre o presbítero que morreu sem o batismo de água: o batismo de desejo',
+        'Carta decretal', 'Inocêncio II', 'entre 1130 e 1143', 1140, 'latim', 'la',
+        'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Decretales Gregorii IX, X 3.43.2, col. 648', None,
+        'https://archive.org/details/BD1141952'),
+    'sicut-universitatis-conditor': ('Sicut universitatis conditor e Novit ille',
+        'Os dois luzeiros e o julgamento da Igreja em razão do pecado', 'Cartas',
+        'Inocêncio III', '30 de outubro de 1198 e 1204', 1198, 'latim', 'la',
+        'Patrologia latina, t. 214, col. 377-378; Corpus iuris canonici, ed. Friedberg, parte II, X 2.1.13, col. 242-244',
+        None, 'https://archive.org/details/patrologiaecurs202unkngoog'),
+    'quanto-te-magis': ('Quanto te magis', 'Sobre o matrimônio: a heresia de um dos cônjuges fiéis não dissolve o vínculo',
+        'Carta decretal', 'Inocêncio III', '1º de maio de 1199', 1199, 'latim', 'la',
+        'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Decretales Gregorii IX, X 4.19.7, col. 722-723',
+        None, 'https://archive.org/details/BD1141952'),
+    'cum-venisset': ('Cum venisset', 'Sobre a unção do bispo e o ministro da confirmação', 'Carta', 'Inocêncio III',
+        '25 de fevereiro de 1204', 1204, 'latim', 'la',
+        'Patrologia Latina 215 (Paris, 1855), Registro de Inocêncio III, livro VII, carta 3, col. 282-288', None,
+        'https://archive.org/details/patrologiaecursu0215mign_f2r4'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -1182,6 +1203,7 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'etsi-fraternitatis': 'Etsi Fraternitatis',
     'constanca-sessao-13': 'Concilium Constantiense, sessio XIII: decretum Cum in nonnullis',
     'quilibet-tyrannus': 'Concilium Constantiense, sessio XV: condemnatio illius propositionis, Quilibet tyrannus',
+    'sicut-universitatis-conditor': 'Sicut universitatis conditor; Novit ille',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
@@ -1211,6 +1233,8 @@ DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolo
     'mirabilis-illa-constantia': 'Episcopado alemão, janeiro e fevereiro de 1875; Pio IX, 2 de março de 1875',
     'constanca-sessao-13': 'Concílio de Constança, sessão XIII (15 de junho de 1415)',
     'quilibet-tyrannus': 'Concílio de Constança, sessão XV (6 de julho de 1415)',
+    'apostolicam-sedem': 'Inocêncio II, 1130-1143',
+    'sicut-universitatis-conditor': 'Inocêncio III, 1198 e 1204',
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego', 'fr': 'francês'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -2704,6 +2728,66 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
           'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'},
          {'nome': 'Patrologia Latina, vol. 216 (Paris, 1855), col. 1269-1272 (Compilatio tertia, 4.14.2)',
           'url': 'https://archive.org/details/patrologiaecursu0216mign', 'nota': 'a edição usada na conferência'}]),
+    'debitum-officii': (
+        'O texto de base é o latim da carta como a imprime a _Patrologia Latina_ de Migne (vol. 215, col. 985-987), '
+        'que junta a decretal de Gregório IX (X 3.42.4 e X 1.21.5) e os acréscimos de Pithou, transcrito das imagens '
+        'do volume (o site da Santa Sé não tem o texto) e conferido com as _Decretais_ na edição de Friedberg. ',
+        [{'nome': 'Patrologia Latina, vol. 215 (Paris, 1855), col. 985-987 (Registro IX, 159)',
+          'url': 'https://archive.org/details/patrologiaecur215mign', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881; reimpressão de Graz, 1955), X 3.42.4, col. 647-648, e X 1.21.5, col. 147',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'a edição usada na conferência'}]),
+    'apostolicam-sedem': (
+        'O texto de base é o latim da decretal como está nas _Decretais_ de Gregório IX (X 3.43.2), na edição de '
+        'Emil Friedberg (_Corpus iuris canonici_, parte II, Leipzig, 1881, col. 648), com as palavras que ele '
+        'restitui pelas coleções anteriores, transcrito das imagens do volume (o site da Santa Sé não tem o texto) '
+        'e conferido com o texto da _Patrologia Latina_ de Migne (vol. 179, col. 624-625). ',
+        [{'nome': 'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881; reimpressão de Graz, 1955), '
+                  'X 3.43.2, col. 648',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Patrologia Latina, vol. 179 (Paris, 1855), col. 624-625 (ep. DLVIII)',
+          'url': 'https://archive.org/details/patrologiaecur179mign', 'nota': 'a edição usada na conferência'}]),
+    'sicut-universitatis-conditor': (
+        'O texto de base é o latim de duas edições, transcrito das imagens dos volumes (o site da Santa Sé não '
+        'tem os textos): a _Sicut universitatis conditor_, da edição de Migne (_Patrologia latina_, t. 214, '
+        'Paris, 1855, col. 377-378, Registro, livro I, carta 401), e a _Novit ille_, do _Corpus iuris canonici_ '
+        'de Emil Friedberg (parte II, Leipzig, 1881, Decretais de Gregório IX, livro II, título I, cap. 13, '
+        'col. 242-244), conferida com Migne (t. 215, col. 325-328, Registro, livro VII, carta 42). ',
+        [{'nome': 'Patrologia latina, ed. Migne, t. 214 (Paris, 1855), col. 377-378 (Registro, I, 401)',
+          'url': 'https://archive.org/details/patrologiaecurs202unkngoog',
+          'nota': 'o texto de base da _Sicut universitatis conditor_, em fac-símile'},
+         {'nome': 'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881; reimpressão de Graz, 1955), '
+                  'Decretales Gregorii IX, II, 1, 13, col. 242-244',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base da _Novit ille_, em fac-símile'},
+         {'nome': 'Patrologia latina, ed. Migne, t. 215 (Paris, 1855), col. 325-328 (Registro, VII, 42)',
+          'url': 'https://archive.org/details/patrologiaecursu0215mign_f2r4',
+          'nota': 'o texto do registro, usado na conferência da _Novit ille_'},
+         {'nome': 'Patrologia latina, ed. Migne, t. 216 (Paris, 1855), col. 1186',
+          'url': 'https://archive.org/details/patrologiaecursu0216mign',
+          'nota': 'a _Sicut universitatis conditor_ na coletânea das decretais de Inocêncio III, usada para duas lições'}]),
+    'quanto-te-magis': (
+        'O texto de base é o latim da decretal como está nas _Decretais_ de Gregório IX (X 4.19.7), na edição de '
+        'Emil Friedberg (_Corpus iuris canonici_, parte II, Leipzig, 1881, col. 722-723), restituído por ele ao '
+        'Registro de Inocêncio III, transcrito das imagens do volume (o site da Santa Sé não tem o texto) e '
+        'conferido com o Registro na _Patrologia Latina_ de Migne (vol. 214, col. 588-590). ',
+        [{'nome': 'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881; reimpressão de Graz, 1955), '
+                  'X 4.19.7, col. 722-723',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Patrologia Latina, vol. 214 (Paris, 1855), col. 588-590 (Registro de Inocêncio III, livro II, '
+                  'carta 50)',
+          'url': 'https://archive.org/details/patrologiaecursu0214mign_x4q8',
+          'nota': 'a edição usada na conferência'}]),
+    'cum-venisset': (
+        'O texto de base é o latim do Registro de Inocêncio III (livro VII, carta 3), na _Patrologia Latina_ de '
+        'Migne (vol. 215, col. 282-288), que o dá pelo apógrafo de Conti, transcrito das imagens do volume (o site '
+        'da Santa Sé não tem o texto) e conferido com o texto das _Decretais_ de Gregório IX (X 1.15.1), na edição de '
+        'Emil Friedberg (_Corpus iuris canonici_, parte II, Leipzig, 1881, col. 131-134). ',
+        [{'nome': 'Patrologia Latina, vol. 215 (Paris, 1855), col. 282-288 (Registro de Inocêncio III, livro VII, '
+                  'carta 3)',
+          'url': 'https://archive.org/details/patrologiaecursu0215mign_f2r4', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881; reimpressão de Graz, 1955), '
+                  'X 1.15.1, col. 131-134',
+          'url': 'https://archive.org/details/BD1141952',
+          'nota': 'o texto das Decretais, usado na conferência'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -3136,6 +3220,15 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                          'pelos quais se cita; ficaram no texto, e por isso não há marca à margem.',
     'gaudemus-in-domino': 'A decretal não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca '
                            'à margem. Nas edições o texto corre num parágrafo só: os parágrafos são nossos.',
+    'debitum-officii': 'A carta não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca à margem. Os três parágrafos são os de Migne.',
+    'apostolicam-sedem': 'A carta não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca à margem.',
+    'sicut-universitatis-conditor': 'As edições não numeram os parágrafos, e o site do Vaticano não tem os textos; '
+                                     'por isso não há marca à margem. Nas edições cada carta corre num parágrafo só: '
+                                     'os parágrafos são nossos.',
+    'quanto-te-magis': 'A decretal não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca '
+                        'à margem. Nas edições o texto corre num parágrafo só: os parágrafos são nossos.',
+    'cum-venisset': 'A carta não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca à '
+                     'margem. Nas edições o texto corre contínuo: os parágrafos são nossos.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -4730,6 +4823,50 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                            'nunca foi lícita senão por revelação divina, como a dos patriarcas; e que o repúdio feito segundo o rito pagão '
                            'não permite tomar outra enquanto a repudiada vive, salvo se ela recusar coabitar com ele '
                            'ou o fizer em ofensa ao Criador. Entrou nas _Decretais_ de Gregório IX (X 4.19.8).',
+    'debitum-officii': 'Carta decretal de Inocêncio III a um bispo de Metz, de 28 de agosto de 1206, conhecida pelas palavras '
+                        '«Debitum officii pontificalis»: «cumpres o dever do ofício pontifical». Respondendo a duas dúvidas, '
+                        'o Papa ensina que um judeu que se batizou a si mesmo, estando só, deve ser batizado por outro, '
+                        'porque entre quem batiza e quem é batizado tem de haver distinção, como entre quem gera e quem '
+                        'nasce; mas que, se tivesse morrido logo, teria ido para a pátria pela fé do sacramento. Depois, '
+                        'sobre a bigamia que impede o sacerdócio, decide que não é impedido quem desposou uma mulher '
+                        'conduzida a outro homem e não conhecida por ele, porque nenhum dos dois dividiu a sua carne.',
+    'apostolicam-sedem': 'Carta decretal de Inocêncio II ao bispo de Cremona, entre 1130 e 1143, conhecida pelas palavras '
+                          '«Apostolicam Sedem»: «a Sé Apostólica». O bispo consultara o Papa sobre um presbítero que '
+                          'morrera sem ter recebido o batismo de água; o Papa responde que, por ter perseverado na fé da '
+                          'Igreja e na confissão do nome de Cristo, foi absolvido do pecado original e alcançou a '
+                          'pátria celeste, apoiado nos Padres, e manda que se ofereçam orações e sacrifícios por ele. É o '
+                          'primeiro texto papal sobre o batismo de desejo. Entrou nas _Decretais_ de Gregório IX '
+                          '(X 3.43.2), onde se atribui por engano a Inocêncio III.',
+    'sicut-universitatis-conditor': 'Duas cartas de Inocêncio III reunidas num só documento. A _Sicut universitatis '
+                                     'conditor_, de 30 de outubro de 1198, ao prior Acerbo e aos governantes da '
+                                     'Toscana e do Ducado, compara a autoridade pontifícia e o poder real ao sol e '
+                                     'à lua, os dois grandes luzeiros que Deus pôs no firmamento. A _Novit ille_, '
+                                     'de 1204, aos prelados da França, no conflito entre Filipe Augusto e o rei da '
+                                     'Inglaterra, diz que o Papa não pretende julgar do feudo, que cabe ao rei, mas '
+                                     'decidir sobre o pecado, e funda esse juízo na Escritura; entrou no direito '
+                                     'canônico pelas Decretais de Gregório IX (X 2.1.13).',
+    'quanto-te-magis': 'Carta decretal de Inocêncio III a Hugo, bispo de Ferrara, de 1º de maio de 1199, conhecida '
+                        'pelas palavras «Quanto te magis»: «quanto mais te sabemos». O bispo perguntara se, passando '
+                        'um dos cônjuges à heresia, o outro podia casar de novo. O Papa distingue: entre dois infiéis, '
+                        'se um se converte e o outro não quer coabitar, ou não sem blasfêmia, o convertido pode '
+                        'passar a segundas núpcias (1Cor 7,15); entre dois fiéis, porém, se um cai na heresia ou no '
+                        'erro dos pagãos, o outro não pode casar de novo enquanto o primeiro viver, porque o matrimônio '
+                        'entre infiéis é verdadeiro, mas não rato, e entre fiéis é verdadeiro e rato: o sacramento da '
+                        'fé, uma vez recebido, nunca se perde, e torna rato o sacramento do matrimônio, para que este '
+                        'dure enquanto dura aquele. A resposta evita ainda que, por ódio ao cônjuge, alguém simule '
+                        'heresia para se ver livre dele.',
+    'cum-venisset': 'Carta de Inocêncio III a Basílio, arcebispo de Tarnovo e primaz dos búlgaros e dos valacos, '
+                     'dada em Anagni em 25 de fevereiro de 1204, quando a Igreja búlgara entrava em comunhão com '
+                     'Roma, conhecida pelas palavras «Cum venisset»: «tendo vindo». O Papa conta que o bispo de '
+                     'Brandizuber, vindo a Roma, confessou não ter recebido a unção na sua consagração, porque entre '
+                     'os búlgaros os bispos não eram ungidos, e que mandou supri-la. Expõe então a doutrina da unção: '
+                     'as duas espécies, exterior e interior; o crisma, de óleo e de bálsamo, e o seu sentido; a '
+                     'unção da cabeça e das mãos do bispo; a unção dos reis, que passou da cabeça ao braço; as '
+                     'unções do batizado; e, no passo que o Denzinger cita, a crismação da fronte, que designa a '
+                     'imposição da mão, chamada confirmação, que dá o Espírito Santo para o aumento e a força e que '
+                     'só o bispo deve conferir, porque só dos apóstolos se lê que davam o Espírito pela imposição '
+                     'das mãos. Manda por fim que o arcebispo também seja ungido e unja os seus bispos, e envia-lhe '
+                     'as insígnias pontificais.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -4737,7 +4874,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -5823,6 +5960,27 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                            'por erro de impressão (lemos «Episcopo»), e o «Nec ulli» que abre a oração com «quod» '
                            'está com maiúscula (lemos «nec ulli»); nenhuma muda o sentido. O trecho «Ceterum etc.» '
                            'é abreviação das próprias _Decretais_ e ficou como está.',
+    'debitum-officii': 'No texto de Migne não houve correção. Onde ele e as _Decretais_ divergem, ficou Migne; uma diferença pesa: '
+                       'o judeu deve ser batizado «sem dúvida» (_indubitanter_), onde as _Decretais_ têm «de novo» (_denuo_).',
+    'apostolicam-sedem': 'No texto de Friedberg não houve correção. Migne, que segue o texto cortado das _Decretais_, não '
+                          'tem quatro expressões que Friedberg restitui pelas coleções antigas; uma pesa: «pela autoridade '
+                          'dos santos Padres Agostinho e Ambrósio». O endereço leva «Inocêncio II», como os manuscritos, '
+                          'e não «III», como as _Decretais_ impressas.',
+    'sicut-universitatis-conditor': 'Na _Sicut universitatis conditor_, duas lições de Migne (t. 214) foram trocadas pelas da mesma passagem '
+        'na coletânea de decretais de Inocêncio III (t. 216, col. 1186): «deficit», onde o t. 214 imprime «proficit» '
+        '(a lua, que se afasta do sol, perde esplendor), e «sui primatus», onde imprime «sive primatus»; e, por erro evidente de impressão, «a majoribus» onde Migne imprime «et majoribus». Na _Novit '
+        'ille_, a edição de Friedberg dá o texto do _Liber Extra_ com as partes que ele cortou restituídas do '
+        'Registro; vai o texto inteiro. Em dois lugares as duas testemunhas divergem e ficou Friedberg: «iuri '
+        'communi» (o Registro tem «iuri eorum») e «clarissimum» (o Registro, «charissimum»).',
+    'quanto-te-magis': 'Uma correção no texto de Friedberg: «coniungibus», por engano de impressão, lido «coniugibus». '
+                        'Onde Friedberg e Migne divergem, ficou Friedberg (o texto das _Decretais_), e as diferenças '
+                        'estão nas notas; a mais importante é «um predecessor Nosso» (Friedberg) ou «alguns dos Nossos '
+                        'predecessores» (o Registro).',
+    'cum-venisset': 'Duas correções ao impresso de Migne, ambas pelas _Decretais_, onde o impresso não faz sentido: '
+                     '«quam columba» por «quia columba» e «efficit et figuram» por «efficit et figurat»; mais uma, no fim, '
+                     '«poterit edoceri», lido «edocere» (o cardeal é quem ensina). Onde o Registro e as _Decretais_ divergem e ambos fazem '
+                     'sentido, ficou o Registro (por exemplo, «mistério da unção», não «ministério»), e as diferenças '
+                     'estão nas notas.',
 }
 
 
@@ -6058,6 +6216,11 @@ FACSIMILE = {
     'inter-multiplices-1515': 'https://archive.org/details/sacrorumconcilio0032joan',
     'in-eam-pro-nostro': 'https://archive.org/details/A210083',
     'gaudemus-in-domino': 'https://archive.org/details/BD1141952',
+    'debitum-officii': 'https://archive.org/details/patrologiaecur215mign',
+    'apostolicam-sedem': 'https://archive.org/details/BD1141952',
+    'sicut-universitatis-conditor': 'https://archive.org/details/patrologiaecurs202unkngoog',
+    'quanto-te-magis': 'https://archive.org/details/BD1141952',
+    'cum-venisset': 'https://archive.org/details/patrologiaecursu0215mign_f2r4',
 }
 
 

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quanto-te-magis",
+ "rotulo": "Inocêncio III, Quanto te magis (1199)",
+ "url": "/biblioteca/igreja-catolica/quanto-te-magis/",
+ "escolhas": [
+  {
+   "id": "predecessor",
+   "titulo": "«licet quidam praedecessor noster sensisse aliter videatur»: «um predecessor Nosso» ou «alguns dos Nossos predecessores»?",
+   "ref": "§ 3: «embora um predecessor Nosso pareça ter pensado de outro modo»",
+   "contexto": "As Decretais de Gregório IX, que Friedberg imprime, trazem o singular (Celestino III, segundo os intérpretes); o Registro de Inocêncio III, em Migne, e o aparato de Friedberg trazem o plural, «quidam praedecessorum nostrorum … videantur». Hoje no texto: o singular, o das Decretais, que é o texto que passou ao direito da Igreja e que o Denzinger-Hünermann cita.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«um predecessor Nosso», como está (Decretais)",
+     "nota": "O texto em vigor como lei e o da edição de base; fica de acordo com o Magistério temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«alguns dos Nossos predecessores» (Registro)",
+     "nota": "É a lição da carta tal como saiu de Roma; deixaria de coincidir com o texto das Decretais."
+    }
+   ]
+  },
+  {
+   "id": "incidatur",
+   "titulo": "«ut si alter coniugum incidatur»: a frase fica como está, ou se completa?",
+   "ref": "§ 6: «como quando um dos cônjuges incorre»",
+   "contexto": "A frase está truncada em todas as edições: Migne e Friedberg imprimem «incidatur», sem complemento, e uma coleção antiga (a Compilatio tertia, segundo o aparato de Friedberg) acrescenta «in haeresim». Hoje no texto: a lição impressa, traduzida «incorre», sem complemento, e o problema dito nas notas; nada se acrescenta ao texto.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«como quando um dos cônjuges incorre», sem complemento, como está",
+     "nota": "Fiel à edição de base; a obscuridade é a do impresso, e a regra do guia é não acrescentar.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«como quando um dos cônjuges incorre [em heresia]»",
+     "nota": "Completa o sentido pela Compilatio tertia, mas põe na carta palavras que o texto de base não tem."
+    }
+   ]
+  }
+ ]
+}

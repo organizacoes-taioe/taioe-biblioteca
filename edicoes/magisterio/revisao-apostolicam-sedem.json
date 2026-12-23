@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-apostolicam-sedem",
+ "rotulo": "Apostolicam Sedem (Inocêncio II, c. 1140)",
+ "url": "/biblioteca/igreja-catolica/apostolicam-sedem/",
+ "escolhas": [
+  {
+   "id": "livro-oitavo",
+   "titulo": "A citação de Agostinho: manter «livro oitavo» ou corrigir a referência?",
+   "ref": "corpo da carta",
+   "contexto": "A carta manda ler «super octavo libro Augustini de civitate Dei» e cita: «Baptismus invisibiliter ministratur, quem non contemptus religionis, sed terminus necessitatis excludit». Essas palavras não estão no livro VIII da *Cidade de Deus*; o sentido é o de XIII, 7, e a redação está mais perto de *Sobre o batismo* IV, 22, 29. Todas as edições (Friedberg, Migne) imprimem «octavo». Hoje no texto: «o livro oitavo de Agostinho, *Da Cidade de Deus*», sem correção.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "manter «livro oitavo», como está, e dizer nas notas que a referência não confere",
+     "nota": "Traduz o que o papa escreveu, como nos outros documentos; a imprecisão é da carta (ou dos compiladores), e a nota avisa o leitor.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "corrigir no texto para «livro XIII» (ou *Sobre o batismo*)",
+     "nota": "Daria a referência exata, mas altera o que o impresso diz e faria o tradutor decidir qual é a passagem; as convenções só mandam corrigir erro evidente de impressão."
+    }
+   ]
+  },
+  {
+   "id": "restituidas",
+   "titulo": "Que texto traduzir: o de Friedberg (com as palavras restituídas) ou o de Migne (só o das Decretais)?",
+   "ref": "proêmio e § único",
+   "contexto": "Raimundo de Peñafort encurtou a carta ao pô-la nas Decretais. Friedberg restitui, pelas coleções anteriores, quatro expressões: «venerável irmão Nosso, como era teu dever», «por carta», «pela autoridade dos santos Padres Agostinho e Ambrósio» e «irmão». A última (a autoridade dos Padres) muda o fundamento da decisão. Migne e o *Magistério temático* não as têm. Hoje no texto, com as restituídas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "o texto de Friedberg, com as expressões restituídas, como está",
+     "nota": "É a edição crítica, e as palavras vêm de coleções anteriores às Decretais; é o texto mais completo que chegou.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "o texto de Migne e das Decretais, sem elas",
+     "nota": "É o texto que correu por séculos e que o temático seguiu; fica um pouco mais seco, e sem a menção aos dois Padres em «asserimus»."
+    }
+   ]
+  }
+ ]
+}

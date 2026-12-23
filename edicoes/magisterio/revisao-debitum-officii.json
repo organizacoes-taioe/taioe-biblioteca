@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-debitum-officii",
+ "rotulo": "Debitum officii pontificalis (Inocêncio III, 1206)",
+ "url": "/biblioteca/igreja-catolica/debitum-officii/",
+ "escolhas": [
+  {
+   "id": "indubitanter",
+   "titulo": "§ 2: o judeu que se batizou a si mesmo «deve ser batizado» como? *indubitanter* (Migne) ou *denuo* (Decretais)?",
+   "ref": "§ 2",
+   "contexto": "O texto de Migne diz *memoratus Judaeus indubitanter est ab alio baptizandus*; as *Decretais* de Gregório IX (Friedberg) dizem *est denuo ab alio baptizandus*. A segunda forma, a que o *Magistério temático* seguiu, faz o papa dizer «deve ser batizado de novo», como se já houvesse um batismo; a primeira diz só que ele deve ser batizado por outro, sem dúvida. Hoje no texto, a lição de Migne: «o dito judeu deve sem dúvida ser batizado por outro».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«deve sem dúvida ser batizado por outro», como está",
+     "nota": "Segue o texto de base (Migne, o mais completo); não diz que o gesto do judeu já era batismo, o que a carta nega em seguida (falta a distinção entre quem batiza e quem é batizado).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«deve ser batizado de novo por outro»",
+     "nota": "É a lição das *Decretais*, o texto que correu no direito canônico; mas «de novo» soa a rebatismo, e o papa afirma justamente que não houve batismo."
+    }
+   ]
+  },
+  {
+   "id": "traducta",
+   "titulo": "§ 3: a mulher *traducta* a outro homem, mas não conhecida por ele: como dizer *traducta*?",
+   "ref": "§ 3",
+   "contexto": "*Traducere* é o termo técnico da *deductio in domum*: a noiva levada à casa do marido, o casamento celebrado, mas ainda não consumado. O texto o repete duas vezes (na pergunta e na conclusão). Hoje no texto: «uma mulher que fora conduzida a outro homem, mas não conhecida por ele».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«conduzida a outro homem», como está",
+     "nota": "Fica perto do latim e do termo técnico; soa um pouco estranho, mas o contexto («não conhecida por ele») esclarece.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«levada à casa de outro homem»",
+     "nota": "Explica o rito da *deductio*; mais claro, mas mais longo, e repetido duas vezes."
+    },
+    {
+     "id": "c",
+     "texto": "«desposada por outro homem»",
+     "nota": "O mais natural em português; perde o matiz de entrega à casa do marido, que é o que distingue o caso."
+    }
+   ]
+  }
+ ]
+}

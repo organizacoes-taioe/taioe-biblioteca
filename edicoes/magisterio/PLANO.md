@@ -662,6 +662,20 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-moyses-
 | *De duabus naturis in Christo* | São Gelásio I | c. 495 | latim | ~10,7 mil | pronto (Thiel, 1868) |
 | *Omnium bonorum spes* (carta sinodal aos imperadores) | Santo Agatão | 680 | latim | ~6 mil | pronto (PL 87) |
 
+## Pedidos de 2026-12-23 (contínuo, L15)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quod-iam-diu`, brief em
+`/mnt/arquivos/claude-tmp/mag-cont-L15/`. As encíclicas que faltavam (lista de `anexos/sugestoes-pesquisa.md`);
+*Augustissimae Virginis* ficou fora (português no vatican.va).
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Quod iam diu* (orações pela conferência de paz) | Bento XV | 1918 | latim | ~0,5 mil | pronto (AAS 10) |
+| *Quod auctoritate* (jubileu extraordinário) | Leão XIII | 1885 | latim | ~1,8 mil | pronto (ASS 18) |
+| *Acerba animi* (a perseguição no México) | Pio XI | 1932 | latim | ~3 mil | pronto (AAS 24) |
+| *Nobilissima Gallorum gens* (a religião na França) | Leão XIII | 1884 | latim | ~1,8 mil | pronto (ASS 16) |
+| *In hac tanta* (12º centenário de São Bonifácio) | Bento XV | 1919 | latim | ~3,4 mil | pronto (AAS 11) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

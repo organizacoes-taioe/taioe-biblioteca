@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-acerba-animi",
+ "rotulo": "Acerba animi (Pio XI, 1932)",
+ "url": "/biblioteca/igreja-catolica/acerba-animi/",
+ "escolhas": [
+  {
+   "id": "cardeal-negocios-publicos",
+   "titulo": "Como traduzir *dilectum Filium Nostrum a publicis negotiis Cardinalem*, o cardeal que deu as normas de janeiro de 1932?",
+   "ref": "o cardeal das normas de janeiro",
+   "contexto": "O Papa fala das normas dadas em janeiro de 1932 «per dilectum Filium Nostrum a publicis negotiis Cardinalem». É o Cardeal Secretário de Estado (Pacelli), mas o texto não o nomeia nem usa o título de hoje. Hoje no site: «o Nosso dileto Filho, o Cardeal dos negócios públicos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o Cardeal dos negócios públicos», como está",
+     "nota": "Guarda a expressão do latim, sem dizer o que o texto não diz; o leitor reconhece o cargo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o Cardeal Secretário de Estado»",
+     "nota": "Claro para o leitor de hoje, mas troca a expressão do documento pelo título moderno do cargo."
+    },
+    {
+     "id": "c",
+     "texto": "«o Cardeal dos negócios públicos (Secretário de Estado)»",
+     "nota": "Acrescenta uma glosa que o original não tem."
+    }
+   ]
+  },
+  {
+   "id": "numen",
+   "titulo": "Como traduzir *Numen* em «sempiterni Numinis iustitiam» e em «aeternum Numen … iniuria afficere»?",
+   "ref": "Numen (duas vezes)",
+   "contexto": "O Papa usa duas vezes *Numen* para Deus, onde o latim cristão diria *Deus* ou *Dominus*; é palavra de sabor clássico, solene, que não é nome próprio. Hoje no site: «a justiça da eterna Divindade» e «injúria à eterna Divindade».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«eterna Divindade», como está",
+     "nota": "Guarda o tom solene e impessoal do latim, que varia o nome de Deus.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«eterna Majestade»",
+     "nota": "Também solene, mas traduziria antes *Maiestas*; empresta ao texto uma ideia de realeza."
+    },
+    {
+     "id": "c",
+     "texto": "«Deus eterno»",
+     "nota": "Natural em português, mas apaga a variação do latim."
+    }
+   ]
+  }
+ ]
+}

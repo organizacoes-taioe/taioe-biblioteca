@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-in-hac-tanta",
+ "rotulo": "In hac tanta (Bento XV, 1919)",
+ "url": "/biblioteca/igreja-catolica/in-hac-tanta/",
+ "escolhas": [
+  {
+   "id": "germania",
+   "titulo": "Como traduzir *Germania*, *Germani*: «Germânia» ou «Alemanha»?",
+   "ref": "todo o texto",
+   "contexto": "O Papa fala de duas coisas: a região evangelizada por Bonifácio no século VIII (*Germaniae populis*, *Apostolus Germaniae*) e a Alemanha de 1919 (os bispos *Germaniae* a quem escreve, *vestram gentem*). O latim usa a mesma palavra para as duas. Hoje no site: «Germânia» em todo o texto, e «Alemanha» só no endereço.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Germânia» no texto e «Alemanha» só no endereço, como está",
+     "nota": "Guarda a palavra do latim e a tradição («Apóstolo da Germânia»); a Alemanha de 1919 aparece onde o Papa fala dos seus bispos.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Germânia» para o século VIII e «Alemanha» para os dias do Papa",
+     "nota": "Mais claro para o leitor, mas escolhe em cada frase uma coisa que o latim não distingue."
+    },
+    {
+     "id": "c",
+     "texto": "«Alemanha» em todo o texto",
+     "nota": "Natural em português, mas anacrônica para Bonifácio («Apóstolo da Alemanha» também se diz)."
+    }
+   ]
+  },
+  {
+   "id": "legatio",
+   "titulo": "Como traduzir *legatio*, *legatus* (de Bonifácio, enviado pelo Papa): «legação, legado» ou «missão, enviado»?",
+   "ref": "todo o texto",
+   "contexto": "É a palavra-chave da carta: Bonifácio é *legatus* da Sé Apostólica e a sua missão é a *legatio* («Legatus Germanicus … Ecclesiae», § 22; «legationis Romanae», § 5). O latim une num só termo a missão e o encargo jurídico de representar o Papa. Hoje no texto: «legação» e «legado» sempre.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Legação» e «legado» em todo o texto, como está",
+     "nota": "Guarda o termo técnico e a ideia de representação do Papa; soa um pouco diplomático, mas é o sentido do latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Missão» e «enviado»",
+     "nota": "Mais natural em português, mas perde a representação do Papa e o título «Legado germânico»."
+    },
+    {
+     "id": "c",
+     "texto": "«Legação» e «legado» onde o Papa dá o título, e «missão» nas demais frases",
+     "nota": "Mais fluido, mas esconde que o latim repete a mesma palavra."
+    }
+   ]
+  }
+ ]
+}

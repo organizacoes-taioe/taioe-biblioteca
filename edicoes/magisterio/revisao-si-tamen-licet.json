@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-si-tamen-licet",
+ "rotulo": "Si Tamen Licet (Adriano I, 793-794)",
+ "url": "/biblioteca/igreja-catolica/si-tamen-licet/",
+ "escolhas": [
+  {
+   "id": "ministri-unici",
+   "titulo": "Parágrafo «Advertat tandem»: *Adoptati filii ministri sunt unici*: «ministros do Único» ou «únicos ministros»?",
+   "ref": "Citação de Agostinho",
+   "contexto": "A frase é de Agostinho (sobre Jo 1,33): os filhos adotivos são ministros, e só o Filho único tem poder de adotar um ministro. *Unici* pode ser genitivo de *unicus* («ministros do Único», isto é, do Filho) ou nominativo plural concordando com *ministri* («ministros únicos», cada um sendo só ministro). Hoje no texto: «Os filhos adotivos são ministros do Único; o Único, porém, tem o poder de adotar um ministro.» A frase seguinte, *unicus autem habet potestatem*, joga com o contraste entre o Filho e os adotados.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Os filhos adotivos são ministros do Único», como está",
+     "nota": "Lê *unici* como genitivo, ligado a *unicus* da frase seguinte; o contraste fica entre o Único (que adota) e os adotados (que servem).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Os filhos adotivos são ministros únicos»",
+     "nota": "Lê *unici* como adjetivo de *ministri*; o sentido («cada um só ministro») é mais fraco e não explica o *autem* da oração seguinte."
+    }
+   ]
+  },
+  {
+   "id": "de-deorsum",
+   "titulo": "Parágrafo «Cur vos non revocant»: *de deorsum… nummum exposcitis peccatorum*: como entender?",
+   "ref": "Parágrafo «Cur vos non revocant»",
+   "contexto": "Depois de citar Tg 1,17 (todo dom perfeito vem *desursum*, «do alto», do Pai das luzes), Adriano pergunta: *Cur vos de deorsum a patre mendacii et rectore tenebrarum harum nummum exposcitis peccatorum?* O impresso e os dois manuscritos trazem *de deorsum* («de baixo»), em contraste com *desursum*; o sentido da frase é incerto (exigir o preço do pecado «de baixo» ao diabo, ou vir «de baixo»). Hoje no texto: «Por que exigis, de baixo, do pai da mentira e senhor destas trevas, a moeda dos pecados?»",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«exigis, de baixo, do pai da mentira… a moeda dos pecados», como está",
+     "nota": "Segue o texto como o impresso o dá, e guarda o contraste com «do alto» (*desursum*).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«vós, que sois de baixo, exigis do pai da mentira… a moeda dos pecados»",
+     "nota": "Lê *de deorsum* como predicado de *vos*; é o sentido mais natural do latim, mas faz do advérbio uma qualificação de quem pede."
+    }
+   ]
+  }
+ ]
+}

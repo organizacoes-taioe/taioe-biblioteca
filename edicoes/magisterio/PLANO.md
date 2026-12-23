@@ -569,6 +569,19 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quanto-
 | *Sicut universitatis conditor* e *Novit ille* | Inocêncio III | 1198/1204 | latim | ~1,6 mil | pronto (Migne PL 214; Friedberg II, X 2.1.13); *deficit* e *sui primatus* pelo PL 216 |
 | *Apostolicam Sedem* (batismo de desejo do presbítero) | Inocêncio II | c. 1140 | latim | ~0,1 mil | pronto (Friedberg II, X 3.43.2; Migne PL 179) |
 
+## Pedidos de 2026-12-23 (contínuo, L8)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-regi-regum`, brief em
+`/mnt/arquivos/claude-tmp/mag-cont-L8/`. A fila trocava as duas cartas de Adriano I; valem os incipits.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Regi regum* (a Constantino IV, confirmando Constantinopla III) | São Leão II | 682 | latim | ~2,1 mil | pronto (Mansi XI; Migne PL 96); *vobis* e *profana* pelo grego |
+| *Si tamen licet* (aos bispos da Espanha, contra o adocionismo) | Adriano I | 793–794 | latim | ~3,8 mil | pronto (Werminghoff, MGH Concilia II/1) |
+| *Institutio universalis* (aos bispos da Espanha; Egila) | Adriano I | c. 785–791 | latim | ~3,7 mil | pronto (Jaffé, Monumenta Carolina, ep. 99; Migne PL 98) |
+| *Sicut aqua* (a Eulógio, contra os agnoetas) | São Gregório Magno | 600 | latim | ~1,4 mil | pronto (Hartmann, MGH Ep. II, X 21; Migne PL 77) |
+| *Dilectionis vestrae* (aos bispos da Ístria, Três Capítulos) | Pelágio II | 585 | latim | ~2,0 mil | pronto (Hartmann, MGH Ep. II, apêndice III, 2; Migne PL 72) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

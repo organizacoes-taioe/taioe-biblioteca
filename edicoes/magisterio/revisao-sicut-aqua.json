@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-sicut-aqua",
+ "rotulo": "Sicut aqua (São Gregório Magno, 600)",
+ "url": "/biblioteca/igreja-catolica/sicut-aqua/",
+ "escolhas": [
+  {
+   "id": "nulla-ecclesiastica",
+   "titulo": "§ 2, a situação em Constantinopla: como entender *in urbe regia nulla ecclesiastica, quaedam de causis terrenis mota*?",
+   "ref": "§ 2",
+   "contexto": "Gregório conta o que o diácono Anatólio lhe escreveu sobre a «cidade régia». O texto de Hartmann tem dois neutros plurais com um só verbo: *nulla ecclesiastica… quaedam de causis terrenis mota*. A edição dos beneditinos (Migne) imprime *quondam*, «outrora», pelo consenso dos manuscritos que seguiu, e admite em nota que o sentido é obscuro e que *quaedam*, lição de um velho códice de Colbert, o esclareceria; Hartmann imprime *quaedam*. Hoje no texto: «na cidade régia não houve nenhuma agitação eclesiástica, mas apenas algumas, por causas terrenas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«não houve nenhuma agitação eclesiástica, mas apenas algumas, por causas terrenas», como está",
+     "nota": "Segue Hartmann; lê *mota* nos dois membros, com *quaedam* (algumas agitações). Sentido claro: nada na Igreja, só coisas civis.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«nenhuma questão eclesiástica foi outrora levantada em Constantinopla por causas terrenas», como em Migne (*quondam*)",
+     "nota": "Segue o impresso de Migne; fica obscuro (o próprio Migne o diz), pois *quondam* soa como advérbio solto, e o resto da frase («de causis terrenis mota») pede o contraste com *nulla ecclesiastica*."
+    }
+   ]
+  },
+  {
+   "id": "quid-mihi-et-tibi",
+   "titulo": "Jo 2,4: *Quid mihi et tibi est, mulier?*, como dizer em português?",
+   "ref": "§ 4 (terceiro bloco)",
+   "contexto": "Gregório cita duas vezes as palavras de Jesus em Caná e as glosa («Unde facere miraculum possum, hoc mihi ex patre, non ex matre est… In miraculo… te minime recognosco»). A tradução tem de dizer a fórmula como a Vulgata, sem a Bíblia portuguesa. Hoje no texto: «Que há entre mim e ti, mulher?». O *Magistério temático* não a traz (corta as bodas de Caná).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Que há entre mim e ti, mulher?», como está",
+     "nota": "Calca o semitismo da Vulgata e deixa à glosa de Gregório dizer o que significa.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Que tenho eu contigo, mulher?»",
+     "nota": "Mais corrente e mais curta, mas já interpreta o sentido (um distanciamento), que é justamente o que Gregório vai explicar."
+    },
+    {
+     "id": "c",
+     "texto": "«Que temos nós com isso, mulher?»",
+     "nota": "Lê a fórmula como recusa de intervir; empobrece a glosa, que a entende como distinção entre a natureza do Pai e a da Mãe."
+    }
+   ]
+  }
+ ]
+}

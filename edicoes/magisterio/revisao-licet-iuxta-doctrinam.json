@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-licet-iuxta-doctrinam",
+ "rotulo": "Licet iuxta doctrinam (João XXII, 1327)",
+ "url": "/biblioteca/igreja-catolica/licet-iuxta-doctrinam/",
+ "escolhas": [
+  {
+   "id": "lacuna",
+   "titulo": "Uma frase sem oração principal (§ 31): acrescentar «Se, porém, se disser que…» ou deixar como está no impresso?",
+   "ref": "§ 31, 2º bloco, sobre os imperadores latinos",
+   "contexto": "Raynaldus imprime: «*quare nec pertinere poterit ad Latinos imperatores pertinet ex concessione postea ipsis facta per summum Pontificem… est dicendum, quod nulla concessio…*». Falta uma oração: o período não se constrói, e a objeção («se se disser que pertence por concessão») pede a resposta *est dicendum*. A frase acrescentada, *Si autem dicatur quod*, é de sentido necessário, mas não está em nenhuma edição que pudemos ver; o DH só traz extratos. Hoje no texto, com o acréscimo: «portanto, nem poderá pertencer aos imperadores latinos. Se, porém, se disser que pertence por concessão feita depois a eles pelo sumo Pontífice…».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "acrescentar *Si autem dicatur quod*, como está, e dizer nas notas",
+     "nota": "Dá ao texto o sentido que o contexto exige; é uma emenda mínima e registrada.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "deixar o impresso como está («…imperatores pertinet ex concessione…») e traduzir como se lê",
+     "nota": "Fiel à edição de base, mas a tradução fica sem construção, ou força um sentido que o impresso não dá."
+    }
+   ]
+  },
+  {
+   "id": "privato",
+   "titulo": "Luís da Baviera «privado por justo juízo» (§ 28): de que direito, e por quê?",
+   "ref": "§ 28, a oração entre parênteses",
+   "contexto": "*Ludovico de Bavaria excommunicato… iure, si quod ei ex electione discordi, quae de ipso celebrata dicebatur, ad regnum Romanorum, vel imperium competebat, iusto privato iudicio, eisdem Marsilio et Ioanni favente super his, ac etiam adhaerente.* A oração não tem verbo principal próprio; *privato* pode ser o particípio de *privare* («privado») ou, com *iudicio*, o adjetivo «privado». A leitura adotada faz de *privato* um particípio («privado, por justo juízo, de qualquer direito que lhe coubesse ao reino dos Romanos ou ao império pela eleição discordante»), e *exigentibus culpis* explica o juízo. Hoje no texto: «estava, como exigiam por direito os seus horrendos excessos e graves culpas, privado, por justo juízo, de qualquer direito que lhe coubesse ao reino dos Romanos ou ao império pela eleição discordante que se dizia celebrada a seu respeito».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«privado, por justo juízo, de qualquer direito que lhe coubesse», como está",
+     "nota": "Dá sentido ao parêntese todo: a excomunhão e a privação do direito vêm do mesmo juízo, que as culpas exigem.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«se algum direito lhe cabia… por juízo meramente privado», lendo *privato* como adjetivo de *iudicio*",
+     "nota": "Fica mais junto da ordem das palavras, mas faz de «juízo privado» um termo estranho ao contexto (a bula trata de sentença, não de opinião particular)."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ex-gravi-ad-nos",
+ "rotulo": "Concílio de Vienne: Ex gravi ad nos (1312)",
+ "url": "/biblioteca/igreja-catolica/ex-gravi-ad-nos/",
+ "escolhas": [
+  {
+   "id": "velut-haereticum",
+   "titulo": "«velut haereticum puniendum»: «punido como herege» ou «tido por herege»?",
+   "ref": "«decernimus, eum velut haereticum puniendum»",
+   "contexto": "O decreto não diz «é herege», mas manda punir «como» herege quem afirma pertinazmente que exercer usuras não é pecado: o velut pode equiparar a pena (tratá-lo segundo o direito contra hereges) ou declarar a condição. O § 2 acrescenta que os inquisidores procedam contra os difamados ou suspeitos desse erro, como contra os de heresia. Hoje no texto: «punido como herege».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«punido como herege», como está",
+     "nota": "Segue o velut e o puniendum: a norma trata da pena, sem definir a condição do réu.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«tido por herege»",
+     "nota": "Mais forte: faz do réu um herege declarado, o que o latim, com velut, não afirma."
+    }
+   ]
+  },
+  {
+   "id": "exercere-usuras",
+   "titulo": "«exercere usuras non esse peccatum»: «exercer usuras» (literal) ou «praticar a usura» ou «emprestar a juros»?",
+   "ref": "«si quis in illum errorem inciderit, ut pertinaciter affirmare praesumat, exercere usuras non esse peccatum: decernimus, eum velut haereticum puniendum»",
+   "contexto": "É a frase que o DH destaca e de que depende a gravidade do decreto: o que se declara herético não é a prática, mas a afirmação pertinaz de que exercer usuras não é pecado. O verbo exercere com usuras pode ser entendido como «emprestar a juros em condições usurárias» ou, mais amplamente, «dedicar-se à usura». Hoje no texto: «exercer usuras» (literal), com «usura» no sentido que a palavra tem em Vix pervenit (lucro exigido pelo próprio mútuo, além do capital).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«exercer usuras», literal, como está",
+     "nota": "Mantém o latim sem escolher entre as leituras possíveis; o leitor tem o original ao lado.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«praticar a usura» ou «emprestar a juros usurários»",
+     "nota": "Mais corrente em português, mas escolhe uma leitura de exercere que o texto não fixa e pode fazer a palavra «juros» soar lícita em geral."
+    }
+   ]
+  }
+ ]
+}

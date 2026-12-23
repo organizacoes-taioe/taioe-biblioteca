@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quod-iam-diu",
+ "rotulo": "Quod iam diu (Bento XV, 1918)",
+ "url": "/biblioteca/igreja-catolica/quod-iam-diu/",
+ "escolhas": [
+  {
+   "id": "assistricem",
+   "titulo": "«Assistricem Domini sapientiam»: «a sabedoria que assiste ao Senhor» ou «a sabedoria que assiste ao seu trono»?",
+   "ref": "«officium est “assistricem Domini sapientiam” eisdem delectis viris comprecando conciliare»",
+   "contexto": "A expressão ecoa Sb 9,4 da Vulgata (*sedium tuarum assistricem sapientiam*, «a sabedoria que assiste ao teu trono»), mas o Papa escreve *Domini* no lugar de *sedium tuarum*, e a encíclica não dá nota. Hoje no texto: «a sabedoria que assiste ao Senhor», que segue o latim do Papa.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a sabedoria que assiste ao Senhor», como está",
+     "nota": "Fiel à palavra do impresso (*Domini*); o eco de Sb 9,4 fica a cargo do leitor, como no original.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a sabedoria que assiste ao trono do Senhor»",
+     "nota": "Deixa claro o eco de Sb 9,4, mas acrescenta «trono», que o Papa não escreveu."
+    }
+   ]
+  },
+  {
+   "id": "pactio",
+   "titulo": "*Pactio illa*: «aquele ajuste» ou «aquele armistício»?",
+   "ref": "«pactio illa, qua caedes et vastationes terra mari caeloque intermissae sunt»",
+   "contexto": "O latim não diz *armistitium*: diz *pactio*, o acordo que suspendeu as mortes e as devastações (o armistício de 11 de novembro de 1918, que o documento não nomeia). Hoje no texto: «aquele ajuste», sem nomear o armistício.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«aquele ajuste», como está",
+     "nota": "Mantém a palavra genérica do Papa; a data e o nome do armistício não entram no texto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«aquele armistício»",
+     "nota": "Mais claro para o leitor de hoje, mas troca a palavra do Papa por um termo técnico que ele evitou."
+    }
+   ]
+  }
+ ]
+}

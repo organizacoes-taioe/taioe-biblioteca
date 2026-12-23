@@ -1,0 +1,46 @@
+{
+ "id": "magisterio-nobilissima-gallorum-gens",
+ "rotulo": "Nobilissima Gallorum gens (Leão XIII, 1884)",
+ "url": "/biblioteca/igreja-catolica/nobilissima-gallorum-gens/",
+ "escolhas": [
+  {
+   "id": "civitates-galardao",
+   "titulo": "§ 1, *accipiunt civitates*: «as cidades recebem o galardão» ou «os Estados recebem»?",
+   "ref": "§ 1: «Deus, Pai da natureza, de quem as cidades recebem na terra, sem dúvida, o galardão das virtudes e das boas obras»",
+   "contexto": "O Papa diz que Deus, de quem *civitates* recebem na terra a paga das virtudes e das boas obras, concedeu à França glória das armas, artes da paz, fama e poder. Pela tabela das Convenções, *civitas* é «Estado» (ou «cidade», quando o texto fala da cidade), e o resto da carta traduz assim (§ 2, § 5, § 6). Aqui o plural genérico é uma sentença de alcance geral, sobre as nações como um todo, e não sobre cidades. Hoje no texto: «as cidades».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«as cidades», como está",
+     "nota": "Fiel à palavra do latim e evita o jogo com «Estado», que soaria técnico numa frase sapiencial; mas pode levar a entender «cidades» no sentido urbano.",
+     "recomendada": false
+    },
+    {
+     "id": "b",
+     "texto": "«os Estados»",
+     "nota": "Uniforme com o resto da carta e com a tabela; deixa claro que se trata das comunidades políticas, como a França logo em seguida.",
+     "recomendada": true
+    }
+   ]
+  },
+  {
+   "id": "concordata",
+   "titulo": "*Concordia* com a Sé Apostólica (1801): «concordata», o termo técnico, ou «concórdia», como o latim?",
+   "ref": "§ 5: «aquele plano de firmar a concordata foi de homem prudente»; «aquela salutar concordata, devidamente concluída com a Sé Apostólica»",
+   "contexto": "O Papa fala do pacto de 1801 com Napoleão só por *concordia ineunda* e *concordiam … cum Apostolica Sede*, sem a palavra *concordatum*. Em português «concordata» designa exatamente esse tipo de acordo, e deixa claro o que está em jogo; «concórdia» seria mais literal, mas confunde-se com a concórdia entre os dois poderes de que o § 4 fala. Hoje no texto: «concordata», nos dois lugares do § 5.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«concordata», como está",
+     "nota": "Entende-se na hora de que acordo se trata; o termo é o que o próprio contexto (pactos, Cônsul, tempo) pede.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«concórdia» (e «entrar em concórdia»)",
+     "nota": "Mais literal e fiel ao vocabulário do Papa, mas obscurece que se trata de um pacto concreto."
+    }
+   ]
+  }
+ ]
+}

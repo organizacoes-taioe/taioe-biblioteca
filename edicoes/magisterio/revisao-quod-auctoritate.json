@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quod-auctoritate",
+ "rotulo": "Quod auctoritate (Leão XIII, 1885)",
+ "url": "/biblioteca/igreja-catolica/quod-auctoritate/",
+ "escolhas": [
+  {
+   "id": "rei-stabiliter",
+   "titulo": "*Rei stabiliter iustitiae*: como ler a expressão que designa a obra a que se confia a penitência?",
+   "ref": "«si rei stabiliter iustitiae quasi in fidem tutelamque tradatur»",
+   "contexto": "O Papa quer que a virtude da penitência dure e a confia, «como que à fé e à tutela», a uma coisa que o impresso das ASS (p. 259) escreve *rei stabiliter iustitiae*, e logo diz que é a Ordem Terceira franciscana. O genitivo *iustitiae* não rege bem *stabiliter* e é provável que se leia *rei stabiliter institutae* (coisa solidamente instituída), mas o impresso traz *iustitiae*, e não o emendamos. Hoje no texto: «uma instituição estável».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«uma instituição estável», como está",
+     "nota": "Segue o sentido que o contexto pede (a Ordem Terceira), sem verter *iustitiae*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«uma coisa de justiça estável»",
+     "nota": "Mais literal quanto a *iustitiae*, mas quase ininteligível em português."
+    }
+   ]
+  },
+  {
+   "id": "poena",
+   "titulo": "*Poena quotidiana* (Agostinho): «pena cotidiana» ou «penitência cotidiana»?",
+   "ref": "«poenitentiam … quae est, auctore Augustino, bonorum et humilium fidelium poena quotidiana, in qua pectora tundimus»",
+   "contexto": "Agostinho (Carta 108) chama a penitência dos bons e humildes de *poena quotidiana*, a «pena» que eles se impõem e na qual batem no peito. *Poena* é «pena», «castigo»; «penitência» repetiria a palavra que o próprio Papa acabou de usar (*poenitentiam*) e apagaria a definição. Hoje no texto: «a pena cotidiana dos fiéis bons e humildes».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«pena cotidiana», como está",
+     "nota": "Fiel à palavra de Agostinho e ao jogo com *poenitentia*; «pena» tem em português o sentido de castigo sofrido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«castigo cotidiano»",
+     "nota": "Mais claro hoje, mas perde a ligação com «pena» e «penitência»."
+    }
+   ]
+  }
+ ]
+}

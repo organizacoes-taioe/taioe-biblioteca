@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-sicut-universitatis-conditor",
+ "rotulo": "Sicut universitatis conditor e Novit ille (Inocêncio III, 1198 e 1204)",
+ "url": "/biblioteca/igreja-catolica/sicut-universitatis-conditor/",
+ "escolhas": [
+  {
+   "id": "direito-comum",
+   "titulo": "«Direito comum» ou «direito deles»: a que direito se refere a exceção do feudo?",
+   "ref": "Novit ille, 4º parágrafo",
+   "contexto": "A frase em que o Papa diz que não quer julgar do feudo traz uma ressalva. Friedberg (*Liber Extra*, X 2.1.13) tem *nisi forte iuri communi per speciale privilegium vel contrariam consuetudinem aliquid sit detractum*; o Registro (no apógrafo de Migne, PL 215, e no aparato de Friedberg) tem *iuri eorum*, isto é, «ao direito deles», dos reis. Com «comum», a ressalva é: a menos que a Igreja tenha, por privilégio ou costume, tirado algo da regra geral de que o feudo é julgado pelo rei. Com «deles», é: a menos que algo tenha sido tirado ao direito dos reis. Hoje no texto: «a não ser que, por privilégio especial ou costume contrário, algo tenha sido subtraído ao direito comum».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«direito comum», como o *Liber Extra*, como está",
+     "nota": "É o texto que a Igreja recebeu e citou nos canonistas desde o séc. XIII; igual ao *Magistério temático*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«direito deles», como o Registro",
+     "nota": "É a letra da carta enviada, tal como o apógrafo a guarda; mas o apógrafo de Migne é cheio de lacunas e erros, e o Registro tem aí uma só testemunha."
+    }
+   ]
+  },
+  {
+   "id": "districtio",
+   "titulo": "Como dizer *districtio ecclesiastica*: «rigor eclesiástico» ou «censura eclesiástica»?",
+   "ref": "Novit ille, 6º, 10º e 11º parágrafos",
+   "contexto": "A *Novit ille* usa *districtio* três vezes (*per districtionem ecclesiasticam coercere*; *districtionem ecclesiasticam exercere*, ao explicar o pó sacudido dos pés; *districtionis sententia*, a sentença do último juízo) e, noutro lugar, *censura* (*de peccato cuius ad nos pertinet sine dubitatione censura*). O *Magistério temático* (eixo 8) traduz os dois por «censura»: «coagi-lo pela censura eclesiástica». *Districtio* é o rigor, a coação, a severidade; *censura* é a pena da Igreja. Hoje no texto: *districtio* = «rigor eclesiástico», *censura* = «censura».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«rigor eclesiástico» para *districtio* e «censura» para *censura*, como está",
+     "nota": "Distingue as duas palavras do latim e serve à imagem do pó sacudido e da «sentença de rigor» do último juízo; o *Magistério temático* teria de mudar um trecho.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«censura eclesiástica» para as duas, como o *Magistério temático*",
+     "nota": "Mais conhecido do leitor, mas apaga a diferença do latim; «sentença de censura» e «exercer a censura» ficam estranhos nos outros dois lugares."
+    }
+   ]
+  }
+ ]
+}

@@ -556,6 +556,19 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-constan
 | *In eam pro nostro* (câmbios) | São Pio V | 1571 | latim | ~0,7 mil | pronto (Cocquelines IV/3); *sive* por *sine*, como no *Bullarium* de Turim |
 | *Gaudemus in Domino* (matrimônio dos infiéis convertidos) | Inocêncio III | 1201 | latim | ~0,8 mil | pronto (Friedberg II, X 4.19.8) |
 
+## Pedidos de 2026-12-23 (contínuo, L7)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quanto-te-magis`, brief em
+`/mnt/arquivos/claude-tmp/mag-cont-L7/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Quanto te magis* (vínculo matrimonial e heresia) | Inocêncio III | 1199 | latim | ~0,4 mil | pronto (Friedberg II, X 4.19.7; Migne PL 214) |
+| *Cum venisset* (unção e confirmação, ao arcebispo de Tarnovo) | Inocêncio III | 1204 | latim | ~1,5 mil | pronto (Migne PL 215, Registro VII, 3); 3 emendas pelas Decretais |
+| *Debitum officii pontificalis* (batismo dado a si mesmo; bigamia) | Inocêncio III | 1206 | latim | ~0,6 mil | pronto (Migne PL 215); *indubitanter* mantido |
+| *Sicut universitatis conditor* e *Novit ille* | Inocêncio III | 1198/1204 | latim | ~1,6 mil | pronto (Migne PL 214; Friedberg II, X 2.1.13); *deficit* e *sui primatus* pelo PL 216 |
+| *Apostolicam Sedem* (batismo de desejo do presbítero) | Inocêncio II | c. 1140 | latim | ~0,1 mil | pronto (Friedberg II, X 3.43.2; Migne PL 179) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

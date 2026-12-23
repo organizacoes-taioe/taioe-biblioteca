@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-in-terra-pax",
+ "rotulo": "In terra pax hominibus (Leão IX, 1053)",
+ "url": "/biblioteca/igreja-catolica/in-terra-pax/",
+ "escolhas": [
+  {
+   "id": "excludantur",
+   "titulo": "Cap. IV: «para que os provados pela prata sejam cinzelados» (leitura de ourives) ou «sejam excluídos» (a letra da Vulgata)?",
+   "ref": "«ut qui probati sunt argento, excludantur, scilicet perfecti in eloquiis divinis et stabiles in fide appareant, emineant vel manifestentur. […] Per exclusionem autem, argentum vel aurum quodam artificio subrigitur, elevatur et exprimitur»",
+   "contexto": "O Papa cita Sl 67,31 (Vulgata: «ut excludantur hi qui probati sunt argento»), mas o explica com uma imagem de ourivesaria: a prata ou o ouro, «per exclusionem», é alçado, realçado e gravado com flores e imagens, e assim os perfeitos «aparecem e se destacam». Com «excluídos» a explicação perde o sentido; com «cinzelados» a explicação do Papa fica coerente, mas a tradução deixa de dizer o que a Vulgata diz à letra. Hoje no texto: «cinzelados» e, na explicação, «no cinzelamento».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«cinzelados» e «no cinzelamento», como está",
+     "nota": "Segue o uso que o próprio Papa dá ao verbo e à imagem; o latim original ao lado mostra *excludantur*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«excluídos», com uma nota explicando a imagem",
+     "nota": "Fiel à Vulgata, mas a frase seguinte, sobre o metal trabalhado, fica sem apoio no texto."
+    }
+   ]
+  },
+  {
+   "id": "palpetis",
+   "titulo": "Cap. XXII: «e não nos afagueis com amor particular» (a letra das duas edições) ou «e não vos lisonjeeis» (emenda *vos*)?",
+   "ref": "«ne absentes sitis vobismetipsis; sed vos ante vos constituatis, vias praedecessorum vestrorum et vestras sollicite consideretis, nec nos privato amore palpetis, et in fratrum oculis festucam explorantes, in vestris trabem non videatis»",
+   "contexto": "Migne e Mansi (as duas cópias) imprimem *nec nos privato amore palpetis*: «nem nos afagueis (ou lisonjeeis) com amor particular», que parece pedir que não se tente comprar o Papa com afeto; mas o contexto, que manda o leitor olhar para si e para a trave do próprio olho, combina melhor com *nec vos… palpetis* («não vos lisonjeeis a vós mesmos»). Nenhuma edição traz *vos*. Hoje no texto: «e não nos afagueis com amor particular», a letra do impresso.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«e não nos afagueis com amor particular», como está",
+     "nota": "É o que as duas edições imprimem; o texto não é emendado sem manuscrito.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«e não vos lisonjeeis com amor particular», emendando *nos* em *vos*",
+     "nota": "Dá o sentido que o contexto sugere, mas põe na boca do Papa uma palavra que nenhuma das duas edições tem."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-de-duabus-naturis",
+ "rotulo": "São Gelásio I, De Duabus Naturis in Christo (c. 495)",
+ "url": "/biblioteca/igreja-catolica/de-duabus-naturis/",
+ "escolhas": [
+  {
+   "id": "demonstrant",
+   "titulo": "§ 14, a comparação eucarística: seguir Thiel («permanentes… demonstrant») ou a lição de Coustant («permanente… demonstrent»)?",
+   "ref": "«ut sicut in hanc, scilicet in divinam, transeant sancto Spiritu perficiente substantiam, permanentes tamen in suae proprietate naturae; sic illud ipsum mysterium principale […] unum Christum, quia integrum verumque, permanere demonstrant»",
+   "contexto": "É o trecho mais citado do tratado: o pão e o vinho passam à «substância divina» pelo Espírito Santo, sem deixar de ser, na sua propriedade, o que são, e daí Gelásio conclui que as duas naturezas de Cristo permanecem. Thiel imprime «permanentes… demonstrant» (as espécies, no plural, mostram que permanece um só Cristo). Coustant, citado na nota 26 de Thiel, lia «permanente tamen suae proprietate naturae» e «demonstrent» (que mostrem), o que muda a construção e deixa o sentido mais impessoal. Hoje no texto: Thiel, com a tradução «passam à substância divina, permanecendo contudo na propriedade da sua natureza… mostram que permanece um só Cristo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Seguir Thiel («permanentes… demonstrant»), como está",
+     "nota": "É o texto da edição de base, que concorda com os manuscritos que Thiel cita; a tradução fica mais direta («mostram que permanece»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Seguir Coustant («permanente… demonstrent»), «mostrem que permaneça um só Cristo»",
+     "nota": "Dá à frase um ar de finalidade («para que mostrem»), mas é uma conjectura de editor antigo, que Thiel não adota; ficaria só nas notas."
+    }
+   ]
+  },
+  {
+   "id": "lacuna-35",
+   "titulo": "§ 35 (Gregório de Nissa): manter a lacuna do texto corrompido ou traduzir a restituição de Thiel?",
+   "ref": "«duplici enim exsistente et sine dubitatione opinione, sive divinitas in passione sit facta . . ., unius accusatio in defensione fit modis omnibus ejus quod relinquitur»",
+   "contexto": "O texto latino deste trecho está corrompido: Thiel imprime uma lacuna depois de «sive divinitas in passione sit facta» e, em nota, propõe restaurar «divinitasne an humanitas in passione fuerit (seu passioni subjacuerit)», pelo sentido do grego. O que vem depois (a acusação de uma opinião é a defesa da outra) só faz sentido se a dúvida for entre duas hipóteses, divindade ou humanidade. Hoje no texto: o original leva a lacuna como no impresso, e a tradução diz «a saber, se foi a divindade que sofreu a paixão…», com reticências, sem inventar o resto.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter a lacuna (reticências) no original e na tradução, como está",
+     "nota": "Não se acrescenta ao texto o que o impresso não traz (CONVENCOES, § 1); o leitor vê que há uma falha e a nota de Thiel explica o sentido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Traduzir a restituição de Thiel: «se foi a divindade ou a humanidade que sofreu a paixão»",
+     "nota": "A frase fica completa e clara, mas a tradução passa a dizer o que o latim impresso não diz, e o original e a tradução deixam de coincidir."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-omnium-bonorum-spes",
+ "rotulo": "Carta sinodal Omnium bonorum spes (680)",
+ "url": "/biblioteca/igreja-catolica/omnium-bonorum-spes/",
+ "escolhas": [
+  {
+   "id": "eius-fastigium",
+   "titulo": "«o fastígio imperial *dele*, por quem se sabe coroado» ou «a verdadeira confissão *a respeito dele*»?",
+   "ref": "«Reconhece-se que há esperança de todos os bens quando o fastígio imperial dele, por quem se sabe coroado e posto à frente dos homens para governar com proveito, procura fielmente a verdadeira confissão»",
+   "contexto": "O latim diz *imperiale fastigium eius, a quo se coronatum… cognoscit, veram confessionem… inquirit*: o «eius» não tem antecedente no endereço, que nomeia Deus e Cristo só no começo. O grego paralelo diz «a verdadeira confissão a respeito dele» (*τὴν περὶ αὐτοῦ ἀληθῆ ὁμολογίαν*), e é assim que se entende: o fastígio procura a confissão verdadeira *sobre Deus*. Hoje no texto: a letra do latim, «fastígio imperial dele», que deixa o «dele» sem referente claro.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o fastígio imperial dele, por quem se sabe coroado», como está",
+     "nota": "Fica na letra do latim; o leitor entende «dele» como Deus, que é quem coroa.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o fastígio imperial, que se sabe coroado por Deus, procura a verdadeira confissão a respeito dele»",
+     "nota": "Resolve a ambiguidade pelo grego, mas põe «Deus» e «a respeito dele» onde o latim tem só «eius»."
+    }
+   ]
+  },
+  {
+   "id": "vita-atque-scientia",
+   "titulo": "Os legados «dotados de método e de ciência» ou «de vida e de ciência»? (*via* ou *vita*)",
+   "ref": "«pessoas do número dos bispos, dotadas de vida e de ciência em todas as Escrituras (da pureza de vida, porém… não presume confiar)»",
+   "contexto": "Migne e Mansi imprimem *via atque scientia omnium Scripturarum praeditas*. O grego paralelo diz βίῳ τε καὶ εἰδήσει («de vida e de ciência»), e a oração seguinte retoma a «pureza de vida» (*de vitae quidem puritate*): é provável que *via* seja erro de impressão por *vita*. Hoje no texto: emendado para *vita* («vida e ciência»), com a correção dita nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "*vita*, «de vida e de ciência», com a emenda (como está)",
+     "nota": "Apoia-se no grego e na frase seguinte; o sentido flui sem forçar.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "*via*, «de método e de ciência», como o impresso",
+     "nota": "Fiel à letra de Migne e de Mansi, mas «método» não tem apoio no grego nem no contexto."
+    }
+   ]
+  }
+ ]
+}

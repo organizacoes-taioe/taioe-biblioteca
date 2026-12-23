@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-sollicitudinis-quidem",
+ "rotulo": "Sollicitudinis quidem tuae (São Leão Magno, 452)",
+ "url": "/biblioteca/igreja-catolica/sollicitudinis-quidem/",
+ "escolhas": [
+  {
+   "id": "terror-error",
+   "titulo": "No § 3, a razão de Deus reservar a si os que morrem sem reconciliação: «este terror» (Ballerini) ou «este erro» (Quesnel)?",
+   "ref": "§ 3: «ita potestatem suam timeri volens, ut hic terror omnibus prosit»",
+   "contexto": "Os Ballerini imprimem *terror*, com nove códices: Deus quer que o seu poder seja temido, para que o temor aproveite a todos. Quesnel tinha *error*, que daria algo como «para que este erro (o dos tíbios e negligentes) a todos sirva de lição». O sentido muda: com *terror*, o temor é o fruto salutar; com *error*, o exemplo do descuido alheio. Hoje no texto: «para que este terror aproveite a todos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«este terror», como está (Ballerini)",
+     "nota": "Lição de nove códices, que combina com *timeri* e *metuat* na mesma frase.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«este erro» (Quesnel)",
+     "nota": "Lição de um só editor; o sentido fica mais fraco diante de *timeri* e *metuat*."
+    }
+   ]
+  },
+  {
+   "id": "indicia-integri-sensus",
+   "titulo": "No § 5, os moribundos que perderam a voz: «se as pedirem por sinais de pleno juízo» (Ballerini) ou «se se mostrar que as buscam»?",
+   "ref": "§ 5: «si eam, etiam amisso vocis officio, per indicia integri sensus postulant, non negetur»",
+   "contexto": "Os Ballerini imprimem *postulant*, com os códices que julgam melhores. As edições anteriores a Quesnel, e alguns códices, dizem *quærere comprobentur*: a penitência e a comunhão não se negam se «se mostrar» que as buscam. O sentido pastoral é próximo, mas na primeira leitura o doente pede por sinais; na segunda, os presentes atestam que ele busca. Hoje no texto: a lição dos Ballerini.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "A lição dos Ballerini, como está",
+     "nota": "É o texto de base, em edição crítica; a diferença fica dita na página «Sobre» e nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "A lição das edições antigas («se se mostrar que as buscam»)",
+     "nota": "Aproxima-se do que o capítulo diz logo depois (os fiéis presentes testemunham), mas é lição de edições que os Ballerini corrigiram."
+    }
+   ]
+  }
+ ]
+}

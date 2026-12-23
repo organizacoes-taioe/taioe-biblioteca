@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-magna-indignatione",
+ "rotulo": "Magna indignatione (São Leão Magno, 459)",
+ "url": "/biblioteca/igreja-catolica/magna-indignatione/",
+ "escolhas": [
+  {
+   "id": "scilicet",
+   "titulo": "A cláusula «De pœnitentia scilicet quæ a fidelibus postulatur»: manter ou cortar, como Quesnel?",
+   "ref": "§ 2: «modis omnibus constituo submoveri. De pœnitentia scilicet quæ a fidelibus postulatur, ne de singulorum peccatorum genere, libello scripta professio publice recitetur»",
+   "contexto": "Quesnel tirou estas palavras, por julgá-las título ou anotação marginal; os Ballerini as mantêm, porque todos os seus códices, de coleções diversas, as trazem, e lhes dão o sentido de «a respeito da penitência pedida pelos fiéis». Sem elas, a frase segue direto: «determino que seja afastada ... que não se recite». Hoje no texto: com a cláusula, traduzida «Refiro-me à penitência que é pedida pelos fiéis».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter a cláusula, como os Ballerini",
+     "nota": "Traduz todo o texto da edição de base; a cláusula está em todos os códices, e a oração seguinte (*ne ... recitetur*) fica melhor ligada.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Cortar, como Quesnel",
+     "nota": "Ficaria uma frase mais enxuta, mas tira do documento palavras que estão em todos os manuscritos conhecidos dos editores."
+    }
+   ]
+  },
+  {
+   "id": "ius-baptismatis",
+   "titulo": "No § 1, os que batizam fora da Páscoa e de Pentecostes: «o direito do batismo» (*jus*) ou «o único (dia) do batismo» (*unum*)?",
+   "ref": "§ 1: «audeant sibimet ... jus baptismatis vindicare, et in natalibus martyrum ... regenerationis celebrare mysteria»",
+   "contexto": "Os Ballerini imprimem *jus baptismatis*: «reivindicar o direito do batismo», isto é, batizar quando quiserem. Os códices hispânicos e isidorianos têm *unum baptismatis*, que dá outro sentido (o único «batismo», ou o único dia dele). Hoje no texto: «reivindicar para si o direito do batismo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o direito do batismo» (*jus*), como está",
+     "nota": "A lição do texto dos Ballerini e dos códices que eles preferem; o sentido (arrogar-se o poder de batizar a qualquer tempo) combina com o resto do período.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Seguir *unum*, dos códices hispânicos",
+     "nota": "Lição de uma só família de códices; o sentido fica obscuro, e o texto de base a regista só no aparato."
+    }
+   ]
+  }
+ ]
+}

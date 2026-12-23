@@ -595,6 +595,20 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-per-fil
 | *Sicut rationi* (ao bispo Possessor, sobre Fausto de Riez) | São Hormisdas | 520 | latim | ~1,0 mil | pronto (Thiel I) |
 | *Exordium pontificatus mei* (ao imperador Anastásio) | Anastásio II | 496 | latim | ~1,8 mil | pronto (Thiel I) |
 
+## Pedidos de 2026-12-23 (contínuo, L10)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quantum-presbyterorum`, brief em
+`/mnt/arquivos/claude-tmp/mag-cont-L10/`. Da *Tractoria* de Zósimo só há fragmentos (os três de Coustant); de
+Dâmaso, *Confidimus quidem* inteira e o fragmento I da ep. II (*Ea gratia*).
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Quantum presbyterorum* (a Acácio de Constantinopla) | São Simplício | 476 | latim | ~0,7 mil | pronto (Thiel I) |
+| *Manet beatum* (a Rufo e aos bispos da Tessália) | São Bonifácio I | 422 | latim | ~1,6 mil | pronto (Migne PL 20) |
+| *Cuperemus quidem* (aos bispos de Viena e Narbona) | São Celestino I | 428 | latim | ~1,7 mil | pronto (Migne PL 50) |
+| *Epistula tractoria* (fragmentos) | São Zósimo | 418 | latim | ~0,3 mil | pronto (Migne PL 20) |
+| *Confidimus quidem* e *Ea gratia* | São Dâmaso | c. 371–374 | latim | ~1,0 mil | pronto (Migne PL 13) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1,0 +1,27 @@
+{
+ "id": "magisterio-manet-beatum",
+ "rotulo": "Bonifácio I, Manet beatum (422)",
+ "url": "/biblioteca/igreja-catolica/manet-beatum/",
+ "escolhas": [
+  {
+   "id": "sinodo-corrompido",
+   "titulo": "A frase do sínodo (§ 5), que o próprio editor julga corrompida: traduzir o texto como está ou pela conjectura dele?",
+   "ref": "§ 5: «um sínodo que, a respeito do dileto, tendo sempre em mais alta conta o parecer, reconheça o arcano do conselho»",
+   "contexto": "O latim de Coustant (e de Mansi) é *synodus cujus dilecto consultum semper superhabens concilii recognoscat arcanum*, que não se constrói bem; ambos os editores anotam «lugar corrompido». Coustant propõe *quae de electo consultum superni insuper habens consilii recognoscat arcanum* («que, tendo em alta conta o parecer vindo do alto sobre o eleito, reconheça o arcano do conselho divino»), ligando a frase ao «seguindo a vontade de Deus» do § 2. Hoje no texto: o latim como está, com a tradução mais literal possível; a conjectura fica dita nas notas e na página «Sobre».",
+   "opcoes": [
+    {"id": "a", "texto": "O texto como está, traduzido literalmente, com a conjectura só nas notas", "nota": "Não põe na boca do Papa palavras que nenhum manuscrito traz; o leitor tem o original ao lado e o aviso do editor.", "recomendada": true},
+    {"id": "b", "texto": "Traduzir pela conjectura de Coustant", "nota": "Dá uma frase corrente e coerente com o § 2, mas a letra latina ao lado deixa de corresponder à tradução."}
+   ]
+  },
+  {
+   "id": "ordo-distinctus",
+   "titulo": "Os cânones e a ordem das sés (§ 5): «a ordem das coisas parece distinguida» (Coustant) ou «destruída» (as edições antigas)?",
+   "ref": "§ 5: «Por eles a ordem das coisas parece assim distinguida, para que os pontífices das demais Igrejas, sob um só e mesmo sacerdócio, saibam ter aqueles a quem devam estar sujeitos»",
+   "contexto": "Mansi e as edições antigas leem *ordo destructus*, com a nota de Hardouin «forte *constructus*»; Coustant emenda para *distinctus*, que combina com o que segue (a hierarquia das sés fixada pelos cânones). Com *destructus* a frase ficaria sem sentido ou diria o contrário («ordem destruída»). Hoje no texto: *distinctus*, e a leitura antiga fica dita nas notas e na página «Sobre».",
+   "opcoes": [
+    {"id": "a", "texto": "«distinguida» (*distinctus*), emenda de Coustant, como está", "nota": "Dá o sentido que o contexto pede (as sés distintas e ordenadas pelos cânones); a emenda de Coustant fica registrada.", "recomendada": true},
+    {"id": "b", "texto": "«destruída» (*destructus*), como as edições antigas", "nota": "Fiel à letra de Mansi, mas torna a frase ininteligível, e o próprio Hardouin suspeita da leitura."}
+   ]
+  }
+ ]
+}

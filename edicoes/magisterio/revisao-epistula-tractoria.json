@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-epistula-tractoria",
+ "rotulo": "Epistula Tractoria (São Zósimo, 418)",
+ "url": "/biblioteca/igreja-catolica/epistula-tractoria/",
+ "escolhas": [
+  {
+   "id": "chirographum",
+   "titulo": "Fragmento I: *chirographum*: «escrito de condenação», «cédula de dívida» ou «documento»?",
+   "ref": "Fragmento I",
+   "contexto": "Zósimo diz que, pela morte de Cristo, se rompe *illud propagine contractum chirographum*, «no qual nenhum dos nascidos» deixa de estar preso antes do batismo. A palavra vem de Colossenses 2,14 (*chirographum decreti*), que em português se traduz de modos diversos; aqui, além disso, o escrito é «contraído por propagação», isto é, pelo pecado original herdado. Hoje no texto: «aquele escrito de condenação, contraído por propagação».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«escrito de condenação», como está",
+     "nota": "Segue o sentido do Apóstolo (o documento que nos condenava) e combina com *obnoxius* («sujeito à dívida»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«cédula de dívida»",
+     "nota": "Mais literal quanto ao termo jurídico (documento de dívida assinado de próprio punho), mas deixa de lado a ideia de sentença que o contexto do pecado original sugere."
+    }
+   ]
+  },
+  {
+   "id": "conscientias",
+   "titulo": "Fragmento III: *ad fratrum et coepiscoporum nostrorum conscientias universa retulimus*: «ao conhecimento» ou «à consciência»?",
+   "ref": "Fragmento III",
+   "contexto": "Coustant e Migne têm *conscientias* (plural); Celestino, que cita a frase, tem *conscientiam* (singular). O termo pode ser «consciência» (o juízo, a mente de cada bispo) ou, no latim tardio, o «conhecimento» partilhado. Hoje no texto: «levamos tudo ao conhecimento de nossos irmãos e coepíscopos», que serve às duas leituras.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ao conhecimento de nossos irmãos e coepíscopos», como está",
+     "nota": "Segue o impresso e o sentido corrente do latim da época, sem forçar o plural.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«à consciência de nossos irmãos e coepíscopos»",
+     "nota": "Literal, mas em português soa como apelo moral, e não como consulta ou informação aos bispos."
+    }
+   ]
+  }
+ ]
+}

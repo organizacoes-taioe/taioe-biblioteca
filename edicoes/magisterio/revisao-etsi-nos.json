@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-etsi-nos",
+ "rotulo": "Etsi nos (Leão XIII, 1882)",
+ "url": "/biblioteca/igreja-catolica/etsi-nos/",
+ "escolhas": [
+  {
+   "id": "res-christiana",
+   "titulo": "«Res christiana»: «causa cristã», «coisa cristã» ou «cristandade»?",
+   "ref": "§ 11: «nada querendo Nós mais do que a salvação da causa cristã»; também §§ 14 e 17 («vexar a causa cristã», «a incolumidade da causa cristã»)",
+   "contexto": "A expressão (*res christiana*, *rei christianae*) volta quatro vezes e é o centro do pedido do Papa: o que está em jogo é a religião e os interesses dos cristãos na sociedade, não só a fé interior. A tabela das CONVENCOES não a fixa (só *christiana respublica*, «república cristã», que ocorre uma vez, no § 1). Hoje no texto: «causa cristã», nas quatro.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«causa cristã», como está",
+     "nota": "Cobre a religião e os seus interesses públicos, é a leitura mais natural em português e distingue a expressão de «república cristã».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«cristandade» (ou «a coisa cristã»)",
+     "nota": "«Cristandade» soa mais corrente, mas fala do conjunto dos povos cristãos, não da causa; «coisa cristã» é mais literal e mais duro em português."
+    }
+   ]
+  },
+  {
+   "id": "sodales",
+   "titulo": "«Sodalium religiosorum collegia»: «comunidades de religiosos», «ordens religiosas» ou «sodais»?",
+   "ref": "§ 2: «Sublata sodalium religiosorum collegia» → «Suprimidas as comunidades de religiosos»",
+   "contexto": "O Papa fala das casas e corporações de religiosos suprimidas pelas leis italianas (1866-1873), com palavra rara (*sodales*, «companheiros, membros de uma confraria»). Nos outros documentos do Magistério usa-se «ordens religiosas» ou «congregações religiosas», termos do direito canônico, que aqui seriam mais precisos do que o latim. Hoje no texto: «comunidades de religiosos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«as comunidades de religiosos», como está",
+     "nota": "Fiel à ideia de *collegia* (corpos de membros) sem dar o termo canônico que o Papa evitou.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«as ordens religiosas»",
+     "nota": "Corrente em português e nos outros documentos; esconde que o Papa não usou *ordines* nem *congregationes*."
+    },
+    {
+     "id": "c",
+     "texto": "«os colégios dos sodais religiosos»",
+     "nota": "Literal; «sodais» é pouco usado e soa arcaico."
+    }
+   ]
+  }
+ ]
+}

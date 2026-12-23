@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-iniquis-afflictisque",
+ "rotulo": "Iniquis afflictisque (Pio XI, 1926)",
+ "url": "/biblioteca/igreja-catolica/iniquis-afflictisque/",
+ "escolhas": [
+  {
+   "id": "capite-deminutae",
+   "titulo": "Como traduzir *veluti capite deminutae*, a Igreja que, separada do Estado, já não tem direitos?",
+   "ref": "«nulla huic iura, veluti capite deminutae, iam constant»",
+   "contexto": "O Papa resume a Constituição de 1917: separadas Igreja e República, a Igreja já não tem direito algum, «como quem sofreu *capitis deminutio*», a perda da condição jurídica do direito romano. A expressão literal («diminuída de cabeça») não diz nada em português. Hoje no site: «como se, por assim dizer, tivesse sido diminuída na sua condição jurídica».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«como se, por assim dizer, tivesse sido diminuída na sua condição jurídica», como está",
+     "nota": "Dá o sentido (perda de personalidade e de direitos) sem inventar um termo, e liga com o que o texto diz depois, que os bispos «carecem de personalidade jurídica».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«como a quem sofreu a *capitis deminutio*»",
+     "nota": "Guarda o termo técnico do direito romano, mas o leitor comum não o entende sem nota."
+    },
+    {
+     "id": "c",
+     "texto": "«como se tivesse sido diminuída de cabeça», à letra",
+     "nota": "Fiel à letra, mas obscuro e quase cômico em português."
+    }
+   ]
+  },
+  {
+   "id": "conselho-publico",
+   "titulo": "Como traduzir *Consilium Publicum* e *Conventus nationis*, os órgãos que o Papa não nomeia pelo nome moderno?",
+   "ref": "«a Consilio Publico legibus ferendis» e «Conventus nationis libellum… reiecit»",
+   "contexto": "O Papa fala da petição dos bispos ao «Conselho Público (que faz as leis)» e da rejeição pela «Assembleia da nação». Trata-se do Congresso mexicano, mas o texto não diz «Congresso» nem «Câmara». Hoje no site: «Conselho Público, que faz as leis» e «Assembleia da nação».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Conselho Público, que faz as leis» e «Assembleia da nação», como está",
+     "nota": "Guarda as palavras do latim, sem dizer o que o texto não diz; o leitor entende que é o legislativo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Congresso» nas duas ocorrências",
+     "nota": "Claro para o leitor, mas troca a expressão do documento pelo nome moderno do órgão e apaga a diferença entre as duas."
+    },
+    {
+     "id": "c",
+     "texto": "«Conselho Público (o Congresso)»",
+     "nota": "Acrescenta uma glosa que o original não tem."
+    }
+   ]
+  }
+ ]
+}

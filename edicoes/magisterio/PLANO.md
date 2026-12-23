@@ -676,6 +676,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quod-ia
 | *Nobilissima Gallorum gens* (a religião na França) | Leão XIII | 1884 | latim | ~1,8 mil | pronto (ASS 16) |
 | *In hac tanta* (12º centenário de São Bonifácio) | Bento XV | 1919 | latim | ~3,4 mil | pronto (AAS 11) |
 
+## Pedidos de 2026-12-23 (contínuo, L16)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-iniquis-afflictisque`, brief em
+`/mnt/arquivos/claude-tmp/mag-cont-L16/`. Último lote da fila; os dois de Sisto IV seguem adiados (sem fonte inteira).
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Iniquis afflictisque* (a perseguição no México) | Pio XI | 1926 | latim | ~3,5 mil | pronto (AAS 18) |
+| *Firmissimam constantiam* (aos bispos do México) | Pio XI | 1937 | latim | ~3,8 mil | pronto (AAS 29) |
+| *Etsi nos* (a situação da Itália) | Leão XIII | 1882 | latim | ~2,8 mil | pronto (ASS 14) |
+| *Quinquagesimo ante anno* (jubileu sacerdotal) | Pio XI | 1929 | latim | ~4,4 mil | pronto (AAS 21) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

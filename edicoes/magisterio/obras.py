@@ -1085,6 +1085,26 @@ DOCS = {
         'Concílio de Vienne', '6 de maio de 1312', 1312, 'latim', 'la',
         'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Clementinae V,5,un., col. 1184',
         None, 'https://archive.org/details/BD1141952'),
+    'constanca-sessao-13': ('Concílio de Constança', 'Cum in nonnullis: a comunhão sob uma só espécie',
+        'Decreto', 'Concílio de Constança', '15 de junho de 1415', 1415, 'latim', 'la',
+        'Mansi, t. 27 (Veneza, 1784), col. 727-728', None,
+        'https://archive.org/details/sacrorumconcilio0027joan'),
+    'quilibet-tyrannus': ('Concílio de Constança', 'Quilibet tyrannus: a condenação do tiranicídio',
+        'Decreto', 'Concílio de Constança', '6 de julho de 1415', 1415, 'latim', 'la',
+        'Mansi, t. 27 (Veneza, 1784), col. 765-766', None,
+        'https://archive.org/details/sacrorumconcilio0027joan'),
+    'inter-multiplices-1515': ('Inter multiplices', 'Sobre os montes de piedade: o empréstimo aos pobres com módica indenização é lícito',
+        'Constituição', 'Concílio de Latrão V', '4 de maio de 1515', 1515, 'latim', 'la',
+        'Sacrorum conciliorum collectio, t. 32 (Paris, 1901), Latrão V, sessão 10, col. 905-907', None,
+        'https://archive.org/details/sacrorumconcilio0032joan'),
+    'in-eam-pro-nostro': ('In eam pro nostro', 'Sobre os câmbios: os câmbios secos e as práticas que encobrem a usura',
+        'Constituição', 'Pio V', '28 de janeiro de 1571', 1571, 'latim', 'la',
+        'Bullarum privilegiorum… collectio (Cocquelines), t. IV, parte 3 (Roma, 1746), const. CLXII, p. 145-146', None,
+        'https://archive.org/details/A210083'),
+    'gaudemus-in-domino': ('Gaudemus in Domino', 'Sobre o matrimônio dos infiéis que se convertem',
+        'Carta decretal', 'Inocêncio III', '1201', 1201, 'latim', 'la',
+        'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Decretales Gregorii IX, X 4.19.8, col. 723-724',
+        None, 'https://archive.org/details/BD1141952'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -1160,6 +1180,8 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'licet-ea-quae': 'Licet ea quae de nostro mandato',
     'inter-multiplices-1690': 'Inter Multiplices',
     'etsi-fraternitatis': 'Etsi Fraternitatis',
+    'constanca-sessao-13': 'Concilium Constantiense, sessio XIII: decretum Cum in nonnullis',
+    'quilibet-tyrannus': 'Concilium Constantiense, sessio XV: condemnatio illius propositionis, Quilibet tyrannus',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
@@ -1187,6 +1209,8 @@ DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolo
     'comissao-biblica-1911': 'São Pio X, 1911',
     'comissao-biblica-1912': 'São Pio X, 1912',
     'mirabilis-illa-constantia': 'Episcopado alemão, janeiro e fevereiro de 1875; Pio IX, 2 de março de 1875',
+    'constanca-sessao-13': 'Concílio de Constança, sessão XIII (15 de junho de 1415)',
+    'quilibet-tyrannus': 'Concílio de Constança, sessão XV (6 de julho de 1415)',
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego', 'fr': 'francês'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -2638,6 +2662,48 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
         [{'nome': 'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881; reimpressão de Graz, 1955), '
                   'Clementinae V,5,un., col. 1184',
           'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'}]),
+    'constanca-sessao-13': (
+        'O texto de base é o latim da coleção de Mansi (t. 27, Veneza, 1784, col. 727-728), transcrito das imagens '
+        'do volume e conferido com Labbe e Cossart (t. 12, Paris, 1671); o site da Santa Sé não tem o texto. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 27 (Veneza, 1784), col. 727-728',
+          'url': 'https://archive.org/details/sacrorumconcilio0027joan', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Labbe e Cossart, Sacrosancta concilia, t. 12 (Paris, 1671)',
+          'url': 'https://archive.org/details/gri_33125010890453', 'nota': 'usado na conferência'}]),
+    'quilibet-tyrannus': (
+        'O texto de base é o latim da coleção de Mansi (t. 27, Veneza, 1784, col. 765-766), transcrito da imagem '
+        'da página e conferido com Labbe e Cossart (t. 12, Paris, 1671); o site da Santa Sé não tem o texto. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 27 (Veneza, 1784), col. 765-766',
+          'url': 'https://archive.org/details/sacrorumconcilio0027joan', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Labbe e Cossart, Sacrosancta concilia, t. 12 (Paris, 1671)',
+          'url': 'https://archive.org/details/gri_33125010890453', 'nota': 'usado na conferência'}]),
+    'inter-multiplices-1515': (
+        'O texto de base é o latim da bula de Leão X lida na sessão 10 do Concílio de Latrão V, tal como a '
+        'imprime a _Sacrorum conciliorum nova et amplissima collectio_ (t. 32, Paris, Welter, 1901, continuação da '
+        'coleção de Mansi, col. 905-907), transcrito das imagens das páginas (o site da Santa Sé não tem o texto) '
+        'e conferido com o _Bullarium_ de Cocquelines (t. III, parte 3, Roma, 1743, Leão X, const. XII). ',
+        [{'nome': 'Sacrorum conciliorum collectio, t. 32 (Paris, 1901), col. 905-907',
+          'url': 'https://archive.org/details/sacrorumconcilio0032joan', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarum privilegiorum ac diplomatum Romanorum Pontificum amplissima collectio, t. III, parte 3 (Roma, 1743), Leão X, const. XII',
+          'url': 'https://archive.org/details/bub_gb_ToYm2SO0V9kC', 'nota': 'usado na conferência'}]),
+    'in-eam-pro-nostro': (
+        'O texto de base é o latim da constituição de São Pio V tal como a imprime o _Bullarum privilegiorum ac '
+        'diplomatum Romanorum Pontificum amplissima collectio_ de Cocquelines (t. IV, parte 3, Roma, 1746, const. '
+        'CLXII, p. 145-146), transcrito das imagens das páginas (o site da Santa Sé não tem o texto) e conferido '
+        'com o _Bullarium_ da edição de Turim (t. VII, 1862, const. CLXXXI). ',
+        [{'nome': 'Bullarum privilegiorum… collectio (Cocquelines), t. IV, parte 3 (Roma, 1746), const. CLXII, p. 145-146',
+          'url': 'https://archive.org/details/A210083', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarum diplomatum et privilegiorum… Taurinensis editio, t. VII (Turim, 1862), const. CLXXXI',
+          'url': 'https://archive.org/details/bullarumdiplomat0007vari_t2g0', 'nota': 'usado na conferência'}]),
+    'gaudemus-in-domino': (
+        'O texto de base é o latim da decretal como está nas _Decretais_ de Gregório IX (X 4.19.8), na edição de '
+        'Emil Friedberg (_Corpus iuris canonici_, parte II, Leipzig, 1881, col. 723-724), transcrito das imagens '
+        'do volume (o site da Santa Sé não tem o texto) e conferido com o texto da _Compilatio tertia_ na '
+        '_Patrologia Latina_ de Migne (vol. 216, col. 1269-1272). ',
+        [{'nome': 'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881; reimpressão de Graz, 1955), '
+                  'X 4.19.8, col. 723-724',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Patrologia Latina, vol. 216 (Paris, 1855), col. 1269-1272 (Compilatio tertia, 4.14.2)',
+          'url': 'https://archive.org/details/patrologiaecursu0216mign', 'nota': 'a edição usada na conferência'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -3062,6 +3128,14 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                          'margem. Nas edições o texto corre de um fôlego só: os parágrafos são nossos.',
     'ex-gravi-ad-nos': 'O decreto não é numerado, mas o impresso marca dois parágrafos finais («§ 1» e «§ 2»), '
                         'pelos quais se cita; ficaram no texto, e por isso não há marca à margem.',
+    'constanca-sessao-13': 'O decreto não tem parágrafos numerados, e por isso não há marca à margem. O título da segunda '
+                           'parte é a rubrica de Mansi.',
+    'quilibet-tyrannus': 'O decreto não tem parágrafos numerados, e por isso não há marca à margem.',
+    'inter-multiplices-1515': 'O documento não é numerado, e o site do Vaticano não o tem em outra língua; por isso não há marca à margem.',
+    'in-eam-pro-nostro': 'A constituição não é numerada à margem, mas o impresso marca os seus cinco parágrafos («§ 1» a «§ 5»), '
+                         'pelos quais se cita; ficaram no texto, e por isso não há marca à margem.',
+    'gaudemus-in-domino': 'A decretal não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca '
+                           'à margem. Nas edições o texto corre num parágrafo só: os parágrafos são nossos.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -4626,6 +4700,36 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                         'exigir usuras e impediam a sua devolução, e excomunga os oficiais que os fizerem, '
                         'escreverem ou aplicarem; manda exibir os livros de contas dos usurários; e decreta '
                         'que seja punido como herege quem afirmar pertinazmente que exercer usuras não é pecado.',
+    'constanca-sessao-13': 'Decreto da sessão XIII do Concílio de Constança, de 15 de junho de 1415, contra os que '
+                           'afirmavam que o povo leigo devia comungar sob as duas espécies, de pão e de vinho. O Concílio '
+                           'declara que, embora Cristo tenha instituído e ministrado o sacramento sob as duas espécies, o '
+                           'costume aprovado da Igreja, de dar aos leigos só a espécie do pão, tem valor de lei e não pode '
+                           'ser mudado sem a autoridade da Igreja, pois o Corpo e o Sangue de Cristo estão inteiros sob '
+                           'cada espécie; manda punir como hereges os que ensinarem o contrário.',
+    'quilibet-tyrannus': 'Decreto da sessão XV do Concílio de Constança, de 6 de julho de 1415, que condena a proposição '
+                         '«Qualquer tirano pode e deve ser morto», sustentada pelo teólogo Jean Petit para justificar o '
+                         'assassinato do duque de Orléans. O Concílio declara a doutrina errônea na fé e nos costumes, '
+                         'reprova-a como herética e escandalosa e manda punir como hereges os que a afirmarem com pertinácia.',
+    'inter-multiplices-1515': 'Bula de Leão X, lida e aprovada na décima sessão do Concílio de Latrão V, em 4 de maio de 1515. '
+                              'Diante da controvérsia entre mestres e doutores sobre se os montes de piedade, que emprestam aos '
+                              'pobres e recebem só o necessário para as despesas dos seus ministros, são usurários, o concílio declara e '
+                              'define que não o são e que é meritório louvá-los e pregá-los, embora fosse mais perfeito que fossem '
+                              'inteiramente gratuitos; proíbe pregar ou discutir contra essa declaração, sob excomunhão _latae sententiae_.',
+    'in-eam-pro-nostro': 'Constituição de São Pio V, de 28 de janeiro de 1571, sobre os câmbios. O Papa lembra que o uso '
+                         'legítimo do câmbio, nascido da necessidade e da utilidade pública, é pervertido para encobrir a '
+                         'usura; condena os câmbios chamados secos, em que a letra nunca chega ao seu destino, e as '
+                         'práticas que lhes são semelhantes, declara usurário o adiamento do pagamento por lucro e proíbe '
+                         'estipular interesse certo e determinado; fixa as feiras e os prazos dos câmbios reais e sujeita os '
+                         'infratores às penas dos cânones contra os usurários e contra os monopólios.',
+    'gaudemus-in-domino': 'Carta decretal de Inocêncio III ao bispo de Tiberíades, de 1201, conhecida pelas palavras '
+                           '«Gaudemus in Domino»: «alegramo-nos no Senhor». Respondendo a um bispo dos Estados '
+                           'latinos do Oriente, diante de muitos pagãos que se convertiam, o Papa ensina que o '
+                           'matrimônio existe também entre infiéis e que o batismo não o dissolve; que os convertidos '
+                           'unidos em graus de parentesco só proibidos pela lei canônica podem permanecer unidos; que '
+                           'os pagãos não podem conservar várias mulheres, porque a pluralidade de mulheres '
+                           'nunca foi lícita senão por revelação divina, como a dos patriarcas; e que o repúdio feito segundo o rito pagão '
+                           'não permite tomar outra enquanto a repudiada vive, salvo se ela recusar coabitar com ele '
+                           'ou o fizer em ofensa ao Criador. Entrou nas _Decretais_ de Gregório IX (X 4.19.8).',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -4633,7 +4737,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -5711,6 +5815,14 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ex-gravi-ad-nos': 'Friedberg imprime o texto da edição romana do _Corpus_ e, em um lugar, uma lição sua '
                         '(_ad solvendas eas_, onde os manuscritos dão _ad solvendum … easdem_); ficou como no '
                         'impresso, sem mudança de sentido.',
+    'inter-multiplices-1515': 'Nenhum erro de impressão pediu correção; a grafia é a da edição (com _j_, _ae_ e _et_ no lugar de «&»), '
+                              'e a lição _ne praefati montes_ do segundo parágrafo, igual em Mansi e em Cocquelines, ficou como está.',
+    'in-eam-pro-nostro': 'Dois erros de impressão foram corrigidos: o segundo parágrafo, que Cocquelines numera «§ 3» por '
+                         'engano, é o «§ 2»; e _sine alio nomine_ por _sive alio nomine_ (§ 2), como no _Bullarium_ de Turim.',
+    'gaudemus-in-domino': 'Duas correções no texto de Friedberg: a rubrica «Idem Tiberiadensi Episcopis» está no plural '
+                           'por erro de impressão (lemos «Episcopo»), e o «Nec ulli» que abre a oração com «quod» '
+                           'está com maiúscula (lemos «nec ulli»); nenhuma muda o sentido. O trecho «Ceterum etc.» '
+                           'é abreviação das próprias _Decretais_ e ficou como está.',
 }
 
 
@@ -5941,6 +6053,11 @@ FACSIMILE = {
     'licet-iuxta-doctrinam': 'https://archive.org/details/annalesecclesias24barouoft',
     'antiquorum-habet': 'https://archive.org/details/BD1141952',
     'ex-gravi-ad-nos': 'https://archive.org/details/BD1141952',
+    'constanca-sessao-13': 'https://archive.org/details/sacrorumconcilio0027joan',
+    'quilibet-tyrannus': 'https://archive.org/details/sacrorumconcilio0027joan',
+    'inter-multiplices-1515': 'https://archive.org/details/sacrorumconcilio0032joan',
+    'in-eam-pro-nostro': 'https://archive.org/details/A210083',
+    'gaudemus-in-domino': 'https://archive.org/details/BD1141952',
 }
 
 

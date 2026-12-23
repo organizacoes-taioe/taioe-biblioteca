@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-gaudemus-in-domino",
+ "rotulo": "Inocêncio III, Gaudemus in Domino (1201)",
+ "url": "/biblioteca/igreja-catolica/gaudemus-in-domino/",
+ "escolhas": [
+  {
+   "id": "sacramentum",
+   "titulo": "«sacramentum coniugii apud fideles et infideles exsistat»: «sacramento» do matrimônio entre infiéis, ou outra palavra?",
+   "ref": "§ 2: «como o sacramento do matrimônio existe entre fiéis e infiéis»",
+   "contexto": "A decretal usa «sacramentum» para o matrimônio dos próprios pagãos, e dele tira que o batismo não o dissolve («per sacramentum baptismi non solvantur coniugia»). Os pagãos não têm o sacramento da Nova Lei; aqui a palavra diz o vínculo sagrado, que existe por criação em todo casamento legítimo (Mt 19; 1 Cor 7). Hoje no texto: «sacramento do matrimônio», palavra por palavra, sem nota, como em outros documentos do Magistério.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sacramento do matrimônio», como está",
+     "nota": "Fiel ao latim e ao uso da época; o leitor entende «sacramento» no sentido antigo de vínculo sagrado.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o vínculo sagrado do matrimônio»",
+     "nota": "Evita que se leia «sacramento» como o da Nova Lei entre pagãos, mas perde o termo-chave do latim."
+    }
+   ]
+  },
+  {
+   "id": "fas",
+   "titulo": "«nisi cui fuit divina revelatione concessum, quae mos quandoque, interdum etiam fas censetur»: a que se refere «quae»?",
+   "ref": "§ 5: «a não ser àquele a quem foi concedido por revelação divina, que ora se tem por costume, ora até por lei»",
+   "contexto": "O latim é elíptico: «quae» pode retomar a revelação divina (que ora vale como costume, ora até como lei) ou o que foi concedido, isto é, a permissão de ter várias mulheres (que ora se tem por costume, ora até por lei). A gramática pende para a revelação (o antecedente mais próximo), e o Magistério temático lê assim. Hoje no texto: a revelação, e «fas» vertido por «lei».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«revelação divina, que ora se tem por costume, ora até por lei», como está",
+     "nota": "Segue o antecedente gramatical e o Magistério temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o que foi concedido, e que ora se tem por costume, ora até por lei»",
+     "nota": "Faz do objeto da concessão (várias mulheres) o que passa por costume e por lei; sentido plausível, mas pede acrescentar palavras ao latim."
+    }
+   ]
+  }
+ ]
+}

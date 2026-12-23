@@ -543,6 +543,19 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-sub-cat
 | *Antiquorum habet* (1º jubileu) | Bonifácio VIII | 1300 | latim | ~0,4 mil | pronto (Friedberg II, *Extrav. comm.* V,9,1) |
 | *Ex gravi ad nos* (usura) | Concílio de Vienne | 1312 | latim | ~0,5 mil | pronto (Friedberg II, *Clem.* V,5,un.) |
 
+## Pedidos de 2026-12-23 (contínuo, L6)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-constanca-sessao-13`, brief em
+`/mnt/arquivos/claude-tmp/mag-cont-L6/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Cum in nonnullis* (sessão 13, comunhão sob uma só espécie) | Concílio de Constança | 1415 | latim | ~0,6 mil | pronto (Mansi 27) |
+| *Quilibet tyrannus* (sessão 15, tiranicídio) | Concílio de Constança | 1415 | latim | ~0,2 mil | pronto (Mansi 27) |
+| *Inter multiplices* (sessão 10, montes de piedade) | Concílio de Latrão V | 1515 | latim | ~1,1 mil | pronto (Mansi 32); *ne praefati montes* mantido |
+| *In eam pro nostro* (câmbios) | São Pio V | 1571 | latim | ~0,7 mil | pronto (Cocquelines IV/3); *sive* por *sine*, como no *Bullarium* de Turim |
+| *Gaudemus in Domino* (matrimônio dos infiéis convertidos) | Inocêncio III | 1201 | latim | ~0,8 mil | pronto (Friedberg II, X 4.19.8) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

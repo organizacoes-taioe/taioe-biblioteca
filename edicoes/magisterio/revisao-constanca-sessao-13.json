@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-constanca-sessao-13",
+ "rotulo": "Concílio de Constança, sessão XIII: a comunhão sob uma só espécie (1415)",
+ "url": "/biblioteca/igreja-catolica/constanca-sessao-13/",
+ "escolhas": [
+  {
+   "id": "conficere",
+   "titulo": "«Non debet confici post coenam»: «consagrado» ou «celebrado»?",
+   "ref": "«tal sacramento não deve ser consagrado depois da ceia, nem ser recebido pelos fiéis que não estejam em jejum»; e adiante, «pelos que o consagram sob as duas»",
+   "contexto": "O verbo latino é «conficere» (fazer o sacramento), que o decreto usa para o ato do sacerdote, tanto da matéria (pão e vinho) como do rito inteiro. Hoje no texto: «consagrar», o termo corrente em português para o que o sacerdote faz com o pão e o vinho.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«consagrar», como está",
+     "nota": "Claro para o leitor e coerente com o contexto (o sacerdote que «consagra» sob as duas espécies).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«celebrar» (ou «realizar»)",
+     "nota": "Mais amplo, cobre o rito inteiro, mas apaga a ideia de «fazer» o sacramento que o latim carrega."
+    }
+   ]
+  },
+  {
+   "id": "arcendi",
+   "titulo": "«Tanquam haeretici arcendi sunt»: afastados, reprimidos ou excluídos da comunhão?",
+   "ref": "«os que afirmam com pertinácia o contrário do que foi dito devem ser afastados como hereges e gravemente punidos»",
+   "contexto": "O verbo latino é «arcere» (manter longe, conter, repelir). O decreto não diz de quê nem de onde os pertinazes são mantidos longe: da comunidade e dos sacramentos, ou apenas «contidos» pela repressão que a frase seguinte detalha («graviter puniendi»). Hoje no texto: «afastados», que guarda a ambiguidade do latim.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«afastados como hereges», como está",
+     "nota": "Mantém a imprecisão do latim, sem dizer de onde são afastados.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«reprimidos como hereges»",
+     "nota": "Lê «arcere» como conter pela força; combina com «gravemente punidos», mas dá a «arcendi» um sentido que o latim não fixa."
+    },
+    {
+     "id": "c",
+     "texto": "«excluídos da comunidade dos fiéis como hereges»",
+     "nota": "Lê o verbo como exclusão eclesial; é explicação a mais, que o texto não traz."
+    }
+   ]
+  }
+ ]
+}

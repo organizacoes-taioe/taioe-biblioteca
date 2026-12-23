@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-mirabilis-illa-constantia",
+ "rotulo": "Pio IX, Mirabilis illa constantia (1875), com a declaração dos bispos alemães",
+ "url": "/biblioteca/igreja-catolica/mirabilis-illa-constantia/",
+ "escolhas": [
+  {
+   "id": "landesbischoeflich",
+   "titulo": "Despacho de Bismarck: «a Gewalt der landesbischöflichen» é o poder «do bispo do lugar» ou «dos bispos do país»?",
+   "ref": "Declaração, a primeira citação do despacho: «Por estas decisões, o Papa ficou em condições de tomar nas mãos, em cada diocese, os direitos episcopais e de pôr o poder papal no lugar do poder do bispo do lugar.»",
+   "contexto": "O alemão diz *der landesbischöflichen* (sem substantivo). *Landesbischof* pode ser o bispo da diocese ou do território, e a frase do despacho fala do poder do bispo «em cada diocese», o que favorece «do bispo do lugar», como traz o Magistério temático. A outra leitura, «dos bispos do país», faz o despacho opor o Papa ao episcopado nacional como corpo. Hoje no texto: «do bispo do lugar».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«do bispo do lugar», como está",
+     "nota": "Lê a frase no seu contexto («em cada diocese») e concorda com o Magistério temático; a resposta da declaração (o Papa não é bispo de Colônia nem de Breslávia) é sobre o bispo de cada diocese.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«dos bispos do país»",
+     "nota": "Mais literal quanto ao prefixo *Landes-*, mas põe no despacho uma oposição entre o Papa e o episcopado nacional que a frase não traz."
+    }
+   ]
+  },
+  {
+   "id": "sinn-der-vollmacht",
+   "titulo": "Declaração: «potestas suprema, ordinaria et immediata» fica no latim ou passa ao português?",
+   "ref": "Declaração, sobre o poder do Papa segundo o Vaticano I: «o poder de jurisdição eclesiástica do Papa é, sem dúvida, uma _potestas suprema, ordinaria et immediata_, um poder de ofício supremo […]».",
+   "contexto": "O alemão traz a fórmula de *Pastor aeternus* em latim, em meio ao texto alemão, e a explica em seguida («oberste Amtsgewalt […] direct erstreckende»). Outros documentos do site traduzem a fórmula («poder supremo, ordinário e imediato»). Hoje no texto: a fórmula no latim, em itálico, como no impresso, seguida da explicação.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Latim em itálico, como no impresso",
+     "nota": "Fiel ao documento, que cita o Concílio no latim técnico e o explica logo depois; o leitor vê a fórmula exata do Vaticano I.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«poder supremo, ordinário e imediato»",
+     "nota": "Português corrido e uniforme com os outros documentos, mas some a marca de citação literal do Concílio."
+    }
+   ]
+  }
+ ]
+}

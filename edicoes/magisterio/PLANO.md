@@ -517,6 +517,19 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-cum-ad-
 | *Deessemus nobis* | Pio VI | 1788 | latim | ~4,5 mil | pronto (Roskovány, conferido com Migne); «Alexandre II» como impresso (decisão); «Heina» não identificada |
 | *Etsi fraternitatis* | Pio VII | 1803 | latim | ~1,7 mil | pronto (Roskovány, *De matrimoniis mixtis*) |
 
+## Pedidos de 2026-12-23 (contínuo, L4)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-singulari-nobis`, brief em
+`/mnt/arquivos/claude-tmp/mag-cont-L4/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Singulari nobis* (cardeal de York) | Bento XIV | 1749 | latim | ~2,8 mil | pronto (*Opera omnia* 17, Prato 1846); documento inteiro (o DH só traz §§ 12–16) |
+| *Acerbissimum vobiscum* (alocução, Colômbia) | Pio IX | 1852 | latim | ~2,8 mil | pronto (*Acta… Syllabus*, Roma 1865); «Monsquera» emendado em Mosquera |
+| *Mirabilis illa constantia* e declaração dos bispos alemães | Pio IX | 1875 | alemão e latim | ~2,3 mil | pronto (*Archiv für kath. Kirchenrecht* 33); data 2 de março, como impresso (o DH dá 4); meta em alemão |
+| *Ab Aegyptiis argentea* | Gregório IX | 1228 | latim | ~0,9 mil | pronto (*Chartularium Univ. Paris.* I, n. 59); *contenti* confirmado em Bulaeus |
+| *Transiturus de hoc mundo* | Urbano IV | 1264 | latim | ~1,6 mil | pronto (*Bullarium Taurinense* 3, com cinco lições de Friedberg, Clementinas); parágrafos nossos |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

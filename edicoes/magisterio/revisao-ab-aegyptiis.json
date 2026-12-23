@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ab-aegyptiis",
+ "rotulo": "Ab Aegyptiis argentea (Gregório IX, 1228)",
+ "url": "/biblioteca/igreja-catolica/ab-aegyptiis/",
+ "escolhas": [
+  {
+   "id": "sed-theologi",
+   "titulo": "«Para que pareçam não teodidatas, mas teólogos, ou antes teofantes»: «mas» (sed) ou «isto é» (seu)?",
+   "ref": "4º parágrafo (Sane tacti), perto do fim da primeira frase",
+   "contexto": "O *Chartularium Universitatis Parisiensis*, que dá o registro da carta, imprime *ut sic videantur non theodocti, sed theologi, set potius theophanti*. Raynaldus (*Annales*, 1228) e Bulaeus (*Historia Universitatis Parisiensis*, III, p. 129-130, que também vem do registro) têm *theodacti, seu theologi, sed potius theophanti*. Com *sed*, o Papa opõe os «teodidatas» (instruídos por Deus) aos que parecem só «teólogos», e logo corrige: ou antes «teofantes»; com *seu*, «teólogos» é a explicação grega de «teodidatas», e só «teofantes» é a censura. O *Magistério temático* leu «isto é, teólogos» (a leitura de Raynaldus). Hoje no texto: «de modo que pareçam não teodidatas, mas teólogos, ou antes teofantes».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«não teodidatas, mas teólogos, ou antes teofantes», como está (o registro, pelo Chartularium)",
+     "nota": "É a lição do editor que viu o registro; «teólogos» passa a ser, ele mesmo, um degrau da queda. Muda o *Magistério temático*. Contra ela, dois impressos antigos (Bulaeus e Raynaldus) concordam em *seu*, e a frase fica mais lisa com ele; o Chartularium não anota variante aqui.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«não teodidatas, isto é, teólogos, mas antes teofantes», como em Raynaldus",
+     "nota": "Mais simples e é o que o *Magistério temático* já tem; mas depende de uma lição que não é a do registro e que pode ser leitura corrigida por Raynaldus."
+    }
+   ]
+  },
+  {
+   "id": "experimentum",
+   "titulo": "«Não tem mérito a fé a que a razão humana oferece a prova»: *experimentum* é «prova» ou «experiência»?",
+   "ref": "6º parágrafo (Digam-no esses presunçosos…), no meio",
+   "contexto": "O Papa escreve *fides non habet meritum, cui humana ratio prebet experimentum* (a frase é de Gregório Magno, *Hom. in Evang.* 26). *Experimentum* é o que se faz para ver ou provar: a razão demonstra, ou a razão faz sentir e verificar. Hoje no texto: «não tem mérito a fé a que a razão humana oferece a prova».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a fé a que a razão humana oferece a prova», como está",
+     "nota": "Lê *experimentum* como verificação racional (o sentido da frase de Gregório, que fala de fé provada pela razão); é a leitura mais comum.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a fé a que a razão humana oferece a experiência»",
+     "nota": "Mais literal, mas em português «experiência» sugere vivência, e não demonstração."
+    }
+   ]
+  }
+ ]
+}

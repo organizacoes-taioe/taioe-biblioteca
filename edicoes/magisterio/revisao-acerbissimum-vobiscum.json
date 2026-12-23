@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-acerbissimum-vobiscum",
+ "rotulo": "Acerbissimum vobiscum (Pio IX, 1852)",
+ "url": "/biblioteca/igreja-catolica/acerbissimum-vobiscum/",
+ "escolhas": [
+  {
+   "id": "census",
+   "titulo": "*Census solvendi*: «censos» ou «rendas»/«foros»?",
+   "ref": "«…data est facultas se liberandi ab onere solvendi census, qui potissimam ecclesiasticorum reddituum partem constituunt, soluta dimidia pretii parte Gubernio…»",
+   "contexto": "*Census* aqui é o gravame perpétuo sobre bens (o *censo* do direito antigo, muito comum na América espanhola): quem o devia podia libertar-se pagando só metade do valor, e ao Governo, não à Igreja. Era a parte principal das rendas eclesiásticas. Hoje no texto: «a faculdade de se libertarem do encargo de pagar os censos, que constituem a parte principal das rendas eclesiásticas, pagando ao Governo metade do preço».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«censos», como está",
+     "nota": "É o termo próprio do direito (o *censo* enfitêutico ou consignativo), que a história do período usa; o contexto (resgate por metade do preço) o explica.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«rendas» ou «foros»",
+     "nota": "Mais claro para o leitor de hoje, mas «rendas» já traduz *reditus* na mesma frase, e «foros» seria outro instituto (o foro enfitêutico)."
+    }
+   ]
+  },
+  {
+   "id": "concursus",
+   "titulo": "Os *experimenta* e o *concursus* das paróquias: «exames»/«concurso», ou um só termo?",
+   "ref": "«…ut sexto quoque mense habeantur experimenta ad eorum periclitandam doctrinam, qui vacantibus parochialibus Ecclesiis sunt praeficiendi…»; «…de illius Archidioecesis Paroeciis concursus contra Canonicas Sanctiones indixit»",
+   "contexto": "O texto fala do mesmo costume (a prova de doutrina dos candidatos às paróquias vagas, como o concurso do direito canônico: a *concursus* de Trento) com duas palavras, *experimenta* e *concursus*; o Governo o impõe de seis em seis meses, contra os cânones, e o Vigário Capitular de Antioquia o convoca em território alheio. Hoje no texto: «exames para provar a doutrina» e, depois, «concursos», e na intimação posterior «concurso das paróquias».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«exames» para *experimenta* e «concurso» para *concursus*, como está",
+     "nota": "Guarda as duas palavras do latim; «concurso paroquial» é o termo próprio do direito canônico, e «exame» diz o que se faz neles.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«concurso» nos dois casos",
+     "nota": "Um só termo, mais simples, mas perde o *experimenta ad doctrinam periclitandam* (a prova da doutrina) e fica opaco para o leitor leigo."
+    }
+   ]
+  }
+ ]
+}

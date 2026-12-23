@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-si-instituta",
+ "rotulo": "Si Instituta Ecclesiastica (Santo Inocêncio I, 416)",
+ "url": "/biblioteca/igreja-catolica/si-instituta/",
+ "escolhas": [
+  {
+   "id": "per-paroecias",
+   "titulo": "§ 8: *per paroecias* são «as paróquias» ou «as dioceses» (as igrejas de fora da cidade)?",
+   "ref": "§ 8: «Quod per paroecias fieri debere non puto; quia nec longe portanda sunt sacramenta»",
+   "contexto": "Inocêncio explica que o fermento é enviado às igrejas titulares da cidade, por acólitos, e que fora da cidade não se deve fazer o mesmo. Em 416 *paroecia* (do grego *paroikía*) ainda designa a circunscrição de um bispo, a «diocese», e só mais tarde a paróquia no sentido atual; as CONVENCOES vertem *παροικία* por «diocese». Aqui o contraste é entre a cidade de Roma e o território fora dela, onde os presbíteros têm o direito de «preparar» o sacramento por si. Hoje no texto: «pelas paróquias».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«pelas paróquias», como está",
+     "nota": "Forma corrente nas traduções; o leitor entende as igrejas de fora da cidade, sem anacronismo grave.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«pelas dioceses»",
+     "nota": "Mais fiel ao uso do séc. V e à tabela das CONVENCOES, mas soa estranho: o fermento iria de um bispo a outros."
+    }
+   ]
+  },
+  {
+   "id": "genus-sacramenti",
+   "titulo": "§ 11: os penitentes não podem ser ungidos porque a unção «é uma espécie de sacramento» ou «um gênero de sacramento»?",
+   "ref": "§ 11: «Nam poenitentibus istud infundi non potest, quia genus est sacramenti»",
+   "contexto": "*Genus* é aqui o «tipo» ou «espécie» de sacramento, e o argumento é que não se pode dar uma só dessas espécies a quem se negam as outras. O *Magistério temático* traduz «gênero de sacramento», que soa a classificação técnica da teologia posterior. Um manuscrito de Colbert tem *sacramentorum* e o de Corbie *sacratorum*, lições que Coustant julga viciosas. Hoje no texto: «uma espécie de sacramento».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«uma espécie de sacramento», como está",
+     "nota": "Diz o que o argumento pede, sem sugerir a divisão em gêneros e espécies dos escolásticos.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«um gênero de sacramento», como o Magistério temático",
+     "nota": "Uniformiza com o outro projeto, mas pode soar a categoria técnica que o Papa de 416 não tinha."
+    }
+   ]
+  }
+ ]
+}

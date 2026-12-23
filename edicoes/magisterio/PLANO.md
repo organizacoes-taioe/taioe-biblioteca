@@ -622,6 +622,20 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-ut-nobi
 | *Regressus ad nos* (a Nicetas de Aquileia) | São Leão Magno | 458 | latim | ~0,9 mil | pronto (PL 54, ep. 159) |
 | *Magna indignatione* (aos bispos da Campânia, Sâmnio e Piceno) | São Leão Magno | 459 | latim | ~0,5 mil | pronto (PL 54, ep. 168) |
 
+## Pedidos de 2026-12-23 (contínuo, L12)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-si-instituta`, brief em
+`/mnt/arquivos/claude-tmp/mag-cont-L12/`. Inocêncio I e Sirício pelo Coustant (Migne PL 20 e 13; a *Directa* e a
+*Optarem* conferidas com Mansi III); a carta a Juliano de Cós pelos Ballerini (PL 54).
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Si instituta ecclesiastica* (a Decêncio de Gubbio) | Santo Inocêncio I | 416 | latim | ~1,7 mil | pronto (PL 20, ep. 25) |
+| *Inter ceteras Ecclesiae Romanae* (ao Concílio de Milevi) | Santo Inocêncio I | 417 | latim | ~1,4 mil | pronto (PL 20, ep. 30) |
+| *Directa ad decessorem* (a Himério de Tarragona) | São Sirício | 385 | latim | ~2,8 mil | pronto (PL 13, ep. 1) |
+| *Optarem semper* (contra Joviniano) | São Sirício | c. 390 | latim | ~0,7 mil | pronto (PL 13, ep. 7) |
+| *Licet per nostros* (a Juliano de Cós) | São Leão Magno | 449 | latim | ~1,3 mil | pronto (PL 54, ep. 35) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

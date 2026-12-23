@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-deessemus-nobis",
+ "rotulo": "Deessemus nobis (Pio VI ao bispo de Mottola, 1788)",
+ "url": "/biblioteca/igreja-catolica/deessemus-nobis/",
+ "escolhas": [
+  {
+   "id": "irrita-inanis",
+   "titulo": "*Irrita atque inanis*: «írrita e vã» ou «nula e sem efeito»?",
+   "ref": "«Tua itaque isthaec sententia… multis de causis irrita est, atque inanis»; «irritam inanemque fuisse sententiam»; «actus per te gesti non sint inanes atque irriti»",
+   "contexto": "É o par com que o Papa qualifica, quatro vezes, a sentença do bispo; o argumento é de direito canônico (sentença de juiz sem jurisdição, nula de pleno direito). *Irritus* é o termo técnico (de *in-ratus*, «sem ratificação»), que o português do direito canônico conservou como «írrito»; *inanis* é «vão, sem conteúdo». Hoje no texto: «írrita e vã», com «nulidade» para *nullitas*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«írrita e vã», como está",
+     "nota": "Guarda o par latino com palavras do vocabulário canônico e do português culto; «írrito» soa solene, como o documento.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«nula e sem efeito»",
+     "nota": "É o que o leitor de hoje entende de imediato, mas repete «nula» e «nulidade» (que já traduzem *nullitas*), e perde a diferença entre as duas palavras."
+    }
+   ]
+  },
+  {
+   "id": "alexandre-ii",
+   "titulo": "Tomás de Cantuária pediu a absolvição a «Alexandre II» (como impresso) ou a Alexandre III?",
+   "ref": "«ut quemadmodum illam petiit ab Alexandro 2. S. Thomas Cantuariensis»",
+   "contexto": "Os dois impressos que lemos (Roskovány e Migne, nas imagens) dão «Alexandro 2.»/«II»; mas o papa do tempo de Tomás Becket e do rei Henrique II (as Constituições de Clarendon, 1164) foi Alexandre III (1159-1181); Alexandre II reinou de 1061 a 1073. Não há outro testemunho do texto latino. A regra das convenções é corrigir só o erro evidente do impresso; este pode vir do próprio texto pontifício. Hoje no texto: «Alexandre II», como impresso, com a nota.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Alexandre II», como está",
+     "nota": "Segue o impresso em dois testemunhos; a nota e a página «Sobre» avisam do engano histórico, sem tocar no texto do Papa.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Corrigir para «Alexandre III»",
+     "nota": "Dá a verdade histórica, mas altera, na tradução, o que dizem os dois impressos, sem poder conferir com a minuta original."
+    }
+   ]
+  }
+ ]
+}

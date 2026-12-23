@@ -504,6 +504,19 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-salvato
 | *Regimini universalis* (censo) | Calisto III | 1455 | latim | ~0,9 mil | pronto (Friedberg, *Corpus Iuris Canonici* 2, 1881); inscrição emendada (Numburgensis) |
 | *Salvator noster* e *Romani Pontificis provida* | Sisto IV | 1476/1477 | latim | — | adiados: só trechos em domínio público (Köhler 1902); falta fac-símile do Amort (1735) ou de um Bullarium; rascunho em `mag-cont-L2/adiados/` |
 
+## Pedidos de 2026-12-23 (contínuo, L3)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-cum-ad-aures`, brief em
+`/mnt/arquivos/claude-tmp/mag-cont-L3/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Cum ad aures* (comunhão frequente) | Congregação do Concílio | 1679 | latim | ~1,2 mil | pronto (Pelella, ed. napolitana de Trento) |
+| *Inter multiplices* (artigos galicanos) | Alexandre VIII | 1690 | latim | ~1,8 mil | pronto (*Bullarium Romanum* 9, 1734); dois erros de impressão corrigidos |
+| *Detestabilem* (duelo) | Bento XIV | 1752 | latim | ~2,3 mil | pronto (*Bullarium* de Bento XIV 4, 1758, conferido com 1762) |
+| *Deessemus nobis* | Pio VI | 1788 | latim | ~4,5 mil | pronto (Roskovány, conferido com Migne); «Alexandre II» como impresso (decisão); «Heina» não identificada |
+| *Etsi fraternitatis* | Pio VII | 1803 | latim | ~1,7 mil | pronto (Roskovány, *De matrimoniis mixtis*) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

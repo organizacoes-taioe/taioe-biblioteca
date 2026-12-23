@@ -1023,6 +1023,26 @@ DOCS = {
         '6 de maio de 1455', 1455, 'latim', 'la',
         'Corpus Iuris Canonici, ed. Friedberg, II, Extravag. commun. III, 5, 2, col. 1271-1272', None,
         'https://archive.org/details/BD1141952'),
+    'cum-ad-aures': ('Cum ad aures', 'Sobre a comunhão frequente e cotidiana', 'Decreto da Congregação do Concílio',
+        'Inocêncio XI', '12 de fevereiro de 1679', 1679, 'latim', 'la',
+        'Canones et decreta Concilii Tridentini, ed. Pelella (Nápoles, 1859), sessão XIII, declaração 1, p. 67-69', None,
+        'https://archive.org/details/canonesetdecreta0000scon'),
+    'inter-multiplices-1690': ('Inter Multiplices', 'Contra a Declaração do clero galicano de 1682',
+        'Constituição apostólica', 'Alexandre VIII', '4 de agosto de 1690', 1690, 'latim', 'la',
+        'Bullarium Romanum, t. IX (Roma, 1734), const. XXII, p. 38-40', None,
+        'https://archive.org/details/bub_gb_2n3WzmPPEGkC'),
+    'detestabilem': ('Detestabilem', 'Sobre o duelo: cinco proposições condenadas e as penas renovadas',
+        'Constituição apostólica', 'Bento XIV', '10 de novembro de 1752', 1752, 'latim', 'la',
+        'Bullarium de Bento XIV, t. IV (Roma, 1758), const. VI, p. 22-25', None,
+        'https://archive.org/details/bub_gb_msV45BIvmX4C'),
+    'deessemus-nobis': ('Deessemus Nobis', 'Sobre a competência exclusiva da Igreja nas causas matrimoniais', 'Carta',
+        'Pio VI', '16 de setembro de 1788', 1788, 'latim', 'la',
+        'Roskovány, Matrimonium in ecclesia catholica, t. I (Pest, 1870), Mon. 136, p. 420-432 (ex Bullario Pii VI)', None,
+        'https://archive.org/details/bub_gb_UeyvPPp_JOgC'),
+    'etsi-fraternitatis': ('Etsi Fraternitatis', 'Sobre o divórcio civil e as segundas núpcias dos protestantes',
+        'Breve', 'Pio VII', '8 de outubro de 1803', 1803, 'latim', 'la',
+        'Roskovány, De matrimoniis mixtis, t. II (Pest, 1842), n. 77, p. 86-90', None,
+        'https://archive.org/details/bub_gb_g76NNdGSBTgC'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -1096,6 +1116,8 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'trento-sessao-7': 'Concilium Tridentinum, Sessio VII',
     'teses-tomistas-1914': 'Theses quaedam, in doctrina S. Thomae Aquinatis contentae, et a philosophiae magistris propositae, adprobantur',
     'licet-ea-quae': 'Licet ea quae de nostro mandato',
+    'inter-multiplices-1690': 'Inter Multiplices',
+    'etsi-fraternitatis': 'Etsi Fraternitatis',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
@@ -2435,6 +2457,52 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
           'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'},
          {'nome': 'Denzinger, Enchiridion symbolorum (Herder, 1911), n. 1355-1357 do DH',
           'url': 'https://archive.org/details/enchiridionsymbo00denz', 'nota': 'a edição usada na conferência'}]),
+    'cum-ad-aures': (
+        'O texto de base é o latim da edição napolitana de Pelella (_Canones et decreta Concilii Tridentini… accedunt '
+        'S. Congr. Card. Conc. Trid. interpretum declarationes ac resolutiones_, Nápoles, 1859, sessão XIII, declaração 1, '
+        'p. 67-69), lido nas imagens do volume (o site da Santa Sé não tem o texto) e conferido, nos trechos que traz, '
+        'com o _Enchiridion symbolorum_ de Denzinger (11ª ed., Friburgo, 1911, n. 1147-1150). ',
+        [{'nome': 'Canones et decreta Concilii Tridentini, ed. Pelella (Nápoles, 1859), sessão XIII, p. 67-69',
+          'url': 'https://archive.org/details/canonesetdecreta0000scon', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Denzinger, Enchiridion symbolorum, 11ª ed. (Friburgo, 1911), n. 1147-1150',
+          'url': 'https://archive.org/details/enchiridionsymbo00denz', 'nota': 'a edição usada na conferência, que traz só trechos'}]),
+    'inter-multiplices-1690': (
+        'O texto de base é o latim do _Bullarium Romanum_ (t. IX, Roma, 1734, Alexandre VIII, const. XXII, '
+        'p. 38-40), transcrito das imagens das páginas (o site da Santa Sé não tem o texto) e conferido com '
+        'outro exemplar da mesma edição. ',
+        [{'nome': 'Bullarium Romanum, t. IX (Roma, 1734), const. XXII, p. 38-40',
+          'url': 'https://archive.org/details/bub_gb_2n3WzmPPEGkC', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarium Romanum, t. IX (Roma, 1734), outro exemplar',
+          'url': 'https://archive.org/details/A210098', 'nota': 'usado na conferência'}]),
+    'detestabilem': (
+        'O texto de base é o latim do _Bullarium_ de Bento XIV (t. IV, Roma, 1758, const. VI, p. 22-25), '
+        'lido nas imagens do volume (o site da Santa Sé não tem o texto) e conferido com a reimpressão do mesmo '
+        'tomo (Roma, 1762). ',
+        [{'nome': 'Bullarium de Bento XIV, t. IV (Roma, 1758), const. VI, p. 22-25',
+          'url': 'https://archive.org/details/bub_gb_msV45BIvmX4C', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarium de Bento XIV, t. IV (Roma, 1762), const. VI',
+          'url': 'https://archive.org/details/bub_gb_yNDWiDYJBm4C', 'nota': 'a reimpressão usada na conferência'}]),
+    'deessemus-nobis': (
+        'O texto de base é o latim da coletânea de Agostinho de Roskovány (_Matrimonium in ecclesia catholica potestati '
+        'ecclesiasticae subiectum_, t. I, Pest, 1870, Mon. 136, p. 420-432), que o dá «ex Bullario Pii VI»; foi lido nas '
+        'imagens do volume (o site da Santa Sé não tem o texto) e conferido, nas imagens, com a coleção de Migne '
+        '(_Theologiae cursus completus_, t. XXV, Paris, 1840, col. 693-700), que dá o mesmo texto com as abreviaturas '
+        'desdobradas. ',
+        [{'nome': 'A. de Roskovány, Matrimonium in ecclesia catholica potestati ecclesiasticae subiectum, t. I (Pest, 1870), Mon. 136, p. 420-432',
+          'url': 'https://archive.org/details/bub_gb_UeyvPPp_JOgC', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Migne, Theologiae cursus completus, t. XXV (Paris, 1840), col. 693-700',
+          'url': 'https://archive.org/details/theologiaecursu25mign', 'nota': 'a edição usada na conferência'}]),
+    'etsi-fraternitatis': (
+        'O texto de base é o latim da coletânea de Agostinho de Roskovány, _De matrimoniis mixtis inter Catholicos '
+        'et Protestantes_ (t. II, Pest, 1842, n. 77, p. 86-90), transcrito das imagens das páginas e conferido com '
+        'o de Gasparri, _Codicis Iuris Canonici Fontes_ (vol. II, Roma, 1924, n. 477, p. 717-719), que o reproduz '
+        'de Roskovány; o site da Santa Sé não tem o texto. O breve não saiu no _Bullarium_, e o que se imprimiu '
+        'é um extrato: as duas passagens em itálico e entre parênteses são do editor, que assim marca o que omitiu. ',
+        [{'nome': 'A. de Roskovány, De matrimoniis mixtis inter Catholicos et Protestantes, t. II (Pest, 1842), '
+                  'n. 77, p. 86-90',
+          'url': 'https://archive.org/details/bub_gb_g76NNdGSBTgC', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'P. Gasparri, Codicis Iuris Canonici Fontes, vol. II (Roma, 1924), n. 477, p. 717-719',
+          'url': 'https://archive.org/details/CICF-Gasparri', 'nota': 'usado na conferência'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -2826,6 +2894,14 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'pastorale-officium': 'O breve não numera os parágrafos, e o site do Vaticano não o tem; por isso não há marca à '
                            'margem.',
     'regimini-universalis': 'A constituição não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca à margem. Os parágrafos são os da edição de Friedberg.',
+    'cum-ad-aures': 'O decreto não é numerado, e o site do Vaticano não o tem em outra língua; por isso não há marca à margem.',
+    'inter-multiplices-1690': 'Os números à margem (1 a 5) são os dos parágrafos no _Bullarium_; o proêmio, que '
+                               'abre a constituição, não tem número.',
+    'detestabilem': 'Os números à margem (1 a 12) são os dos parágrafos no _Bullarium_ de Bento XIV; o primeiro '
+                     'parágrafo não tem número. Os das cinco proposições (I a V) são do próprio texto.',
+    'deessemus-nobis': 'O documento não é numerado, e o site do Vaticano não o tem em outra língua; por isso não há marca à margem.',
+    'etsi-fraternitatis': 'Roskovány não numera os parágrafos; os números à margem (1 a 7) são os da edição de '
+                           'Gasparri.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -4275,6 +4351,45 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                              'alemão de vender rendas anuais sobre imóveis, com resgate pelo vendedor, e obriga os '
                              'vendedores a pagá-las; manda os decanos de Magdeburgo, Naumburgo e Halberstádio '
                              'defender os compradores.',
+    'cum-ad-aures': 'Decreto da Sagrada Congregação dos Cardeais Intérpretes do Concílio de Trento, aprovado por '
+                     'Inocêncio XI e datado de 12 de fevereiro de 1679, sobre a comunhão frequente e cotidiana. A '
+                     'Congregação soube que, em certas dioceses, se dizia que a comunhão cotidiana é de direito divino '
+                     'e se cometiam abusos na sua administração (levá-la em bolsa a quem está em casa ou na cama, dar '
+                     'várias hóstias ou hóstias maiores, confessar os pecados veniais a sacerdote sem aprovação). '
+                     'Responde que nem os Padres nem Trento fixaram dias de comungar, que a frequência dos leigos e dos '
+                     'casados se deixa ao juízo dos confessores, segundo a pureza de consciência e o fruto de cada um, '
+                     'sem afastar ninguém da comunhão frequente; e manda os bispos, párocos e confessores repreender '
+                     'quem diz que a comunhão cotidiana é de direito divino e corrigir os abusos.',
+    'inter-multiplices-1690': 'Constituição de Alexandre VIII, de 4 de agosto de 1690, que '
+                               'declara nulos, desde o princípio, os atos da assembleia do clero da '
+                               'França de 1682: a extensão do direito de regalia a todas as Igrejas do Reino e a '
+                               'declaração dos quatro artigos sobre o poder eclesiástico, a chamada Declaração '
+                               'galicana. O Papa não discute os artigos nem lhes dá censura teológica: anula tudo o '
+                               'que a assembleia fez e decretou, com o que dela se seguiu.',
+    'detestabilem': 'Constituição apostólica de Bento XIV, de 10 de novembro de 1752, sobre o duelo. O Papa lembra as '
+                     'penas dos seus predecessores e do Concílio de Trento contra os duelistas e os que os ajudam; '
+                     'condena, como falsas, escandalosas e perniciosas, cinco proposições que desculpam o duelo (do '
+                     'militar que perderia o posto, de quem sabe que a luta será impedida, do chefe que teme perder a '
+                     'fama, do estado de natureza e da cidade mal governada); proíbe-as sob pena de excomunhão '
+                     'reservada ao Romano Pontífice; renova as constituições anteriores, tira do homicida em duelo a '
+                     'imunidade do asilo sagrado, priva da sepultura eclesiástica quem morre de ferida de duelo e '
+                     'exorta os príncipes a fazer cumprir as leis.',
+    'deessemus-nobis': 'Carta de Pio VI ao bispo de Mottola, no Reino de Nápoles, de 16 de setembro de 1788. O bispo, '
+                        'delegado pelo rei de Nápoles, julgara em apelação a causa de nulidade do matrimônio do Duque de '
+                        'Maddaloni e declarara o matrimônio nulo. O Papa lhe diz que a sentença é írrita e vã: o '
+                        'matrimônio é sacramento, e por isso todas as causas matrimoniais, sem exceção nem limitação, '
+                        'pertencem só aos juízes eclesiásticos (Trento, sessão 24, cânon 12); nem o juízo «de puro fato» '
+                        'cabe aos leigos; um bispo, ademais, não pode julgar em apelação a sentença de um arcebispo, '
+                        'nem ser delegado do poder civil. Lembra as penas dos cânones, pede-lhe a absolvição da Sé '
+                        'Apostólica e a declaração pública da nulidade da sentença, e censura-lhe ainda o título «Bispo '
+                        'pela graça do Rei».',
+    'etsi-fraternitatis': 'Breve de Pio VII a Karl Theodor von Dalberg, arcebispo de Mogúncia, de 8 de outubro de '
+                           '1803, em resposta a perguntas dos párocos do Palatinado e de Baden: as leis civis '
+                           'declaravam válidos os divórcios decretados pelos consistórios protestantes e permitiam '
+                           'novas núpcias dos divorciados com católicos. O Papa responde que a sentença de um '
+                           'tribunal leigo ou de um consistório acatólico não vale nada diante da Igreja, que os '
+                           'párocos não podem assistir a essas núpcias, que seriam adultério, e dá a regra para '
+                           'os que, arrependidos, voltam aos sacramentos.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -4282,7 +4397,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -5299,6 +5414,23 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'pastorale-officium': 'O impresso não traz erro evidente. Hernáez abrevia o texto («etc.», «ac praeterea»); a '
                            'tradução liga as duas partes sem acrescentar nada.',
     'regimini-universalis': 'Uma lição foi corrigida na inscrição: _Numburgensis_ por _Nuremburgensis_, como o próprio aparato de Friedberg indica.',
+    'cum-ad-aures': 'Só erros de digitalização foram corrigidos, pelas imagens (por exemplo, _in crumena_ por _inerumena_), '
+                     'e a aspa que fecha a citação de Trento foi posta depois de «communicarent», onde o impresso a '
+                     'abre por engano; nenhuma correção muda o sentido. Onde Pelella e Denzinger divergem, ficou '
+                     'Pelella; uma diferença: Denzinger tem «dias certos» (_certos dies_), e Pelella, «dias de cada mês '
+                     'ou semana».',
+    'inter-multiplices-1690': 'Dois erros de impressão foram corrigidos: _Juri_ por _Juris_ (§ 1) e o número «§.2» '
+                               'do último parágrafo, que é o quinto.',
+    'detestabilem': 'O texto foi lido nas imagens do volume de 1758 e comparado com a reimpressão de 1762; não há '
+                     'divergência de sentido entre elas, e nenhum erro de impressão pediu correção.',
+    'deessemus-nobis': 'Só erros de digitalização foram corrigidos, pelas imagens (por exemplo, _confirmandi_ por '
+                        '_continuandi_), e foram postas as aspas de citação que Roskovány omite e Migne traz, em três '
+                        'lugares; nenhuma correção muda o sentido. Os dois impressos dão «Alexandre II» onde o papa de '
+                        'Tomás Becket (as Constituições de Clarendon, 1164) foi Alexandre III, pois Alexandre II reinou de 1061 a 1073; '
+                        'o engano pode ser do próprio texto pontifício, e ficou como impresso. A sé do «Episcopus Heinensis» '
+                        '(«Heina»), lição dos dois impressos, não foi identificada e fica como está.',
+    'etsi-fraternitatis': 'Um erro de impressão foi corrigido: _AEpiscopos_ por _Archiepiscopos_ (§ 5, como em '
+                           'Gasparri).',
 }
 
 
@@ -5514,6 +5646,11 @@ FACSIMILE = {
     'formula-de-auxiliis': 'https://archive.org/details/enchiridionsymbo00denz_0',
     'pastorale-officium': 'https://archive.org/details/afz1341.0001.001.umich.edu',
     'regimini-universalis': 'https://archive.org/details/BD1141952',
+    'cum-ad-aures': 'https://archive.org/details/canonesetdecreta0000scon',
+    'inter-multiplices-1690': 'https://archive.org/details/bub_gb_2n3WzmPPEGkC',
+    'detestabilem': 'https://archive.org/details/bub_gb_msV45BIvmX4C',
+    'deessemus-nobis': 'https://archive.org/details/bub_gb_UeyvPPp_JOgC',
+    'etsi-fraternitatis': 'https://archive.org/details/bub_gb_g76NNdGSBTgC',
 }
 
 

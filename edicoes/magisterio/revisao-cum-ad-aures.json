@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-cum-ad-aures",
+ "rotulo": "Cum ad aures (Congregação do Concílio, 1679)",
+ "url": "/biblioteca/igreja-catolica/cum-ad-aures/",
+ "escolhas": [
+  {
+   "id": "dias-certos",
+   "titulo": "«Dias de cada mês ou semana» (Pelella) ou «dias certos» (Denzinger, *certos dies*)?",
+   "ref": "«nunquam tamen aut saepius illam percipiendi aut ab ea abstinendi singulis mensibus, aut hebdomadis dies statuerunt»",
+   "contexto": "A única impressão integral do decreto que achamos (Pelella, Nápoles, 1859) não tem *certos* antes de *singulis mensibus*; Denzinger, que traz só trechos do decreto, tem *certos singulis mensibus aut hebdomadis dies*, e o *Magistério temático* o segue («dias certos»). Sem *certos*, os Padres nunca fixaram dias, para cada mês ou cada semana; com *certos*, nunca fixaram dias determinados. O sentido é quase o mesmo (a frase seguinte, «sumendi dies generaliter constituantur», vai na mesma direção), mas a palavra muda o texto de base. Hoje no texto: a lição de Pelella.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«fixaram dias de cada mês ou de cada semana», lição de Pelella, como está",
+     "nota": "Segue o texto de base, o único com o decreto inteiro e lido nas imagens; a variante de Denzinger fica dita na página «Sobre» e nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«fixaram dias certos em cada mês ou em cada semana», lição de Denzinger",
+     "nota": "Concorda com o *Magistério temático* e com a citação corrente, mas é a lição de um excerto que modernizou o texto, sem apoio no impresso de base."
+    }
+   ]
+  },
+  {
+   "id": "sujeito-putet",
+   "titulo": "Quem julga o que se permite a cada um: a diligência dos pastores (*per se*) ou os próprios párocos e confessores?",
+   "ref": "«sed magis quid singulis permittendum per se, aut parochos seu confessarios sibi decernendum putet, illudque omnino provideat…»",
+   "contexto": "O sujeito de *putet* e de *provideat* é *pastorum diligentia*; o que fica aberto é o papel de *per se* e de *sibi*. Hoje no texto: a diligência dos pastores julga o que se deve permitir a cada um «por si mesma», ou o que os párocos e confessores devem decidir «por si». O *Magistério temático* lê «julgar o que se deve permitir a cada um, decidindo-o por si mesmo ou por meio dos párocos ou confessores», isto é, o bispo decide por si ou por intermédio dos párocos.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«que ela julgue o que se deve permitir a cada um por si mesma, ou o que os párocos ou confessores devem decidir por si», como está",
+     "nota": "Dá a *sibi* o seu valor de reflexivo do sujeito da oração infinitiva (*parochos… sibi decernendum*): são os párocos que decidem por si.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o que se deve permitir a cada um, decidindo-o por si mesma ou por meio dos párocos ou confessores»",
+     "nota": "Dá ao bispo a decisão, com os párocos como instrumento; é o *Magistério temático*, mas obriga a ler *aut parochos* como «por meio dos párocos», que o latim não diz."
+    }
+   ]
+  }
+ ]
+}

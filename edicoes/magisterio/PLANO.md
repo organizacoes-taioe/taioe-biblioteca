@@ -479,6 +479,19 @@ site da Santa Sé (`BASE`, transcritos da imagem); *Sacra propediem*, também se
 | *Nova impendet* | Pio XI | 2/10/1931 | latim | ~1,1 mil | pronto (AAS 23) |
 | *Ingravescentibus malis* | Pio XI | 29/9/1937 | latim | ~2,1 mil | pronto (AAS 29) |
 
+## Pedidos de 2026-12-22 (contínuo, L1)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`, fila e registro lá). Branch `pedido-dum-acerbissimas`, brief em
+`/mnt/arquivos/claude-tmp/mag-cont-L1/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Dum acerbissimas* (Hermes) | Gregório XVI | 1835 | latim | ~1,3 mil | pronto (*Acta Gregorii XVI* 2) |
+| *Inter sodalicia* | Bento XV | 1918 | latim | ~1,6 mil | pronto (AAS 10, microfilme); com as duas orações anexas |
+| *Cum quorumdam hominum* | Paulo IV | 1555 | latim | ~1,2 mil | pronto (*Bullarium* de Turim 6) |
+| *Cum sicut accepimus* (Zanino de Solcia) | Pio II | 1459 | latim | ~0,4 mil | pronto (Raynaldus-Theiner 29; só os trechos que ele transcreve) |
+| *Licet ea quae* (Pedro de Osma) | Sisto IV | 1479 | latim | ~1,1 mil | pronto (*Bullarium* de Turim 5); data do fecho emendada (1478 → 1479) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-licet-ea-quae",
+ "rotulo": "Sisto IV, Licet ea quae (1479)",
+ "url": "/biblioteca/igreja-catolica/licet-ea-quae/",
+ "escolhas": [
+  {
+   "id": "data-do-fecho",
+   "titulo": "Fecho: o ano de 1479 (emenda) ou o «septuagesimo octavo» (1478) do impresso?",
+   "ref": "Fecho: «Dado em Roma, junto de São Pedro, no ano de mil quatrocentos e setenta e nove, no quinto dia antes dos idos de agosto, no ano oitavo do Nosso Pontificado»",
+   "contexto": "O _Bullarium_ de Turim imprime «anno ... septuagesimo octavo» (1478) e, junto, «anno VIII» do pontificado. Sisto IV foi coroado em 25 de agosto de 1471; o ano VIII vai de 25/08/1478 a 24/08/1479, e 9 de agosto só cai nele em 1479. Além disso, o juízo de Alcalá que a bula confirma é de 24/05/1479 (Denzinger e Magistério temático dão a bula como de 09/08/1479). Hoje no texto: «septuagesimo nono» (1479) no original e «setenta e nove» na tradução, com a emenda dita nas notas e na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "1479, emendado, como está",
+     "nota": "Concorda com o ano VIII do pontificado, com a data do juízo de Alcalá e com a citação corrente (DH 1411-1419); a emenda fica registrada.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "1478, como o impresso de Turim",
+     "nota": "Fiel à letra do volume de base, mas põe a bula antes do juízo que ela diz já ter sido dado, e em desacordo com o ano VIII."
+    }
+   ]
+  },
+  {
+   "id": "marchiones",
+   "titulo": "O arquidiácono «marchiones»: manter a palavra do impresso ou deixá-la de fora?",
+   "ref": "«Tello de Buendia, toledano, e Vascuno de Pipeia, de Talavera, arquidiáconos na mesma Igreja, _marchiones_»",
+   "contexto": "No _Bullarium_ de Turim, depois de «archidiaconos» vem a palavra «marchiones» (no plural, sem nome ao qual se ligue; _marchio_ é «marquês»), que não faz sentido ali e talvez seja corrupção de um nome de lugar ou de título. Não há outra edição à mão para conferir (o registro vaticano não foi consultado). Hoje no texto: a palavra mantida no original e, na tradução, em itálico, sem tradução, com a dúvida dita nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter «marchiones» em itálico, sem traduzir, como está",
+     "nota": "Não inventa leitura e deixa visível o ponto duvidoso; fica uma palavra solta no meio de uma lista de nomes.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Tirar a palavra da tradução (e deixá-la só no original)",
+     "nota": "A frase corre limpa, mas a tradução deixa de corresponder palavra a palavra ao original."
+    },
+    {
+     "id": "c",
+     "texto": "Traduzir por «marqueses»",
+     "nota": "É o sentido do vocábulo, mas não se aplica a arquidiáconos e põe na bula um título que talvez não esteja no registro."
+    }
+   ]
+  }
+ ]
+}

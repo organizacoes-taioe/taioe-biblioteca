@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-cum-sicut-accepimus",
+ "rotulo": "Cum sicut accepimus (Pio II, 1459)",
+ "url": "/biblioteca/igreja-catolica/cum-sicut-accepimus/",
+ "escolhas": [
+  {
+   "id": "sujeito",
+   "titulo": "Quem sentenciou Zanino: os dois (auditor e inquisidor), ou só Bernardo?",
+   "ref": "«Bernardus de Bosco… et Jacobus de Brixia… Zaninum… privaverat… decreverat et declaraverat… sententiam promulgavit»",
+   "contexto": "O sujeito do primeiro período são dois, o auditor Bernardo de Bosco e o inquisidor Tiago de Bréscia, mas os verbos da sentença (*privaverat*, *decreverat*, *declaraverat*, *promulgavit*) estão no singular no impresso de Raynaldus, e a abjuração se fez «nas mãos do mesmo Bernardo». O trecho foi citado por Raynaldus com o principal da frase cortado. Hoje no texto: plural («promulgaram sentença», «o privou», «promulgaram-na»).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Os dois sentenciaram: verbos no plural, como está",
+     "nota": "A construção tem dois sujeitos e a carta fala do «auditor e inquisidor» juntos («ad ipsorum auditoris et inquisitoris praesentiam»); evita um português errado (dois sujeitos, verbo no singular).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Só Bernardo sentenciou: verbos no singular, e Tiago como inquisidor presente",
+     "nota": "Respeita o singular do impresso e o «in manibus ejusdem Bernardi», mas obriga a reler a coordenação «et Jacobus…» como incidental."
+    }
+   ]
+  },
+  {
+   "id": "easque",
+   "titulo": "Tese 7: quem «dispôs menos bem»: as leis positivas, ou um legislador não nomeado?",
+   "ref": "«luxuriam non esse peccatum, nisi legum positivarum prohibitione, easque propterea minus bene disposuisse»",
+   "contexto": "*Easque* pode ser o sujeito do infinitivo (as leis tinham disposto menos bem, isto é, estabelecido coisa errada), como lê o *Magistério temático*, ou o objeto de um sujeito não expresso (alguém as tinha disposto mal). Hoje no texto: «e que estas, por isso, tinham disposto menos bem».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«e que estas, por isso, tinham disposto menos bem», como está",
+     "nota": "É a leitura natural do acusativo com infinitivo e a do *Magistério temático*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«e que, por isso, as tinham disposto menos bem» (sujeito não expresso)",
+     "nota": "Mais literal quanto ao caso de *eas*, mas deixa sem sujeito quem teria disposto, e destoa do temático."
+    }
+   ]
+  }
+ ]
+}

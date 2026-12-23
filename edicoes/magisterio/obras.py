@@ -993,6 +993,24 @@ DOCS = {
         '29 de setembro de 1937', 1937, 'latim', 'la', 'AAS 29 (1937), p. 373-380',
         'https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19370929_ingravescentibus-malis.html',
         'https://www.vatican.va/archive/aas/documents/AAS-29-1937-ocr.pdf'),
+    'dum-acerbissimas': ('Dum Acerbissimas', 'Condenação das obras de Georg Hermes', 'Breve', 'Gregório XVI',
+        '26 de setembro de 1835', 1835, 'latim', 'la', 'vol. 2 (1901), n. LXIX, p. 85-87', None,
+        'https://archive.org/details/actagregoriipapa0002vinc'),
+    'inter-sodalicia': ('Inter Sodalicia', 'Indulgências ao Sodalício de Nossa Senhora da Boa Morte', 'Carta apostólica',
+        'Bento XV', '22 de março de 1918', 1918, 'latim', 'la', 'AAS 10 (1918), p. 181-185', None,
+        'https://archive.org/details/sim_acta-apostolicae-sedis_1918-05-01_10_5'),
+    'cum-quorumdam': ('Cum quorumdam hominum', 'Contra os antitrinitários', 'Constituição apostólica', 'Paulo IV',
+                      '7 de agosto de 1555', 1555, 'latim', 'la',
+                      'Bullarium Romanum, ed. de Turim, t. VI, p. 500-502', None,
+                      'https://archive.org/details/bullarumdiplomat06cath'),
+    'cum-sicut-accepimus': ('Cum sicut accepimus', 'Erros de Zanino de Solcia', 'Carta', 'Pio II',
+                            '14 de novembro de 1459', 1459, 'latim', 'la',
+                            'Raynaldus, Annales ecclesiastici, ano 1459, n. 31 (ed. Baronius-Theiner, t. XXIX, p. 192-193)', None,
+                            'https://archive.org/details/annalesecclesias29barouoft'),
+    'licet-ea-quae': ('Licet ea quae', 'Condenação dos erros de Pedro de Osma sobre a confissão', 'Bula', 'Sisto IV',
+        '9 de agosto de 1479', 1479, 'latim', 'la',
+        'Bullarium Romanum, t. V (Turim, 1860), const. XIX de Sisto IV, p. 263-266', None,
+        'https://archive.org/details/bullarumdiplomat0005ssdn'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -1065,6 +1083,7 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'trento-sessao-5': 'Concilium Tridentinum, Sessio V',
     'trento-sessao-7': 'Concilium Tridentinum, Sessio VII',
     'teses-tomistas-1914': 'Theses quaedam, in doctrina S. Thomae Aquinatis contentae, et a philosophiae magistris propositae, adprobantur',
+    'licet-ea-quae': 'Licet ea quae de nostro mandato',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
@@ -2351,6 +2370,35 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
          {'nome': 'Acta Apostolicae Sedis, vol. 13 (1921), p. 329-335',
           'url': 'https://www.vatican.va/archive/aas/documents/AAS-13-1921-ocr.pdf',
           'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a imagem das páginas)'}]),
+    'dum-acerbissimas': (
+        'O texto de base é o latim das _Acta Gregorii Papae XVI_ (vol. 2, Roma, 1901, n. LXIX, p. 85-87), '
+        'transcrito das imagens do volume e conferido página por página (o site da Santa Sé não tem o documento). ',
+        [{'nome': 'Acta Gregorii Papae XVI, vol. 2 (Roma, 1901), n. LXIX, p. 85-87',
+          'url': 'https://archive.org/details/actagregoriipapa0002vinc', 'nota': 'o texto de base, em fac-símile'}]),
+    'inter-sodalicia': (
+        'O texto de base é o latim oficial das _Acta Apostolicae Sedis_ (vol. 10, 1918, p. 181-185), transcrito das '
+        'imagens do fascículo de 1º de maio (o site da Santa Sé não tem o documento). ',
+        [{'nome': 'Acta Apostolicae Sedis 10 (1918), p. 181-185',
+          'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1918-05-01_10_5',
+          'nota': 'o texto oficial, em fac-símile'}]),
+    'cum-quorumdam': (
+        'O texto de base é o latim do _Bullarium Romanum_ na edição de Turim (t. VI, 1860, p. 500-502, n. V), lido na imagem '
+        'das páginas e conferido por script com o OCR do mesmo volume (o site da Santa Sé não tem o texto). ',
+        [{'nome': 'Bullarum… Taurinensis editio, t. VI (Turim, 1860), p. 500-502, n. V',
+          'url': 'https://archive.org/details/bullarumdiplomat06cath', 'nota': 'o texto de base e fac-símile usado na conferência'}]),
+    'cum-sicut-accepimus': (
+        'O texto de base é o latim que Raynaldus transcreve em seus _Annales ecclesiastici_ (ano 1459, n. 31; edição '
+        'Baronius-Theiner, t. XXIX, p. 192-193), em dois trechos: a narração dos erros e da sentença, e o dispositivo, com a data; '
+        'a carta não está nos _Bullaria_, nem o site da Santa Sé a tem. Lido na imagem das páginas e conferido por script com o OCR '
+        'do mesmo volume. ',
+        [{'nome': 'Raynaldus, Annales ecclesiastici, ano 1459, n. 31, ed. Baronius-Theiner (Bar-le-Duc), t. XXIX, p. 192-193',
+          'url': 'https://archive.org/details/annalesecclesias29barouoft', 'nota': 'o texto de base e fac-símile usado na conferência'}]),
+    'licet-ea-quae': (
+        'O texto de base é o latim do _Bullarium Romanum_ de Turim (t. V, Turim, 1860, const. XIX de Sisto IV, '
+        'p. 263-266), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido com o '
+        'OCR do mesmo volume. ',
+        [{'nome': 'Bullarium Romanum, ed. de Turim, t. V (Turim, 1860), const. XIX de Sisto IV, p. 263-266',
+          'url': 'https://archive.org/details/bullarumdiplomat0005ssdn', 'nota': 'o texto de base, em fac-símile'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -2727,6 +2775,17 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                       'numeração seguimos nos outros documentos; por isso não há marca à margem.'),
     'nova-impendet': ('O documento não numera os parágrafos, e o site do Vaticano não o tem em inglês, cuja numeração '
                       'seguimos nos outros documentos; por isso não há marca à margem.'),
+    'dum-acerbissimas': 'O documento não numera os parágrafos, e o site do Vaticano não o tem; por isso não há marca '
+                         'à margem.',
+    'inter-sodalicia': 'O documento não numera os parágrafos, e o site do Vaticano não o tem; por isso não há marca '
+                        'à margem. Os versos das duas orações finais vão como nas _Acta_, uma linha por verso.',
+    'cum-quorumdam': 'A constituição numera os seus cinco parágrafos (§ 1 a 5) na edição de Turim, e a pequena marca à '
+                     'margem dá essa numeração; o proêmio e o fecho não têm número.',
+    'cum-sicut-accepimus': 'A carta não numera as nove teses; a numeração do Denzinger-Hünermann (1361-1369) não foi posta no '
+                           'texto, e por isso não há marca à margem.',
+    'licet-ea-quae': 'A bula não numera os parágrafos, e o site do Vaticano não a tem; os «§ 1» a «§ 9» do '
+                      '_Bullarium_ são dos editores, e por isso não há marca à margem. Os parágrafos são os do '
+                      '_Bullarium_.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -4130,6 +4189,37 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                               'as orações e os mistérios do Rosário, responde aos que o desprezam como repetição, '
                               'pede que em outubro se reze por toda parte e recomenda o Rosário em família. No fim, '
                               'agradece a sua cura e repara uma injúria feita à Virgem na Polônia.',
+    'dum-acerbissimas': 'Breve de Gregório XVI, de 26 de setembro de 1835, que condena as obras do teólogo '
+                         'Georg Hermes, professor em Münster e em Bonn (1775-1831). O Papa lamenta os que, a pretexto '
+                         'de defender a religião, a minam com a filosofia; expõe o exame das obras, feito por teólogos '
+                         'de língua alemã, por outros mestres e pelos cardeais inquisidores, que apontam os erros '
+                         'sobre a fé, a Escritura, a tradição, a razão, a graça e o pecado original; e proíbe os '
+                         'livros, mandando pô-los no Índice.',
+    'inter-sodalicia': 'Carta apostólica de Bento XV, em forma de breve, de 22 de março de 1918 (festa das Sete Dores '
+                        'da Virgem), que concede indulgências ao Sodalício de Nossa Senhora da Boa Morte, fundado pelos '
+                        'Presbíteros de Santa Maria de Tinchebray, e aos fiéis que rezem certas orações por uma santa '
+                        'morte. Na introdução, o Papa diz por que a Virgem das Dores é Padroeira da boa morte: ela '
+                        'padeceu com o Filho, imolou-o pela salvação dos homens e, por isso, «redimiu com Cristo o gênero '
+                        'humano». Seguem-se as indulgências e, anexas, a breve oração _Recordare, Virgo_ e o Ritmo '
+                        '_Ave, Mater dolorosa_.',
+    'cum-quorumdam': 'Constituição de Paulo IV, dada em Roma, junto de São Marcos, em 7 de agosto de 1555, contra os que '
+                     'negam a Trindade, a divindade de Cristo, a sua concepção virginal, a redenção ou a maternidade '
+                     'divina e a virgindade perpétua de Maria. Dá três meses (e mais três, para provar a abjuração) '
+                     'para voltar à fé, absolve e reabilita os que abjurarem, e manda tratar como relapsos, a entregar '
+                     'à cúria secular, os que não voltarem e os que no futuro caírem nesses erros.',
+    'cum-sicut-accepimus': 'Carta de Pio II, dada em Mântua em 14 de novembro de 1459, que dá notícia da sentença do auditor '
+                           'Bernardo de Bosco e do inquisidor Tiago de Bréscia contra Zanino de Solcia, cônego de Bérgamo, por nove '
+                           'erros (o fim natural do mundo, a salvação de todos os cristãos, outro mundo antes de Adão, a Paixão '
+                           'por necessidade dos astros, o furto sem pecado mortal e outros) e manda recluí-lo num mosteiro de clausura estreita.',
+    'licet-ea-quae': 'Bula de Sisto IV, de 9 de agosto de 1479, que confirma o juízo dado em Alcalá de Henares '
+                      'pelo arcebispo de Toledo e por mestres e doutores sobre as proposições de Pedro de Osma, '
+                      'mestre em Salamanca, acerca da confissão e dos sacramentos: a confissão dos pecados em '
+                      'espécie vem de estatuto da Igreja e não de direito divino, os pecados mortais se apagam só '
+                      'pela contrição, a confissão não precisa ser secreta, não se deve absolver antes de cumprida '
+                      'a penitência, o Papa não pode remitir a pena do purgatório nem dispensar no que a Igreja '
+                      'universal estabeleceu, e a penitência dá a graça por natureza e não por instituição. O Papa '
+                      'declara todas elas falsas, errôneas, escandalosas e contendo heresia manifesta, e manda '
+                      'proceder como contra hereges contra os seguidores que não abjurarem.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -4137,7 +4227,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -5136,6 +5226,20 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                               'Do próprio impresso só uma forma foi emendada, no § 7: _proterunt_ («calcam aos '
                               'pés»), onde as _Acta_ têm _poterunt_, que não dá sentido. As notas, que nas _Acta_ '
                               'recomeçam a cada página, vão numeradas em sequência.',
+    'dum-acerbissimas': 'O texto das _Acta_ foi conferido palavra a palavra com o OCR do volume e página por página '
+                         'com a imagem; os erros de impressão evidentes (uns poucos, nos títulos alemães) foram '
+                         'corrigidos, e nenhum muda o sentido.',
+    'inter-sodalicia': 'O texto foi conferido, página por página, com a imagem do fascículo; não há erro de impressão '
+                        'que mude o sentido.',
+    'cum-quorumdam': 'Dois erros evidentes ficaram corrigidos: «laicos» → «sacros» (ordens sacras e presbiterado), como '
+                     'registra o próprio editor de Turim ao citar Cherubini e Mattheus, e «specialis» → «speciali». '
+                     'Ficaram de fora o sumário e as notas marginais do editor.',
+    'cum-sicut-accepimus': 'O impresso não traz erro evidente. A carta só se conhece pelos dois trechos que Raynaldus transcreve; '
+                           'ficou de fora a frase dele que os liga, e a oração principal que o impresso corta não se pôde completar.',
+    'licet-ea-quae': 'Uma correção, no fecho: o _Bullarium_ imprime «anno ... septuagesimo octavo» (1478) junto de '
+                      '«anno VIII» do pontificado, o que não combina, e o juízo de Alcalá que a bula confirma é de '
+                      '24 de maio de 1479; lemos «septuagesimo nono» (1479). A palavra «marchiones», que depois de '
+                      '«archidiaconos» não tem sentido claro, ficou como impressa.',
 }
 
 
@@ -5343,6 +5447,11 @@ FACSIMILE = {
     'mens-nostra': 'https://archive.org/details/sim_acta-apostolicae-sedis_1929-12-31_21_16',
     'nova-impendet': 'https://archive.org/details/sim_acta-apostolicae-sedis_1931-10-03_23_11',
     'ingravescentibus-malis': 'https://archive.org/details/sim_acta-apostolicae-sedis_1937-10-07_29_12',
+    'dum-acerbissimas': 'https://archive.org/details/actagregoriipapa0002vinc',
+    'inter-sodalicia': 'https://archive.org/details/sim_acta-apostolicae-sedis_1918-05-01_10_5',
+    'cum-quorumdam': 'https://archive.org/details/bullarumdiplomat06cath',
+    'cum-sicut-accepimus': 'https://archive.org/details/annalesecclesias29barouoft',
+    'licet-ea-quae': 'https://archive.org/details/bullarumdiplomat0005ssdn',
 }
 
 

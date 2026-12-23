@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-dum-acerbissimas",
+ "rotulo": "Dum Acerbissimas (Gregório XVI, 1835)",
+ "url": "/biblioteca/igreja-catolica/dum-acerbissimas/",
+ "escolhas": [
+  {
+   "id": "obstantes",
+   "titulo": "«Hortantes et obstantes in Domino»: manter «obstantes» (traduzido «instando») ou ler «obtestantes»?",
+   "ref": "4º parágrafo: «hortantes et obstantes in Domino venerabiles fratres patriarchas…»",
+   "contexto": "O fac-símile das _Acta_ imprime «obstantes», que, tomado ao pé da letra («os que se opõem»), contradiz «hortantes». O sentido pedido é o de «obtestantes» (conjurar, instar), fórmula comum nos breves da época, mas nenhuma edição à mão traz essa grafia. Hoje no texto: «exortando e instando no Senhor», com o impresso mantido no original.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter «obstantes» no original e traduzir «instando», como está",
+     "nota": "Respeita o impresso e dá o sentido que o contexto exige.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Emendar o original para «obtestantes»",
+     "nota": "Gramaticalmente mais claro, mas é conjetura nossa, sem outra edição que a confirme."
+    }
+   ]
+  },
+  {
+   "id": "duvida-positiva",
+   "titulo": "«Dubium positivum»: «dúvida positiva» ou «dúvida metódica»?",
+   "ref": "2º parágrafo",
+   "contexto": "O Papa diz que Hermes assenta a sua via tenebrosa «in dubio positivo tamquam basi omnis theologicae inquisitionis» e na razão como norma principal e único meio de conhecer as verdades sobrenaturais. A expressão é a de Hermes (o «positiver Zweifel» da sua introdução filosófica): uma dúvida adotada de propósito como ponto de partida, que ele distingue da dúvida negativa dos céticos. Hoje no site: «dúvida positiva».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«dúvida positiva», como está",
+     "nota": "Segue a letra do latim e o termo do próprio Hermes, e é o nome com que a condenação é conhecida.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«dúvida metódica»",
+     "nota": "Mais familiar ao leitor (Descartes), mas traz uma ideia que o texto não diz e apaga o adjetivo que o Papa e Hermes usam."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quam-laudabiliter",
+ "rotulo": "Quam laudabiliter (São Leão Magno, 447)",
+ "url": "/biblioteca/igreja-catolica/quam-laudabiliter/",
+ "escolhas": [
+  {
+   "id": "indignum-suscipi",
+   "titulo": "No § 12, a razão contra os que negam a carne: «seria indigno assumir o homem inteiro, se era indigno libertá-lo» (Ballerini) ou «assim como foi digno assumir…, assim era digno libertar» (códices do Vaticano)?",
+   "ref": "§ 12: «quia indignum fuit integrum hominem suscipi, si indignum erat integrum liberari»",
+   "contexto": "Os Ballerini imprimem a frase como argumento contra os hereges: se a carne não fosse digna de ser salva, a Encarnação do homem inteiro teria sido indigna. Dois códices do Vaticano (coleção 21) e o códice de Justelli, citado por Labbe, trazem a forma afirmativa e paralela (*quia sicut dignum fuit… suscipi, sic dignum erat… liberari*), que diz a mesma doutrina sem a condicional. Hoje no texto: a lição dos Ballerini.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«porque teria sido indigno assumir o homem inteiro, se era indigno libertar o homem inteiro»",
+     "nota": "Segue o texto de base; dá o argumento como reductio contra os que excluem a carne da salvação.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«porque, assim como foi digno assumir o homem inteiro, assim era digno libertar o homem inteiro»",
+     "nota": "Lição de códices antigos, mais direta; mas sai do texto dos Ballerini."
+    }
+   ]
+  },
+  {
+   "id": "sacramentum-batismo",
+   "titulo": "Nos §§ 9 e 10, «sacramentum» do batismo («regenerationis sacramento», «per sacramentum baptismatis Christi»): «sacramento» ou «mistério», como manda a tabela para Leão Magno?",
+   "ref": "§ 9: «sed regenerationis sacramento subveniente»; § 10: «nisi per sacramentum baptismatis Christi»",
+   "contexto": "A tabela das Convenções traduz *sacramentum* de Leão Magno por «mistério». Aqui, porém, a palavra designa o rito do batismo, que a carta contrapõe ao «útero da carne» (renascer «não no útero da carne, mas na virtude do batismo»); noutro ponto (§ 12, «omne sacramentum Incarnationis») a palavra é o mistério da fé e fica «mistério». Hoje no texto: «sacramento da regeneração» e «sacramento do batismo de Cristo», e «mistério» no § 12.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sacramento» quando é o rito do batismo (§§ 9 e 10), «mistério» no § 12",
+     "nota": "Como nas outras cartas de Leão já feitas (notas: «sacramento» no sentido da liturgia e do batismo).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«mistério» em todos os casos",
+     "nota": "Uniformiza com a tabela, mas «mistério da regeneração» e «mistério do batismo de Cristo» perdem o sentido de rito sensível."
+    }
+   ]
+  }
+ ]
+}

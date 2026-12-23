@@ -1229,6 +1229,23 @@ DOCS = {
         'Carta', 'São Leão Magno', '13 de junho de 449', 449, 'latim', 'la',
         'Ballerini (Veneza, 1753), na Patrologia Latina, vol. 54, ep. 35, col. 803-809', None,
         'https://archive.org/details/patrologiaecursu0054mign'),
+    'caritatis-studium': ('Caritatis Studium', 'Aos Bispos da Escócia, sobre a volta à unidade da Igreja',
+        'Carta encíclica', 'Leão XIII', '25 de julho de 1898', 1898, 'latim', 'la',
+        'ASS 31 (1898-1899), p. 6-14',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_25071898_caritatis-studium.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-31-1898-99-ocr.pdf'),
+    'quam-laudabiliter': ('Quam laudabiliter', 'A Toríbio de Astorga, sobre os erros dos priscilianistas',
+        'Carta', 'São Leão Magno', '21 de julho de 447', 447, 'latim', 'la',
+        'Ballerini (Veneza, 1753), na Patrologia Latina, vol. 54, ep. 15, col. 678-692', None,
+        'https://archive.org/details/patrologiaecursu0054mign'),
+    'promisisse-me': ('Promisisse me memini', 'Ao imperador Leão I, sobre a verdade da carne de Cristo (o Tomo II)',
+        'Carta', 'São Leão Magno', '17 de agosto de 458', 458, 'latim', 'la',
+        'Ballerini (Veneza, 1753), na Patrologia Latina, vol. 54, ep. 165, col. 1155-1174', None,
+        'https://archive.org/details/patrologiaecursu0054mign'),
+    'constitutum-vigilii': ('Constitutum I', 'Sobre os Três Capítulos', 'Constituição', 'Vigílio',
+        '14 de maio de 553', 553, 'latim', 'la',
+        'Mansi, Sacrorum conciliorum collectio, t. IX (Florença, 1763), col. 61-106', None,
+        'https://archive.org/details/sancrorumconcili0009joan'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -1309,6 +1326,7 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'sicut-universitatis-conditor': 'Sicut universitatis conditor; Novit ille',
     'confidimus-quidem': 'Confidimus quidem; Ea gratia',
     'inter-ceteras': 'Inter Caeteras',
+    'constitutum-vigilii': 'Constitutum Vigilii papae de tribus capitulis',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
@@ -3105,6 +3123,28 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
         'o texto digital do mesmo volume, cada divergência decidida na imagem. ',
         [{'nome': 'Patrologia Latina, vol. 54 (Paris, Garnier, 1881), ep. 35, col. 803-809',
           'url': 'https://archive.org/details/patrologiaecursu0054mign', 'nota': 'o texto de base, em fac-símile'}]),
+    'quam-laudabiliter': (
+        'O texto de base é o latim da edição dos irmãos Pedro e Jerônimo Ballerini (_S. Leonis Magni opera_, '
+        'Veneza, 1753-1757, ep. 15), reproduzida por Migne na _Patrologia Latina_ (vol. 54, col. 678-692), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o texto) e comparado palavra a palavra com '
+        'o texto digital do mesmo volume, cada divergência decidida na imagem. ',
+        [{'nome': 'Patrologia Latina, vol. 54 (Paris, Garnier, 1881), ep. 15, col. 678-692',
+          'url': 'https://archive.org/details/patrologiaecursu0054mign', 'nota': 'o texto de base, em fac-símile'}]),
+    'promisisse-me': (
+        'O texto de base é o latim da edição dos irmãos Pedro e Jerônimo Ballerini (_S. Leonis Magni opera_, '
+        'Veneza, 1753-1757, ep. 165), reproduzida por Migne na _Patrologia Latina_ (vol. 54, col. 1155-1174), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o texto) e comparado palavra a palavra com '
+        'o texto digital do mesmo volume, cada divergência decidida na imagem. ',
+        [{'nome': 'Patrologia Latina, vol. 54 (Paris, Garnier, 1881), ep. 165, col. 1155-1174',
+          'url': 'https://archive.org/details/patrologiaecursu0054mign', 'nota': 'o texto de base, em fac-símile'}]),
+    'constitutum-vigilii': (
+        'O texto de base é o latim da coleção de Mansi (_Sacrorum conciliorum nova et amplissima collectio_, t. IX, '
+        'Florença, 1763, col. 61-106), que o dá inteiro, restituído a partir dos _Annales_ de Barônio, onde a edição '
+        'de Binius o trazia truncado; foi transcrito das imagens do volume (o site da Santa Sé não tem o texto), '
+        'página por página, e cotejado por script com o texto digital do mesmo exemplar. Os cinco anátemas finais '
+        'foram conferidos, quanto ao sentido, com a tradução do _Magistério temático_. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. IX (Florença, 1763), col. 61-106',
+          'url': 'https://archive.org/details/sancrorumconcili0009joan', 'nota': 'o texto de base, em fac-símile'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -3608,6 +3648,16 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                          'carta se cita; a sinopse e as notas dos editores ficaram de fora, e os colchetes com que '
                          'eles assinalam o que falta na antiga versão grega foram tirados. Os capítulos foram '
                          'divididos em mais blocos.',
+    'quam-laudabiliter': 'Os números à margem (1 a 17) são os dos capítulos na edição dos Ballerini, pelos quais a '
+                         'carta se cita; o proêmio não tem número. A sinopse, os títulos dos capítulos e as notas dos '
+                         'editores ficaram de fora. Os capítulos foram divididos em mais blocos.',
+    'promisisse-me': 'Os números à margem (1 a 10) são os dos capítulos na edição dos Ballerini, pelos quais a '
+                     'carta se cita. A sinopse, os títulos dos capítulos, a versão grega impressa ao lado e as notas dos '
+                     'editores ficaram de fora, bem como os _Testimonia_ (textos dos Padres que Leão juntou à carta e a '
+                     'edição imprime depois da data). Os capítulos foram divididos em mais blocos.',
+    'constitutum-vigilii': 'O documento não tem numeração própria, e por isso não há marca à margem. Os sessenta '
+                           'capítulos de Teodoro de Mopsuéstia que Vigílio examina têm os números de Mansi (I a LX), '
+                           'postos nos títulos; os cinco anátemas finais levam os numerais do próprio texto.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -5412,6 +5462,39 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                          'um só está em ambos, sem divisão e sem mistura; e que a fórmula de Eutiques, duas naturezas antes '
                          'da encarnação e uma só depois, supõe uma alma de Cristo preexistente ao corpo, erro '
                          'condenado já em Orígenes: a nossa natureza foi criada pela própria assunção.',
+    'caritatis-studium': 'Carta encíclica de Leão XIII aos bispos da Escócia, de 25 de julho de 1898: o Papa, que '
+                          'havia restabelecido a hierarquia escocesa vinte anos antes, recorda a fé antiga do país '
+                          '(Ninian, Columba, a rainha Margarida) e os sinais de abertura de hoje; mostra, a partir do '
+                          'respeito dos escoceses pela Escritura, que ela só se lê com segurança no magistério vivo '
+                          'da Igreja; fala do sacrifício eucarístico, que a separação fez perder; e pede aos '
+                          'católicos a oração, o bom exemplo, a boa formação dos jovens e o apoio ao Colégio de Blairs.',
+    'quam-laudabiliter': 'Carta de São Leão Magno a Toríbio, bispo de Astorga, de 21 de julho de 447, em resposta a um '
+                         'memorial em que Toríbio lhe expôs os erros dos priscilianistas na Galécia, em dezesseis '
+                         'capítulos. O Papa os rebate um a um: a Trindade reduzida a uma só pessoa, o Filho '
+                         'posterior ao Pai, o Natal e o domingo tratados com jejum, a alma tida por substância divina, '
+                         'o diabo sem criador, a condenação das núpcias, os corpos formados pelo demônio, os signos '
+                         'que regeriam a alma e o corpo, os livros apócrifos e os tratados de Dictínio. Condena os '
+                         'bispos que não resistem, afirma o repouso real da carne de Cristo no sepulcro e manda reunir '
+                         'um concílio. É um dos textos antigos que o Denzinger recolhe contra o priscilianismo '
+                         '(DH 283-286).',
+    'promisisse-me': 'Carta de São Leão Magno ao imperador Leão I, de 17 de agosto de 458, conhecida como o _Tomo II_ '
+                     '(o primeiro é a carta a Flaviano). O Papa responde, em plena crise depois de Calcedônia, ao '
+                     'pedido do imperador de que lhe exponha a fé: condena Nestório, que separa as duas naturezas, e '
+                     'Êutiques, que as confunde; cita o Símbolo de Niceia; mostra que a redenção exige a carne '
+                     'verdadeira de Cristo, e que as obras de Cristo se distinguem por forma, a de Deus e a de servo; '
+                     'apela às Escrituras e aos Padres e pede ao imperador que defenda a paz das Igrejas. É um dos textos '
+                     'que o Denzinger recolhe sobre a unidade da pessoa e a dualidade das naturezas (DH 317-318).',
+    'constitutum-vigilii': 'Constituição do papa Vigílio ao imperador Justiniano, dada em Constantinopla a 14 de maio '
+                           'de 553, enquanto se reunia o concílio de Constantinopla II, sobre os Três Capítulos '
+                           '(Teodoro de Mopsuéstia, os escritos de Teodoreto contra Cirilo e a carta de Ibas a Máris). '
+                           'Vigílio recorda as profissões de fé dos bispos de Constantinopla, que acolhem os quatro '
+                           'primeiros concílios e as cartas de Leão; examina sessenta proposições atribuídas a '
+                           'Teodoro, e a cada uma responde com a sua condenação; recusa, porém, condenar a pessoa de '
+                           'Teodoro, já morto, e defende Teodoreto e Ibas, cuja ortodoxia o concílio de Calcedônia '
+                           'reconhecera. Proíbe qualquer nova discussão dos três capítulos e fecha com cinco anátemas '
+                           'sobre a unidade de pessoa em Cristo (DH 416-420). Em 554, no _Constitutum_ II, o próprio '
+                           'Vigílio revogou o que este documento poupava dos Três Capítulos; os anátemas '
+                           'doutrinais ficaram.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -5419,7 +5502,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -6621,6 +6704,33 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                          'Ballerini registram, ficaram as do texto deles; por exemplo, no § 3 não há «pelo Espírito '
                          'Santo» depois de «só ele» (_solus_), que os manuscritos da coleção de Calcedônia e a '
                          'versão grega trazem.',
+    'caritatis-studium': 'A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e traz uns vinte e cinco '
+                          'erros; foram corrigidos pela imagem das páginas das _Acta_ (fac-símile do volume 31). Três '
+                          'mudam o sentido: «dirigir-Nos também a vós» (_alloqui_, onde o site tem _alioqui_), «inclinando '
+                          'os espíritos ao bem» (_inclinatis_, não _inclinans_) e o futuro «interpretará» (_interpretabitur_, '
+                          'não _interpretantur_). As referências, que o site põe entre parênteses no corpo do texto, '
+                          'voltaram a ser notas, como nas _Acta_, numeradas em sequência; as reticências das citações, que '
+                          'o site perdeu, foram devolvidas.',
+    'quam-laudabiliter': 'Sete erros de impressão da _Patrologia Latina_ foram corrigidos, sem mudança de sentido: '
+                         '«pertubationem» (proêmio), «uuiversitatis» e «manifesta» por «manifestat» (§ 9), «cansis» '
+                         '(§ 10), «ipsos» por «ipso» e «sustinebant» por «sustinebunt» (§ 12) e «clementis» (§ 14); '
+                         'e a referência «Ps. xxxv, 4» foi posta como «cxxxv» (§ 5). Entre as lições dos códices que os '
+                         'Ballerini registram, ficaram as do texto deles; por exemplo, no fim do § 12, «porque era '
+                         'indigno assumir o homem inteiro, se era indigno libertá-lo», em vez de «porque, assim como foi '
+                         'digno assumir… assim era digno libertar…», que dois códices do Vaticano trazem.',
+    'promisisse-me': 'Seis erros de impressão da _Patrologia Latina_ foram corrigidos: «non» por «nos» em «nos concordare '
+                     'cognoscat» (cap. 10; a versão grega confirma), «renonciliati», «neeessarius», «Iu forma», «similtudinem» e «homa». '
+                     'Entre as lições dos códices que os Ballerini registram, ficaram as do texto deles; por exemplo, no '
+                     'cap. 6 não há a frase «Nec divina enim humanis præjudicant…» que as edições antigas acrescentam, e no cap. 9 o '
+                     'parêntese «ut hæretici volunt» fica depois de «magno», como nos códices.',
+    'constitutum-vigilii': 'Sete erros evidentes do impresso foram corrigidos: _infesta_ por _inserta_ (a página '
+                           'inserida), _coastituta_ por _constituta_, _neque minus_ por _neque minui_ (as decisões de '
+                           'Calcedônia «não se podem diminuir»), _ad initio_ por _ab initio_ (capítulo 58), '
+                           '_XIIII_ por _XIII_ no título do capítulo 13, _forti tunicam_ por _sorti tunicam_ (capítulo '
+                           '23; o s longo) e _circa Deum_ por _citra Deum_ no capítulo 38 (Hb 2,9, «à parte de '
+                           'Deus»), como Mansi anota à margem e a resposta de Vigílio, que cita «sem Deus», exige. '
+                           'No capítulo 9, ficou _meriti unitate_, como Mansi imprime, embora ele anote _merito_ na '
+                           'Colação IV de Constantinopla II. As notas e as variantes de Mansi ficaram de fora.',
 }
 
 
@@ -6886,6 +6996,10 @@ FACSIMILE = {
     'directa-ad-decessorem': 'https://archive.org/details/patrologiaecur13mign',
     'optarem-semper': 'https://archive.org/details/patrologiaecur13mign',
     'licet-per-nostros': 'https://archive.org/details/patrologiaecursu0054mign',
+    'caritatis-studium': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1898-1899_31',
+    'quam-laudabiliter': 'https://archive.org/details/patrologiaecursu0054mign',
+    'promisisse-me': 'https://archive.org/details/patrologiaecursu0054mign',
+    'constitutum-vigilii': 'https://archive.org/details/sancrorumconcili0009joan',
 }
 
 

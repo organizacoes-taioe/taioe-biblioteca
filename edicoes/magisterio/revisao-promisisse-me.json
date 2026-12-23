@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-promisisse-me",
+ "rotulo": "Promisisse me memini (São Leão Magno, 458)",
+ "url": "/biblioteca/igreja-catolica/promisisse-me/",
+ "escolhas": [
+  {
+   "id": "nec-divina-humanis",
+   "titulo": "No cap. 6, entra a frase «Nec divina enim humanis præjudicant, nec humana divinis…», que as edições antigas acrescentam, ou fica de fora, como nos Ballerini?",
+   "ref": "Cap. 6, depois de «sed quid cujus formæ sit ex operum qualitate sentimus»",
+   "contexto": "Muitas edições anteriores a Quesnel e vários códices trazem, aqui, a frase «Nec divina enim humanis præjudicant, nec humana divinis: cum ita in idipsum utraque concurrant, ut in eis nec proprietas absumatur, nec persona geminetur» («as coisas divinas não prejudicam as humanas, nem as humanas as divinas: concorrem de tal modo para o mesmo fim que nelas nem se perde a propriedade nem se duplica a pessoa»). Os Ballerini a tiram, porque falta em todos os manuscritos de Quesnel e na versão grega enviada ao Oriente, embora Leão a escreva noutros lugares (carta 124, sermão 65). Hoje no texto: sem a frase.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Sem a frase, como nos Ballerini e na versão grega",
+     "nota": "Segue o texto de base e os manuscritos mais antigos; a variante fica dita nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Com a frase, como as edições antigas",
+     "nota": "A frase é doutrinariamente certa e do estilo de Leão, mas amplia o texto com uma lição que o aparato dá como acréscimo."
+    }
+   ]
+  },
+  {
+   "id": "ut-haeretici-volunt",
+   "titulo": "No cap. 9, onde fica o parêntese «ut hæretici volunt»: depois de «magno… obscuro» (códices) ou antes de «lux veritatis» (Quesnel)?",
+   "ref": "Cap. 9: «Omne enim sacramentum fidei Christianæ magno (ut hæretici volunt) decoloratur obscuro, si lux veritatis sub mendacio putatur latuisse phantasmatis»",
+   "contexto": "Quesnel transpôs o parêntese: «magna decoloratur obscuro, si (ut hæretici volunt) lux veritatis…». Com isso, «como querem os hereges» passa a qualificar a hipótese de que a luz da verdade se escondeu sob um fantasma (o que os hereges de fato dizem). Os Ballerini o repõem onde os códices e a versão grega o têm, depois de «magno», e entendem que a obscuridade é a que os hereges querem lançar sobre o mistério. O sentido muda de peso, não de doutrina. Hoje no texto: a ordem dos Ballerini.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«se descora por grande obscuridade (como querem os hereges), se se julga que a luz da verdade se escondeu sob a mentira de um fantasma»",
+     "nota": "A ordem dos códices e do grego; é o texto de base.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«se descora por grande obscuridade, se (como querem os hereges) se julga que a luz da verdade se escondeu sob a mentira de um fantasma»",
+     "nota": "A transposição de Quesnel: lê-se melhor, mas muda a posição que todos os testemunhos dão."
+    }
+   ]
+  }
+ ]
+}

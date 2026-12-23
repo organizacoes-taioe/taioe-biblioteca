@@ -1,0 +1,27 @@
+{
+ "id": "magisterio-quantum-presbyterorum",
+ "rotulo": "Simplício, Quantum presbyterorum (476)",
+ "url": "/biblioteca/igreja-catolica/quantum-presbyterorum/",
+ "escolhas": [
+  {
+   "id": "causas-nefandas",
+   "titulo": "Os relegados absolvidos «por causas de conduta nefanda» (Thiel) ou «numa causa de nefanda conjuração» (Migne)?",
+   "ref": "§ 3: «restituir os condenados, [...] reconduzir os exilados e absolver os relegados por causas de conduta nefanda»",
+   "contexto": "Thiel traz, com os manuscritos G1 e G2, *relegatos in causis nefariae conversationis*; a edição antiga de Migne (PL 58), *relegatos in causa nefariae conjurationis*, e Thiel anota o *conjurationis* como variante de «outros» manuscritos. O sentido muda: de crimes de má conduta, em geral, a uma conjuração (a de Timóteo Eluro e dos seus, que Thiel cita nas cartas do Egito). Hoje no texto: Thiel, com a variante dita nas notas e na página «Sobre».",
+   "opcoes": [
+    {"id": "a", "texto": "«por causas de conduta nefanda», lição de Thiel, como está", "nota": "Segue a edição crítica e os dois manuscritos que ele prefere; a outra lição fica dita na página «Sobre».", "recomendada": true},
+    {"id": "b", "texto": "«numa causa de nefanda conjuração», lição de Migne", "nota": "Faz a frase falar do crime de Timóteo e dos seus; vem de manuscritos tidos por menos bons."}
+   ]
+  },
+  {
+   "id": "dignior-successor",
+   "titulo": "«de quem é sucessor mais digno no império»: o comparativo *dignior*, sem completar?",
+   "ref": "§ 2: «imitador da fé daquele de quem, com o favor de Deus, é sucessor mais digno no império»",
+   "contexto": "O latim diz *cujus propitiante Deo dignior est successor imperii*: *dignior* é comparativo sem termo de comparação. O imperador é Basilisco (Thiel; os manuscritos da Avelana trazem «Zenão»), que tomara o poder de Zenão em 475, e o antecessor é Leão I. Pode-se ler «mais digno» (do que o outro, o que ele depôs) ou como elogio forte, «bastante digno», sem comparar. Hoje no texto: «mais digno», sem acréscimo.",
+   "opcoes": [
+    {"id": "a", "texto": "«mais digno», sem completar, como está", "nota": "Mantém o comparativo e a alusão ao rival deposto; nada se acrescenta à carta.", "recomendada": true},
+    {"id": "b", "texto": "«muito digno», sem comparar", "nota": "Lê o comparativo como elogio; perde a alusão ao rival e dá ao Papa um tom menos cortante."}
+   ]
+  }
+ ]
+}

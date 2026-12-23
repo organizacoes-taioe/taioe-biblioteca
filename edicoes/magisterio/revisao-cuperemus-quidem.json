@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-cuperemus-quidem",
+ "rotulo": "Cuperemus Quidem (São Celestino I, 428)",
+ "url": "/biblioteca/igreja-catolica/cuperemus-quidem/",
+ "escolhas": [
+  {
+   "id": "e-ritu",
+   "titulo": "§ 2: *alio venientes e ritu*: «de outro modo de vida» ou «por outro caminho»?",
+   "ref": "§ 2",
+   "contexto": "Os bispos que trouxeram para a Igreja o manto e o cinto «não cresceram na Igreja, mas, *alio venientes e ritu*, trouxeram consigo o que tinham *in alia conversatione*». As edições antigas liam *itinere* («vindos por outro caminho»); Migne emenda para *e ritu* com o códice de Corbie (séc. VI) e um de Colbert, que têm *irritum* por *e ritu*, e explica «norma e razão de viver», isto é, de outro modo de vida, o dos monges (da Ilha de Lérins). Hoje no texto: «vindos de outro modo de vida».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«vindos de outro modo de vida», como está",
+     "nota": "Segue a emenda de Migne, apoiada nos dois manuscritos mais antigos, e casa com *in alia conversatione* logo adiante.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«vindos por outro caminho»",
+     "nota": "É a leitura *itinere* das edições antigas; dá sentido fraco (nada se diz do caminho), e Migne a abandona."
+    }
+   ]
+  },
+  {
+   "id": "hujus-usurpatione",
+   "titulo": "§ 4: *hujus usurpatione qui se hoc recognoscit fecisse*: quem é o usurpador, o ordenante ou o ordenado?",
+   "ref": "§ 4",
+   "contexto": "Celestino diz que alguns foram ordenados bispos sem passar por nenhuma ordem, «contra os decretos dos Padres, *hujus usurpatione qui se hoc recognoscit fecisse*». Migne e Mansi imprimem o mesmo texto, sem variante, e o antecedente de *hujus* não aparece na frase: pode ser o bispo que ordenou (que «reconhece tê-lo feito») ou o próprio ordenado. Hoje no texto: «por usurpação daquele que reconhece tê-lo feito».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«por usurpação daquele que reconhece tê-lo feito», como está",
+     "nota": "Mantém a ambiguidade do latim, mas a frase confessa (*recognoscit*) cabe melhor a quem ordenou, que é quem «fez» a ordenação.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«por usurpação do ordenado, que reconhece tê-lo feito»",
+     "nota": "Lê *hujus* como o ordenado e faz dele o usurpador; mais forçado, porque *fecisse* (ordenar) é ato do ordenante."
+    }
+   ]
+  }
+ ]
+}

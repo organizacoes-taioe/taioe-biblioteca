@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-confidimus-quidem",
+ "rotulo": "São Dâmaso, Confidimus quidem e Ea gratia (c. 371 e c. 374)",
+ "url": "/biblioteca/igreja-catolica/confidimus-quidem/",
+ "escolhas": [
+  {
+   "id": "contrariam",
+   "titulo": "Sobre Rímini: «formatam esse contrarium» (a Patrologia) ou «contrariam» (Mansi, o códice, Valésio)?",
+   "ref": "Confidimus quidem: «idcirco quod non intellexissent patrum sententiam apud Nicaeam formatam esse contrariam»",
+   "contexto": "Os que assinaram em Rímini confessaram ter sido enganados «por não terem entendido» que o que assinaram era contrário à sentença de Niceia (é o que diz o grego de Teodoreto). A Patrologia, que segue Holstênio, imprime «contrarium», sem concordância; Mansi, o códice Vallicelliano e Valésio têm «contrariam», e a própria Patrologia o registra em nota. Hoje no texto: «contrariam», e a tradução diz só «que a sentença dos pais, formulada em Niceia, era contrária», sem dizer a que, como o latim.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«contrariam», como Mansi e o códice, com a tradução ambígua, como está",
+     "nota": "Três testemunhas em favor da concordância; a tradução guarda a ambiguidade do latim, e a nota explica o sentido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«contrarium», como a Patrologia, e traduzir pelo sentido do grego («que aquilo era contrário à sentença dos pais»)",
+     "nota": "Fica com a letra da edição de base, mas o latim impresso não se constrói, e a tradução teria de corrigi-lo sem dizê-lo no texto."
+    }
+   ]
+  },
+  {
+   "id": "licet",
+   "titulo": "O lugar corrupto «licet hoc ipso conatu…»: traduzir o «licet» à letra ou omiti-lo?",
+   "ref": "Confidimus quidem: «ut qui secus sentiunt, licet hoc ipso conatu a nostra communione exui possint, plebesque eorum erroribus liberatae respirent»",
+   "contexto": "O editor da Patrologia admite que o texto latino é corrupto e truncado; Valésio o completa («licet… alieni sint, episcoporum nomine exui possint»), e o grego de Teodoreto diz outra coisa. Hoje no texto: «licet» traduzido à letra, sem completar nada: «cremos que não está longe de poder suceder que os que pensam de outro modo, ainda que por este mesmo empenho possam ser afastados da nossa comunhão, e os seus povos, libertos dos erros, respirem».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Traduzir o «licet» à letra («ainda que por este mesmo empenho possam ser afastados…»), sem suprir nada, como está",
+     "nota": "Não omite nada do latim; o período fica truncado como o impresso, e a nota avisa que o latim é corrupto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Omitir o «licet» («poderão, por este mesmo empenho, ser afastados…»)",
+     "nota": "Dá um sentido corrido e coincide com o Magistério temático, mas apaga uma palavra do latim."
+    }
+   ]
+  }
+ ]
+}

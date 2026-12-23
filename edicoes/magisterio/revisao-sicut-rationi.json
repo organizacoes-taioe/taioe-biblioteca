@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-sicut-rationi",
+ "rotulo": "Hormisdas, «Sicut rationi» (520)",
+ "url": "/biblioteca/igreja-catolica/sicut-rationi/",
+ "escolhas": [
+  {
+   "id": "regioes",
+   "titulo": "«Expulsa das regiões deles» (Thiel) ou «da religião deles» (outros manuscritos)?",
+   "ref": "Parágrafo 3: «por meio dos quais, com a ajuda de Deus, a dissensão foi expulsa das regiões deles»",
+   "contexto": "Os citas tinham causado dissensão em suas terras, e Hormisdas diz que ela foi expulsa «de regionibus eorum». O aparato de Thiel dá outras lições: «de religione eorum est pulsa dissensio» (edições antigas) e «de religionibus est pulsa», sem «eorum dissensio» (outra edição). Thiel prefere «regionibus», com um manuscrito e com a citação de Máxêncio. Hoje no texto: «das regiões deles».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«das regiões deles», como Thiel, como está",
+     "nota": "Segue o texto de Thiel, que dá as razões no aparato; faz sentido com os fatos (a dissensão fora expulsa da Cítia).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«da religião deles»",
+     "nota": "Lição de edições antigas; mudaria o sentido: a dissensão teria sido expulsa da religião deles, e não das terras."
+    }
+   ]
+  },
+  {
+   "id": "dogmas-canonicos",
+   "titulo": "«Os dogmas canônicos» (Thiel) ou «os dogmas católicos» (edições antigas)?",
+   "ref": "Parágrafo 4: «a veneranda sabedoria dos Padres definiu para a posteridade fiel quais são os dogmas canônicos»",
+   "contexto": "Thiel imprime «quae essent canonica dogmata definiit»; as edições antigas, segundo o aparato dele, têm «potestati ... catholica dogmata» (e um manuscrito, «definiunt», no plural). «Canônicos» faz par com «os livros canônicos» da frase seguinte; «católicos» seria a leitura mais comum em português. Hoje no texto: «dogmas canônicos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«dogmas canônicos», como Thiel, como está",
+     "nota": "É o texto de Thiel e dá o fio da frase: os dogmas fixados e os livros a receber, depois «os livros canônicos».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«dogmas católicos»",
+     "nota": "Lição das edições antigas; soa mais natural, mas é a das edições antigas, que Thiel deixa."
+    }
+   ]
+  }
+ ]
+}

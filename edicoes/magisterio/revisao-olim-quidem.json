@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-olim-quidem",
+ "rotulo": "João II, Olim quidem (534)",
+ "url": "/biblioteca/igreja-catolica/olim-quidem/",
+ "escolhas": [
+  {
+   "id": "ex-duabus",
+   "titulo": "«há de ser reconhecido de duas naturezas» (a letra do latim) ou «em duas naturezas» (a fórmula de Calcedônia)?",
+   "ref": "«Christum dominum nostrum unum esse, ut saepe diximus, sanctae trinitatis ex duabus naturis cognoscendum, hoc est, in deitate, et humanitate perfectum»",
+   "contexto": "O latim diz «ex duabus naturis», «de duas naturezas», a fórmula que Calcedônia superou por «em duas naturezas» (a que Dióscoro e os eutiquianos aceitavam). A frase seguinte do papa dissipa o equívoco («não que a carne existisse antes e depois fosse unida ao Verbo»; «não reconhecemos nele as naturezas de outro modo senão entendendo e confessando as diferenças»), e o Magistério temático também traduz «de duas naturezas». Hoje no texto: «de duas naturezas», e a nota explica a diferença.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de duas naturezas», como o latim, como está",
+     "nota": "Fiel à letra; o contexto da própria carta resolve o sentido, e a tradução fica igual à do Magistério temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«em duas naturezas», como em Calcedônia",
+     "nota": "Dá a fórmula que a Igreja adotou, mas põe na boca do papa uma palavra que o latim não tem."
+    }
+   ]
+  },
+  {
+   "id": "qui-hardouin",
+   "titulo": "Na citação de Gregório de Nissa: «dentre aqueles que se creem na Trindade» (emenda de Hardouin) ou o «quam» impresso?",
+   "ref": "«utrum uni assignentur personae eorum, quam in sancta trinitate creduntur, an per tres eat virtutis effectus»",
+   "contexto": "Mansi imprime «quam», que não constrói a frase, e registra à margem «forte qui» (talvez «qui», de Hardouin): «uma só pessoa dentre aqueles que se creem na santa Trindade». Migne repete a mesma nota. Hoje no texto: «qui», no latim e na tradução, com a correção registrada nas notas e na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«qui», com a emenda de Hardouin, como está",
+     "nota": "Dá à citação um sentido que a frase pede e que cabe no contexto (as obras divinas, de uma só pessoa ou das três); a correção fica dita.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Manter «quam» e traduzir a frase como puder",
+     "nota": "Fiel à letra de Mansi, mas sem sentido gramatical; a tradução teria de adivinhar."
+    }
+   ]
+  }
+ ]
+}

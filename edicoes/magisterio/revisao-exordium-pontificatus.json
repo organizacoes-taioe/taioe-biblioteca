@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-exordium-pontificatus",
+ "rotulo": "Exordium pontificatus mei (Anastásio II, 496)",
+ "url": "/biblioteca/igreja-catolica/exordium-pontificatus/",
+ "escolhas": [
+  {
+   "id": "extortam",
+   "titulo": "Sentença contra Acácio: «arrancada» pelo zelo (*extortam*, Thiel) ou «nascida» do zelo (*exortam*, vários manuscritos)?",
+   "ref": "§ 4: «não procedeu de soberba ou orgulho da Sé Apostólica, mas de crimes certos, e que foi arrancada, tanto quanto nós podemos avaliar fora daquele juízo que é o único que não pode enganar-se, antes pelo zelo da divindade»",
+   "contexto": "Thiel imprime *sententiam… facinoribus certis… zelo magis divinitatis extortam* e dá no aparato outras leituras de manuscritos: *exortam* (a primeira mão de três deles), *exorta*, *exhortamur*, *exora*. *Extortam* («arrancada», «extorquida») faz a sentença ser forçada pelo zelo, contra a vontade do Papa, o que casa com o tom de quem nega ter agido por soberba; *exortam* («surgida», «nascida») diria só que o zelo a originou. Hoje no texto: *extortam*, a leitura de Thiel, com as variantes ditas nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«arrancada… pelo zelo da divindade» (*extortam*), com Thiel, como está",
+     "nota": "É o texto de base e dá sentido forte à frase (a sentença foi arrancada ao Papa pelo zelo, não ditada pela soberba); as outras leituras ficam ditas nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«nascida do zelo da divindade» (*exortam*), como vários manuscritos",
+     "nota": "Frase mais simples, mas deixa a leitura de Thiel e perde a ideia de sentença arrancada pelo zelo; os manuscritos se dividem em quatro formas."
+    }
+   ]
+  },
+  {
+   "id": "instantiam",
+   "titulo": "§ 7: «por vossa instância» (*per instantiam vestram*, Thiel) ou «a vossa excelência» (*praestantia vestra*, outros manuscritos)?",
+   "ref": "§ 7: «para que, por vossa instância (a qual Deus mandou presidir na terra como se fosse seu vigário), não se resista com dura soberba aos preceitos evangélicos e apostólicos, mas se cumpra, pela obediência, o que é salutar»",
+   "contexto": "Thiel segue os manuscritos que ele julga mais sinceros: *ut per instantiam vestram, quam velut vicarium Deus praesidere jussit in terris… resistatur… compleantur* (frase com verbos passivos e um relativo feminino que fica solto diante de *vicarium*). Outros manuscritos (e a recensão hispânica) têm *ut praestantia vestra… resistat… compleat*: «para que a vossa excelência, que Deus mandou presidir na terra como vigário seu, não resista com dura soberba… mas cumpra». A segunda lê mais limpa e põe o imperador como sujeito; a primeira é a de Thiel. Hoje no texto: Thiel, com o relativo explicado nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«por vossa instância», com Thiel, como está",
+     "nota": "É o texto de base, apoiado pelos manuscritos que Thiel tem por mais sinceros; a leitura difícil se mantém e a variante fica dita nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«para que a vossa excelência… não resista», com a outra tradição",
+     "nota": "Dá uma frase mais corrente e com o imperador por sujeito, mas deixa a edição de base por uma variante que Thiel, com o aparato à vista, não imprimiu."
+    }
+   ]
+  }
+ ]
+}

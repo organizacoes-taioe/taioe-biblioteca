@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-per-filium-nostrum",
+ "rotulo": "Bonifácio II, Per filium nostrum (531)",
+ "url": "/biblioteca/igreja-catolica/per-filium-nostrum/",
+ "escolhas": [
+  {
+   "id": "inscius-adhuc",
+   "titulo": "Cesário escreveu «ainda sem saber do sacerdócio que me foi confiado» (Sirmond) ou «no ingresso deste sacerdócio» (os exemplares antigos)?",
+   "ref": "«quas ad nos ut apparet inscius adhuc sacerdotii mihi commissi, sub ea qua in Deo tenemur caritate direxeras»",
+   "contexto": "Mansi imprime o texto de Sirmond e avisa que, nos exemplares antigos, o lugar estava corrompido: leem-se ali, em vez de «inscius adhuc», palavras como «in huius aditu» (no ingresso deste sacerdócio). Sirmond emendou para «inscius adhuc»: Cesário teria escrito a Félix IV sem saber que Bonifácio já lhe sucedera. A emenda é tida por certa, mas é conjectura, e muda a leitura da frase: o papa, que acabara de assumir, diria ou que a carta lhe chegou quando ele ainda nem sabia do pontificado (sentido de Sirmond), ou que chegou quando ele o iniciava. Hoje no texto: «inscius adhuc», sem aviso à margem; a escolha fica dita nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ainda sem saber do sacerdócio que me foi confiado» (Sirmond), como está",
+     "nota": "É o texto que Mansi imprime e que o resto da carta pede: Bonifácio explica por que responde ele, e não Félix.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«no ingresso deste sacerdócio que me foi confiado» (o que os exemplares antigos deixam ver)",
+     "nota": "Mais perto dos exemplares, mas é só o resto de um texto corrompido; Mansi não o imprime, e não se pode conferir aqui."
+    }
+   ]
+  },
+  {
+   "id": "praevenire",
+   "titulo": "«praevenire», «praeveniens gratia»: «prevenir» e «graça preveniente», ou «antecipar-se» e «graça que antecede»?",
+   "ref": "«nolentes nos adhuc misericordia divina praeveniat, ut velimus»; «per praevenientem Dei gratiam»",
+   "contexto": "Em latim, «praevenire» é «ir adiante, chegar antes»: o ponto da carta é que a graça chega antes da vontade. Em português corrente, «prevenir» hoje quer dizer sobretudo «evitar» ou «avisar», e o sentido antigo («anteceder») só sobrevive no termo teológico «graça preveniente». Hoje no texto: «a misericórdia divina nos previne, ainda sem querermos, para que queiramos» e «graça preveniente», o uso do Concílio de Trento e dos textos do Magistério já na Biblioteca (a tradução de Trento diz «graça preveniente»).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«prevenir» e «graça preveniente», como está",
+     "nota": "É o termo técnico fixo em português, o mesmo de Trento e de outros documentos da Biblioteca; mantém a ligação com o vocabulário da graça.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«antecipar-se» / «preceder» e «graça que antecede»",
+     "nota": "Mais claro para o leitor de hoje, mas rompe com o termo teológico usual e com os outros documentos."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-inter-ea-quae",
+ "rotulo": "Hormisdas, «Inter ea quae» (521)",
+ "url": "/biblioteca/igreja-catolica/inter-ea-quae/",
+ "escolhas": [
+  {
+   "id": "filioque",
+   "titulo": "«Proceder do Pai e do Filho»: manter, como Thiel, ou tirar?",
+   "ref": "Parágrafo 3: «próprio do Espírito Santo proceder do Pai e do Filho, sob uma só substância da Deidade»",
+   "contexto": "Thiel imprime «de Patre et Filio procederet», e dois manuscritos, na primeira mão, pulam o que vem entre as propriedades e trazem só «notum etiam quod sit proprium Spiritus S.», sem a frase sobre o Pai e o Filho. A edição crítica de Günther (Collectio Avellana, CSEL 35), segundo o Magistério temático, lê só «é notório também o que é próprio do Espírito Santo», sem «do Pai e do Filho», que viria da tradição hispânica. Hoje no texto: com as palavras, como Thiel.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter «do Pai e do Filho», como Thiel, como está",
+     "nota": "É o texto de base desta edição; a página «Sobre» avisa da correção; o leitor sabe que a leitura é discutida.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Tirar as palavras, como Günther",
+     "nota": "Seguiria a edição crítica mais recente, mas deixa de ser o texto de Thiel, em que esta página se apoia."
+    }
+   ]
+  },
+  {
+   "id": "seio",
+   "titulo": "«Abrindo, ao nascer, o seio da mãe» (Thiel) ou «sem abrir» (muitos manuscritos)?",
+   "ref": "Parágrafo 4: «nascesse no tempo ao modo do homem, abrindo, ao nascer, o seio da mãe, e não desfazendo, pelo poder da Deidade, a virgindade da mãe»",
+   "contexto": "Thiel imprime «matris vulvam natus aperiens», o que concorda com Lc 2,23 («todo macho que abre o seio»); no aparato, porém, diz que muitos manuscritos têm «vulvam non aperiens» («sem abrir o seio»), que seria a leitura mais a favor da virgindade no parto. Hoje no texto: «abrindo», como Thiel (e como o Magistério temático).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«abrindo, ao nascer, o seio da mãe», como Thiel, como está",
+     "nota": "Segue o texto de Thiel e a alusão à Lei (Lc 2,23); o que se segue («e não desfazendo a virgindade») mostra que a virgindade fica a salvo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sem abrir o seio da mãe»",
+     "nota": "É a lição de grande parte dos manuscritos, mas Thiel a rejeita, e a frase seguinte já diz que a virgindade não foi desfeita."
+    }
+   ]
+  }
+ ]
+}

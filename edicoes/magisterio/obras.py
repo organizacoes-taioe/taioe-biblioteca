@@ -1043,6 +1043,27 @@ DOCS = {
         'Breve', 'Pio VII', '8 de outubro de 1803', 1803, 'latim', 'la',
         'Roskovány, De matrimoniis mixtis, t. II (Pest, 1842), n. 77, p. 86-90', None,
         'https://archive.org/details/bub_gb_g76NNdGSBTgC'),
+    'singulari-nobis': ('Singulari Nobis', 'Sobre a validade do matrimônio entre um judeu e uma herege', 'Breve', 'Bento XIV',
+        '9 de fevereiro de 1749', 1749, 'latim', 'la',
+        'Bullarium, t. III (Prato, 1846), p. 10-14', None,
+        'https://archive.org/details/benedictixivdela0003unse'),
+    'acerbissimum-vobiscum': ('Acerbissimum Vobiscum', 'Contra as leis da República da Nova Granada', 'Alocução',
+        'Pio IX', '27 de setembro de 1852', 1852, 'latim', 'la',
+        'Acta SS. D. N. Pii PP. IX (Roma, 1865), p. 110-119', None,
+        'https://archive.org/details/actassdnpiippixe00romeuoft'),
+    'mirabilis-illa-constantia': ('Mirabilis illa constantia',
+        'A declaração dos bispos alemães sobre a circular de Bismarck, e a aprovação de Pio IX',
+        'Carta apostólica', 'Pio IX', '2 de março de 1875', 1875, 'alemão', 'de',
+        'Archiv für katholisches Kirchenrecht 33 (1875), p. 344-348 e 465-466', None,
+        'https://archive.org/details/archivfurkathol01verigoog'),
+    'ab-aegyptiis': ('Ab Aegyptiis argentea', 'Sobre o uso da filosofia na teologia', 'Carta', 'Gregório IX',
+        '7 de julho de 1228', 1228, 'latim', 'la',
+        'Denifle e Chatelain, Chartularium Universitatis Parisiensis, t. I (Paris, 1889), n. 59, p. 114-116', None,
+        'https://archive.org/details/chartulariumuniv01univuoft'),
+    'transiturus': ('Transiturus de hoc mundo', 'Sobre a instituição da festa de Corpus Christi', 'Bula',
+        'Urbano IV', '11 de agosto de 1264', 1264, 'latim', 'la',
+        'Bullarium Taurinense, t. III (Turim, 1858), Urbano IV, const. XIX, p. 705-708', None,
+        'https://archive.org/details/bullarumdiplomat03cath_0'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -1144,6 +1165,7 @@ DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolo
     'comissao-biblica-1908': 'São Pio X, 1908',
     'comissao-biblica-1911': 'São Pio X, 1911',
     'comissao-biblica-1912': 'São Pio X, 1912',
+    'mirabilis-illa-constantia': 'Episcopado alemão, janeiro e fevereiro de 1875; Pio IX, 2 de março de 1875',
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego', 'fr': 'francês'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -2503,6 +2525,53 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
           'url': 'https://archive.org/details/bub_gb_g76NNdGSBTgC', 'nota': 'o texto de base, em fac-símile'},
          {'nome': 'P. Gasparri, Codicis Iuris Canonici Fontes, vol. II (Roma, 1924), n. 477, p. 717-719',
           'url': 'https://archive.org/details/CICF-Gasparri', 'nota': 'usado na conferência'}]),
+    'singulari-nobis': (
+        'O texto de base é o latim do _Bullarium_ de Bento XIV, t. III, na edição das _Opera omnia_ (Prato, 1846, '
+        'p. 10-14), transcrito das imagens do volume (o site da Santa Sé não tem o breve). Foi conferido com o '
+        '_Bullarium_ de Roma (1753). ',
+        [{'nome': 'Benedicti XIV Opera omnia, t. XVII (Bullarium, t. III) (Prato, 1846), p. 10-14',
+          'url': 'https://archive.org/details/benedictixivdela0003unse', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarium de Bento XIV, t. III (Roma, 1753)',
+          'url': 'https://archive.org/details/A210106', 'nota': 'a conferência'}]),
+    'acerbissimum-vobiscum': (
+        'O texto de base é o latim das _Acta SS. D. N. Pii PP. IX ex quibus excerptus est Syllabus_ (Roma, 1865, '
+        'p. 110-119), transcrito das imagens do volume; o site da Santa Sé não tem a alocução em latim. Foi '
+        'conferido com outro exemplar da mesma edição. ',
+        [{'nome': 'Acta SS. D. N. Pii PP. IX ex quibus excerptus est Syllabus (Roma, 1865), p. 110-119',
+          'url': 'https://archive.org/details/actassdnpiippixe00romeuoft', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Acta SS. D. N. Pii PP. IX ex quibus excerptus est Syllabus (Roma, 1865), outro exemplar',
+          'url': 'https://archive.org/details/actassdnpiippix00piusgoog', 'nota': 'a conferência'}]),
+    'mirabilis-illa-constantia': (
+        'O texto de base é o do _Archiv für katholisches Kirchenrecht_ (vol. 33, Mogúncia, 1875, p. 344-348 e '
+        '465-466), transcrito das imagens do volume: a declaração, em alemão, e a carta de Pio IX, em latim (o '
+        'site da Santa Sé e as _Acta Sanctae Sedis_ não a têm). ',
+        [{'nome': 'Archiv für katholisches Kirchenrecht 33 (1875), p. 344-348 e 465-466',
+          'url': 'https://archive.org/details/archivfurkathol01verigoog',
+          'nota': 'o texto de base, em fac-símile'}]),
+    'ab-aegyptiis': (
+        'O texto de base é o latim do _Chartularium Universitatis Parisiensis_ de Heinrich Denifle e Émile '
+        'Chatelain (t. I, Paris, 1889, n. 59, p. 114-116), que o dá pelo registro original da carta (Registro '
+        'Vaticano de Gregório IX, ano 2, ep. 20), transcrito das imagens do volume (o site da Santa Sé não tem o '
+        'texto) e conferido com o de Raynaldus nos _Annales ecclesiastici_ (ano 1228, n. 29-30). ',
+        [{'nome': 'H. Denifle e É. Chatelain, Chartularium Universitatis Parisiensis, t. I (Paris, 1889), n. 59, '
+                  'p. 114-116',
+          'url': 'https://archive.org/details/chartulariumuniv01univuoft', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'O. Raynaldus, Annales ecclesiastici, ano 1228, n. 29-30, em Baronius, Annales ecclesiastici, '
+                  'ed. Theiner, t. 20 (Bar-le-Duc, 1870), p. 555-556',
+          'url': 'https://archive.org/details/annalesecclesias20barouoft',
+          'nota': 'o texto usado na conferência (de «Sane tacti» até «consumant»)'}]),
+    'transiturus': (
+        'O texto de base é o latim do _Bullarium_ de Turim (_Bullarum diplomatum et privilegiorum sanctorum '
+        'Romanorum pontificum, Taurinensis editio_, t. III, Turim, 1858, Urbano IV, const. XIX, p. 705-708), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido com o texto da mesma bula '
+        'nas Clementinas (Clem. III,16 un.), na edição de Friedberg. ',
+        [{'nome': 'Bullarum diplomatum et privilegiorum sanctorum Romanorum pontificum, Taurinensis editio, t. III '
+                  '(Turim, 1858), Urbano IV, const. XIX, p. 705-708',
+          'url': 'https://archive.org/details/bullarumdiplomat03cath_0', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Clementinae III,16 un., '
+                  'col. 1175-1178',
+          'url': 'https://archive.org/details/BD1141952',
+          'nota': 'o texto da bula nas Clementinas, usado na conferência'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -2902,6 +2971,19 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'deessemus-nobis': 'O documento não é numerado, e o site do Vaticano não o tem em outra língua; por isso não há marca à margem.',
     'etsi-fraternitatis': 'Roskovány não numera os parágrafos; os números à margem (1 a 7) são os da edição de '
                            'Gasparri.',
+    'singulari-nobis': 'Os números à margem (1 a 20) são os dos parágrafos no próprio breve («§. 1.» a «§. 20.»); o '
+                       'primeiro parágrafo não tem número. O «§ 4» que aparece dentro do § 19 é uma remissão a outro '
+                       'texto, e não um parágrafo do breve.',
+    'acerbissimum-vobiscum': 'A alocução não numera os parágrafos, e o site da Santa Sé não a tem; por isso não há '
+                             'marca à margem. Os parágrafos são os da edição de 1865. A nota de rodapé dessa edição, '
+                             'que remete às proposições do _Syllabus_, não é da alocução e ficou de fora.',
+    'mirabilis-illa-constantia': 'O documento não numera os parágrafos, e o site do Vaticano não o tem; por isso não '
+                                  'há marca à margem.',
+    'ab-aegyptiis': 'A carta não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca à '
+                     'margem. Na edição o texto corre num parágrafo só: os parágrafos são nossos.',
+    'transiturus': 'A bula não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca à '
+                    'margem. O _Bullarium_ numera quatro «§» que são dos editores, e o texto corre sem a divisão em '
+                    'que o apresentamos: os parágrafos são nossos.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -4390,6 +4472,43 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                            'tribunal leigo ou de um consistório acatólico não vale nada diante da Igreja, que os '
                            'párocos não podem assistir a essas núpcias, que seriam adultério, e dá a regra para '
                            'os que, arrependidos, voltam aos sacramentos.',
+    'singulari-nobis': 'Breve de Bento XIV ao Cardeal Henrique, Duque de York, de 9 de fevereiro de 1749. O Cardeal '
+                       'estava para batizar um judeu casado com uma protestante, e discutia-se se o matrimônio, '
+                       'contraído antes do batismo, devia ser repetido. O Papa responde que sim: examina a lei de '
+                       'Moisés e as leis imperiais quanto ao homem, e o costume da Igreja quanto à mulher, e conclui que o '
+                       'impedimento de disparidade de culto tornava írrito o matrimônio. No caminho afirma, entre '
+                       'outras coisas, que o batizado por um herege se torna membro da Igreja e continua sujeito às '
+                       'suas leis. Pede que o matrimônio se renove diante do Pároco, na forma de Trento.',
+    'acerbissimum-vobiscum': 'Alocução de Pio IX aos cardeais, proferida em consistório secreto em 27 de setembro de '
+                             '1852. O Papa denuncia as leis da República da Nova Granada (a atual Colômbia) contra a '
+                             'Igreja: a expulsão dos jesuítas, a supressão do foro eclesiástico, a nomeação dos párocos '
+                             'por assembleias paroquiais, o confisco de rendas e a perseguição ao Arcebispo de Bogotá '
+                             'e a outros Prelados que resistiram. Reprova e declara nulos esses decretos, adverte os '
+                             'seus autores das censuras da Igreja e recorda a doutrina sobre o matrimônio, que entre '
+                             'os fiéis não pode existir sem ser Sacramento. O _Syllabus_ (1864) tirou desta alocução '
+                             'oito de suas proposições.',
+    'mirabilis-illa-constantia': 'Dois textos de 1875, reunidos como o Denzinger os dá (DH 3112-3117): a declaração coletiva dos bispos da '
+        'Alemanha (janeiro e fevereiro, em alemão) contra a circular do chanceler Bismarck, segundo a qual o '
+        'Concílio Vaticano I teria feito do Papa um soberano absoluto e dos bispos seus funcionários, e a carta '
+        'apostólica de Pio IX, de 2 de março (em latim), que aprova a declaração como a genuína doutrina do Concílio.',
+    'ab-aegyptiis': 'Carta de Gregório IX aos mestres de teologia da Universidade de Paris, de 7 de julho de 1228, '
+                     'dada em Perúgia, conhecida pelas palavras iniciais «Ab Aegyptiis argentea», «Os vasos de prata '
+                     'dos egípcios». A filosofia pode ser tomada como os hebreus tomaram dos egípcios os vasos de prata '
+                     'e de ouro, por empréstimo e para ornato, e não para a servidão. O Papa censura os que, «inchados '
+                     'como odres», inclinam a inteligência da página sagrada à doutrina filosófica das coisas '
+                     'naturais e obrigam a rainha, a teologia, a servir à serva; lembra que a natureza nada pode para '
+                     'a salvação sem a graça e que não tem mérito a fé a que a razão oferece a prova; e manda que '
+                     'ensinem a pureza teológica sem o fermento da ciência mundana, contentes com os termos postos '
+                     'pelos Padres.',
+    'transiturus': 'Bula de Urbano IV, de 11 de agosto de 1264, dirigida a todos os bispos, que institui a festa do '
+                    'Corpo de Cristo (_Corpus Christi_) para a quinta-feira depois da oitava de Pentecostes. '
+                    'Estando para passar deste mundo ao Pai, Cristo instituiu o sacramento do seu Corpo e Sangue '
+                    'como memorial do seu amor, em que está presente na sua própria substância, e se deu em alimento, '
+                    'para que o homem, caído pelo alimento da árvore, fosse levantado pelo da vida. O Papa explica '
+                    'por que a Igreja, ocupada na Quinta-feira Santa, precisa de uma festa só deste sacramento, '
+                    'como tem a de Todos os Santos; manda celebrá-la e concede indulgências aos que assistirem aos '
+                    'ofícios. Clemente V a confirmou no Concílio de Vienne (1311) e a inseriu na constituição «Si Dominum», '
+                    'que entrou nas Clementinas (1317), e é por elas que a festa entrou no direito comum da Igreja.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -4397,7 +4516,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -5431,6 +5550,29 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                         '(«Heina»), lição dos dois impressos, não foi identificada e fica como está.',
     'etsi-fraternitatis': 'Um erro de impressão foi corrigido: _AEpiscopos_ por _Archiepiscopos_ (§ 5, como em '
                            'Gasparri).',
+    'singulari-nobis': 'O texto foi lido na imagem das páginas e comparado com o OCR do volume e do _Bullarium_ de '
+                       '1753. Um erro evidente do impresso foi corrigido: _predicare_ por _praedicare_ no começo, na '
+                       'citação do Pontifical; ele não muda o sentido.',
+    'acerbissimum-vobiscum': 'O texto foi lido na imagem das dez páginas e comparado com o OCR do volume e com o de '
+                             'outro exemplar. Um erro evidente do impresso foi corrigido: o nome do Arcebispo de Bogotá, '
+                             '_Monsquera_ por _Mosquera_; ele não muda o sentido.',
+    'mirabilis-illa-constantia': 'Conferido palavra por palavra na imagem das páginas. Dois erros evidentes do impresso foram corrigidos '
+        '(«habe» por «haben» e um «und» repetido, na declaração; «Archiepiscopos» por «Archiepiscopo», no '
+        'endereço da carta); os títulos das duas partes são do editor do _Archiv_, que também pôs, na carta, uma '
+        'remissão a si mesmo, deixada de fora. A data da carta é a do impresso, 2 de março (_die II. Martii_); o '
+        'Denzinger e os livros que o seguem dão 4 de março.',
+    'ab-aegyptiis': 'Uma letra foi emendada, e muda o sentido: no fim, onde o impresso tem _contempti terminis a '
+                     'patribus institutis_ («desprezados os termos instituídos pelos Padres»), lemos _contenti_ '
+                     '(«contentes com os termos»), como o resto da carta pede e como imprime Bulaeus (_Historia '
+                     'Universitatis Parisiensis_, III, p. 130: «Sed contenti terminis a Patribus institutis»). Onde o Chartularium e Raynaldus '
+                     'divergem, ficou o Chartularium, que dá o registro; a diferença que pesa está em _non '
+                     'theodocti, sed theologi_ («não teodidatas, mas teólogos»), onde Raynaldus e Bulaeus têm _seu_ '
+                     '(«isto é, teólogos»).',
+    'transiturus': 'Onde o _Bullarium_ e Friedberg divergem, o texto segue o _Bullarium_, com cinco lições de '
+                    'Friedberg no lugar das dele: _memoriale sacratissimum_ (que o _Bullarium_ não tem), _animam_ '
+                    '(o _Bullarium_ imprime _escam_, «comida», e a emenda muda o sentido), _legitur_ (no lugar de '
+                    '_loquitur_), _homini_ (no lugar de _homo_) e _de_ omnipotentis Dei misericordia (no lugar de '
+                    '_in_); uma letra do impresso está emendada (_ipsius_ por _ipius_).',
 }
 
 
@@ -5651,6 +5793,11 @@ FACSIMILE = {
     'detestabilem': 'https://archive.org/details/bub_gb_msV45BIvmX4C',
     'deessemus-nobis': 'https://archive.org/details/bub_gb_UeyvPPp_JOgC',
     'etsi-fraternitatis': 'https://archive.org/details/bub_gb_g76NNdGSBTgC',
+    'singulari-nobis': 'https://archive.org/details/benedictixivdela0003unse',
+    'acerbissimum-vobiscum': 'https://archive.org/details/actassdnpiippixe00romeuoft',
+    'mirabilis-illa-constantia': 'https://archive.org/details/archivfurkathol01verigoog',
+    'ab-aegyptiis': 'https://archive.org/details/chartulariumuniv01univuoft',
+    'transiturus': 'https://archive.org/details/bullarumdiplomat03cath_0',
 }
 
 

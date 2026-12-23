@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-transiturus",
+ "rotulo": "Transiturus de hoc mundo (Urbano IV, 1264)",
+ "url": "/biblioteca/igreja-catolica/transiturus/",
+ "escolhas": [
+  {
+   "id": "memoriale",
+   "titulo": "«Memorial» para *memoriale*: ficar com «memorial» ou dizer «lembrança»?",
+   "ref": "1º parágrafo, «o memorial principal e insigne do seu amor»; e em todo o texto",
+   "contexto": "*Memoriale* é a palavra-chave da bula: aparece nove vezes, ligada a *memoria* e *commemoratio* (o salmo diz *memoriam fecit mirabilium suorum*, Sl 110,4). O Papa joga com ela («a memória deste memorial», «memores… cuius memoriale»). Hoje no texto: «memorial» sempre, «memória» para *memoria* e «comemoração» para *commemoratio*; o *Magistério temático* também traduziu «memorial».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«memorial» em todo o texto (como está)",
+     "nota": "Mantém o jogo da bula entre memorial, memória e comemoração, e é o termo litúrgico corrente.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«lembrança» onde o sentido é objeto que faz lembrar",
+     "nota": "Mais corrente em português, mas desfaz a repetição que o Papa constrói e destoa do Temático."
+    }
+   ]
+  },
+  {
+   "id": "ministris",
+   "titulo": "«Ex ministris… spirituum superiorum nobilitat… hominis dignitatem»: como entender a frase elíptica?",
+   "ref": "3º parágrafo, «Fazendo servidores até dos espíritos superiores»",
+   "contexto": "O latim não tem sujeito claro para o que se faz com os anjos: *Ex ministris etiam spirituum superiorum nobilitat et sublimat hominis dignitatem; administratorii namque sunt omnes in ministerium…* (alusão a Hb 1,14). Hoje no texto: «Fazendo servidores até dos espíritos superiores, enobrece e sublima a dignidade do homem: todos eles são administradores, destinados ao ministério em favor dos que hão de herdar a salvação».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Fazendo servidores até dos espíritos superiores, enobrece… a dignidade do homem» (como está)",
+     "nota": "Segue Hb 1,14: Deus põe os anjos a serviço do homem, e assim o eleva.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Mesmo dos ministros espíritos superiores, enobrece…» / «com o ministério dos espíritos superiores»",
+     "nota": "Lê *ex ministris* como o meio (por meio do serviço dos anjos), mais perto da letra, mas deixa a frase mais obscura."
+    }
+   ]
+  }
+ ]
+}

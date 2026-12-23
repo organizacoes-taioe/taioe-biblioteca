@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-singulari-nobis",
+ "rotulo": "Singulari Nobis (Bento XIV, 1749)",
+ "url": "/biblioteca/igreja-catolica/singulari-nobis/",
+ "escolhas": [
+  {
+   "id": "hebreu-judeu",
+   "titulo": "*Hebraeus* e *Judaeus*: «hebreu» e «judeu», como no latim, ou «judeu» em todo o texto?",
+   "ref": "«Judaeum autem ad Catholicam Fidem accedere cupientem…» (abertura); «…cum Hebraeus e secta Protestantium uxorem duxerit…» (§ 1); «Hebraei cum Christiana matrimonium» (§ 7)",
+   "contexto": "O breve chama *Judaeus* o homem que o Cardeal vai batizar e o título («Virum Judaeum»), e *Hebraeus* o mesmo homem quando fala da lei antiga (Moisés, Esdras, Salomão: *Hebraeis*, *Hebraeorum*); até *Hebraei* aparece na lei de Teodósio, que o Código chama *de Judaeis*. É um uso de estilo, e não uma distinção de pessoas. Hoje no texto: «judeu» onde o latim diz *Judaeus* e «hebreu» onde diz *Hebraeus*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«judeu» e «hebreu», como no latim, como está",
+     "nota": "Guarda o que o Papa escreveu; «hebreu» soa próprio das citações da lei antiga, e o leitor vê a alternância sem que ela mude o sentido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«judeu» em todo o texto",
+     "nota": "Mais uniforme em português, mas apaga a alternância do latim e dá à lei antiga (Dt 7; Esdras) um nome que o breve não lhe dá."
+    }
+   ]
+  },
+  {
+   "id": "irritum",
+   "titulo": "*Irritum* (e *irrita infectaque*): «írrito» ou «nulo»?",
+   "ref": "«Nam quod ante inierant, irritum omnino fuit propter impedimentum dirimens…» (§ 1); «irrita, infectaque matrimonia» (§ 6, § 11)",
+   "contexto": "*Irritum* é o termo do direito para o ato que não produz efeito algum; aparece ao lado de *invalida* (§ 16) e contra *rata* (válido, § 11), e uma vez com *infectum* («como não feito»). Hoje no texto: «írrito» em todo o breve, e «írritos e como não feitos» em *irrita infectaque*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«írrito», como está",
+     "nota": "É o termo próprio do direito canônico; o breve o contrapõe a *rata* e a *invalida*, e a palavra «írrito» já aparece em outros documentos da Biblioteca.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«nulo»",
+     "nota": "Mais corrente hoje, mas confunde *irritum* com *invalidum* (§ 16) e com *nullitas* (§ 7), palavras que o Papa distingue."
+    }
+   ]
+  }
+ ]
+}

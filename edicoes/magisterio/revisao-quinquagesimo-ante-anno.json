@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-quinquagesimo-ante-anno",
+ "rotulo": "Quinquagesimo ante anno (Pio XI, 1929)",
+ "url": "/biblioteca/igreja-catolica/quinquagesimo-ante-anno/",
+ "escolhas": [
+  {
+   "id": "venia-indulgencia",
+   "titulo": "Como traduzir *venia* nas passagens sobre o Jubileu: «reserandis caelestis veniae gratiaeque thesauris», «propositam … veniam» e «plenissimam admissorum veniam»?",
+   "ref": "venia (o Jubileu)",
+   "contexto": "O Papa fala do Jubileu extraordinário de 1929-30 e usa *venia* para o que os fiéis lucram (em casa ou em Roma). A palavra é o perdão, e no Jubileu é a indulgência; o *Ad salutem* (1930) traduz *admissorum veniam* por «perdão das culpas». Hoje no site: «tesouros da indulgência e da graça celestes», «lucrar a indulgência» e «a indulgência plenaríssima dos pecados cometidos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«indulgência», como está",
+     "nota": "É o termo técnico do Jubileu, que o texto liga à «Constituição Apostólica» e a condições a cumprir («lucrar»); o *Antiquorum habet* usa «indulgências».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«perdão» (como no *Ad salutem*)",
+     "nota": "Fica mais perto da palavra do latim, mas apaga que se trata da indulgência jubilar, que se «lucra» sob condições."
+    },
+    {
+     "id": "c",
+     "texto": "«remissão» (da pena ou dos pecados)",
+     "nota": "Também técnico, mas o texto não diz «pena» nem «remissão»; acrescentaria uma precisão que o latim não tem."
+    }
+   ]
+  },
+  {
+   "id": "sacro-consilio-propaganda",
+   "titulo": "Como traduzir *Sacro Consilio de Propaganda Fide*, que o Papa diz em lugar de *Sacra Congregatio*?",
+   "ref": "Sacro Consilio de Propaganda Fide",
+   "contexto": "No parágrafo dos colégios para alunos das missões, o texto diz *Sacro Consilio* (não *Congregatio*) *de Propaganda Fide*; adiante, o Cardeal prefeito é o *Purpuratus Pater, negotiis Fidei Propagandae praepositus*. É o dicastério que a coleção chama de «Congregação da Propaganda da Fé». Hoje no site: «Sagrado Conselho da Propaganda da Fé» e «prefeito dos negócios da Propaganda da Fé».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Sagrado Conselho da Propaganda da Fé», como está",
+     "nota": "Guarda a palavra do latim, que o Papa escolheu para variar; o leitor reconhece a Propaganda.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Sagrada Congregação da Propaganda da Fé»",
+     "nota": "Uniforme com os outros documentos, mas troca a palavra do texto pelo nome oficial."
+    },
+    {
+     "id": "c",
+     "texto": "«Sagrado Conselho (a Congregação) da Propaganda da Fé»",
+     "nota": "Acrescenta uma glosa que o original não tem."
+    }
+   ]
+  }
+ ]
+}

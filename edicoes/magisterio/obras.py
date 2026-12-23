@@ -1285,6 +1285,22 @@ DOCS = {
         '14 de maio de 1919', 1919, 'latim', 'la', 'AAS 11 (1919), p. 209-221',
         'https://www.vatican.va/content/benedict-xv/la/encyclicals/documents/hf_ben-xv_enc_14051919_in-hac-tanta.html',
         'https://www.vatican.va/archive/aas/documents/AAS-11-1919-ocr.pdf'),
+    'iniquis-afflictisque': ('Iniquis afflictisque', 'Sobre a asperíssima condição da religião católica no México',
+        'Carta encíclica', 'Pio XI', '18 de novembro de 1926', 1926, 'latim', 'la', 'AAS 18 (1926), p. 465-477',
+        'https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19261118_iniquis-afflictisque.html',
+        'https://www.vatican.va/archive/aas/documents/AAS-18-1926-ocr.pdf'),
+    'firmissimam-constantiam': ('Firmissimam constantiam', 'Aos Bispos do México, sobre a Ação Católica e a situação da religião',
+        'Carta encíclica', 'Pio XI', '28 de março de 1937', 1937, 'latim', 'la', 'AAS 29 (1937), p. 189-199',
+        'https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19370328_firmissimam-constantiam.html',
+        'https://www.vatican.va/archive/aas/documents/AAS-29-1937-ocr.pdf'),
+    'etsi-nos': ('Etsi Nos', 'Sobre a situação da Igreja na Itália', 'Carta encíclica', 'Leão XIII',
+        '15 de fevereiro de 1882', 1882, 'latim', 'la', 'ASS 14 (1881-1882), p. 337-345',
+        'https://www.vatican.va/content/leo-xiii/it/encyclicals/documents/hf_l-xiii_enc_15021882_etsi-nos.html',
+        'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1881_14'),
+    'quinquagesimo-ante-anno': ('Quinquagesimo ante anno', 'Sobre o quinquagésimo ano do sacerdócio do Papa e a prorrogação do Jubileu',
+        'Carta encíclica', 'Pio XI', '23 de dezembro de 1929', 1929, 'latim', 'la', 'AAS 21 (1929), p. 707-722',
+        'https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19291223_quinquagesimo-ante-anno.html',
+        'https://www.vatican.va/archive/aas/documents/AAS-21-1929-ocr.pdf'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -3234,6 +3250,13 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
           'nota': 'o texto oficial, em versão digital (o texto relido por máquina, sem a imagem das páginas)'},
          {'nome': 'Acta Sanctae Sedis, ASS 16 (1883-1884), p. 241-248',
           'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1883-1884_16',
+          'nota': 'o texto oficial, em fac-símile'}]),
+    'etsi-nos': (
+        'O texto de base é o latim oficial, publicado nas _Acta Sanctae Sedis_ (14, p. 337-345), lido na imagem das '
+        'páginas do volume em fac-símile (o site da Santa Sé só tem a encíclica em italiano e em inglês, que são '
+        'traduções). ',
+        [{'nome': 'Acta Sanctae Sedis, 14 (1881-1882), p. 337-345',
+          'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1881_14',
           'nota': 'o texto oficial, em fac-símile'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
@@ -6922,6 +6945,25 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                      'onde o site tem _solebant_), _foverit_, _malorum_ («fonte dos males», onde o site tem _maiorum_) e '
                      '_benevolentius_ (onde o site tem _benevolentia_). Duas chamadas de nota do fim, numeradas 23 e 24, '
                      'passaram a 22 e 23.',
+    'iniquis-afflictisque': 'A transcrição do site vem de um reconhecimento de texto ruim e traz uns sessenta erros de '
+                              'letra, corrigidos pela imagem das _Acta_. Em dois a palavra muda: o site perdeu o «ii» de '
+                              '_quam inlustres ii viri_ e traz _facilitate_ onde o impresso tem _facultate_ («a faculdade '
+                              'de resistir»). A chamada da nota 4 voltou ao lugar das _Acta_ (depois de «porque são '
+                              'dignos»), e a referência da nota 2, que o impresso dá como Ez 13,3, é Ez 13,5.',
+    'firmissimam-constantiam': 'O impresso é limpo, e a transcrição do site só traz uns vinte erros de letra, corrigidos '
+                                 'pela imagem das _Acta_. Dois mudam o sentido. No § 28 (n. 5) o impresso tem _plurium_, '
+                                 'palavra que não faz sentido ali; lemos _plurimum_ («devem contribuir muitíssimo para a '
+                                 'prosperidade da nação»). No § 30, na citação de Santo Agostinho (_Carta_ 138), o impresso '
+                                 'traz _immo vero dubitent confiteri_; falta o _non_ do texto de Agostinho («antes não hesitem em confessar»), '
+                                 'e acrescentamo-lo. As duas emendas ficam ditas aqui.',
+    'etsi-nos': 'O reconhecimento de texto do volume foi conferido com a imagem de cada página. Duas faltas do próprio '
+                 'impresso foram corrigidas: _incolumitati_ (no § 1 as ASS têm _incoluminati_) e _coniunctionis_ '
+                 '(_coniunctioni_). O sumário que a revista põe antes da carta, que é da redação, ficou de fora.',
+    'quinquagesimo-ante-anno': 'A transcrição do site é limpa; só uns dez pontos pedem emenda, todos pela imagem das _Acta_, e '
+                                'nenhum muda o sentido da frase (_communione_, _Illuxit_, _alienam_, _unde_, _condicio_, '
+                                '_sanctissima_, _efflagitantibus_, _fulsit_, _exhibeant_). O site omite os fiéis entre os '
+                                'destinatários, que o cabeçalho das _Acta_ traz, e junta ou parte parágrafos em cinco lugares; '
+                                'seguiu-se o impresso.',
 }
 
 
@@ -7201,6 +7243,10 @@ FACSIMILE = {
     'acerba-animi': 'https://archive.org/details/sim_acta-apostolicae-sedis_1932-10-01_24_10',
     'nobilissima-gallorum-gens': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1883-1884_16',
     'in-hac-tanta': 'https://archive.org/details/sim_acta-apostolicae-sedis_1919-06-02_11_7',
+    'iniquis-afflictisque': 'https://archive.org/details/sim_acta-apostolicae-sedis_1926-12-01_18_12',
+    'firmissimam-constantiam': 'https://archive.org/details/sim_acta-apostolicae-sedis_1937-04-10_29_5',
+    'etsi-nos': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1881_14',
+    'quinquagesimo-ante-anno': 'https://archive.org/details/sim_acta-apostolicae-sedis_1929-12-31_21_16',
 }
 
 

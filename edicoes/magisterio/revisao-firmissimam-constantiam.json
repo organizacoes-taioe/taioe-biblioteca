@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-firmissimam-constantiam",
+ "rotulo": "Firmissimam constantiam (Pio XI, 1937)",
+ "url": "/biblioteca/igreja-catolica/firmissimam-constantiam/",
+ "escolhas": [
+  {
+   "id": "plurimum",
+   "titulo": "No § 28 (n. 5), o impresso tem *plurium*: emendar para *plurimum* («muitíssimo») ou ler como está?",
+   "ref": "«plurium ad nationis prosperitatem conferre debent»",
+   "contexto": "A quinta proposição diz que o clero e a Ação Católica «plurium ad nationis prosperitatem conferre debent». *Plurium* (genitivo de «muitos») não tem função na frase; é a letra que falta de *plurimum*, «muitíssimo», advérbio comum com *conferre*. As AAS (p. 197, conferido na imagem) e o site trazem *plurium*; a versão inglesa do vatican.va diz só «devem contribuir para a prosperidade da nação». Hoje no texto: emendado, «devem contribuir muitíssimo para a prosperidade da nação».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Emendar para *plurimum* e traduzir «muitíssimo», como está",
+     "nota": "Corrige um evidente erro de impressão (letra caída) e dá o único sentido que a frase admite; a emenda fica dita na página «Sobre».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Emendar para *plurimum*, mas traduzir só «devem contribuir», como o inglês",
+     "nota": "Segue a versão inglesa, mas apaga o advérbio que a emenda restitui."
+    },
+    {
+     "id": "c",
+     "texto": "Manter *plurium* no original e omitir a palavra na tradução",
+     "nota": "Fiel ao impresso, mas deixa no original uma palavra que não se pode traduzir."
+    }
+   ]
+  },
+  {
+   "id": "non-dubitent",
+   "titulo": "Na citação de Santo Agostinho (§ 30), o impresso diz *dubitent confiteri*: acrescentar o *non* do texto de Agostinho ou ler como está?",
+   "ref": "«immo vero dubitent confiteri magnam, si ei obtemperetur, salutem esse reipublicae»",
+   "contexto": "O Papa cita a *Carta* 138 a Marcelino: os que dizem a doutrina de Cristo adversa ao Estado, «audeant eam dicere adversam esse reipublicae, immo vero dubitent confiteri magnam… salutem esse reipublicae». Lido como está, o final diz o contrário do que a frase pede («hesitem em confessar que ela é grande salvação»); em Agostinho lê-se «immo vero *non* dubitent confiteri», e a versão inglesa do vatican.va traz «confessai que ela é a salvação do Estado». As AAS (p. 197, conferido na imagem) e o site trazem *dubitent* sem *non*. Hoje no texto: emendado, «antes não hesitem em confessar».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Acrescentar o *non* e traduzir «antes não hesitem em confessar», como está",
+     "nota": "Restitui o texto de Agostinho e o único sentido que a frase admite; a emenda fica dita na página «Sobre».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Manter *dubitent* como no impresso e traduzir «antes hesitem em confessar»",
+     "nota": "Fiel ao impresso, mas põe na boca do santo o contrário do que ele disse e do que o Papa quer."
+    },
+    {
+     "id": "c",
+     "texto": "Manter *dubitent* no original e traduzir como se tivesse o *non*, com nota",
+     "nota": "Deixa o original igual ao impresso, mas a tradução deixa de corresponder ao latim exibido ao lado."
+    }
+   ]
+  }
+ ]
+}

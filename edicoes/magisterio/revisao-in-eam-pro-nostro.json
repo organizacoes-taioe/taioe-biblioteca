@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-in-eam-pro-nostro",
+ "rotulo": "São Pio V: In eam pro nostro (1571)",
+ "url": "/biblioteca/igreja-catolica/in-eam-pro-nostro/",
+ "escolhas": [
+  {
+   "id": "interesse",
+   "titulo": "«certum et determinatum interesse»: «interesse» ou «juro»?",
+   "ref": "«ne deinceps quisquam audeat, sive a principio sive alias, certum, et determinatum interesse, etiam in casum non solutionis, pacisci»",
+   "contexto": "A proibição de estipular um interesse fixo, mesmo para o caso de atraso, é o ponto de doutrina que o DH destaca. O latim usa o substantivo interesse (o que importa ao credor, a compensação do dano), distinto de lucrum, que a bula também emprega e condena. Hoje no texto: «interesse», literal, com «lucro» reservado para lucrum.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«interesse», como está",
+     "nota": "Mantém a distinção latina entre interesse e lucro; o leitor tem o original ao lado.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«juro»",
+     "nota": "Mais corrente hoje, mas apaga a diferença que a bula faz e dá a entender que todo juro seria proibido."
+    }
+   ]
+  },
+  {
+   "id": "sicca",
+   "titulo": "«cambia, quae sicca nominantur»: «câmbios secos» ou «câmbios fictícios»?",
+   "ref": "«damnamus ea omnia cambia, quae sicca nominantur, et ita confinguntur, ut contrahentes ad certas nundinas… cambia celebrare simulant»",
+   "contexto": "O Magistério temático traduziu «fictícios (ou secos)». O latim só dá sicca, o termo técnico («câmbio seco»: sem remessa real da letra); o fingimento vem descrito logo depois (confinguntur, simulant), e a frase seguinte fala em «ficti cambii». Hoje no texto: «câmbios secos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«câmbios secos», como está",
+     "nota": "Segue o latim e o termo da tradição; o fingimento vem explicado na própria frase.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«câmbios fictícios (ou secos)»",
+     "nota": "Mais claro de saída, mas acrescenta uma glosa e repete «fictício» onde o latim usa outra palavra."
+    }
+   ]
+  }
+ ]
+}

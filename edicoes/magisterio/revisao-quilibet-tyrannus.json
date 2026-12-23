@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-quilibet-tyrannus",
+ "rotulo": "Concílio de Constança, sessão XV: o Quilibet tyrannus (1415)",
+ "url": "/biblioteca/igreja-catolica/quilibet-tyrannus/",
+ "escolhas": [
+  {
+   "id": "tanquam-haereticam",
+   "titulo": "«Ipsamque tanquam haereticam… reprobat et condemnat»: a doutrina é condenada «como herética» ou só errônea?",
+   "ref": "«declara, decreta e define que tal doutrina é errônea na fé e nos costumes, e a reprova e condena como herética, escandalosa e que abre caminho a fraudes…»",
+   "contexto": "O decreto declara a doutrina «errônea na fé e nos costumes» e, no mesmo período, «a reprova e condena tanquam haereticam, scandalosam…». Discute-se se «tanquam» dá à proposição a nota de heresia ou apenas a trata como se o fosse; na frase seguinte, só quem a afirma «com pertinácia» é declarado herege. Hoje no texto: «como herética», ligado a «reprova e condena».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a reprova e condena como herética», como está",
+     "nota": "Calca o latim sem tomar posição sobre a nota teológica exata; a mesma frase do latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a reprova e condena como se fosse herética»",
+     "nota": "Reforça o sentido de comparação, mas é interpretação a mais que o latim não pede."
+    }
+   ]
+  }
+ ]
+}

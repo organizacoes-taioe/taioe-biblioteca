@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-inter-multiplices-1515",
+ "rotulo": "Concílio de Latrão V: Inter multiplices (1515)",
+ "url": "/biblioteca/igreja-catolica/inter-multiplices-1515/",
+ "escolhas": [
+  {
+   "id": "respublicas-plural",
+   "titulo": "«per respublicas institutos»: «pelas repúblicas», «pelos Estados» ou «pelas cidades»?",
+   "ref": "«montes pietatis antedictos per respublicas institutos, et auctoritate sedis apostolicae hactenus probatos et confirmatos»",
+   "contexto": "No plural, *respublicae* são aqui os governos das comunidades italianas que fundaram os montes (a bula já disse, no começo, que foram instituídos «a civitatum magistratibus et aliis Christi fidelibus»). A convenção da coleção traduz o plural por «repúblicas» e o singular por «Estado». Hoje no texto: «instituídos pelas repúblicas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«pelas repúblicas», como está",
+     "nota": "Segue a convenção e o sentido da época (cidades-repúblicas e comunas); o leitor de hoje pode entender «países».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«pelos Estados»",
+     "nota": "Uniforme com o singular, mas soa a Estados nacionais, que não é o caso."
+    },
+    {
+     "id": "c",
+     "texto": "«pelas cidades»",
+     "nota": "Mais claro, mas apaga o termo do original e se confunde com *civitates*, usado antes."
+    }
+   ]
+  },
+  {
+   "id": "census-rendas",
+   "titulo": "«aliquos census assignarent»: «assinalassem rendas» ou «constituíssem censos»?",
+   "ref": "«si illos erigentes, aliquos census assignarent, quibus si non omni, saltem vel media hac parte… solvantur impensae»",
+   "contexto": "É a condição para que os montes se tornem gratuitos: quem os funda dota-os com rendas que cobrem as despesas. Census, no latim da época, é a renda anual fixa tirada de um bem (o «censo» do direito antigo), e também o próprio contrato. Hoje no texto: «rendas», que diz o efeito sem fixar o contrato.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«assinalassem rendas», como está",
+     "nota": "Claro ao leitor de hoje; não prejulga a forma jurídica da dotação.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«assinalassem censos»",
+     "nota": "Mais técnico e mais literal, mas «censo» soa a recenseamento ao leitor atual."
+    }
+   ]
+  }
+ ]
+}

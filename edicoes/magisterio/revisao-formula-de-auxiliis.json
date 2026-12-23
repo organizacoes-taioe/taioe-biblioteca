@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-formula-de-auxiliis",
+ "rotulo": "Fórmula de Auxiliis (Paulo V, 1607)",
+ "url": "/biblioteca/igreja-catolica/formula-de-auxiliis/",
+ "escolhas": [
+  {
+   "id": "auxilios",
+   "titulo": "«De auxiliis»: «auxílios» ou «auxílios da graça»?",
+   "ref": "primeira frase e título",
+   "contexto": "O latim diz só «de auxiliis» (os auxílios da graça divina, dos quais tratou a controvérsia entre dominicanos e jesuítas). O título e a primeira frase conservam o termo curto, como o Magistério temático, que tem o nome corrente da disputa. Hoje no texto: «Na questão dos auxílios…».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«questão dos auxílios», como está",
+     "nota": "Fiel ao latim e ao nome da controvérsia; as notas explicam o sentido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«questão dos auxílios da graça»",
+     "nota": "Mais claro ao leitor leigo, mas acrescenta ao texto o que o latim não diz."
+    }
+   ]
+  },
+  {
+   "id": "lacuna",
+   "titulo": "A frase que o Denzinger corta: fica fora ou entra no texto?",
+   "ref": "depois de «com qualquer censura»",
+   "contexto": "O Denzinger põe «…» no lugar de uma frase que Schneemann (1881) dá dentro da carta do Geral dos jesuítas: «Além disso, foi imposto tanto aos nossos Padres como aos Padres Dominicanos que se puna com severo castigo quem tiver violado esta lei…». O «nossos» é a voz do Geral. Hoje no texto: «…», como no Denzinger.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "fica fora, com «…», e a frase vai nas notas",
+     "nota": "O texto publicado é só o que vem do Papa.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "entra no texto, com uma nota sobre quem fala",
+     "nota": "Mais completo, mas mistura no documento papal a voz do Geral."
+    }
+   ]
+  }
+ ]
+}

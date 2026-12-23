@@ -1011,6 +1011,18 @@ DOCS = {
         '9 de agosto de 1479', 1479, 'latim', 'la',
         'Bullarium Romanum, t. V (Turim, 1860), const. XIX de Sisto IV, p. 263-266', None,
         'https://archive.org/details/bullarumdiplomat0005ssdn'),
+    'formula-de-auxiliis': ('Fórmula de Auxiliis', 'Sobre as disputas de auxiliis', 'Fórmula', 'Paulo V',
+        '5 de setembro de 1607', 1607, 'latim', 'la',
+        'Denzinger, Enchiridion symbolorum (Herder, 1900), n. 964', None,
+        'https://archive.org/details/enchiridionsymbo00denz_0'),
+    'pastorale-officium': ('Pastorale officium', 'Contra a escravização dos índios', 'Breve', 'Paulo III',
+        '29 de maio de 1537', 1537, 'latim', 'la',
+        'Hernáez, Colección de bulas (Bruxelas, 1879), t. I, p. 101-102', None,
+        'https://archive.org/details/afz1341.0001.001.umich.edu'),
+    'regimini-universalis': ('Regimini Universalis', 'Sobre o contrato de censo', 'Constituição', 'Calisto III',
+        '6 de maio de 1455', 1455, 'latim', 'la',
+        'Corpus Iuris Canonici, ed. Friedberg, II, Extravag. commun. III, 5, 2, col. 1271-1272', None,
+        'https://archive.org/details/BD1141952'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -2399,6 +2411,30 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
         'OCR do mesmo volume. ',
         [{'nome': 'Bullarium Romanum, ed. de Turim, t. V (Turim, 1860), const. XIX de Sisto IV, p. 263-266',
           'url': 'https://archive.org/details/bullarumdiplomat0005ssdn', 'nota': 'o texto de base, em fac-símile'}]),
+    'formula-de-auxiliis': (
+        'O texto de base é o latim do _Enchiridion symbolorum_ de Denzinger (Herder, 1900, n. 964), lido na imagem '
+        'da página e conferido com a edição de 1911 (n. 1090); a fórmula não tem edição oficial, e o Denzinger a dá '
+        'com uma lacuna, que mantivemos, marcada por «…». ',
+        [{'nome': 'Denzinger, Enchiridion symbolorum et definitionum (Herder, 1900), n. 964',
+          'url': 'https://archive.org/details/enchiridionsymbo00denz_0', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Denzinger, Enchiridion symbolorum (Herder, 1911), n. 1090',
+          'url': 'https://archive.org/details/enchiridionsymbo00denz', 'nota': 'a edição usada na conferência'}]),
+    'pastorale-officium': (
+        'O texto de base é o do breve na _Colección de bulas, breves y otros documentos relativos a la Iglesia de '
+        'América y Filipinas_ de Francisco Javier Hernáez (Bruxelas, 1879), que o tira do _Bullarium_ da Propaganda '
+        'Fide; o site da Santa Sé não o tem, e ele não está nas _Acta_. ',
+        [{'nome': 'Francisco Javier Hernáez, Colección de bulas, breves y otros documentos relativos a la Iglesia de '
+                  'América y Filipinas, t. I (Bruxelas, 1879), p. 101-102',
+          'url': 'https://archive.org/details/afz1341.0001.001.umich.edu',
+          'nota': 'o texto latino que seguimos, conferido na imagem das páginas'}]),
+    'regimini-universalis': (
+        'O texto de base é o latim das _Extravagantes comuns_ (III, 5, 2) na edição de Friedberg (_Corpus Iuris '
+        'Canonici_, parte II, Leipzig, 1881, col. 1271-1272), lido nas imagens e conferido com o Denzinger. O site da '
+        'Santa Sé não tem o texto. Ficaram de fora o sumário do editor e o aparato crítico. ',
+        [{'nome': 'Corpus Iuris Canonici, ed. Friedberg, parte II (Leipzig, 1881), col. 1271-1272',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Denzinger, Enchiridion symbolorum (Herder, 1911), n. 1355-1357 do DH',
+          'url': 'https://archive.org/details/enchiridionsymbo00denz', 'nota': 'a edição usada na conferência'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -2786,6 +2822,10 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'licet-ea-quae': 'A bula não numera os parágrafos, e o site do Vaticano não a tem; os «§ 1» a «§ 9» do '
                       '_Bullarium_ são dos editores, e por isso não há marca à margem. Os parágrafos são os do '
                       '_Bullarium_.',
+    'formula-de-auxiliis': 'A fórmula não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca à margem.',
+    'pastorale-officium': 'O breve não numera os parágrafos, e o site do Vaticano não o tem; por isso não há marca à '
+                           'margem.',
+    'regimini-universalis': 'A constituição não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca à margem. Os parágrafos são os da edição de Friedberg.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -4220,6 +4260,21 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                       'universal estabeleceu, e a penitência dá a graça por natureza e não por instituição. O Papa '
                       'declara todas elas falsas, errôneas, escandalosas e contendo heresia manifesta, e manda '
                       'proceder como contra hereges contra os seguidores que não abjurarem.',
+    'formula-de-auxiliis': 'Fórmula comunicada por Paulo V, em 5 de setembro de 1607, aos Gerais dos Dominicanos e dos '
+                            'Jesuítas, ao fim das congregações _de auxiliis_, que desde 1598 discutiam a doutrina de '
+                            'Molina sobre a graça. O Papa despede os teólogos sem sentença, promete a declaração a seu '
+                            'tempo e proíbe que uma parte censure a outra.',
+    'pastorale-officium': 'Breve de Paulo III, de 29 de maio de 1537, ao cardeal Tavera, arcebispo de Toledo, sobre a '
+                           'liberdade dos índios da América: o Imperador Carlos V proibira que os índios fossem '
+                           'escravizados ou despojados dos seus bens, e o Papa, considerando que eles, embora fora da '
+                           'Igreja, são homens capazes da fé e da salvação, manda ao cardeal proibir isso a todos, '
+                           'sob pena de excomunhão _latae sententiae_ reservada à Santa Sé. Poucos dias depois, o '
+                           'Papa declarou o mesmo na bula _Sublimis Deus_ (2 de junho).',
+    'regimini-universalis': 'Constituição de Calisto III, de 6 de maio de 1455, sobre o contrato de censo. A pedido do '
+                             'bispo e do clero de Merseburgo, o Papa, seguindo Martinho V, declara lícito o costume '
+                             'alemão de vender rendas anuais sobre imóveis, com resgate pelo vendedor, e obriga os '
+                             'vendedores a pagá-las; manda os decanos de Magdeburgo, Naumburgo e Halberstádio '
+                             'defender os compradores.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -4227,7 +4282,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -5240,6 +5295,10 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                       '«anno VIII» do pontificado, o que não combina, e o juízo de Alcalá que a bula confirma é de '
                       '24 de maio de 1479; lemos «septuagesimo nono» (1479). A palavra «marchiones», que depois de '
                       '«archidiaconos» não tem sentido claro, ficou como impressa.',
+    'formula-de-auxiliis': 'Nenhuma correção; o corte do Denzinger fica marcado por «…».',
+    'pastorale-officium': 'O impresso não traz erro evidente. Hernáez abrevia o texto («etc.», «ac praeterea»); a '
+                           'tradução liga as duas partes sem acrescentar nada.',
+    'regimini-universalis': 'Uma lição foi corrigida na inscrição: _Numburgensis_ por _Nuremburgensis_, como o próprio aparato de Friedberg indica.',
 }
 
 
@@ -5452,6 +5511,9 @@ FACSIMILE = {
     'cum-quorumdam': 'https://archive.org/details/bullarumdiplomat06cath',
     'cum-sicut-accepimus': 'https://archive.org/details/annalesecclesias29barouoft',
     'licet-ea-quae': 'https://archive.org/details/bullarumdiplomat0005ssdn',
+    'formula-de-auxiliis': 'https://archive.org/details/enchiridionsymbo00denz_0',
+    'pastorale-officium': 'https://archive.org/details/afz1341.0001.001.umich.edu',
+    'regimini-universalis': 'https://archive.org/details/BD1141952',
 }
 
 

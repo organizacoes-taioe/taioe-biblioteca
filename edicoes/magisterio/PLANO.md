@@ -492,6 +492,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`, fila e registro lá). B
 | *Cum sicut accepimus* (Zanino de Solcia) | Pio II | 1459 | latim | ~0,4 mil | pronto (Raynaldus-Theiner 29; só os trechos que ele transcreve) |
 | *Licet ea quae* (Pedro de Osma) | Sisto IV | 1479 | latim | ~1,1 mil | pronto (*Bullarium* de Turim 5); data do fecho emendada (1478 → 1479) |
 
+## Pedidos de 2026-12-23 (contínuo, L2)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-salvator-noster`, brief em
+`/mnt/arquivos/claude-tmp/mag-cont-L2/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Fórmula *de auxiliis* | Paulo V | 1607 | latim | ~0,1 mil | pronto (Denzinger 1900, n. 964); a lacuna do Denzinger fica («…»): em Schneemann é frase do Geral Aquaviva |
+| *Pastorale officium* | Paulo III | 1537 | latim | ~0,4 mil | pronto (Hernáez, *Colección de bulas* 1, 1879) |
+| *Regimini universalis* (censo) | Calisto III | 1455 | latim | ~0,9 mil | pronto (Friedberg, *Corpus Iuris Canonici* 2, 1881); inscrição emendada (Numburgensis) |
+| *Salvator noster* e *Romani Pontificis provida* | Sisto IV | 1476/1477 | latim | — | adiados: só trechos em domínio público (Köhler 1902); falta fac-símile do Amort (1735) ou de um Bullarium; rascunho em `mag-cont-L2/adiados/` |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

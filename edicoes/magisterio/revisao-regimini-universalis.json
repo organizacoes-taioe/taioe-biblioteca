@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-regimini-universalis",
+ "rotulo": "Regimini Universalis (Calisto III, 1455)",
+ "url": "/biblioteca/igreja-catolica/regimini-universalis/",
+ "escolhas": [
+  {
+   "id": "decanos",
+   "titulo": "A quem se dirige a constituição: aos decanos das igrejas, ou aos bispos?",
+   "ref": "inscrição",
+   "contexto": "O impresso (Friedberg) traz «Calixtus III. Episcopus Magdeburgensis, Numburgensis et Halberstadensis ecclesiarum Decanis». Lemos «Episcopus» como o começo da intitulação papal e os três adjetivos como genitivos de «ecclesiarum»; o mandato final fala de «dictis praeposito, decano, capitulo». O Magistério temático escreveu «aos bispos de Magdeburgo, Naumburgo e Halberstádio». Hoje no texto: «Calisto III, bispo, aos decanos das igrejas de Magdeburgo, de Naumburgo e de Halberstádio».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«aos decanos das igrejas de…», como está",
+     "nota": "É o que o latim e o mandato pedem; a diferença do Magistério temático fica dita nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«aos bispos de Magdeburgo, de Naumburgo e aos decanos de Halberstádio»",
+     "nota": "Segue o uso corrente em citações do DH, mas lê «Episcopus» como destinatário, o que a gramática não permite."
+    }
+   ]
+  },
+  {
+   "id": "censo",
+   "titulo": "«Reditus seu census»: «rendas ou censos», ou só «censos»?",
+   "ref": "petição e declaração",
+   "contexto": "O contrato é a venda de uma renda anual sobre um imóvel, com direito de resgate do vendedor (o «censo reservativo»). O latim emparelha sempre os dois termos. Hoje no texto: «rendas ou censos», como o Magistério temático.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«rendas ou censos», como está",
+     "nota": "Mantém os dois termos do latim; igual ao Magistério temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«censos», só",
+     "nota": "Mais curto, mas apaga um dos termos que o texto usa."
+    }
+   ]
+  }
+ ]
+}

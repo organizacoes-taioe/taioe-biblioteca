@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-pastorale-officium",
+ "rotulo": "Pastorale officium (Paulo III, 1537)",
+ "url": "/biblioteca/igreja-catolica/pastorale-officium/",
+ "escolhas": [
+  {
+   "id": "dominio",
+   "titulo": "«rerum suarum dominio»: traduzir por «domínio dos seus bens» ou por «propriedade dos seus bens»?",
+   "ref": "3º parágrafo («non tamen sua libertate, aut rerum suarum dominio privatos, vel privandos esse»)",
+   "contexto": "O Papa declara que os índios não estão nem devem ser privados da liberdade nem do *dominium* das suas coisas. A palavra é o termo-chave do debate da época sobre os direitos dos índios (domínio como posse legítima, também para quem está fora da Igreja). Hoje no texto: «domínio dos seus bens», como na *Sublimis Deus* da Biblioteca.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«domínio dos seus bens», como está",
+     "nota": "Guarda o termo jurídico e teológico da época e concorda com a *Sublimis Deus* e com o Magistério temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«propriedade dos seus bens»",
+     "nota": "Mais corrente hoje, mas fecha o sentido no direito de propriedade e perde a ressonância do debate sobre o *dominium*."
+    }
+   ]
+  },
+  {
+   "id": "latae-sententiae",
+   "titulo": "As palavras «excommunicationis latae sententiae poena… ipso facto incurrenda»: deixar o termo técnico em latim ou traduzi-lo?",
+   "ref": "3º parágrafo, a ordem ao cardeal",
+   "contexto": "O Papa manda proibir, «sob pena de excomunhão latae sententiae, ipso facto incurrenda» (em que se incorre pelo próprio ato, sem sentença). Hoje no texto: «_latae sententiae_, em que incorrerão pelo próprio fato», o termo técnico em latim e a explicação em português.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«_latae sententiae_, em que incorrerão pelo próprio fato», como está",
+     "nota": "Guarda a expressão do direito canônico, que o leitor reconhece, e diz o sentido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«excomunhão automática, em que incorrerão pelo próprio fato», só em português",
+     "nota": "Mais simples, mas perde o termo que os textos canônicos e o DH usam."
+    }
+   ]
+  }
+ ]
+}

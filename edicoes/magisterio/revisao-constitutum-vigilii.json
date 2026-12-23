@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-constitutum-vigilii",
+ "rotulo": "Vigílio, Constitutum I (553)",
+ "url": "/biblioteca/igreja-catolica/constitutum-vigilii/",
+ "escolhas": [
+  {
+   "id": "subsistentia",
+   "titulo": "_Persona sive subsistentia_: traduzir _subsistentia_ por «subsistência» (como aqui e nos anátemas do temático) ou por «hipóstase» (como em `constantinopla-ii`)?",
+   "ref": "Resposta de Vigílio ao capítulo XIII: «una persona, sive subsistentia eius esse creditur»; também as respostas XXXI e LII-LIII e os anátemas I e II",
+   "contexto": "Em Vigílio, _subsistentia_ é a palavra latina que faz par com _persona_ e verte o grego _hypóstasis_ (nos capítulos de Teodoro, tradução latina de grego perdido, e nos anátemas). Em `constantinopla-ii`, que traduz o próprio grego, _hypóstasis_ saiu «hipóstase». O termo é o centro da cristologia do documento, e os dois textos citam as mesmas fórmulas. Hoje no texto: «subsistência», latim próprio de Vigílio, com a diferença dita nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«subsistência», como está",
+     "nota": "Fiel ao latim, que não é o grego; o leitor vê a palavra que Vigílio usou, e as notas dizem que em `constantinopla-ii` vira «hipóstase».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«hipóstase», como em `constantinopla-ii`",
+     "nota": "Uniformiza o termo entre os dois documentos, mas esconde que aqui o original é latino e traz _persona sive subsistentia_."
+    }
+   ]
+  },
+  {
+   "id": "invisibiliter",
+   "titulo": "Resposta ao capítulo 20: «duas naturezas unidas _invisibiliter_» (como Mansi imprime) ou _indivisibiliter_ (emenda)?",
+   "ref": "Resposta de Vigílio ao capítulo XX: «et non ita in Christo domino duas naturas invisibiliter et inconfuse unitas intelligat»",
+   "contexto": "A fórmula de Calcedônia é «sem confusão, sem mudança, sem divisão, sem separação»; aqui o par de _inconfuse_ seria _indivisibiliter_ («sem divisão»). Mansi imprime _invisibiliter_, palavra existente mas que não tem lugar ali, e o OCR do mesmo exemplar a lê igual; pode ser erro de tipógrafo (_indivisibiliter_ com sílaba caída), mas não há segunda edição à mão para confirmar. Hoje no texto: _invisibiliter_, como impresso, traduzido «invisivelmente», com a dúvida registrada nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Deixar _invisibiliter_ como impresso, «invisivelmente», como está",
+     "nota": "Não se muda palavra que existe sem outra edição que a confirme; a dúvida fica nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Emendar para _indivisibiliter_, «sem divisão»",
+     "nota": "Dá a fórmula calcedoniana completa, mas é conjectura nossa sobre um impresso que se lê."
+    }
+   ]
+  }
+ ]
+}

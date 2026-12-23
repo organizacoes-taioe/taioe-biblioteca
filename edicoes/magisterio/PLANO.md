@@ -636,6 +636,19 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-si-inst
 | *Optarem semper* (contra Joviniano) | São Sirício | c. 390 | latim | ~0,7 mil | pronto (PL 13, ep. 7) |
 | *Licet per nostros* (a Juliano de Cós) | São Leão Magno | 449 | latim | ~1,3 mil | pronto (PL 54, ep. 35) |
 
+## Pedidos de 2026-12-23 (contínuo, L13)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quam-laudabiliter`, brief em
+`/mnt/arquivos/claude-tmp/mag-cont-L13/`. Leão Magno pelos Ballerini (PL 54); o *Constitutum* de Vigílio pelo Mansi IX
+(revisado em duas metades); Leão XIII pelas ASS. *Fidentem piumque* saiu do lote: o vatican.va tem português.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Quam laudabiliter* (a Toríbio de Astorga) | São Leão Magno | 447 | latim | ~3,6 mil | pronto (PL 54, ep. 15) |
+| *Promisisse me memini* (o Tomo II, ao imperador Leão) | São Leão Magno | 458 | latim | ~2,7 mil | pronto (PL 54, ep. 165) |
+| *Constitutum* I (Três Capítulos) | Vigílio | 553 | latim | ~17,8 mil | pronto (Mansi IX, col. 61-106) |
+| *Caritatis studium* (aos bispos da Escócia) | Leão XIII | 1898 | latim | ~2,7 mil | pronto (ASS 31) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

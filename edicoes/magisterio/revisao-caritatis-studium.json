@@ -1,0 +1,31 @@
+{
+ "id": "magisterio-caritatis-studium",
+ "rotulo": "Caritatis studium (Leão XIII, 1898)",
+ "url": "/biblioteca/igreja-catolica/caritatis-studium/",
+ "escolhas": [
+  {
+   "id": "res-divina",
+   "titulo": "*Res divina*, o nome do sacrifício: «coisa divina», como o latim, ou «ato (de culto) divino»?",
+   "ref": "§ 10",
+   "contexto": "O Papa diz que a razão do sacrifício é a de ser o ato que se presta a Deus como supremo senhor, e que por isso o sacrifício se chama, *proprie*, *res divina* (a expressão latina para o rito sacrificial, como em *rem divinam facere*). Está em itálico no impresso, como um termo citado. Hoje no texto: «que por isso se chama propriamente _coisa divina_».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«coisa divina», como está",
+     "nota": "Literal e fiel ao itálico do impresso; um leitor atento nota que é termo técnico, e as notas do tradutor o explicam.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ato divino» (ou «ato de culto divino»)",
+     "nota": "Mais claro em português, mas diz mais do que o latim e perde o jogo de palavras com «divina» (o que pertence a Deus)."
+    },
+    {
+     "id": "c",
+     "texto": "«a obra divina por excelência»",
+     "nota": "Dá o sentido, mas troca o termo por uma paráfrase."
+    }
+   ]
+  }
+ ]
+}

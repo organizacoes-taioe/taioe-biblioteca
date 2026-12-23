@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-moyses-vir-dei",
+ "rotulo": "Moyses vir Dei (Florença, 1439)",
+ "url": "/biblioteca/igreja-catolica/moyses-vir-dei/",
+ "escolhas": [
+  {
+   "id": "principatus-christianus",
+   "titulo": "«principado cristão»: o governo dos príncipes cristãos ou o primado cristão?",
+   "ref": "«tendentes à manifesta divisão da Igreja de Deus e à confusão de toda a ordem eclesiástica e do principado cristão»",
+   "contexto": "O latim diz *omnis ecclesiastici ordinis et Christiani principatus confusionem*. As CONVENCOES fixam *Principatus* (o do Papa) por «Principado», mas aqui o termo vem sem «Nostri» e depois da ordem eclesiástica, o que pode apontar para o poder dos príncipes cristãos (a bula fala antes de «principes et praelatos») ou para a autoridade primacial da Sé de Pedro. Hoje no texto: «principado cristão», em minúscula, que mantém a ambiguidade do latim.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«principado cristão», como está",
+     "nota": "Fica na letra do latim e no termo das CONVENCOES; o leitor decide entre o governo dos príncipes e o primado.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a ordem dos príncipes cristãos»",
+     "nota": "Lê *principatus* como poder temporal, em par com «ordem eclesiástica», mas decide uma ambiguidade que o latim deixa aberta."
+    }
+   ]
+  },
+  {
+   "id": "ultra-poenas",
+   "titulo": "Os de Basileia, hereges: «além das penas» (emenda) ou «juntamente penas» (o impresso)?",
+   "ref": "«e que, além das penas declaradas no mencionado concílio de Ferrara, como tais, com todos os seus fautores e defensores… devem ser punidos com penas condignas»",
+   "contexto": "Labbe imprime *et una poenas in praefato Ferrariensi concilio declaratas*, frase que não se constrói; a edição moderna tem *et ultra poenas*, «além das penas». O pontífice acrescenta, para os de Basileia, à pena de Ferrara (excomunhão, privação) a de heresia e cisma. Hoje no texto: emendado para *ultra*, no latim e na tradução, com a correção registrada nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "*ultra* («além das penas»), com a emenda, como está",
+     "nota": "Dá sentido à frase e é a leitura da edição moderna; a emenda fica dita em «Sobre».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "*una* («juntamente com as penas»), como o impresso",
+     "nota": "Fiel à letra de Labbe, mas ela não se constrói, e a tradução teria de forçar o latim."
+    }
+   ]
+  }
+ ]
+}

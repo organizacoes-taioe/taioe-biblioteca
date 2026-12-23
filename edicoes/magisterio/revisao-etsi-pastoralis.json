@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-etsi-pastoralis",
+ "rotulo": "Bento XIV, Etsi Pastoralis (1742)",
+ "url": "/biblioteca/igreja-catolica/etsi-pastoralis/",
+ "escolhas": [
+  {
+   "id": "communitates",
+   "titulo": "§ II, 14: emendar o impresso «Communicati» para «comunidades», ou deixá-lo como está?",
+   "ref": "«Não tamen Communicati Graecorum, sive Albanensium hujusmodi, sine Sedis Apostolicae licentia, sed solum privatis personis, attenta uniuscujusque necessitate»",
+   "contexto": "A frase fecha a regra sobre a passagem dos gregos ao rito latino: ao leigo o bispo diocesano pode permitir, mas não à comunidade inteira, só a pessoas particulares. O _Bullarium_ de Veneza (1754), nosso texto de base, imprime «Communicati» (conferido na imagem), que não dá sentido; «Communitates» dá o contraste com «privatis personis» e é o que o sentido exige. A reimpressão de Prato não se pôde conferir (OCR ruim). Hoje no texto: «Communitates», no original e na tradução («as comunidades desses gregos ou albaneses»), com a emenda dita nas notas e na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«as comunidades» (emenda para _Communitates_), como está",
+     "nota": "A leitura que o contexto pede, o contraste «comunidades»/«pessoas particulares»; o erro de uma letra é fácil de explicar, e a correção fica registrada.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Manter «Communicati» no original e traduzir «os que comungam com os gregos ou albaneses»",
+     "nota": "Fiel à letra do impresso, mas a frase fica estranha («os que comungam» não se opõe a «pessoas particulares») e o leitor não vê o contraste."
+    }
+   ]
+  },
+  {
+   "id": "absolute",
+   "titulo": "§ III, 1: «absolute… confirment», confirmar «sem condição» ou entender o advérbio do crisma dos presbíteros gregos?",
+   "ref": "«Episcopi Latini Infantes, seu alios in suis Dioecesibus baptizatos a Presbyteris Graecis absolute Chrismate in fronte consignatos confirment»",
+   "contexto": "É o ponto do DH 2522: os bispos latinos devem confirmar as crianças que os presbíteros gregos «consignaram» com o crisma, porque a Sé Apostólica nunca deu a estes a faculdade de confirmar. O advérbio «absolute» está entre «presbíteros gregos» e «consignatos», mas o ponto seguinte («Secus sub conditione…») opõe-lhe a confirmação sob condição, e por isso o sentido é «sem a condição “se não estás confirmado”», que é como o _Magistério temático_ glosa («de modo absoluto»). Hoje no texto: «confirmem, sem condição, as crianças… consignados com o crisma na fronte pelos presbíteros gregos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«confirmem, sem condição» (o advérbio vai com o verbo), como está",
+     "nota": "Segue o contraste com o ponto II (confirmação sob condição) e a glosa do _Magistério temático_; é a leitura da prática: a crismação sem faculdade não se tem por válida.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«consignados, sem mais, com o crisma» (o advérbio vai com o particípio)",
+     "nota": "Segue a ordem das palavras do latim, mas dá à frase um sentido que o resto do § III não pede (a crismação grega «absoluta» ou «completa»), e perde o contraste com o ponto II."
+    }
+   ]
+  }
+ ]
+}

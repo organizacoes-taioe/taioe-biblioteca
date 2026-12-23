@@ -1,0 +1,907 @@
+{
+ "obra": "etsi-pastoralis",
+ "palavras": [
+  {
+   "lema": "probidade",
+   "formas": [
+    "probidade"
+   ],
+   "classe": "substantivo feminino",
+   "def": "honestidade, retidão de caráter",
+   "exemplo": "católica, a beleza da disciplina eclesiástica e a probidade dos costumes, volta-se, contudo, com mais intensos",
+   "capitulo": 1
+  },
+  {
+   "lema": "solicitude",
+   "formas": [
+    "solicitude"
+   ],
+   "classe": "substantivo feminino",
+   "def": "cuidado atento e zeloso",
+   "exemplo": " volta-se, contudo, com mais intensos cuidados da solicitude pontifícia para aqueles que habitam nos Estados d",
+   "capitulo": 1
+  },
+  {
+   "lema": "perfídia",
+   "formas": [
+    "perfídia"
+   ],
+   "classe": "substantivo feminino",
+   "def": "traição, falsidade",
+   "exemplo": "te, tanto a crueldade dos infiéis bárbaros como a perfídia dos cismáticos, muitos da Grécia, do Épiro, da Albâ",
+   "capitulo": 1
+  },
+  {
+   "lema": "cismático",
+   "formas": [
+    "cismáticos"
+   ],
+   "classe": "adjetivo e substantivo masculino",
+   "def": "separado da unidade da Igreja por um cisma",
+   "exemplo": "rueldade dos infiéis bárbaros como a perfídia dos cismáticos, muitos da Grécia, do Épiro, da Albânia e de outr",
+   "capitulo": 1
+  },
+  {
+   "lema": "cita",
+   "formas": [
+    "cita"
+   ],
+   "classe": "substantivo masculino",
+   "def": "habitante da Cítia, terra de povos bárbaros ao norte do mar Negro",
+   "exemplo": "junto do qual não há grego nem judeu, bárbaro nem cita (pois todos são um só em Cristo Jesus), querendo favore",
+   "capitulo": 1
+  },
+  {
+   "lema": "estatuir",
+   "formas": [
+    "estatuído"
+   ],
+   "classe": "verbo",
+   "def": "estabelecer por lei, determinar",
+   "exemplo": "Predecessores, se reconhece haver sido concedido, estatuído, ordenado, outorgado e feito aos ditos gregos e al",
+   "capitulo": 1
+  },
+  {
+   "lema": "outorgar",
+   "formas": [
+    "outorgado"
+   ],
+   "classe": "verbo",
+   "def": "conceder, dar por autoridade",
+   "exemplo": "onhece haver sido concedido, estatuído, ordenado, outorgado e feito aos ditos gregos e albaneses, quer quanto ",
+   "capitulo": 1
+  },
+  {
+   "lema": "isenção",
+   "formas": [
+    "isenções"
+   ],
+   "classe": "substantivo feminino",
+   "def": "dispensa de uma obrigação ou de uma autoridade",
+   "exemplo": "ostumes, quer quanto aos privilégios, imunidades, isenções, favores, indultos e graças, a fim de que alcancem ",
+   "capitulo": 1
+  },
+  {
+   "lema": "indulto",
+   "formas": [
+    "indultos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "concessão da Igreja que dispensa de uma lei ou dá um favor",
+   "exemplo": "o aos privilégios, imunidades, isenções, favores, indultos e graças, a fim de que alcancem mais plena firmeza ",
+   "capitulo": 1
+  },
+  {
+   "lema": "amparar",
+   "formas": [
+    "amparados"
+   ],
+   "classe": "verbo",
+   "def": "proteger, apoiar",
+   "exemplo": "s, íntegros e inabalados, quanto mais vezes foram amparados, em geral e em particular, pelo respaldo da Sé Apo",
+   "capitulo": 1
+  },
+  {
+   "lema": "secular",
+   "formas": [
+    "seculares"
+   ],
+   "classe": "adjetivo",
+   "def": "que não pertence a ordem religiosa; diz-se do padre diocesano",
+   "exemplo": " usam, possuem e gozam os clérigos latinos, tanto seculares como regulares, e suas igrejas, mosteiros e bens, ",
+   "capitulo": 1
+  },
+  {
+   "lema": "regular",
+   "formas": [
+    "regulares"
+   ],
+   "classe": "adjetivo e substantivo masculino plural",
+   "def": "clérigos que vivem sob a regra de uma ordem religiosa, como os monges e frades",
+   "exemplo": "e gozam os clérigos latinos, tanto seculares como regulares, e suas igrejas, mosteiros e bens, nos mesmos luga",
+   "capitulo": 1
+  },
+  {
+   "lema": "vereda",
+   "formas": [
+    "vereda"
+   ],
+   "classe": "substantivo feminino",
+   "def": "caminho estreito",
+   "exemplo": "pousem na tranquilidade da paz e, caminhando pela vereda dos mandamentos de Deus, perseverem em mais fervorosa",
+   "capitulo": 1
+  },
+  {
+   "lema": "pároco",
+   "formas": [
+    "pároco",
+    "párocos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "padre que dirige uma paróquia",
+   "exemplo": "isdição e a autoridade dos prelados latinos e dos párocos: Nós, pela solicitude do Nosso ofício pastoral, dese",
+   "capitulo": 1
+  },
+  {
+   "lema": "litígio",
+   "formas": [
+    "litígios"
+   ],
+   "classe": "substantivo masculino",
+   "def": "disputa levada à justiça",
+   "exemplo": "les o remédio oportuno, cortar todas as causas de litígios, disputas, dissensões, contendas, questões e contro",
+   "capitulo": 1
+  },
+  {
+   "lema": "Moto próprio",
+   "formas": [
+    "moto"
+   ],
+   "classe": "expressão latina",
+   "def": "«Moto próprio»: por decisão pessoal do papa, sem que ninguém o peça",
+   "exemplo": "õe às presentes Nossas Letras; e, além disso, por Moto próprio, com ciência certa, após madura deliberação e c",
+   "capitulo": 1
+  },
+  {
+   "lema": "Sanção",
+   "formas": [
+    "sanção"
+   ],
+   "classe": "substantivo feminino",
+   "def": "aqui, decreto, lei confirmada pela autoridade",
+   "exemplo": "m a plenitude do poder apostólico, por esta Nossa Sanção e Constituição de valor perpétuo, dispomos, constituí",
+   "capitulo": 1
+  },
+  {
+   "lema": "ecumênico",
+   "formas": [
+    "ecumênico",
+    "ecumênicos"
+   ],
+   "classe": "adjetivo",
+   "def": "universal; diz-se do concílio de toda a Igreja",
+   "exemplo": "como foi definido e declarado no Sagrado Concílio Ecumênico de Florença sobre a união da Igreja do Ocidente e ",
+   "capitulo": 1
+  },
+  {
+   "lema": "Filioque",
+   "formas": [
+    "filioque"
+   ],
+   "classe": "palavra latina",
+   "def": "«e do Filho», acrescentado ao Credo latino ao dizer que o Espírito procede do Pai",
+   "exemplo": "única espiração; e que a explicação das palavras Filioque foi acrescentada ao Símbolo de modo lícito e razoá",
+   "capitulo": 1
+  },
+  {
+   "lema": "presbítero",
+   "formas": [
+    "presbíteros",
+    "presbítero"
+   ],
+   "classe": "substantivo masculino",
+   "def": "padre, sacerdote",
+   "exemplo": "tros, nas igrejas onde está em vigor; e mais, aos presbíteros gregos de quaisquer outras regiões que moram na ",
+   "capitulo": 1
+  },
+  {
+   "lema": "Ordinário",
+   "formas": [
+    "ordinários",
+    "ordinário"
+   ],
+   "classe": "substantivo masculino",
+   "def": "bispo que governa uma diocese com poder próprio",
+   "exemplo": "e nas ilhas adjacentes, se forem requeridos pelos Ordinários dos lugares, por suspeita de heresia, ou por escâ",
+   "capitulo": 1
+  },
+  {
+   "lema": "ázimo",
+   "formas": [
+    "ázimo"
+   ],
+   "classe": "adjetivo e substantivo masculino",
+   "def": "pão sem fermento",
+   "exemplo": "se consagra verdadeiramente tanto em pão de trigo ázimo quanto em fermentado, e que os sacerdotes devem consag",
+   "capitulo": 1
+  },
+  {
+   "lema": "sufrágio",
+   "formas": [
+    "sufrágios"
+   ],
+   "classe": "substantivo masculino",
+   "def": "orações e obras oferecidas pelas almas dos defuntos",
+   "exemplo": " serem aliviadas dessas penas, lhes aproveitam os sufrágios dos fiéis vivos, isto é, os sacrifícios das Missas",
+   "capitulo": 1
+  },
+  {
+   "lema": "anatematizar",
+   "formas": [
+    "anatematizar",
+    "anatematizados"
+   ],
+   "classe": "verbo",
+   "def": "condenar com anátema, excluir da Igreja",
+   "exemplo": " obrigados, ao mesmo tempo, a condenar, rejeitar, anatematizar e abjurar inteiramente todas as coisas contrári",
+   "capitulo": 1
+  },
+  {
+   "lema": "abjurar",
+   "formas": [
+    "abjurar",
+    "abjurem",
+    "abjurados"
+   ],
+   "classe": "verbo",
+   "def": "renunciar publicamente a um erro ou crença",
+   "exemplo": "mesmo tempo, a condenar, rejeitar, anatematizar e abjurar inteiramente todas as coisas contrárias, bem como os",
+   "capitulo": 1
+  },
+  {
+   "lema": "consignar",
+   "formas": [
+    "consignem",
+    "consignar",
+    "consignados",
+    "consignação"
+   ],
+   "classe": "verbo",
+   "def": "aqui, ungir com o óleo do crisma",
+   "exemplo": "ecebido no batismo. I. Os presbíteros gregos não consignem com o crisma, na fronte, os batizados; e por isso ",
+   "capitulo": 1
+  },
+  {
+   "lema": "crisma",
+   "formas": [
+    "crisma"
+   ],
+   "classe": "substantivo masculino",
+   "def": "óleo santo, com bálsamo, usado em batismo e confirmação",
+   "exemplo": "mo. I. Os presbíteros gregos não consignem com o crisma, na fronte, os batizados; e por isso omitam eles, na ",
+   "capitulo": 1
+  },
+  {
+   "lema": "Eucológio",
+   "formas": [
+    "eucológio"
+   ],
+   "classe": "substantivo masculino",
+   "def": "livro grego de orações e ritos dos sacramentos",
+   "exemplo": " por isso omitam eles, na ordem do batismo do seu Eucológio, o que vem depois das palavras «καὶ μετὰ τὴν εὐχὴν",
+   "capitulo": 1
+  },
+  {
+   "lema": "unção",
+   "formas": [
+    "unções"
+   ],
+   "classe": "substantivo feminino",
+   "def": "ato de untar com óleo santo",
+   "exemplo": " aos gregos que moram no reino de Chipre que, nas unções que se fazem junto ao batismo, mantenham e observem o",
+   "capitulo": 1
+  },
+  {
+   "lema": "súdito",
+   "formas": [
+    "súditos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "pessoa sujeita à autoridade de outra",
+   "exemplo": "roco grego confere devidamente o batismo aos seus súditos com água por ele benzida à maneira grega; e por isso",
+   "capitulo": 1
+  },
+  {
+   "lema": "espécie",
+   "formas": [
+    "espécies"
+   ],
+   "classe": "substantivo feminino",
+   "def": "aqui, a aparência do pão ou do vinho consagrado",
+   "exemplo": "ue os gregos costumam dar, sob uma ou sob as duas espécies, às crianças no batismo e aos meninos na Missa, nad",
+   "capitulo": 1
+  },
+  {
+   "lema": "dispensa",
+   "formas": [
+    "dispensa"
+   ],
+   "classe": "substantivo feminino",
+   "def": "licença especial para não cumprir uma lei",
+   "exemplo": "har o próprio pároco nem ministro do rito, ou por dispensa apostólica, quando se deu a faculdade de que fossem",
+   "capitulo": 1
+  },
+  {
+   "lema": "exéquias",
+   "formas": [
+    "exéquias"
+   ],
+   "classe": "substantivo feminino plural",
+   "def": "cerimônias fúnebres",
+   "exemplo": " e que, onde o cadáver deve ser sepultado, ali as exéquias sejam celebradas pelo pároco daquela igreja, latina",
+   "capitulo": 1
+  },
+  {
+   "lema": "estola",
+   "formas": [
+    "estola"
+   ],
+   "classe": "substantivo feminino",
+   "def": "faixa de pano que o padre traz ao pescoço; aqui, a oferta dada por funerais",
+   "exemplo": "com o pároco grego nem de receber parte alguma da estola; do mesmo modo, nenhum direito compete ao pároco greg",
+   "capitulo": 1
+  },
+  {
+   "lema": "verossimilhança",
+   "formas": [
+    "verossimilhança"
+   ],
+   "classe": "substantivo feminino",
+   "def": "aparência de verdade",
+   "exemplo": " com cautela aqueles de quem se pode duvidar, com verossimilhança, se foram batizados por bispos gregos que ob",
+   "capitulo": 1
+  },
+  {
+   "lema": "coação",
+   "formas": [
+    "coação"
+   ],
+   "classe": "substantivo feminino",
+   "def": "constrangimento, uso de força para obrigar",
+   "exemplo": "o bispo esse sacramento da confirmação, se de tal coação pudessem nascer escândalos (pois o sacramento da conf",
+   "capitulo": 1
+  },
+  {
+   "lema": "extrema-unção",
+   "formas": [
+    "extrema-unção"
+   ],
+   "classe": "substantivo feminino",
+   "def": "sacramento dos enfermos graves, com unção de óleo santo",
+   "exemplo": "tos. §. V. Dos sacramentos da penitência e da extrema-unção. I. Pelos sacerdotes ou confessores, a ningué",
+   "capitulo": 1
+  },
+  {
+   "lema": "deprecativo",
+   "formas": [
+    "deprecativa"
+   ],
+   "classe": "adjetivo",
+   "def": "feito em forma de súplica, em vez de afirmar",
+   "exemplo": "rença, e depois, se quiserem, digam aquela oração deprecativa que costumavam dizer como única forma de tal abs",
+   "capitulo": 1
+  },
+  {
+   "lema": "coadjutor",
+   "formas": [
+    "coadjutores"
+   ],
+   "classe": "substantivo masculino",
+   "def": "auxiliar do pároco",
+   "exemplo": "regos, se for preciso, outros homens idôneos como coadjutores e cooperadores, para ouvir as confissões, impor ",
+   "capitulo": 1
+  },
+  {
+   "lema": "calógero",
+   "formas": [
+    "calógeros"
+   ],
+   "classe": "substantivo masculino",
+   "def": "monge grego",
+   "exemplo": "dioceses. X. Nunca se confie a monges gregos, ou calógeros, o cuidado das almas, senão por necessidade ou out",
+   "capitulo": 1
+  },
+  {
+   "lema": "Quinta-feira da Ceia do Senhor",
+   "formas": [
+    "ceia"
+   ],
+   "classe": "substantivo feminino",
+   "def": "«Quinta-feira da Ceia do Senhor»: a Quinta-feira Santa",
+   "exemplo": "sacramento da santa Eucaristia na Quinta-feira da Ceia do Senhor, para depois conservá-las. IV. Renove-se de ",
+   "capitulo": 1
+  },
+  {
+   "lema": "hora nona",
+   "formas": [
+    "nona"
+   ],
+   "classe": "adjetivo feminino",
+   "def": "«hora nona»: as três da tarde",
+   "exemplo": "elo Senhor e que, ao celebrar, não passem da hora nona; de modo, porém, que se observe religiosamente a lei do",
+   "capitulo": 1
+  },
+  {
+   "lema": "vésperas",
+   "formas": [
+    "vésperas"
+   ],
+   "classe": "substantivo feminino plural",
+   "def": "oração da Igreja ao entardecer",
+   "exemplo": "e de prolongar o jejum com a Missa até a hora das vésperas, não se aboleça de modo algum, mas permaneça em seu",
+   "capitulo": 1
+  },
+  {
+   "lema": "aboleçar",
+   "formas": [
+    "aboleça"
+   ],
+   "classe": "verbo",
+   "def": "tirar o costume, desfazer",
+   "exemplo": "jejum com a Missa até a hora das vésperas, não se aboleça de modo algum, mas permaneça em seu vigor e firmeza.",
+   "capitulo": 1
+  },
+  {
+   "lema": "píxide",
+   "formas": [
+    "píxide"
+   ],
+   "classe": "substantivo feminino",
+   "def": "pequena caixa em que se guardam as hóstias consagradas",
+   "exemplo": "co latino guarde, em altar algum de sua igreja, a píxide no cibório com partículas sob a espécie de pão fermen",
+   "capitulo": 1
+  },
+  {
+   "lema": "cibório",
+   "formas": [
+    "cibório"
+   ],
+   "classe": "substantivo masculino",
+   "def": "cálice com tampa em que se guardam as hóstias consagradas",
+   "exemplo": "guarde, em altar algum de sua igreja, a píxide no cibório com partículas sob a espécie de pão fermentado para ",
+   "capitulo": 1
+  },
+  {
+   "lema": "Pré-Santificados",
+   "formas": [
+    "pré-santificados"
+   ],
+   "classe": "substantivo masculino",
+   "def": "«Missa dos Pré-Santificados»: liturgia grega da Quaresma, com hóstias consagradas antes",
+   "exemplo": "nes, por antigo costume só se celebra a Missa dos Pré-Santificados, os ditos gregos e albaneses, guardado, por",
+   "capitulo": 1
+  },
+  {
+   "lema": "tríduo",
+   "formas": [
+    "tríduo"
+   ],
+   "classe": "substantivo masculino",
+   "def": "os três dias santos antes da Páscoa",
+   "exemplo": "a, que são obrigados a observar, exceto no último tríduo da Semana Maior. XVII. Se os gregos quiserem receber",
+   "capitulo": 1
+  },
+  {
+   "lema": "antimínsio",
+   "formas": [
+    "antimínsios"
+   ],
+   "classe": "substantivo masculino",
+   "def": "pano consagrado com relíquias, sobre o qual os gregos celebram a missa",
+   "exemplo": "pos latinos, será bom; se não, toleram-se os seus antimínsios, ou tronos, que se põem sobre os altares de pedr",
+   "capitulo": 1
+  },
+  {
+   "lema": "corporal",
+   "formas": [
+    "corporais",
+    "corporal"
+   ],
+   "classe": "substantivo masculino",
+   "def": "pano de linho sobre o qual se põem a hóstia e o cálice",
+   "exemplo": "tares de pedra quando celebram. XVIII. Tenham os corporais como os latinos, a não ser que usem os tronos tamb",
+   "capitulo": 1
+  },
+  {
+   "lema": "sacrificar",
+   "formas": [
+    "sacrifique"
+   ],
+   "classe": "verbo",
+   "def": "aqui, celebrar o sacrifício da Missa",
+   "exemplo": "nsios, ou tronos, dos gregos. XX. Cada sacerdote sacrifique somente em cálice de ouro ou de prata, ou ao meno",
+   "capitulo": 1
+  },
+  {
+   "lema": "dimissória",
+   "formas": [
+    "dimissórias"
+   ],
+   "classe": "substantivo feminino",
+   "def": "carta que autoriza outro bispo a ordenar um clérigo",
+   "exemplo": "em remetidos pelos Ordinários latinos, com cartas dimissórias, a bispos gregos na Grécia, no Épiro ou em outra",
+   "capitulo": 1
+  },
+  {
+   "lema": "benefício",
+   "formas": [
+    "benefício"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, renda ligada a um cargo da Igreja",
+   "exemplo": "constar legitimamente que possui pacificamente um benefício eclesiástico ou patrimônio que lhe baste para vive",
+   "capitulo": 1
+  },
+  {
+   "lema": "patrimônio",
+   "formas": [
+    "patrimônio"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, bens que garantem o sustento do clérigo",
+   "exemplo": "possui pacificamente um benefício eclesiástico ou patrimônio que lhe baste para viver honestamente; e por isso",
+   "capitulo": 1
+  },
+  {
+   "lema": "subdiácono",
+   "formas": [
+    "subdiácono",
+    "subdiáconos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "clérigo de ordem sacra abaixo do diácono",
+   "exemplo": "rimônias latinas, deve ele, antes de ser ordenado subdiácono, receber em rito latino as três ordens menores om",
+   "capitulo": 1
+  },
+  {
+   "lema": "subdiaconato",
+   "formas": [
+    "subdiaconato"
+   ],
+   "classe": "substantivo masculino",
+   "def": "ordem de subdiácono",
+   "exemplo": ", porém, além da ordem do leitor, subiu também ao subdiaconato em rito grego, e igualmente por dispensa apostó",
+   "capitulo": 1
+  },
+  {
+   "lema": "exorcistado",
+   "formas": [
+    "exorcistado"
+   ],
+   "classe": "substantivo masculino",
+   "def": "ordem menor de exorcista",
+   "exemplo": "é obrigado a suprir, das ordens menores, apenas o exorcistado; pois, pelo subdiaconato conferido em rito grego",
+   "capitulo": 1
+  },
+  {
+   "lema": "acolitado",
+   "formas": [
+    "acolitado"
+   ],
+   "classe": "substantivo masculino",
+   "def": "ordem menor de acólito, que serve ao altar",
+   "exemplo": "nferido em rito grego, considera-se que recebeu o acolitado e o ostiariato. O mesmo se deve dizer daquele que,",
+   "capitulo": 1
+  },
+  {
+   "lema": "ostiariato",
+   "formas": [
+    "ostiariato"
+   ],
+   "classe": "substantivo masculino",
+   "def": "ordem menor de porteiro da igreja",
+   "exemplo": "o grego, considera-se que recebeu o acolitado e o ostiariato. O mesmo se deve dizer daquele que, juntamente co",
+   "capitulo": 1
+  },
+  {
+   "lema": "diaconato",
+   "formas": [
+    "diaconato"
+   ],
+   "classe": "substantivo masculino",
+   "def": "ordem de diácono",
+   "exemplo": "mais ordens inferiores, recebeu à maneira grega o diaconato, ou também o presbiterado, e depois deve ser promo",
+   "capitulo": 1
+  },
+  {
+   "lema": "presbiterado",
+   "formas": [
+    "presbiterado"
+   ],
+   "classe": "substantivo masculino",
+   "def": "ordem de sacerdote, de padre",
+   "exemplo": " recebeu à maneira grega o diaconato, ou também o presbiterado, e depois deve ser promovido, por concessão apo",
+   "capitulo": 1
+  },
+  {
+   "lema": "tonsura",
+   "formas": [
+    "tonsura"
+   ],
+   "classe": "substantivo feminino",
+   "def": "corte ritual de cabelo que fazia da pessoa um clérigo",
+   "exemplo": "ejam de modo algum admitidos a receber a primeira tonsura ou qualquer ordem sem cartas dimissórias do bispo la",
+   "capitulo": 1
+  },
+  {
+   "lema": "irregular",
+   "formas": [
+    "irregulares"
+   ],
+   "classe": "adjetivo",
+   "def": "aqui, impedido pela lei da Igreja de exercer as ordens",
+   "exemplo": "ercerem o ministério nas ordens sacras, tornam-se irregulares, como também os latinos. X. Para tais irregular",
+   "capitulo": 1
+  },
+  {
+   "lema": "pontifical",
+   "formas": [
+    "pontificais"
+   ],
+   "classe": "substantivo masculino",
+   "def": "celebrações que só o bispo faz, com as insígnias episcopais",
+   "exemplo": "ente, em suas dioceses, a faculdade de exercer os pontificais. XIII. Os ordenados por bispos cismáticos valid",
+   "capitulo": 1
+  },
+  {
+   "lema": "ordenante",
+   "formas": [
+    "ordenante"
+   ],
+   "classe": "adjetivo e substantivo",
+   "def": "bispo que ordena",
+   "exemplo": "orventura tenham abraçado, ou, se não, o cisma do ordenante. XV. Nas ordens, porém, que por esses foram valid",
+   "capitulo": 1
+  },
+  {
+   "lema": "ordenando",
+   "formas": [
+    "ordenandos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "quem vai ser ordenado",
+   "exemplo": "ossam conhecer a fé e a probidade de costumes dos ordenandos, lei a que os gregos ou albaneses que moram na It",
+   "capitulo": 1
+  },
+  {
+   "lema": "interstício",
+   "formas": [
+    "interstícios"
+   ],
+   "classe": "substantivo masculino",
+   "def": "intervalo de tempo exigido entre uma ordem e outra",
+   "exemplo": "tério do prelado ordenante, sem guardar a lei dos interstícios e sem requerer para isso, dos que são iniciados",
+   "capitulo": 1
+  },
+  {
+   "lema": "convivas",
+   "formas": [
+    "convivas"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, os que vivem e comem juntos no colégio",
+   "exemplo": " lei dos interstícios, exceto quanto aos alunos e convivas de rito grego do Colégio dos Gregos de Roma e dos C",
+   "capitulo": 1
+  },
+  {
+   "lema": "núpcias",
+   "formas": [
+    "núpcias"
+   ],
+   "classe": "substantivo feminino plural",
+   "def": "casamento",
+   "exemplo": "saram viúva ou corrompida, ou passaram a segundas núpcias, morta a primeira esposa, proibimos inteiramente que",
+   "capitulo": 1
+  },
+  {
+   "lema": "írrito",
+   "formas": [
+    "írrito"
+   ],
+   "classe": "adjetivo",
+   "def": "sem valor, anulado",
+   "exemplo": "dens mencionadas, com efeito, declaramo-lo nulo e írrito. XXVIII. O presbítero grego casado cuide de abster-s",
+   "capitulo": 1
+  },
+  {
+   "lema": "vulgar",
+   "formas": [
+    "vulgar"
+   ],
+   "classe": "adjetivo",
+   "def": "aqui, falado pelo povo, a língua comum",
+   "exemplo": "a reforma do matrimônio seja vertido para o grego vulgar e, nos lugares e paróquias de gregos e albaneses, div",
+   "capitulo": 1
+  },
+  {
+   "lema": "cônjuges",
+   "formas": [
+    "cônjuges"
+   ],
+   "classe": "substantivo masculino",
+   "def": "marido e mulher",
+   "exemplo": " modo algum que se dissolvam os matrimônios entre cônjuges gregos, ou que se façam divórcios quanto ao vínculo",
+   "capitulo": 1
+  },
+  {
+   "lema": "bígamo",
+   "formas": [
+    "bígamos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "homem casado duas vezes",
+   "exemplo": "sam pela segunda vez; nem seja lícito promover os bígamos às ordens sacras sem especial dispensa apostólica. ",
+   "capitulo": 1
+  },
+  {
+   "lema": "corroborar",
+   "formas": [
+    "corroboramos"
+   ],
+   "classe": "verbo",
+   "def": "confirmar, dar mais força",
+   "exemplo": "eite e peixes de qualquer gênero. E confirmamos e corroboramos, por esta Nossa Constituição, as Letras do Papa",
+   "capitulo": 1
+  },
+  {
+   "lema": "priorado",
+   "formas": [
+    "priorados"
+   ],
+   "classe": "substantivo masculino",
+   "def": "mosteiro ou casa religiosa governada por um prior",
+   "exemplo": "om licitude visitar quaisquer igrejas, mosteiros, priorados e outros lugares pios dos mesmos gregos e albanese",
+   "capitulo": 1
+  },
+  {
+   "lema": "cenóbio",
+   "formas": [
+    "cenóbios"
+   ],
+   "classe": "substantivo masculino",
+   "def": "mosteiro, comunidade de vida em comum",
+   "exemplo": " clérigos ou leigos, ou a seus prelados, igrejas, cenóbios ou outros lugares pios, não valem em coisa alguma a",
+   "capitulo": 1
+  },
+  {
+   "lema": "estipêndio",
+   "formas": [
+    "estipêndio"
+   ],
+   "classe": "substantivo masculino",
+   "def": "salário, pagamento",
+   "exemplo": " gregos do que um latino), para ser mantido com o estipêndio e salário deles; e, nas causas de apelação ao Met",
+   "capitulo": 1
+  },
+  {
+   "lema": "metropolita",
+   "formas": [
+    "metropolita"
+   ],
+   "classe": "substantivo masculino",
+   "def": "arcebispo que preside uma província de bispos",
+   "exemplo": "dio e salário deles; e, nas causas de apelação ao Metropolita, que talvez não fosse grego, o dito Metropolita ",
+   "capitulo": 1
+  },
+  {
+   "lema": "subrepção",
+   "formas": [
+    "subrepção"
+   ],
+   "classe": "substantivo feminino",
+   "def": "vício de um documento obtido calando algo verdadeiro que o tornaria recusável",
+   "exemplo": "lgum possam ser notadas ou impugnadas de vício de subrepção ou de obrepção, ou de nulidade, ou de defeito da N",
+   "capitulo": 1
+  },
+  {
+   "lema": "obrepção",
+   "formas": [
+    "obrepção"
+   ],
+   "classe": "substantivo feminino",
+   "def": "vício de um documento obtido com afirmação de algo falso",
+   "exemplo": "notadas ou impugnadas de vício de subrepção ou de obrepção, ou de nulidade, ou de defeito da Nossa intenção, o",
+   "capitulo": 1
+  },
+  {
+   "lema": "impetrar",
+   "formas": [
+    "impetrar"
+   ],
+   "classe": "verbo",
+   "def": "obter por pedido, por súplica",
+   "exemplo": "a juízo ou a controvérsia, nem se possa intentar, impetrar ou conceder contra elas, ou contra o que nelas se c",
+   "capitulo": 1
+  },
+  {
+   "lema": "a latere",
+   "formas": [
+    "latere"
+   ],
+   "classe": "expressão latina",
+   "def": "«legado a latere»: enviado especial do papa, de sua inteira confiança",
+   "exemplo": "ardeais da Santa Igreja Romana e pelos legados a latere , tirada a eles e a cada um deles qualquer outra facu",
+   "capitulo": 1
+  },
+  {
+   "lema": "derrogatória",
+   "formas": [
+    "derrogatórias"
+   ],
+   "classe": "substantivo feminino",
+   "def": "cláusula que anula uma lei anterior",
+   "exemplo": "lico, ainda repetidamente, e também com quaisquer derrogatórias das derrogatórias e outras cláusulas mais efic",
+   "capitulo": 1
+  },
+  {
+   "lema": "insólito",
+   "formas": [
+    "insólitas"
+   ],
+   "classe": "adjetivo",
+   "def": "fora do comum",
+   "exemplo": "e outras cláusulas mais eficazes, eficacíssimas e insólitas, irritantes e outros decretos, em geral ou em part",
+   "capitulo": 1
+  },
+  {
+   "lema": "irritante",
+   "formas": [
+    "irritantes"
+   ],
+   "classe": "adjetivo",
+   "def": "que torna nulo, que anula o que for feito em contrário",
+   "exemplo": "áusulas mais eficazes, eficacíssimas e insólitas, irritantes e outros decretos, em geral ou em particular, de ",
+   "capitulo": 1
+  },
+  {
+   "lema": "derrogar",
+   "formas": [
+    "derrogamos"
+   ],
+   "classe": "verbo",
+   "def": "anular ou mudar em parte uma lei",
+   "exemplo": "s, que de resto permanecerão em seu vigor, a eles derrogamos, só desta vez, especial e expressamente, e a quai",
+   "capitulo": 1
+  },
+  {
+   "lema": "traslado",
+   "formas": [
+    "traslados"
+   ],
+   "classe": "substantivo masculino",
+   "def": "cópia de um documento",
+   "exemplo": "as coisas em contrário. Queremos, porém, que aos traslados ou exemplares das presentes, ainda que impressos, ",
+   "capitulo": 1
+  },
+  {
+   "lema": "notário",
+   "formas": [
+    "notário"
+   ],
+   "classe": "substantivo masculino",
+   "def": "tabelião, escrivão público",
+   "exemplo": "ainda que impressos, subscritos pela mão de algum notário público e munidos do selo de alguma pessoa constituí",
+   "capitulo": 1
+  },
+  {
+   "lema": "Pró-Datário",
+   "formas": [
+    "pró-datário"
+   ],
+   "classe": "substantivo masculino",
+   "def": "oficial da Cúria que cuidava da concessão de benefícios",
+   "exemplo": " no ano segundo do Nosso Pontificado. P. Cardeal Pró-Datário. D. Cardeal Passionei. Visto da Cúria. N. Ant",
+   "capitulo": 1
+  }
+ ]
+}

@@ -649,6 +649,19 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quam-la
 | *Constitutum* I (Três Capítulos) | Vigílio | 553 | latim | ~17,8 mil | pronto (Mansi IX, col. 61-106) |
 | *Caritatis studium* (aos bispos da Escócia) | Leão XIII | 1898 | latim | ~2,7 mil | pronto (ASS 31) |
 
+## Pedidos de 2026-12-23 (contínuo, L14)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-moyses-vir-dei`, brief em
+`/mnt/arquivos/claude-tmp/mag-cont-L14/`. O último lote da fila montada em 22/12; depois, as encíclicas que faltam.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Moyses vir Dei* (contra o conciliábulo de Basileia) | Concílio de Florença (Eugênio IV) | 1439 | latim | ~2,5 mil | pronto (Labbe e Cossart) |
+| *Etsi pastoralis* (sobre os ítalo-gregos) | Bento XIV | 1742 | latim | ~11,3 mil | pronto (*Bullarium* de Bento XIV) |
+| *In terra pax hominibus* (a Miguel Cerulário e Leão de Ócrida) | São Leão IX | 1053 | latim | ~13,5 mil | pronto (PL 143, col. 656) |
+| *De duabus naturis in Christo* | São Gelásio I | c. 495 | latim | ~10,7 mil | pronto (Thiel, 1868) |
+| *Omnium bonorum spes* (carta sinodal aos imperadores) | Santo Agatão | 680 | latim | ~6 mil | pronto (PL 87) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

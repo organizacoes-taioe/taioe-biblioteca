@@ -1246,6 +1246,24 @@ DOCS = {
         '14 de maio de 553', 553, 'latim', 'la',
         'Mansi, Sacrorum conciliorum collectio, t. IX (Florença, 1763), col. 61-106', None,
         'https://archive.org/details/sancrorumconcili0009joan'),
+    'moyses-vir-dei': ('Moyses vir Dei', 'Contra o conciliábulo de Basileia e as três «verdades da fé» conciliaristas',
+        'Bula', 'Concílio de Florença', '4 de setembro de 1439', 1439, 'latim', 'la',
+        'Labbe e Cossart, Sacrosancta concilia, t. XIII (Paris, 1672), col. 1186-1190', None,
+        'https://archive.org/details/gri_33125010890511'),
+    'etsi-pastoralis': ('Etsi Pastoralis', 'Sobre as doutrinas e os ritos dos ítalo-gregos', 'Constituição apostólica',
+        'Bento XIV', '26 de maio de 1742', 1742, 'latim', 'la', 'Bullarium, t. I (Veneza, 1754), const. LVII, p. 101-113',
+        None, 'https://archive.org/details/bub_gb_tcu6AnCfsqsC'),
+    'in-terra-pax': ('In terra pax hominibus', 'Carta a Miguel Cerulário e a Leão de Ócrida sobre o primado romano e os ázimos',
+        'Carta', 'São Leão IX', '1053', 1053, 'latim', 'la',
+        'Patrologia Latina, vol. 143 (Paris, 1853), São Leão IX, col. 744-769', None,
+        'https://archive.org/details/patrologiaecursu0143mign'),
+    'de-duabus-naturis': ('De Duabus Naturis in Christo', 'Contra Êutiques e Nestório', 'Tratado', 'São Gelásio I',
+        'c. 495', 495, 'latim', 'la', 'Thiel, Epistolae Romanorum pontificum genuinae, t. I (Braunsberg, 1868), Tractatus III, p. 530-557',
+        None, 'https://archive.org/details/epistolaeromanor01cath'),
+    'omnium-bonorum-spes': ('Omnium bonorum spes', 'Carta sinodal do concílio romano aos imperadores sobre a fé apostólica',
+        'Carta sinodal', 'Santo Agatão', '680', 680, 'latim', 'la',
+        'Patrologia Latina, vol. 87 (Paris, 1851), Agatão, ep. 3, col. 1216-1248', None,
+        'https://archive.org/details/patrologiaecursu0087mign'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -1327,6 +1345,7 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'confidimus-quidem': 'Confidimus quidem; Ea gratia',
     'inter-ceteras': 'Inter Caeteras',
     'constitutum-vigilii': 'Constitutum Vigilii papae de tribus capitulis',
+    'omnium-bonorum-spes': 'Epistola Agathonis et Romanae synodi',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
@@ -1363,6 +1382,7 @@ DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolo
     'institutio-universalis': 'Adriano I, 785-791',
     'confidimus-quidem': 'São Dâmaso I, c. 371 e c. 374',
     'optarem-semper': 'São Sirício, c. 390',
+    'de-duabus-naturis': 'São Gelásio I, c. 495',
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego', 'fr': 'francês'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -3145,6 +3165,42 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
         'foram conferidos, quanto ao sentido, com a tradução do _Magistério temático_. ',
         [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. IX (Florença, 1763), col. 61-106',
           'url': 'https://archive.org/details/sancrorumconcili0009joan', 'nota': 'o texto de base, em fac-símile'}]),
+    'moyses-vir-dei': (
+        'O texto de base é o latim de Labbe e Cossart, _Sacrosancta concilia_ (t. XIII, Paris, 1672, col. 1186-1190), '
+        'que imprime a bula «integra e extensa do códice do Vaticano», transcrito das imagens do volume (o site da Santa '
+        'Sé só tem a edição moderna, protegida) e conferido com a camada de texto do próprio volume; a bula não se '
+        'achou em outra edição antiga. ',
+        [{'nome': 'Labbe e Cossart, Sacrosancta concilia ad regiam editionem exacta, t. XIII (Paris, 1672), col. 1186-1190',
+          'url': 'https://archive.org/details/gri_33125010890511', 'nota': 'o texto de base, em fac-símile'}]),
+    'etsi-pastoralis': ('O texto de base é o latim do _Bullarium_ de Bento XIV (t. I, Veneza, 1754, const. LVII, p. 101-113), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o texto). ',
+        [{'nome': 'Bullarium de Bento XIV, t. I (Veneza, 1754), const. LVII, p. 101-113',
+          'url': 'https://archive.org/details/bub_gb_tcu6AnCfsqsC', 'nota': 'o texto de base, em fac-símile'}]),
+    'in-terra-pax': (
+        'O texto de base é o latim da _Patrologia Latina_ de Migne (vol. 143, Paris, 1853, São Leão IX, col. '
+        '744-769), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido com a coleção de '
+        'concílios de Mansi (t. 19, Veneza, 1774, col. 635-656); a grafia foi modernizada. ',
+        [{'nome': 'Patrologia Latina, vol. 143 (Paris, 1853), col. 744-769',
+          'url': 'https://archive.org/details/patrologiaecursu0143mign', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 19 (Veneza, 1774), col. 635-656',
+          'url': 'https://archive.org/details/sacrorumconcilio0019joan', 'nota': 'a edição usada na conferência'}]),
+    'de-duabus-naturis': ('O texto de base é o latim da edição crítica de Andreas Thiel, _Epistolae Romanorum pontificum '
+        'genuinae_ (t. I, Braunsberg, 1868, «Tractatus III», p. 530-557), transcrito das imagens do volume (o site da Santa Sé '
+        'não tem o texto). ',
+        [{'nome': 'A. Thiel, Epistolae Romanorum pontificum genuinae, t. I (Braunsberg, 1868), Tractatus III, p. 530-557',
+          'url': 'https://archive.org/details/epistolaeromanor01cath', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'A. Thiel, Epistolae Romanorum pontificum genuinae, t. I (outro exemplar)',
+          'url': 'https://archive.org/details/epistolaeromano00thiegoog', 'nota': 'segundo exemplar, usado na conferência'}]),
+    'omnium-bonorum-spes': (
+        'O texto de base é o latim da _Patrologia Latina_ de Migne (vol. 87, Paris, 1851, Agatão, ep. 3, col. '
+        '1216-1248), que reimprime o texto da coleção de concílios de Mansi, transcrito das imagens do volume (o site '
+        'da Santa Sé não tem o texto) e conferido com a própria coleção de Mansi (t. 11, Florença, 1765, col. 286-330, '
+        'na ação IV de Constantinopla III); as duas edições dão ao lado o grego lido no concílio, que fica de fora, e a '
+        'grafia foi modernizada. ',
+        [{'nome': 'Patrologia Latina, vol. 87 (Paris, 1851), col. 1216-1248',
+          'url': 'https://archive.org/details/patrologiaecursu0087mign', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 11 (Florença, 1765; reimpressão de Paris, 1901), col. 286-330',
+          'url': 'https://archive.org/details/sacrorumconcilio0000vari_m7f6', 'nota': 'a edição usada na conferência'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -3658,6 +3714,18 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'constitutum-vigilii': 'O documento não tem numeração própria, e por isso não há marca à margem. Os sessenta '
                            'capítulos de Teodoro de Mopsuéstia que Vigílio examina têm os números de Mansi (I a LX), '
                            'postos nos títulos; os cinco anátemas finais levam os numerais do próprio texto.',
+    'moyses-vir-dei': 'A bula não numera os parágrafos, e as edições a citam pelas colunas; por isso não há marca à '
+                       'margem. Três parágrafos longos de Labbe foram divididos nos pontos em que o assunto muda.',
+    'etsi-pastoralis': 'O documento tem dez seções, «§. I» a «§. X», como no _Bullarium_, e dentro de cada uma os pontos '
+        'vêm numerados em algarismos romanos pelo próprio texto; por isso não há numeração à margem. O proêmio, antes do § I, '
+        'não tem número.',
+    'in-terra-pax': 'Os capítulos (I a XLI) têm a numeração das edições, e é por ela que se citam; por isso não há '
+                     'marca à margem. Os capítulos longos foram divididos em mais blocos, nos pontos em que o assunto muda.',
+    'de-duabus-naturis': 'Os números à margem (1 a 42) são os dos parágrafos na edição de Thiel; do 17 em diante, os dos '
+        'testemunhos dos Padres. O título é o que Thiel dá ao tratado.',
+    'omnium-bonorum-spes': 'A carta não tem numeração, e as edições a citam pelas colunas; por isso não há marca à margem. '
+                            'Os parágrafos longos das edições foram divididos em mais blocos, nos pontos em que o assunto muda. '
+                            'Nas subscrições, a fórmula que o impresso abrevia foi posta por inteiro.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -5495,6 +5563,47 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                            'sobre a unidade de pessoa em Cristo (DH 416-420). Em 554, no _Constitutum_ II, o próprio '
                            'Vigílio revogou o que este documento poupava dos Três Capítulos; os anátemas '
                            'doutrinais ficaram.',
+    'moyses-vir-dei': 'Bula de Eugênio IV, de 4 de setembro de 1439, promulgada em Florença, em sessão pública, com a '
+                       'aprovação do sagrado concílio. Responde ao concílio de Basileia, que o Papa transferira para '
+                       'Ferrara e depois para Florença e que continuara a reunir-se à parte: os de Basileia haviam '
+                       'declarado «verdades da fé» que o concílio geral está acima do papa, que o papa não o pode '
+                       'dissolver, adiar nem transferir sem o seu consentimento, e que quem o negar é herege, e tinham '
+                       'pretendido depor Eugênio IV. Contando as manobras de Basileia contra a união com os gregos, a '
+                       'bula condena e reprova as três proposições, no sentido perverso que lhes dão, a sentença de '
+                       'privação e tudo o que dela se seguiu, e declara cismáticos e hereges os de Basileia e os seus '
+                       'fautores. É o texto que a tradição cita contra o conciliarismo. ',
+    'etsi-pastoralis': 'Constituição apostólica de Bento XIV, de 26 de maio de 1742, sobre a doutrina e os ritos dos '
+        'gregos e albaneses de rito grego que vivem na Itália e nas ilhas adjacentes (os ítalo-gregos). O Papa confirma '
+        'os privilégios que eles tinham de seus predecessores e dá, em dez seções, a regra para os bispos latinos e para '
+        'os gregos: a fé que devem professar, os sacramentos (batismo, confirmação, óleos santos, penitência e '
+        'extrema-unção, Eucaristia e Missa, ordem, matrimônio), a manutenção do rito grego, a sujeição à jurisdição dos '
+        'Ordinários latinos e a proibição de passar de um rito a outro. Do texto, o DH traz só três trechos, sobre a '
+        'confirmação e a extrema-unção.',
+    'in-terra-pax': 'Carta de São Leão IX a Miguel Cerulário, patriarca de Constantinopla, e a Leão, arcebispo de '
+                     'Ócrida, de 1053, escrita no começo da ruptura entre Roma e Constantinopla, em resposta à carta '
+                     'dos dois contra os latinos, sobretudo pelo pão ázimo na Missa. O Papa defende a unidade da '
+                     'Igreja e o primado de Pedro e dos seus sucessores, a quem Cristo rogou que a fé não desfalecesse '
+                     'e confiou a confirmação dos irmãos; lembra as heresias nascidas em Constantinopla e a soberba do '
+                     'título de patriarca ecumênico; cita, como privilégio de Constantino, a chamada Doação de Constantino, '
+                     'que é falsa; responde às acusações sobre os ázimos e o clero; e conclui, em tom paterno, com um '
+                     'convite à paz.',
+    'de-duabus-naturis': 'Tratado de São Gelásio I contra Êutiques e Nestório, de cerca de 495, sobre as duas naturezas de '
+        'Cristo. O Papa mostra que quem diz «uma só natureza» depois da união acaba reduzindo a humanidade ou a divindade, '
+        'e que quem as separa desfaz o mistério: o Senhor é um só e o mesmo, todo Deus e todo homem, sem confusão nem '
+        'divisão. Compara a união com a de alma e corpo e com a do pão e do vinho no sacramento, e responde às objeções '
+        '(o Senhor da majestade crucificado, o «Verbo se fez carne»). Termina com uma coletânea de testemunhos de '
+        'Padres (Inácio, Atanásio, Basílio, os dois Gregórios, Ambrósio, João de Constantinopla e outros). Do tratado, o DH traz só o '
+        'capítulo 4.',
+    'omnium-bonorum-spes': 'Carta sinodal do papa Agatão e do concílio romano de cento e vinte e cinco bispos aos '
+                            'imperadores Constantino IV, Heráclio e Tibério, de 27 de março de 680, enviada com a carta '
+                            'de Agatão _Consideranti mihi_ e lida com ela na sessão IV de Constantinopla III. Os bispos do '
+                            'Ocidente, que o texto chama «servos» do império, explicam a demora dos seus legados, '
+                            'dizem que a sua única ciência é a fé, e professam o que a Sé apostólica sempre ensinou: '
+                            'a Trindade, em uma só essência e uma só vontade e operação; Cristo, em duas naturezas, e por isso '
+                            'com duas vontades e duas operações naturais, sem confusão nem separação. Rogam ao imperador que a '
+                            'faça pregar por todos, como outrora Constantino, Teodósio, Marciano e Justiniano, e acolhem como '
+                            'irmãos quem a confessar, e como réus de condenação perpétua quem a recusar. Seguem as subscrições '
+                            'do Papa e dos bispos, por províncias. ',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -5502,7 +5611,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -6731,6 +6840,28 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                            'Deus»), como Mansi anota à margem e a resposta de Vigílio, que cita «sem Deus», exige. '
                            'No capítulo 9, ficou _meriti unitate_, como Mansi imprime, embora ele anote _merito_ na '
                            'Colação IV de Constantinopla II. As notas e as variantes de Mansi ficaram de fora.',
+    'moyses-vir-dei': 'Uma emenda: em «et una poenas in praefato Ferrariensi concilio declaratas» lê-se «ultra» (_et '
+                       'ultra poenas_, «e além das penas»), porque _una_ não se constrói; é a leitura do texto moderno. '
+                       'As citações bíblicas e patrísticas que a edição moderna põe entre parênteses não estão em '
+                       'Labbe e ficaram de fora, como o resumo do editor, as notas à margem e as _Notae_ de Horácio '
+                       'Justiniano.',
+    'etsi-pastoralis': 'Três erros de impressão foram corrigidos: _Communicati_ por _Communitates_ («comunidades», § II, 14), '
+        'o número VII repetido no § IX (o segundo é VIII) e _horendum_ por _horrendum_ (§ VI, 1). Só o primeiro afeta o sentido.',
+    'in-terra-pax': 'Foram corrigidas vinte e uma faltas evidentes do impresso de Migne, a maior parte conferidas com '
+                     'Mansi: _ad beatum Iob_, _Constantinopolitana_, _Chalcedonensis_, _confirmavere_, _successoribus_, _nostro_, _Christi_, _Ecclesiae_, '
+                     '_feliciter_, _Galatis_, _omnis mundus_, _tantis_, _decertante_, _utinam_, _turbidam_, '
+                     '_paternarum_, _quia_, _nequitis_, _crudelissimae_ (cap. XXXVIII); no cap. X ficou o verbo _uti_, que Migne omite e Mansi tem, e '
+                     'o cap. XXV, impresso «XXX», é o XXV. As variantes entre colchetes, as notas do editor e as '
+                     'remissões bíblicas entre parênteses ficaram de fora.',
+    'de-duabus-naturis': 'No texto de Thiel não houve correção; as divergências da transcrição foram decididas na imagem da '
+        'página. Onde Thiel imprime uma emenda sua (por exemplo _quam_ no § 7, _ad ipsam hominem_ no § 24) ou um erro '
+        'evidente (_Si diligeritis_ no § 25, lido _diligeretis_), seguimos o texto dele ou o corrigimos, como dito nas notas.',
+    'omnium-bonorum-spes': 'Duas leituras foram corrigidas: _confoedatum_ («manchada», de névoas de falsidade) onde a camada de texto '
+                            'de Migne tem _conoedatum_, como em Mansi e nas imagens; e _vita atque scientia_ («de vida e de ciência») onde Migne e Mansi imprimem _via_, '
+                            'emenda apoiada no grego (βίῳ) e na frase seguinte. Nas subscrições, a fórmula que o impresso '
+                            'abrevia («simil. subs.», «etc.») foi posta por inteiro, e duas faltas evidentes foram supridas: _in_, '
+                            'em Barbato de Benevento, e _hanc_, em Agnelo de Miseno. As variantes entre colchetes, as notas e as '
+                            'remissões bíblicas que o impresso põe entre parênteses ficaram de fora.',
 }
 
 
@@ -7000,6 +7131,11 @@ FACSIMILE = {
     'quam-laudabiliter': 'https://archive.org/details/patrologiaecursu0054mign',
     'promisisse-me': 'https://archive.org/details/patrologiaecursu0054mign',
     'constitutum-vigilii': 'https://archive.org/details/sancrorumconcili0009joan',
+    'moyses-vir-dei': 'https://archive.org/details/gri_33125010890511',
+    'etsi-pastoralis': 'https://archive.org/details/bub_gb_tcu6AnCfsqsC',
+    'in-terra-pax': 'https://archive.org/details/patrologiaecursu0143mign',
+    'de-duabus-naturis': 'https://archive.org/details/epistolaeromanor01cath',
+    'omnium-bonorum-spes': 'https://archive.org/details/patrologiaecursu0087mign',
 }
 
 

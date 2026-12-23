@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-etsi-fraternitatis",
+ "rotulo": "Etsi Fraternitatis (Pio VII, 1803)",
+ "url": "/biblioteca/igreja-catolica/etsi-fraternitatis/",
+ "escolhas": [
+  {
+   "id": "extrato",
+   "titulo": "As duas observações do editor («Post plura… interiecta», «Interpositis rursum… concludit»): ficam no texto, vão para nota, ou saem?",
+   "ref": "§ 6, depois de «consequi posse» e depois de «vinci non potest»",
+   "contexto": "Só se conhece o breve em extrato: Roskovány (1842), nossa base, e Gasparri (1924), que o copia dele. Roskovány marca as duas lacunas com uma frase em itálico, entre parênteses, dizendo que o Papa disse aí «muitas coisas» sobre o assunto. O Papa não escreveu essas frases, mas elas avisam o leitor de que o texto não é inteiro; Gasparri as troca por reticências. Hoje no texto: as duas frases, em itálico e entre parênteses, traduzidas, e a página «Sobre» explica que são do editor.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter, em itálico e entre parênteses, como está",
+     "nota": "Fiel à edição de base e mostra onde falta texto; a explicação fica na página «Sobre».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Trocar por reticências entre colchetes, como Gasparri",
+     "nota": "O texto fica só com palavras do Papa, mas o leitor não vê que o editor resume o que cortou."
+    }
+   ]
+  },
+  {
+   "id": "ligamen",
+   "titulo": "*Impedimentum ligaminis*: «impedimento de ligame», «de vínculo» ou «de laço»?",
+   "ref": "§ 6: «Perstat enim immotumque manet impedimentum ligaminis ex vinculo prioris matrimonii»",
+   "contexto": "É o termo de que depende o argumento: o primeiro matrimônio não foi dissolvido, e por isso o segundo é adultério. O latim usa duas palavras, *ligamen* (o impedimento) e *vinculum* (o laço do matrimônio anterior). O *Magistério temático* não traz a frase. O Código de 1917 diz *impedimentum ligaminis*; o de 1983 diz «impedimento de vínculo». Hoje no texto: «impedimento de ligame, nascido do vínculo do primeiro matrimônio».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«impedimento de ligame», como está",
+     "nota": "Termo técnico do direito canônico antigo, que guarda a distinção entre *ligamen* e *vinculum*; pode soar estranho ao leitor leigo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«impedimento de vínculo, nascido do vínculo do primeiro matrimônio»",
+     "nota": "É o nome atual, mas repete «vínculo» na mesma frase e apaga a distinção do latim."
+    }
+   ]
+  }
+ ]
+}

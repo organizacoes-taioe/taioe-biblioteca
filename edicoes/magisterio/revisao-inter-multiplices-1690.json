@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-inter-multiplices-1690",
+ "rotulo": "Inter Multiplices (Alexandre VIII, 1690)",
+ "url": "/biblioteca/igreja-catolica/inter-multiplices-1690/",
+ "escolhas": [
+  {
+   "id": "arresta",
+   "titulo": "*Arresta*: «arestos» ou «sentenças»?",
+   "ref": "§ 1 e § 2: «mandatos, arestos, confirmações, declarações, cartas, editos e decretos»",
+   "contexto": "*Arresta* (do francês *arrêts*) são as decisões dos tribunais e do Conselho do Rei da França, e a palavra aparece duas vezes na lista dos atos anulados. O *Magistério temático* traduziu «sentenças». *Aresto* é o termo português para essa decisão de tribunal superior, mas é pouco usado hoje. Hoje no texto: «arestos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«arestos», como está",
+     "nota": "Guarda o termo próprio do latim (que não é *sententia*) e mostra que são decisões dos tribunais franceses; o leitor comum talvez precise do verbete do vocabulário.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sentenças», como o Magistério temático",
+     "nota": "Mais conhecido, mas apaga a diferença entre *arresta* e *sententiae*, e as duas traduções do mesmo texto ficam iguais só à custa do termo."
+    }
+   ]
+  },
+  {
+   "id": "ipso-jure",
+   "titulo": "*Ipso jure*: «por força do próprio direito» ou «de pleno direito»?",
+   "ref": "§ 2: «ipso jure nulla, irrita, invalida, inania»",
+   "contexto": "É a cláusula central: o Papa declara que os atos da assembleia são nulos sem depender de nova sentença, pela própria força do direito, e acrescenta, à parte, a cassação «para mais abundante cautela». O *Magistério temático* traduziu «de pleno direito», fórmula corrente do português jurídico. «Por força do próprio direito» segue o latim palavra por palavra. Hoje no texto: «por força do próprio direito».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«por força do próprio direito», como está",
+     "nota": "Fiel à letra de *ipso jure* e deixa claro que a nulidade não depende de ato posterior; é mais pesado.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«de pleno direito», como o Magistério temático",
+     "nota": "Fórmula jurídica conhecida e mais leve, mas «pleno» não está no latim e se confunde com «plenitude de poder», que aparece na mesma frase."
+    }
+   ]
+  }
+ ]
+}

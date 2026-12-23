@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-detestabilem",
+ "rotulo": "Detestabilem (Bento XIV, 1752)",
+ "url": "/biblioteca/igreja-catolica/detestabilem/",
+ "escolhas": [
+  {
+   "id": "civitas-proposicao-v",
+   "titulo": "Proposição V: «uma cidade mal ordenada» ou «um Estado mal ordenado»?",
+   "ref": "Proposição V: «A licença afirmada para o estado natural pode aplicar-se também ao estado de uma cidade mal ordenada, em que, por negligência ou malícia do magistrado, a justiça é abertamente negada.»",
+   "contexto": "O latim diz *statui Civitatis male ordinatae*. A tabela das convenções põe *civitas* como «Estado», ou «cidade» quando o texto fala da cidade; aqui o contraste é com o *status naturalis* (a Proposição IV), isto é, a sociedade civil organizada, e o que falha é o magistrado. O Magistério temático traduziu «cidade». Hoje no texto: «cidade mal ordenada», que guarda a imagem da *civitas* e evita «o estado de um Estado».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«uma cidade mal ordenada», como está",
+     "nota": "Fiel à palavra do latim e igual à tradução do Magistério temático; evita a repetição «estado… Estado».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«um Estado mal ordenado»",
+     "nota": "Segue a tabela das convenções ao pé da letra e soa mais próximo do uso moderno, mas repete «estado» e «Estado» na mesma frase."
+    }
+   ]
+  },
+  {
+   "id": "celestino-iii",
+   "titulo": "Entre os predecessores contra os duelos: «Celestino III», como no impresso, ou emendar?",
+   "ref": "Proêmio: «Nicolau I, Celestino III, Inocêncio II, Eugênio III, Alexandre III e Inocêncio IV»",
+   "contexto": "O Bullarium (1758) e a reimpressão de 1762 trazem *Coelestini III.*, entre os papas cujos decretos contra os combates singulares o Papa recorda (a nota do editor, que não entra na página, remete ao Concílio de Latrão e cita só três: Inocêncio II, Eugênio III e Alexandre III). Celestino aparece antes de Inocêncio II, fora da ordem cronológica, e pode ser lapso do impresso por Celestino II (1143-1144), mas nenhuma outra edição nos permite confirmá-lo. Hoje no texto: «Celestino III», como no impresso, com a dúvida dita nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Celestino III», como no impresso",
+     "nota": "Não se mexe num nome próprio sem prova; as duas edições do Bullarium concordam, e a dúvida fica registrada nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Emendar para «Celestino II»",
+     "nota": "Poderia corrigir um lapso, mas é conjectura nossa, sem apoio em edição alguma."
+    }
+   ]
+  }
+ ]
+}

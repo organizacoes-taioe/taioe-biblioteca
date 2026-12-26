@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-venimus-in-altitudinem",
+ "rotulo": "Venimus in altitudinem (Clemente XIII, 1758)",
+ "url": "/biblioteca/igreja-catolica/venimus-in-altitudinem/",
+ "escolhas": [
+  {
+   "id": "altitudo",
+   "titulo": "*Venimus in altitudinem maris*: «Chegamos às profundezas do mar» ou «Chegamos ao alto-mar»?",
+   "ref": "§ 1, primeira frase (e título do documento)",
+   "contexto": "A frase vem do Sl 68,3 (Vulgata: *veni in altitudinem maris, et tempestas demersit me*). *Altitudo* diz «altura» e «profundeza» ao mesmo tempo: o Papa, no leme da barca, está no alto-mar, e a tempestade ameaça «submergi-lo» (*demergat*), o que puxa para o fundo. A escolha muda a imagem de abertura. Hoje no texto: «Chegamos às profundezas do mar».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Chegamos às profundezas do mar», como está",
+     "nota": "Segue a tradição do salmo e combina com «nos submerja»; a ideia de navegar fica implícita na tempestade.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Chegamos ao alto-mar»",
+     "nota": "Dá a imagem do navegante que se afasta da costa, mas perde o fundo do salmo e o «submerja» que vem em seguida."
+    }
+   ]
+  },
+  {
+   "id": "nota",
+   "titulo": "*Nota* (§ 8), entre «irregularidade» e «defeito»: manter «nota» ou dizer «mácula de infâmia»?",
+   "ref": "§ 8 («super aliqua irregularitate publica, vel occulta, nota, defectu, incapacitate, seu inhabilitate»)",
+   "contexto": "O Papa declara que o jubileu não dispensa impedimentos canônicos. *Nota* é aí o termo do direito canônico para a marca de infâmia ou desonra que priva de certos atos. «Nota» em português corrente é só «anotação», e o leitor pode não ver que é impedimento. Hoje no texto: «nenhuma irregularidade pública ou oculta, nota, defeito, incapacidade ou inabilidade».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«nota», como está",
+     "nota": "Fiel à lista de termos do latim, sem interpretar; o contexto (impedimentos) deixa claro que é um impedimento.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«nota de infâmia»",
+     "nota": "Mais claro, mas acrescenta uma palavra que o latim não traz."
+    }
+   ]
+  }
+ ]
+}

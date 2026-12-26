@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-annus-iam-plenus",
+ "rotulo": "Annus iam plenus (Bento XV, 1920)",
+ "url": "/biblioteca/igreja-catolica/annus-iam-plenus/",
+ "escolhas": [
+  {
+   "id": "pater",
+   "titulo": "*Communis omnium Pater*: «o Pai comum de todos» (o Papa) ou outra forma?",
+   "ref": "§ 1",
+   "contexto": "O Papa diz que, com a soma angariada, «o Pai comum de todos» acudisse às crianças. Pelo contexto é o próprio Papa (Deus vem na frase seguinte, em terceira pessoa), e não o *Divinus Pater* do § 2, que é Deus. Hoje no texto: «o Pai comum de todos», com maiúscula.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o Pai comum de todos», como está",
+     "nota": "Segue o latim, com maiúscula de título do Papa; o leitor entende pelo contexto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Nós, pai comum de todos»",
+     "nota": "Deixa claro que é o Papa, mas acrescenta a pessoa que o latim não diz."
+    }
+   ]
+  },
+  {
+   "id": "superiorem",
+   "titulo": "*Diem festum de praecepto… proxime superiorem*: «o dia de preceito imediatamente anterior» ao dia 28 de dezembro, ou outro?",
+   "ref": "§ 5",
+   "contexto": "O Papa quer a coleta no dia dos Santos Inocentes (28 de dezembro), «ou, se preferirdes, no dia festivo de preceito *proxime superiorem*». *Superior* aqui só pode ser «anterior» (como em *superiore anno*, «no ano passado»), mas o texto não diz qual dia: em 1920, o domingo 26 de dezembro. Hoje no texto: «o dia de preceito imediatamente anterior».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o dia de preceito imediatamente anterior», como está",
+     "nota": "Fiel ao latim, sem dizer qual dia foi; o leitor completa.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o domingo imediatamente anterior»",
+     "nota": "Diz o que se entendia em 1920, mas acrescenta uma identificação que o latim não faz."
+    }
+   ]
+  }
+ ]
+}

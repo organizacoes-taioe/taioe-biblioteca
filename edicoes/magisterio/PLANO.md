@@ -688,6 +688,19 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-iniquis
 | *Etsi nos* (a situação da Itália) | Leão XIII | 1882 | latim | ~2,8 mil | pronto (ASS 14) |
 | *Quinquagesimo ante anno* (jubileu sacerdotal) | Pio XI | 1929 | latim | ~4,4 mil | pronto (AAS 21) |
 
+## Pedidos de 2026-12-26 (contínuo, L17)
+
+Trabalho contínuo, fila 2 (`~/Geremias/continuo/magisterio.md`: as encíclicas de Leão XIII a Pio XI que faltavam, sem
+português no vatican.va). Branch `pedido-paternae-providaeque`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L17/`.
+*Gravissimas* (Leão XIII, 1901, Portugal) adiada: o vatican.va só tem inglês e o original não foi achado.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Paternae providaeque* (aos bispos do Brasil) | Leão XIII | 1899 | latim | ~1,4 mil | pronto (ASS 32) |
+| *Pergrata nobis* (aos bispos de Portugal: o Padroado) | Leão XIII | 1886 | latim | ~2,2 mil | pronto (ASS 19) |
+| *Pastoralis vigilantiae* (aos bispos de Portugal) | Leão XIII | 1891 | latim | ~1,7 mil | pronto (ASS 24) |
+| *Iamdudum* (a lei de separação em Portugal) | Pio X | 1911 | latim | ~2 mil | pronto (AAS 3) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

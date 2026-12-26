@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-pergrata-nobis",
+ "rotulo": "Pergrata nobis (Leão XIII, 1886)",
+ "url": "/biblioteca/igreja-catolica/pergrata-nobis/",
+ "escolhas": [
+  {
+   "id": "sacra-auctoritate",
+   "titulo": "*Ii qui sacra auctoritate pollent* (§ 8): «os que têm poder sagrado» ou «os bispos»?",
+   "ref": "§ 8",
+   "contexto": "Depois de pedir aos governantes que deem seu apoio à Igreja, o Papa pede, «por outro lado», que *ii qui sacra auctoritate pollent* ajam de modo que os governantes possam confiar neles; logo adiante fala dos católicos e «nomeadamente dos Clérigos». A carta é aos bispos, mas a expressão é geral e pode abranger todo o clero com mando. Hoje no texto: «os que têm poder sagrado».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«os que têm poder sagrado», como está",
+     "nota": "Fiel ao latim, sem decidir se o Papa fala só dos bispos ou do clero em geral.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os bispos»",
+     "nota": "É o que o contexto sugere (os destinatários), mas interpreta e deixa de fora o clero que também tem autoridade."
+    },
+    {
+     "id": "c",
+     "texto": "«os que são investidos de autoridade sagrada»",
+     "nota": "Mais explícito em português; mas alonga e ainda não resolve quem são."
+    }
+   ]
+  },
+  {
+   "id": "indorum",
+   "titulo": "*Rei Indorum christianae* (§ 1): «a causa cristã na Índia», «a cristandade dos indianos» ou «a causa cristã entre os índios»?",
+   "ref": "§ 1",
+   "contexto": "O Papa diz que, nos acordos recentes com Portugal, quis conservar o que os Papas concederam aos reis portugueses e, ao mesmo tempo, cuidar da melhor organização e das conveniências da *res Indorum christiana*. É o Padroado do Oriente (Goa e a Índia portuguesa); *Indi* serve para os habitantes da Índia, e mais adiante o Papa fala da controvérsia *de rebus Indiae orientalis*. Hoje no texto: «se providenciasse a melhor organização e as conveniências da causa cristã na Índia».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a causa cristã na Índia», como está",
+     "nota": "Liga com *Indiae orientalis* do § 4 e com o assunto dos acordos (a Índia portuguesa); evita escolher entre «indianos» e «nativos».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a cristandade dos indianos»",
+     "nota": "Mais literal (*Indorum*, «dos indianos»); mas «cristandade» soa como comunidade já formada, e o latim diz *res christiana*, a causa ou a situação cristã."
+    },
+    {
+     "id": "c",
+     "texto": "«a causa cristã entre os índios»",
+     "nota": "Em português do Brasil «índios» lembra os povos nativos da América; confundiria o leitor."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-paternae-providaeque",
+ "rotulo": "Paternae providaeque (Leão XIII, 1899)",
+ "url": "/biblioteca/igreja-catolica/paternae-providaeque/",
+ "escolhas": [
+  {
+   "id": "convictus",
+   "titulo": "*Convictus vel Collegia episcopalia*: «Internatos» ou «Convictos»?",
+   "ref": "§ 3: «as outras, destinadas a instruir adolescentes para as funções civis, chamem-se Internatos ou Colégios episcopais»",
+   "contexto": "O Papa quer separar os Seminários (só de futuros sacerdotes) das casas que educam jovens para a vida civil. *Convictus* é o nome latino e italiano dessas casas de residência e estudo (convitti); em português corrente diz-se «internato». O quadro das CONVENCOES traz *convictus* só no sentido de «convivência» (doméstica, civil), que aqui não serve. Hoje no texto: «Internatos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Internatos», como está",
+     "nota": "É a palavra que o leitor brasileiro entende; diz o que a casa é, sem pôr o termo estranho no texto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Convictos» (com nota explicando)",
+     "nota": "Cola-se ao latim, mas o leitor lê «convicto» como adjetivo e não reconhece a instituição."
+    }
+   ]
+  },
+  {
+   "id": "familiae",
+   "titulo": "*Antiquae Familiae* e *religiosi Sodales*: «Famílias religiosas» e «religiosos», ou «Ordens» e «Irmãos»?",
+   "ref": "§ 1: «os religiosos que sobreviveram das antigas Famílias religiosas dessa região»",
+   "contexto": "O Papa fala das velhas ordens do Brasil colonial (beneditinos, carmelitas, franciscanos) com *Familiae* e *Sodales*, e das fundações novas com *Congregationes*. «Família religiosa» é o uso tradicional da Igreja e distingue o termo de «Congregação», que o texto usa à parte. Hoje no texto: «Famílias religiosas» e «religiosos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Famílias religiosas» e «religiosos», como está",
+     "nota": "Mantém a distinção do original entre *Familiae* (antigas) e *Congregationes* (recentes), e o uso consagrado.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Ordens religiosas» e «membros das Ordens»",
+     "nota": "Mais corrente hoje, mas apaga a oposição com «Congregações» e traduz com uma palavra que o Papa não usou."
+    }
+   ]
+  }
+ ]
+}

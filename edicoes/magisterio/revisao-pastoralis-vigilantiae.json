@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-pastoralis-vigilantiae",
+ "rotulo": "Pastoralis vigilantiae (Leão XIII, 1891)",
+ "url": "/biblioteca/igreja-catolica/pastoralis-vigilantiae/",
+ "escolhas": [
+  {
+   "id": "sodalitates",
+   "titulo": "*Religiosae sodalitates* (§§ 5–7): «congregações religiosas», «associações religiosas» ou «sodalícios»?",
+   "ref": "§§ 5, 6 e 7",
+   "contexto": "O Papa pede que se estabeleçam e se acolham em Portugal as *religiosae sodalitates*, que ajudarão o clero das dioceses e fornecerão missionários ao ultramar, e espera que o Governo tire os obstáculos à sua liberdade. Em 1891, em Portugal, tratava-se das ordens e congregações religiosas, banidas pela lei; mas o latim usa a palavra geral *sodalitas* (companhia, associação), e depois *societates* (o regime das «sociedades a que pertencem»), sem dizer *ordines* nem *congregationes*. Hoje no texto: «congregações religiosas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«congregações religiosas», como está",
+     "nota": "É o termo corrente em português para os institutos de vida religiosa, e é o que o contexto (missões, regra e disciplina, liberdade diante do Governo) pede.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«associações religiosas»",
+     "nota": "Mais perto do sentido geral de *sodalitas*; mas hoje soaria a confrarias de leigos, que não fornecem missionários."
+    },
+    {
+     "id": "c",
+     "texto": "«sodalícios religiosos»",
+     "nota": "Decalca o latim e guarda o termo do Papa; mas é palavra rara, que o leitor comum não entende."
+    }
+   ]
+  },
+  {
+   "id": "humanitas",
+   "titulo": "*Politiori humanitatis cultu* (§ 5): «uma cultura mais polida da humanidade», «uma civilização mais aprimorada» ou outra?",
+   "ref": "§ 5",
+   "contexto": "O Papa louva os reis e antepassados portugueses que, descobertas regiões ignoradas, levaram a elas «a luz da doutrina evangélica», *una cum politiori humanitatis cultu*, com o favor da Sé Apostólica. *Humanitas* é aqui a cultura, a civilização (no sentido do latim clássico), e *politiori* é comparativo («mais polido, mais refinado»). Hoje no texto: «juntamente com uma cultura mais polida da humanidade».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«uma cultura mais polida da humanidade», como está",
+     "nota": "Fiel às palavras (*cultus*, *humanitas*, *politior*) sem impor o conceito moderno de «civilização»; um pouco estranha.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«uma civilização mais aprimorada»",
+     "nota": "Mais clara e é o que o contexto quer dizer; mas põe uma palavra carregada («civilização») que o latim não usa e dá ao Papa uma ideia moderna de superioridade."
+    },
+    {
+     "id": "c",
+     "texto": "«um cultivo mais refinado dos costumes humanos»",
+     "nota": "Explica *humanitas* como costumes; mas já interpreta e alonga."
+    }
+   ]
+  }
+ ]
+}

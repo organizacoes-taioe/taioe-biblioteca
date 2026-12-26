@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-augustissimam-beatissimi",
+ "rotulo": "Augustissimam beatissimi (Gregório XVI, 1840)",
+ "url": "/biblioteca/igreja-catolica/augustissimam-beatissimi/",
+ "escolhas": [
+  {
+   "id": "fornix",
+   "titulo": "*Antiquissimo fornice*: «arco» ou «abóbada»?",
+   "ref": "«o altar-mor, enobrecido pelo santíssimo sepulcro de Paulo e pelo antiquíssimo arco, prodigiosamente arrebatado e conservado das chamas furiosas»",
+   "contexto": "O Papa diz que o altar-mor é enobrecido pelo sepulcro de Paulo e pelo *antiquissimo fornice* salvo do incêndio de 1823. *Fornix* pode ser abóbada, arco ou arcada; a coisa que se salvou foi o arco triunfal da basílica (o de Gala Placídia), mas a carta não o diz. Hoje no texto: «arco».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«arco», como está",
+     "nota": "Traduz o termo sem explicar o que ele designa; é o sentido mais provável.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«abóbada»",
+     "nota": "Também é sentido possível de *fornix*, mas a abóbada da basílica antiga pereceu no incêndio, o que não combina com «arrebatado das chamas»."
+    }
+   ]
+  },
+  {
+   "id": "lustrare",
+   "titulo": "*Sacris caeremoniis lustrare*: «purificar» ou «benzer»?",
+   "ref": "«pudemos… purificar com cerimônias sagradas o braço transversal do novo edifício… e consagrar o altar-mor»",
+   "contexto": "O Papa diz que, em 5 de outubro, *sacris caeremoniis lustrare* o transepto do novo edifício e *consecrare* o altar-mor. *Lustrare* é, ao pé da letra, «purificar» (rito de lustração, também «percorrer, circundar»); o transepto não foi consagrado, mas objeto de rito sagrado de dedicação do espaço. Hoje no texto: «purificar com cerimônias sagradas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«purificar com cerimônias sagradas», como está",
+     "nota": "Guarda o verbo próprio de *lustrare* e o contraste com *consecrare* (só o altar é consagrado).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«benzer com cerimônias sagradas»",
+     "nota": "Soa mais comum em português litúrgico, mas diz o que o latim não diz: o verbo da carta não é *benedicere*."
+    }
+   ]
+  }
+ ]
+}

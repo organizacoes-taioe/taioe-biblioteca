@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-iamdudum",
+ "rotulo": "Iamdudum (São Pio X, 1911)",
+ "url": "/biblioteca/igreja-catolica/iamdudum/",
+ "escolhas": [
+  {
+   "id": "regalistas",
+   "titulo": "§ 7: *scita Regalistarum*, as «velhas ordenanças dos Regalistas»: como dizer?",
+   "ref": "§ 7",
+   "contexto": "O Papa diz que, com a lei, «vetera in usum revocantur scita _Regalistarum_» (itálico no impresso): as normas do regalismo, a doutrina de que o poder civil manda na Igreja. *Scita* é o que foi decretado ou sancionado; *Regalistae* é nome de partido, hoje técnico e pouco conhecido. Hoje no texto: «as velhas ordenanças dos _Regalistas_».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«as velhas ordenanças dos _Regalistas_», como está",
+     "nota": "Guarda o nome e o itálico do impresso; o contexto (poder do Estado sobre a Igreja) explica o termo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«as velhas normas dos regalistas», sem itálico",
+     "nota": "Mais corrente, mas apaga o realce que o Papa dá ao nome."
+    },
+    {
+     "id": "c",
+     "texto": "«as velhas ordenanças dos partidários do regalismo»",
+     "nota": "Mais claro para o leitor de hoje, mas troca o nome do latim por uma glosa."
+    }
+   ]
+  },
+  {
+   "id": "participem",
+   "titulo": "§ 7, as «pensões» aos clérigos que casam: quem é o *participem*?",
+   "ref": "§ 7",
+   "contexto": "O Papa censura a lei porque dá benefícios aos sacerdotes que «ousaram atentar casamento» e, «quod referre piget», «eadem beneficia ad participem fructusque, si qui fuerint superstites, sacrilegae coniunctionis extendit». *Participem* (singular) é a outra parte da união, a mulher; *fructus* são os filhos («se os houver sobreviventes»). A palavra é delicada e sem equivalente neutro em português. Hoje no texto: «à companheira e aos filhos, se os houver, da união sacrílega».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«à companheira e aos filhos, se os houver», como está",
+     "nota": "Mantém o tom contido do latim (*participem*, «a que participa») sem dizer «esposa», que o Papa não admite, nem «cúmplice», que ele não escreveu.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«à cúmplice e aos frutos da união sacrílega»",
+     "nota": "Mais literal e duro, mas «frutos» soa estranho e «cúmplice» carrega julgamento que o latim só sugere."
+    },
+    {
+     "id": "c",
+     "texto": "«à mulher e aos filhos»",
+     "nota": "Mais claro e comum, mas apaga a nota de reprovação que o Papa põe na palavra."
+    }
+   ]
+  }
+ ]
+}

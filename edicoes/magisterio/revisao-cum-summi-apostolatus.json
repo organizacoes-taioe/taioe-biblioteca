@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-cum-summi-apostolatus",
+ "rotulo": "Cum summi apostolatus (Clemente XIV, 1769)",
+ "url": "/biblioteca/igreja-catolica/cum-summi-apostolatus/",
+ "escolhas": [
+  {
+   "id": "servitute",
+   "titulo": "Cristo libertou os homens «da escravidão pela humildade e pela caridade»: a quem pertencem a humildade e a caridade?",
+   "ref": "§ 6 («assumpta carnis nostrae infirmitate homines a servitute per humilitatem et charitatem vindicatos…»)",
+   "contexto": "O latim diz só *per humilitatem et charitatem*, sem dizer de quem: pode ser a humildade e a caridade com que Cristo, assumindo a nossa carne, resgatou os homens (o que o contexto sugere, porque o Papa as propõe aos bispos como o exemplo do pastor), ou as que os homens passam a ter. Hoje no texto: «quis que os homens, libertados da escravidão pela humildade e pela caridade, fossem adotados como filhos de Deus», sem dizer de quem.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter o latim, sem dizer de quem, como está",
+     "nota": "Fiel à letra; o leitor entende, pelo contexto, que são as de Cristo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Explicitar: «pela sua humildade e pela sua caridade»",
+     "nota": "Tira a ambiguidade, mas acrescenta uma palavra que o impresso não tem e fecha uma leitura só."
+    }
+   ]
+  },
+  {
+   "id": "peregrina-scientia",
+   "titulo": "*Peregrina scientia*: «ciência estrangeira» ou «ciência alheia» (forasteira)?",
+   "ref": "§ 3 («quadam peregrinae scientiae aviditate tractos»)",
+   "contexto": "O Papa lamenta que os homens, levados pelo encanto da novidade, se deixem arrastar por certa avidez de uma ciência *peregrina*, que o texto não nomeia (as ideias do século: o Iluminismo e seus livros, em geral vindos de fora da Itália). *Peregrinus* quer dizer «de fora», «forasteiro» e, daí, «estranho» à doutrina recebida. Hoje no texto: «arrastados por certa avidez de ciência estrangeira».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ciência estrangeira», como está",
+     "nota": "A letra do latim, e a que o contexto (novidades vindas de fora) pede; sem dizer a que ideias se refere.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ciência alheia» (estranha à doutrina recebida)",
+     "nota": "Pende para o sentido figurado, que o impresso não afirma."
+    }
+   ]
+  }
+ ]
+}

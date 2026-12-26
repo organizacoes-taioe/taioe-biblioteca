@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-adeo-nota",
+ "rotulo": "Adeo nota (1791)",
+ "url": "/biblioteca/igreja-catolica/adeo-nota/",
+ "escolhas": [
+  {
+   "id": "assembleia-franca",
+   "titulo": "§§ 3, 5, 13, 20, 30: *conventus Gallicanus* como «assembleia da França» ou como «Assembleia Nacional»?",
+   "ref": "«universam Gallicani conventus constitutionem amplecti» (§ 3); «decretis conventus Gallicani» (§ 13)",
+   "contexto": "O Papa nunca diz *nationalis*: escreve *conventus Gallicanus* (e *comitia* nos §§ 5 e 30), a assembleia constituinte francesa de 1789-1791, que a história chama de Assembleia Nacional Constituinte. Hoje no texto: «assembleia da França», sem o título técnico, para não pôr no Papa um nome que ele não usou.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Assembleia da França», como está",
+     "nota": "Segue as palavras do Papa e não atribui à assembleia um título que o texto não traz.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Assembleia Nacional»",
+     "nota": "É o nome histórico e o leitor o reconhece de pronto; mas o texto latino não o diz, e o original ao lado deixaria de coincidir."
+    }
+   ]
+  },
+  {
+   "id": "nominibus",
+   "titulo": "§ 34: manter *nominibus* («sob tantos e tão grandes pretextos») ou emendar a palavra?",
+   "ref": "«ut eos, qui tot tantisque nominibus defecerunt, nedum opere, sed etiam sermone excitetis ad seditionem … deserendam»",
+   "contexto": "A imagem do *Bullarium* e o texto digitalizado do outro exemplar trazem *nominibus*. Em latim *nomen* também é «pretexto, título» (*sub nomine*), e é assim que está traduzido: «os que desertaram sob tantos e tão grandes pretextos». Pode ter havido erro de composição, por exemplo *criminibus* («por tantos e tão graves crimes»), mas nada na edição o prova. Hoje no texto: *nominibus*, sem emenda.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter *nominibus*, «sob tantos e tão grandes pretextos», como está",
+     "nota": "É a leitura do impresso e tem sentido razoável; a dúvida fica nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Emendar para *criminibus*, «por tantos e tão graves crimes»",
+     "nota": "Conjectura plausível, mas sem apoio em outro exemplar; mudaria o original ao lado."
+    }
+   ]
+  }
+ ]
+}

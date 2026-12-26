@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-salutis-nostrae",
+ "rotulo": "Salutis nostrae (Clemente XIV, 1774)",
+ "url": "/biblioteca/igreja-catolica/salutis-nostrae/",
+ "escolhas": [
+  {
+   "id": "compellamus",
+   "titulo": "*Vos compellamus* («Ad hanc … indulgentiae participandam ubertatem … vos compellamus»): «convidamos» ou «instamos»?",
+   "ref": "§ 2 («Ad hanc igitur indulgentiae participandam ubertatem, atque ad hos Ecclesiae thesauros vos compellamus»)",
+   "contexto": "*Compellere* é «impelir, levar com força»; aqui o Papa chama todos aos tesouros da Igreja, logo antes de proclamar o jubileu. «Convidamos» suaviza o verbo; «instamos» (ou «impelimos») guarda a força. Hoje no texto: «é que vos convidamos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«convidamos», como está",
+     "nota": "Soa natural em português e combina com o tom paterno da bula, mas perde a força do verbo."
+    },
+    {
+     "id": "b",
+     "texto": "«instamos» («é a isto que vos instamos»)",
+     "nota": "Mais perto de *compellere*; um pouco mais duro que o resto do período.",
+     "recomendada": true
+    }
+   ]
+  },
+  {
+   "id": "alma-urbs",
+   "titulo": "*Alma urbs* («in hac alma urbe Nostra»): «augusta cidade», «venerável cidade» ou «cidade nutriz»?",
+   "ref": "§ 2 («universalem, et maximum anni sancti jubilaeum in hac alma urbe Nostra celebrandum»)",
+   "contexto": "*Alma* é epíteto de Roma («que alimenta», «benfazeja»); «augusta» não traduz a palavra, é ornamento nosso. Hoje no texto: «nesta augusta cidade Nossa».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«augusta», como está",
+     "nota": "Solene e corrente em português para Roma; afasta-se do sentido de *alma*."
+    },
+    {
+     "id": "b",
+     "texto": "«veneranda» ou «benfazeja»",
+     "nota": "«Benfazeja» guarda o sentido de *alma* (a que nutre), mas é menos usual para Roma.",
+     "recomendada": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quam-religiosa",
+ "rotulo": "Quam religiosa (Leão XIII, 1898)",
+ "url": "/biblioteca/igreja-catolica/quam-religiosa/",
+ "escolhas": [
+  {
+   "id": "irrita",
+   "titulo": "*Irrita habenda connubia contra eius praescriptum*: «nulos», ou «írritos»?",
+   "ref": "§ 4",
+   "contexto": "Depois de lembrar a lei tridentina *Tametsi*, o Papa diz que, onde ela foi devidamente promulgada, os matrimônios celebrados contra o seu preceito são *irrita*: sem efeito jurídico desde o início. *Írrito* existe em português, mas é raro; o termo corrente do direito é «nulo». Hoje no texto: «aí se hão de ter por nulos os matrimônios celebrados contra o seu preceito».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«nulos», como está",
+     "nota": "Palavra corrente, com o mesmo efeito jurídico que *irritus*; o leitor entende de imediato.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«írritos»",
+     "nota": "Mais próximo do latim e da tradição canônica, mas arcaico e pouco claro para quem não conhece o termo."
+    }
+   ]
+  },
+  {
+   "id": "rata",
+   "titulo": "*Rata firmaque nulla censeri posse connubia*: «válida e firme» ou «rato e firme»?",
+   "ref": "§ 4",
+   "contexto": "*Ratum* é termo técnico do direito matrimonial (o matrimônio «rato» é o válido entre batizados), mas aqui o Papa o junta a *firma* como adjetivo comum: nenhuma união pode ser tida por *rata firmaque* se não foi contraída segundo a lei da Igreja. Hoje no texto: «nenhuma união pode ser tida por válida e firme».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«válida e firme», como está",
+     "nota": "Claro para o leitor e fiel ao argumento; o sentido técnico fica sem a palavra, mas o texto não o exige.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«rata e firme»",
+     "nota": "Guarda o termo canônico, mas é obscuro fora do direito e sugere uma distinção (rato / consumado) que o texto não faz."
+    }
+   ]
+  }
+ ]
+}

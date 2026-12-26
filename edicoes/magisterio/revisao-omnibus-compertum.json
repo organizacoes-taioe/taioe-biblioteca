@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-omnibus-compertum",
+ "rotulo": "Omnibus compertum (Leão XIII, 1900)",
+ "url": "/biblioteca/igreja-catolica/omnibus-compertum/",
+ "escolhas": [
+  {
+   "id": "in-cleris",
+   "titulo": "*Neque ut dominantes in cleris* (1Pd 5,3): «sobre o clero», como a Vulgata costuma ser lida, ou «sobre a herança / os que vos foram confiados»?",
+   "ref": "Recomendação I",
+   "contexto": "O Papa cita 1Pd 5,3 pela Vulgata. *Clerus* ali traduz o grego *klêroi* («lotes», «porções confiadas», a comunidade do Senhor), e não o corpo de clérigos; mas a Vulgata portuguesa e a leitura corrente verteram «sobre o clero». O contexto da carta (bispos que governam o clero e o povo) comporta os dois. Hoje no texto: «Nem como dominadores sobre o clero, mas feitos modelo do rebanho, de coração».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sobre o clero», como está",
+     "nota": "Segue a palavra do latim e a tradição portuguesa da Vulgata; o leitor reconhece a citação.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sobre os que vos foram confiados»",
+     "nota": "Dá o sentido do grego, mas se afasta do latim que o Papa cita e de que o argumento se serve."
+    }
+   ]
+  },
+  {
+   "id": "ordo",
+   "titulo": "*Ordo vester* (§ 3): «a vossa ordem», como o latim, ou «o vosso episcopado»?",
+   "ref": "§ 3",
+   "contexto": "O Papa se dirige ao Patriarca, aos arcebispos e bispos greco-melquitas e fala duas vezes da *religiosa vestri Ordinis opera* e do louvor *vestri Ordinis*. *Ordo* aqui é o corpo dos bispos, e não uma ordem religiosa, o que a palavra «ordem» pode sugerir ao leitor de hoje. Hoje no texto: «a obra religiosa da vossa ordem».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a vossa ordem», como está",
+     "nota": "Fiel ao latim; no contexto (bispos) se entende o corpo episcopal.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o vosso episcopado»",
+     "nota": "Afasta o risco de pensar em ordem religiosa, mas troca a palavra do Papa."
+    }
+   ]
+  }
+ ]
+}

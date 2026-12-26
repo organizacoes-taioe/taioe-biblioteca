@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-une-fois-encore",
+ "rotulo": "Une Fois Encore (Pio X, 1907)",
+ "url": "/biblioteca/igreja-catolica/une-fois-encore/",
+ "escolhas": [
+  {
+   "id": "desaffectation",
+   "titulo": "«toujours susceptibles de désaffectation»: «desafetação» ou «retirada ao culto»?",
+   "ref": "«Incertitude si les édifices du culte, toujours susceptibles de désaffectation, seront mis ou non, en attendant, à la disposition du clergé et des fidèles…»",
+   "contexto": "_Désaffectation_ é termo do direito administrativo francês: o ato pelo qual um edifício público deixa de ter a destinação que tinha (aqui, o culto), podendo então ser alienado ou dado a outro uso. Hoje no texto: «desafetação».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«desafetação», como está",
+     "nota": "Termo jurídico equivalente em português, preciso e sem paráfrase.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«retirada da destinação ao culto»",
+     "nota": "Mais clara para o leigo, mas alonga a frase e perde o termo técnico da lei."
+    }
+   ]
+  },
+  {
+   "id": "desservant",
+   "titulo": "«le curé ou le desservant»: «o pároco ou o encarregado da paróquia», ou «o pároco ou o vigário»?",
+   "ref": "«en statuant que «le curé ou le desservant ne serait plus» dans son église «qu’un occupant sans titre juridique…»»",
+   "contexto": "Na França, _curé_ é o pároco titular e _desservant_ o sacerdote que atende uma paróquia sem ser titular (_succursale_), figura própria da legislação francesa, sem equivalente exato em português. Hoje no texto: «o pároco ou o encarregado da paróquia».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o pároco ou o encarregado da paróquia», como está",
+     "nota": "Dá o sentido de função sem inventar um título canônico que não corresponde ao francês.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o pároco ou o vigário»",
+     "nota": "Mais corrente em português, mas «vigário» sugere auxiliar, e não o titular de uma paróquia menor."
+    }
+   ]
+  }
+ ]
+}

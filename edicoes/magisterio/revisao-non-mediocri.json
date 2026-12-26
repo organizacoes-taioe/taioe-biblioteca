@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-non-mediocri",
+ "rotulo": "Non mediocri (Leão XIII, 1893)",
+ "url": "/biblioteca/igreja-catolica/non-mediocri/",
+ "escolhas": [
+  {
+   "id": "lycea",
+   "titulo": "*Lycea* (as grandes escolas de Alcalá e de Salamanca, destruídas pelas revoluções): «escolas superiores», «liceus» ou «universidades»?",
+   "ref": "§ 3 (*Lyceorum veterum interitus*) e §§ 2-4",
+   "contexto": "O Papa usa três palavras para o ensino superior espanhol: *Universitates* (os estudos «católicos»), *Lycea* (as escolas de Alcalá e de Salamanca, e a sua falta) e *Gymnasia magna* (de onde fluía a doutrina para os Seminários). Em português do Brasil «liceu» é escola de nível médio, e «universidades» já traduz *Universitates*. Hoje no texto: «as grandes escolas superiores de Alcalá e de Salamanca», «o amparo das antigas escolas superiores», «grandes centros de estudo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«escolas superiores» para *Lycea*, «centros de estudo» para *Gymnasia*, como está",
+     "nota": "Mantém a distinção das três palavras sem enganar o leitor sobre o nível de ensino.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«liceus» e «ginásios», palavra por palavra",
+     "nota": "O mais literal e de época, mas hoje sugere escola de nível médio."
+    },
+    {
+     "id": "c",
+     "texto": "«universidades» para as duas",
+     "nota": "Claro, mas apaga a diferença que o latim faz entre *Universitates* e *Lycea*."
+    }
+   ]
+  },
+  {
+   "id": "collegium-episcoporum",
+   "titulo": "*Collegio Episcoporum Hispaniae*: «ao Colégio dos Bispos da Espanha» (o corpo dos bispos) ou «ao Colégio» (o instituto de Roma) «dos Bispos da Espanha»?",
+   "ref": "§ 4, a concessão do uso e usufruto do edifício",
+   "contexto": "A frase é «Earum igitur aedium usum atque usufructum concedimus et attribuimus Collegio Episcoporum Hispaniae, hac lege, ut iis utantur ad accipiendos tuendosque suarum Dioeceseon clericos». O sujeito de «utantur» e de «suarum Dioeceseon» é plural e são os bispos, de modo que o *Collegium* parece o conjunto dos bispos espanhóis (o episcopado), que recebe o edifício e nele acolhe os seus clérigos; mas a palavra também é o nome do instituto de Roma. Hoje no texto: «ao Colégio dos Bispos da Espanha».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ao Colégio dos Bispos da Espanha», como está",
+     "nota": "Fiel ao latim e deixa a ambiguidade onde ela está; o contexto (as «suas Dioceses») mostra que são os bispos.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ao conjunto dos Bispos da Espanha»",
+     "nota": "Desfaz a ambiguidade a favor do episcopado, mas troca uma palavra do Papa por outra e perde o eco com os demais Colégios da carta."
+    }
+   ]
+  }
+ ]
+}

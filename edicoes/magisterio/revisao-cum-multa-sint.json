@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-cum-multa-sint",
+ "rotulo": "Cum multa sint (Leão XIII, 1882)",
+ "url": "/biblioteca/igreja-catolica/cum-multa-sint/",
+ "escolhas": [
+  {
+   "id": "utilitatem",
+   "titulo": "§ 6, *uberrimo utilitatem fonte*: manter o impresso e traduzir pelo sentido, ou emendar para *utilitatum*?",
+   "ref": "§ 6: «ac tanto deterius errant, quod rempublicam uberrimo utilitatem fonte temere prohibent»",
+   "contexto": "Na imagem da p. 242 das *Acta* o impresso traz *utilitatem* (acusativo), e o reconhecimento de texto do volume concorda; não há outro testemunho (o vatican.va não tem o latim). Gramaticalmente se esperaria *utilitatum* (ou *utilitatis*): «de uma fonte riquíssima de benefícios». O sentido não muda com a emenda. Hoje no texto: traduzido pelo sentido («privam a coisa pública de uma fonte riquíssima de benefícios»), com o original intacto e o ponto dito nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter *utilitatem* no original e traduzir pelo sentido, como está",
+     "nota": "Fiel ao impresso, sem emendar sem outro testemunho; a tradução já lê como se fosse genitivo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Emendar o original para *utilitatum*",
+     "nota": "Dá ao latim a concordância esperada, mas é conjectura nossa; ficaria dita na página «Sobre»."
+    }
+   ]
+  },
+  {
+   "id": "conspiratio",
+   "titulo": "*Voluntatum conspiratio* (§§ 4 e 14): «conjuração das vontades», ou «união», «acordo» das vontades?",
+   "ref": "§ 4: «maximaque voluntatum conspiratione resistere»; § 14: «ut omnis eorum vis et efficientia a voluntatum conspiratione proficiscatur»",
+   "contexto": "*Conspiratio* é aqui o acordo de muitos num mesmo querer (do sentido de «respirar juntos»), próximo de *concordia* e *coniunctio animorum*, que o Papa usa em todo o texto; não tem o sentido de complô. Em português, «conjuração» soa de conspiração política, e a carta fala justamente de partidos e facções. Hoje no texto: «união das vontades» (§ 4: «unidos numa grande união das vontades»; § 14: «procedam da união das vontades»).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«conjuração das vontades»",
+     "nota": "Guarda o étimo e a força do latim; mas soa a complô."
+    },
+    {
+     "id": "b",
+     "texto": "«união das vontades», como está",
+     "nota": "Sem risco de mal-entendido, e na linha de *concordia*; perde a imagem do respirar junto.",
+     "recomendada": true
+    }
+   ]
+  }
+ ]
+}

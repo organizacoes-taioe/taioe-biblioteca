@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-pieni-l-animo",
+ "rotulo": "Pieni l'animo (São Pio X, 1906)",
+ "url": "/biblioteca/igreja-catolica/pieni-l-animo/",
+ "escolhas": [
+  {
+   "id": "azione-popolare",
+   "titulo": "*Azione popolare cristiana*: «ação popular cristã», como o texto diz, ou o nome que o leitor conhece, «ação social cristã» (ou «democracia cristã»)?",
+   "ref": "§ «Un altro campo…», § «Parliamo…» e § «In ordine alla fondazione…»",
+   "contexto": "É o nome oficial que a Santa Sé adotou para o movimento católico leigo de ação social, depois de Leão XIII ter limitado, em 1901 (*Graves de communi*), o uso de «democracia cristã» a ação benéfica e não política. O Papa o cita três vezes, com a Instrução de 27 de janeiro de 1902 e o *Motu proprio* de 18 de dezembro de 1903 (*De populari actione christiana moderanda*), cujo título latino também traduz *popularis* por «popular». Hoje no texto: «a chamada ação popular cristã».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ação popular cristã», como está",
+     "nota": "Segue o nome do documento e o título latino do *Motu proprio* que ele cita; o leitor que conhece «ação social» entende pelo contexto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ação social cristã»",
+     "nota": "É o nome corrente em português, mas apaga a palavra *popolare* e o nexo com o título latino citado."
+    },
+    {
+     "id": "c",
+     "texto": "«democracia cristã»",
+     "nota": "É o nome do movimento antes de 1901; o Papa não o usa aqui, e hoje sugere partido político."
+    }
+   ]
+  },
+  {
+   "id": "direttore-di-spirito",
+   "titulo": "*Direttore di spirito*: «diretor espiritual», como está, ou «padre espiritual»?",
+   "ref": "§ «I Seminari sieno gelosamente mantenuti…»",
+   "contexto": "O Papa manda que em nenhum Seminário falte o *direttore di spirito*, homem de prudência não comum e experiente nos caminhos da perfeição cristã, que cultive os jovens na piedade. É a função que o Código de 1917 chamaria de «padre espiritual» do seminário; a expressão italiana tem em português corrente o decalque «diretor espiritual», que também designa o confessor de cada pessoa. Hoje no texto: «o diretor espiritual».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«diretor espiritual», como está",
+     "nota": "Segue o italiano palavra por palavra e é o termo corrente; o contexto (o Seminário) mostra que é o formador da piedade dos alunos.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«padre espiritual»",
+     "nota": "É o nome técnico que a lei da Igreja deu depois ao mesmo ofício; mas o Papa não o usa aqui, e o leitor o tomaria por um título posterior."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-custodi-di-quella-fede",
+ "rotulo": "Leão XIII, Custodi di quella fede (1892)",
+ "url": "/biblioteca/igreja-catolica/custodi-di-quella-fede/",
+ "escolhas": [
+  {
+   "id": "escolas-paternas",
+   "titulo": "§ 18: «con le paterne» (escolas): «as paternas» ou outra leitura?",
+   "ref": "«voi con le scuole private, con le paterne, con quelle di zelanti ecclesiastici e di religiosi» (volume; o italiano do site omite «con le paterne»; o inglês do site traz «paternal schools»)",
+   "contexto": "O adjetivo só aparece aqui, sem explicação, e cabe em dois sentidos: escolas fundadas e mantidas pelos pais de família (ao lado das privadas, das de eclesiásticos e das de religiosos), ou escolas «paternas» no sentido de dirigidas com cuidado de pai. Nenhum fac-símile ou dicionário do tempo resolve; a primeira leitura é a que a série «privadas, paternas, de eclesiásticos» pede. Hoje no texto: «as paternas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«as paternas» (escolas dos pais de família), como está",
+     "nota": "Fica na letra e deixa a leitura aberta; é a que a série pede.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«as escolas dos pais de família», explicando",
+     "nota": "Mais claro, mas fixa uma só leitura de uma palavra que o Papa não explica."
+    }
+   ]
+  },
+  {
+   "id": "verismo",
+   "titulo": "§ 4: «un verismo abbietto» ao lado do «insegnamento ateo»: «verismo» ou «realismo»?",
+   "ref": "«un insegnamento ateo ed un verismo abbietto alla scuola, alla scienza, alle arti cristiane»",
+   "contexto": "«Verismo» era então o nome do naturalismo na literatura e nas artes italianas (Verga, Zola), e o Papa o põe contra as artes cristãs, não contra a filosofia. «Realismo» soaria como a posição filosófica, que não é o caso. Hoje no texto: «verismo abjeto», sem nota no corpo.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«verismo», como está",
+     "nota": "Mantém o termo da escola literária italiana, que o leitor reconhece.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«realismo»",
+     "nota": "Mais corrente em português, mas confunde com o realismo filosófico."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,915 @@
+{
+ "obra": "quae-in-patriarchatu",
+ "palavras": [
+  {
+   "lema": "dileto",
+   "formas": [
+    "diletos",
+    "dileto"
+   ],
+   "classe": "adjetivo",
+   "def": "muito querido",
+   "exemplo": "PIO PP. IX.  Veneráveis Irmãos e diletos Filhos, saúde e bênção",
+   "capitulo": 1
+  },
+  {
+   "lema": "apraz",
+   "formas": [
+    "apraz"
+   ],
+   "classe": "verbo",
+   "def": "agrada, é do gosto de",
+   "exemplo": "não creiamos que o ignoreis, apraz-Nos contudo recordá-lo,",
+   "capitulo": 1
+  },
+  {
+   "lema": "capcioso",
+   "formas": [
+    "capciosos",
+    "capciosíssimas"
+   ],
+   "classe": "adjetivo",
+   "def": "feito para enganar, que esconde uma armadilha",
+   "exemplo": "com menos sinceridade e que, por capciosos rodeios de palavras, a",
+   "capitulo": 1
+  },
+  {
+   "lema": "cânone",
+   "formas": [
+    "cânones"
+   ],
+   "classe": "substantivo masculino",
+   "def": "lei ou regra da Igreja",
+   "exemplo": "efeito, a exata disciplina dos cânones foi pouco a pouco",
+   "capitulo": 1
+  },
+  {
+   "lema": "opróbrio",
+   "formas": [
+    "opróbrio"
+   ],
+   "classe": "substantivo masculino",
+   "def": "desonra, vergonha pública",
+   "exemplo": "eclesiásticas, introduziu-se o opróbrio da sucessão hereditária",
+   "capitulo": 1
+  },
+  {
+   "lema": "obsoleto",
+   "formas": [
+    "obsoleta"
+   ],
+   "classe": "adjetivo",
+   "def": "fora de uso, antiquado",
+   "exemplo": "e a doutrina católica, já quase obsoleta nos seus pontos antigos",
+   "capitulo": 1
+  },
+  {
+   "lema": "assíduo",
+   "formas": [
+    "assídua"
+   ],
+   "classe": "adjetivo",
+   "def": "constante, sem interrupção",
+   "exemplo": "Pontífices não deixaram de ter assídua preocupação com esses",
+   "capitulo": 1
+  },
+  {
+   "lema": "prelado",
+   "formas": [
+    "prelado",
+    "prelados"
+   ],
+   "classe": "substantivo masculino",
+   "def": "superior eclesiástico, como o bispo ou o abade",
+   "exemplo": "seus trabalhos e cuidados, alguns Prelados nestorianos, abjurada a",
+   "capitulo": 1
+  },
+  {
+   "lema": "abjurar",
+   "formas": [
+    "abjurada"
+   ],
+   "classe": "verbo",
+   "def": "renunciar publicamente a um erro ou crença",
+   "exemplo": "alguns Prelados nestorianos, abjurada a heresia, voltaram",
+   "capitulo": 1
+  },
+  {
+   "lema": "moléstia",
+   "formas": [
+    "moléstias"
+   ],
+   "classe": "substantivo feminino",
+   "def": "incômodo, sofrimento",
+   "exemplo": "os que, sem se importar com as moléstias e fadigas de uma longa",
+   "capitulo": 1
+  },
+  {
+   "lema": "reverdecer",
+   "formas": [
+    "reverdecer"
+   ],
+   "classe": "verbo",
+   "def": "tornar a ficar verde, renascer",
+   "exemplo": "a Igreja de rito caldeu pudesse reverdecer e reflorescer.",
+   "capitulo": 1
+  },
+  {
+   "lema": "vigário",
+   "formas": [
+    "vigário",
+    "vigários"
+   ],
+   "classe": "substantivo masculino",
+   "def": "quem faz as vezes de outro; aqui, bispo que governa em nome do Papa",
+   "exemplo": "por essa esperança, constituímos Vigário Apostólico do",
+   "capitulo": 1
+  },
+  {
+   "lema": "postulação",
+   "formas": [
+    "postulação",
+    "postulado"
+   ],
+   "classe": "substantivo feminino",
+   "def": "pedido ao Papa para que confirme um bispo que as regras comuns não deixariam eleger",
+   "exemplo": "que o mesmo varão fora eleito, ou postulado, pelos sufrágios dos",
+   "capitulo": 1
+  },
+  {
+   "lema": "sufrágio",
+   "formas": [
+    "sufrágios"
+   ],
+   "classe": "substantivo masculino",
+   "def": "voto",
+   "exemplo": "fora eleito, ou postulado, pelos sufrágios dos Bispos para a",
+   "capitulo": 1
+  },
+  {
+   "lema": "consistório",
+   "formas": [
+    "consistório"
+   ],
+   "classe": "substantivo masculino",
+   "def": "reunião solene dos cardeais com o Papa",
+   "exemplo": "de muito bom grado no consistório do dia onze de setembro",
+   "capitulo": 1
+  },
+  {
+   "lema": "obsequioso",
+   "formas": [
+    "obsequiosíssimas"
+   ],
+   "classe": "adjetivo",
+   "def": "muito respeitoso, cheio de deferência",
+   "exemplo": "mas também as suas cartas obsequiosíssimas, nas quais manifestou",
+   "capitulo": 1
+  },
+  {
+   "lema": "solicitude",
+   "formas": [
+    "solicitude"
+   ],
+   "classe": "substantivo feminino",
+   "def": "cuidado atencioso, zelo por alguém",
+   "exemplo": "tanto mais quanto maior é a solicitude que a Sé Apostólica",
+   "capitulo": 1
+  },
+  {
+   "lema": "autógrafo",
+   "formas": [
+    "autógrafas",
+    "autógrafo"
+   ],
+   "classe": "adjetivo",
+   "def": "escrito de próprio punho",
+   "exemplo": "e depois se comprovou por cartas autógrafas do próprio Patriarca,",
+   "capitulo": 1
+  },
+  {
+   "lema": "presbítero",
+   "formas": [
+    "presbítero",
+    "presbíteros"
+   ],
+   "classe": "substantivo masculino",
+   "def": "sacerdote",
+   "exemplo": "dezembro do ano de 1856, a certo presbítero malabar de nome",
+   "capitulo": 1
+  },
+  {
+   "lema": "excitar",
+   "formas": [
+    "excitados",
+    "excitar",
+    "excitava"
+   ],
+   "classe": "verbo",
+   "def": "incitar, instigar",
+   "exemplo": "de nome Emanuel, que o Patriarca excitava os desejos dos",
+   "capitulo": 1
+  },
+  {
+   "lema": "insigne",
+   "formas": [
+    "insigne"
+   ],
+   "classe": "adjetivo",
+   "def": "notável, que se destaca",
+   "exemplo": "como lhe cabia, deu também um insigne exemplo de obediência,",
+   "capitulo": 1
+  },
+  {
+   "lema": "idôneo",
+   "formas": [
+    "idôneos",
+    "idôneo"
+   ],
+   "classe": "adjetivo",
+   "def": "capaz, apto para a função",
+   "exemplo": "no Senhor mais dignos e mais idôneos, os pusesse Nossa",
+   "capitulo": 1
+  },
+  {
+   "lema": "ônus",
+   "formas": [
+    "ônus"
+   ],
+   "classe": "substantivo masculino",
+   "def": "encargo, obrigação pesada",
+   "exemplo": "não forem assumidos para aquele ônus, temível até a ombros",
+   "capitulo": 1
+  },
+  {
+   "lema": "sínodo",
+   "formas": [
+    "sínodo"
+   ],
+   "classe": "substantivo masculino",
+   "def": "assembleia de bispos para tratar de assuntos da Igreja",
+   "exemplo": "ao vagar alguma sé episcopal, o sínodo dos Bispos Nos",
+   "capitulo": 1
+  },
+  {
+   "lema": "írrito",
+   "formas": [
+    "írrito"
+   ],
+   "classe": "adjetivo",
+   "def": "sem valor, anulado",
+   "exemplo": "vaga; e decretava-se que seria írrito e vão o que se tentasse",
+   "capitulo": 1
+  },
+  {
+   "lema": "conjurar",
+   "formas": [
+    "conjuramos"
+   ],
+   "classe": "verbo",
+   "def": "pedir com insistência, rogar",
+   "exemplo": "e até Nós mesmos o exortamos e conjuramos a cumprir esse dever,",
+   "capitulo": 1
+  },
+  {
+   "lema": "tergiversar",
+   "formas": [
+    "tergiversar"
+   ],
+   "classe": "verbo",
+   "def": "usar de rodeios para fugir de uma resposta",
+   "exemplo": "primeiro a arrastar a coisa e a tergiversar, depois a afirmar",
+   "capitulo": 1
+  },
+  {
+   "lema": "lisonja",
+   "formas": [
+    "lisonjas",
+    "lisonja"
+   ],
+   "classe": "substantivo feminino",
+   "def": "elogio falso, feito para agradar e enganar",
+   "exemplo": "a Constantinopla, envolvido pelas lisonjas e fraudes dos",
+   "capitulo": 1
+  },
+  {
+   "lema": "neocismático",
+   "formas": [
+    "neocismáticos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "membro do cisma recente, separado da Igreja",
+   "exemplo": "pelas lisonjas e fraudes dos neocismáticos armênios e incitado",
+   "capitulo": 1
+  },
+  {
+   "lema": "patrocínio",
+   "formas": [
+    "patrocínio"
+   ],
+   "classe": "substantivo masculino",
+   "def": "apoio, proteção",
+   "exemplo": "que se diziam amparados pelo patrocínio do Patriarca, fora",
+   "capitulo": 1
+  },
+  {
+   "lema": "tagarelar",
+   "formas": [
+    "tagarelavam"
+   ],
+   "classe": "verbo",
+   "def": "falar muito e sem proveito, à toa",
+   "exemplo": "porque os neocismáticos armênios tagarelavam contra eles, e o modo",
+   "capitulo": 1
+  },
+  {
+   "lema": "iníquo",
+   "formas": [
+    "iníqua"
+   ],
+   "classe": "adjetivo",
+   "def": "injusto, contrário à justiça",
+   "exemplo": "do Patriarca do que uma condição iníqua ou uma limitação da",
+   "capitulo": 1
+  },
+  {
+   "lema": "incauto",
+   "formas": [
+    "incautos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "pessoa descuidada, que se deixa enganar",
+   "exemplo": "católicos, para enganar os incautos e os inexperientes,",
+   "capitulo": 1
+  },
+  {
+   "lema": "vexar",
+   "formas": [
+    "vexada",
+    "vexados"
+   ],
+   "classe": "verbo",
+   "def": "molestar, oprimir, atormentar",
+   "exemplo": "que sabes ser, há muitos anos, vexada e dividida por",
+   "capitulo": 1
+  },
+  {
+   "lema": "contenda",
+   "formas": [
+    "contendas"
+   ],
+   "classe": "substantivo feminino",
+   "def": "briga, disputa, discussão acirrada",
+   "exemplo": "anos, vexada e dividida por contendas e rivalidades; e por",
+   "capitulo": 1
+  },
+  {
+   "lema": "instância",
+   "formas": [
+    "instância"
+   ],
+   "classe": "substantivo feminino",
+   "def": "insistência, pedido repetido",
+   "exemplo": "repetidas vezes, Nos pediu com instância que lhe permitíssemos,",
+   "capitulo": 1
+  },
+  {
+   "lema": "dissensão",
+   "formas": [
+    "dissensões"
+   ],
+   "classe": "substantivo feminino",
+   "def": "desacordo, divergência",
+   "exemplo": "em compor e extinguir essas dissensões. Nisso, queremos que",
+   "capitulo": 1
+  },
+  {
+   "lema": "acossar",
+   "formas": [
+    "acossá"
+   ],
+   "classe": "verbo",
+   "def": "perseguir de perto, pressionar",
+   "exemplo": "medo e violência; depois, acossá-los com calúnias e",
+   "capitulo": 1
+  },
+  {
+   "lema": "granjear",
+   "formas": [
+    "granjear"
+   ],
+   "classe": "verbo",
+   "def": "conseguir com esforço; ganhar",
+   "exemplo": "aos Reis e Príncipes, para assim granjear o patrocínio destes e",
+   "capitulo": 1
+  },
+  {
+   "lema": "tabernáculo",
+   "formas": [
+    "tabernáculo"
+   ],
+   "classe": "substantivo masculino",
+   "def": "tenda; aqui, o corpo, morada provisória da alma",
+   "exemplo": "e é veloz a deposição do nosso tabernáculo: procuremos, pois,",
+   "capitulo": 1
+  },
+  {
+   "lema": "apascentar",
+   "formas": [
+    "apascentar"
+   ],
+   "classe": "verbo",
+   "def": "dar pasto; guiar e cuidar como pastor",
+   "exemplo": "confiou à Nossa fraqueza para apascentar e governar. E se por",
+   "capitulo": 1
+  },
+  {
+   "lema": "penhor",
+   "formas": [
+    "penhor"
+   ],
+   "classe": "substantivo masculino",
+   "def": "garantia, sinal que assegura uma promessa",
+   "exemplo": "a estas coisas um novo penhor e prova da Nossa",
+   "capitulo": 1
+  },
+  {
+   "lema": "dileção",
+   "formas": [
+    "dileção"
+   ],
+   "classe": "substantivo feminino",
+   "def": "amor, afeto de escolha",
+   "exemplo": "um novo penhor e prova da Nossa dileção, e desejando acudir às",
+   "capitulo": 1
+  },
+  {
+   "lema": "acudir",
+   "formas": [
+    "acudir"
+   ],
+   "classe": "verbo",
+   "def": "socorrer, vir em auxílio",
+   "exemplo": "da Nossa dileção, e desejando acudir às necessidades",
+   "capitulo": 1
+  },
+  {
+   "lema": "providenciar",
+   "formas": [
+    "providenciamos",
+    "providenciaremos",
+    "providenciássemos"
+   ],
+   "classe": "verbo",
+   "def": "dispor com previdência, tomar as medidas necessárias",
+   "exemplo": "perturbações da Igreja Oriental, providenciamos plenamente, quanto é",
+   "capitulo": 1
+  },
+  {
+   "lema": "fomentar",
+   "formas": [
+    "fomentem"
+   ],
+   "classe": "verbo",
+   "def": "estimular, alimentar",
+   "exemplo": "na casa do Senhor, não apenas fomentem no coração esta",
+   "capitulo": 1
+  },
+  {
+   "lema": "sempiterno",
+   "formas": [
+    "sempiterna"
+   ],
+   "classe": "adjetivo",
+   "def": "eterno, que dura para sempre",
+   "exemplo": "em toda obra boa, e te dê a paz sempiterna; em cujo nome e",
+   "capitulo": 1
+  },
+  {
+   "lema": "cátedra",
+   "formas": [
+    "cátedra"
+   ],
+   "classe": "substantivo feminino",
+   "def": "cadeira de mestre; aqui, a sede e a autoridade de Pedro e do Papa",
+   "exemplo": "para conosco e para com esta cátedra Apostólica de São",
+   "capitulo": 1
+  },
+  {
+   "lema": "imune",
+   "formas": [
+    "imunes"
+   ],
+   "classe": "adjetivo",
+   "def": "livre, protegido de um mal",
+   "exemplo": "do seu patriarcado se mantivessem imunes dos erros do novo cisma",
+   "capitulo": 1
+  },
+  {
+   "lema": "contristar",
+   "formas": [
+    "contristar"
+   ],
+   "classe": "verbo",
+   "def": "entristecer, ofender",
+   "exemplo": "Irmão José, Patriarca, não temeu contristar o Espírito Santo. Pois",
+   "capitulo": 1
+  },
+  {
+   "lema": "vãmente",
+   "formas": [
+    "vãmente"
+   ],
+   "classe": "advérbio",
+   "def": "em vão, sem efeito",
+   "exemplo": "São Hormisdas; e pôs temerária e vãmente um deles à frente da",
+   "capitulo": 1
+  },
+  {
+   "lema": "incorrer",
+   "formas": [
+    "incorrida"
+   ],
+   "classe": "verbo",
+   "def": "cair em pena ou falta, ficar sujeito a ela",
+   "exemplo": "nem a pena de suspensão, a ser incorrida ipso facto, que lhe",
+   "capitulo": 1
+  },
+  {
+   "lema": "intruso",
+   "formas": [
+    "intruso",
+    "intrusos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "quem exerce um cargo sem direito a ele",
+   "exemplo": "em que por ele tinham sido intrusos os outros, e desse",
+   "capitulo": 1
+  },
+  {
+   "lema": "pontifical",
+   "formas": [
+    "pontificais"
+   ],
+   "classe": "substantivo masculino",
+   "def": "funções próprias do bispo, como ordenar e consagrar",
+   "exemplo": "eleição, proibido o exercício dos pontificais, imposto o abandono das",
+   "capitulo": 1
+  },
+  {
+   "lema": "cominar",
+   "formas": [
+    "cominadas",
+    "cominado"
+   ],
+   "classe": "verbo",
+   "def": "ameaçar com pena, impor como pena",
+   "exemplo": "dioceses que haviam ocupado, e cominadas, se não obedecessem,",
+   "capitulo": 1
+  },
+  {
+   "lema": "cãs",
+   "formas": [
+    "cãs"
+   ],
+   "classe": "substantivo feminino",
+   "def": "cabelos brancos",
+   "exemplo": "Bispos: e por fim, lembrando as cãs da sua idade e os",
+   "capitulo": 1
+  },
+  {
+   "lema": "nefando",
+   "formas": [
+    "nefanda"
+   ],
+   "classe": "adjetivo",
+   "def": "abominável, que não se pode nomear sem horror",
+   "exemplo": "assistindo e cooperando na nefanda consagração o Bispo",
+   "capitulo": 1
+  },
+  {
+   "lema": "displicência",
+   "formas": [
+    "displicência"
+   ],
+   "classe": "substantivo feminino",
+   "def": "descaso, indiferença",
+   "exemplo": "misericórdia, mas certa moleza e displicência, ceder ao que satisfaça",
+   "capitulo": 1
+  },
+  {
+   "lema": "admoestatório",
+   "formas": [
+    "admoestatórias"
+   ],
+   "classe": "adjetivo",
+   "def": "que serve para advertir",
+   "exemplo": "dirigimos-lhe as seguintes cartas admoestatórias.    [9] Carta de 20 de",
+   "capitulo": 1
+  },
+  {
+   "lema": "peremptório",
+   "formas": [
+    "peremptória"
+   ],
+   "classe": "adjetivo",
+   "def": "que não admite réplica, decisivo",
+   "exemplo": "queremos valha como advertência peremptória e última. Esperamos,",
+   "capitulo": 1
+  },
+  {
+   "lema": "escusar",
+   "formas": [
+    "escusar",
+    "escusas"
+   ],
+   "classe": "verbo",
+   "def": "desculpar, justificar uma falta",
+   "exemplo": "futilidade das razões com que os escusas, e também a gravíssima",
+   "capitulo": 1
+  },
+  {
+   "lema": "metropolita",
+   "formas": [
+    "metropolita"
+   ],
+   "classe": "substantivo masculino",
+   "def": "arcebispo que preside uma província eclesiástica",
+   "exemplo": "Mellus, que presume chamar-se metropolita daquela região.  “Os",
+   "capitulo": 1
+  },
+  {
+   "lema": "doloso",
+   "formas": [
+    "dolosas"
+   ],
+   "classe": "adjetivo",
+   "def": "enganador, feito com má-fé",
+   "exemplo": "cessou de empregar todas as artes dolosas e perversíssimas para",
+   "capitulo": 1
+  },
+  {
+   "lema": "breve",
+   "formas": [
+    "breve"
+   ],
+   "classe": "substantivo masculino",
+   "def": "carta do Papa de forma mais simples que a bula",
+   "exemplo": "e inventar por inteiro certo Breve apostólico, ao qual pôs",
+   "capitulo": 1
+  },
+  {
+   "lema": "falácia",
+   "formas": [
+    "falácias"
+   ],
+   "classe": "substantivo feminino",
+   "def": "engano, argumento falso",
+   "exemplo": "derrama-se nos ânimos, com essas falácias, o erro e a treva, e a",
+   "capitulo": 1
+  },
+  {
+   "lema": "cismático",
+   "formas": [
+    "cismáticos",
+    "cismático"
+   ],
+   "classe": "adjetivo",
+   "def": "que se separou da Igreja por um cisma",
+   "exemplo": "alguns deles, aderindo ao invasor cismático, julgam aderir à",
+   "capitulo": 1
+  },
+  {
+   "lema": "nefário",
+   "formas": [
+    "nefária"
+   ],
+   "classe": "adjetivo",
+   "def": "muito perverso, abominável",
+   "exemplo": "juntou-se a segunda consagração nefária de bispos, um dos quais",
+   "capitulo": 1
+  },
+  {
+   "lema": "derrogar",
+   "formas": [
+    "derrogar"
+   ],
+   "classe": "verbo",
+   "def": "anular ou mudar em parte uma lei",
+   "exemplo": "o Romano Pontífice não pudesse derrogar segundo as razões dos",
+   "capitulo": 1
+  },
+  {
+   "lema": "aquiescer",
+   "formas": [
+    "aquiescer",
+    "aquiescer-lhe"
+   ],
+   "classe": "verbo",
+   "def": "concordar, consentir",
+   "exemplo": "que Nos respondeste, parecias aquiescer-lhe plena e",
+   "capitulo": 1
+  },
+  {
+   "lema": "cumuladamente",
+   "formas": [
+    "cumuladamente"
+   ],
+   "classe": "advérbio",
+   "def": "por inteiro, com sobra",
+   "exemplo": "parecias aquiescer-lhe plena e cumuladamente.  “Depois disso,",
+   "capitulo": 1
+  },
+  {
+   "lema": "haurir",
+   "formas": [
+    "haurido"
+   ],
+   "classe": "verbo",
+   "def": "tirar, tomar, extrair (como de uma fonte)",
+   "exemplo": "fora aprovada por Nós, e teriam haurido das mesmas Nossas",
+   "capitulo": 1
+  },
+  {
+   "lema": "escusa",
+   "formas": [
+    "escusa"
+   ],
+   "classe": "substantivo feminino",
+   "def": "justificativa, desculpa",
+   "exemplo": "de 1847.  “Que dizer, porém, da escusa que alegas, o temor dos",
+   "capitulo": 1
+  },
+  {
+   "lema": "pálio",
+   "formas": [
+    "pálio"
+   ],
+   "classe": "substantivo masculino",
+   "def": "faixa de lã que o Papa dá aos arcebispos e patriarcas, sinal de sua autoridade",
+   "exemplo": "de rito caldeu, o sagrado pálio e algumas faculdades. A",
+   "capitulo": 1
+  },
+  {
+   "lema": "arbítrio",
+   "formas": [
+    "arbítrio"
+   ],
+   "classe": "substantivo masculino",
+   "def": "vontade própria, poder de decidir sem freio nem lei",
+   "exemplo": "Índias e lhes terem concedido o arbítrio de eleger bispos. Ora,",
+   "capitulo": 1
+  },
+  {
+   "lema": "múnus",
+   "formas": [
+    "múnus"
+   ],
+   "classe": "substantivo masculino",
+   "def": "encargo, ofício",
+   "exemplo": "confirmadas as suas eleições, o múnus da consagração, segundo",
+   "capitulo": 1
+  },
+  {
+   "lema": "longanimidade",
+   "formas": [
+    "longanimidade"
+   ],
+   "classe": "substantivo feminino",
+   "def": "paciência longa e generosa diante das ofensas",
+   "exemplo": "a prova da Nossa singular longanimidade e caridade para",
+   "capitulo": 1
+  },
+  {
+   "lema": "sofisma",
+   "formas": [
+    "sofismas"
+   ],
+   "classe": "substantivo masculino",
+   "def": "argumento enganoso, de aparência lógica, feito para iludir",
+   "exemplo": "procuramos mostrar a vaidade dos sofismas que te enganam e",
+   "capitulo": 1
+  },
+  {
+   "lema": "contumácia",
+   "formas": [
+    "contumácia"
+   ],
+   "classe": "substantivo feminino",
+   "def": "teimosia em desobedecer, recusa obstinada",
+   "exemplo": "peremptória e persistires na contumácia, saibas que Nós,",
+   "capitulo": 1
+  },
+  {
+   "lema": "obséquio",
+   "formas": [
+    "obséquio"
+   ],
+   "classe": "substantivo masculino",
+   "def": "submissão respeitosa",
+   "exemplo": "pelo próprio fato, o teu obséquio à Sé Apostólica, tantas",
+   "capitulo": 1
+  },
+  {
+   "lema": "sequaz",
+   "formas": [
+    "sequazes"
+   ],
+   "classe": "substantivo masculino",
+   "def": "seguidor, partidário",
+   "exemplo": "punir o Bispo Mellus e os seus sequazes; e, por fim, relatou-se",
+   "capitulo": 1
+  },
+  {
+   "lema": "detração",
+   "formas": [
+    "detrações"
+   ],
+   "classe": "substantivo feminino",
+   "def": "maledicência, fala que rebaixa a fama de alguém",
+   "exemplo": "que os Missionários suportam as detrações e a inveja dos",
+   "capitulo": 1
+  },
+  {
+   "lema": "malévolo",
+   "formas": [
+    "malévolos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "pessoa mal-intencionada, que quer o mal",
+   "exemplo": "as detrações e a inveja dos malévolos, e até, por vezes,",
+   "capitulo": 1
+  },
+  {
+   "lema": "conivência",
+   "formas": [
+    "conivência"
+   ],
+   "classe": "substantivo feminino",
+   "def": "tolerância diante da falta de outro, que acaba por favorecê-la",
+   "exemplo": "injúrias, não apenas com a conivência e a dissimulação do",
+   "capitulo": 1
+  },
+  {
+   "lema": "inescusável",
+   "formas": [
+    "inescusável"
+   ],
+   "classe": "adjetivo",
+   "def": "que não pode ser desculpado",
+   "exemplo": "se torna ele, antes, tanto mais inescusável na contumácia quanto",
+   "capitulo": 1
+  },
+  {
+   "lema": "contumaz",
+   "formas": [
+    "contumaz",
+    "contumazmente"
+   ],
+   "classe": "adjetivo",
+   "def": "teimoso na desobediência, que não se rende à autoridade",
+   "exemplo": "é herege; quem o reconhecer, e contumazmente recusar obedecer-lhe, é",
+   "capitulo": 1
+  },
+  {
+   "lema": "anátema",
+   "formas": [
+    "anátema"
+   ],
+   "classe": "substantivo masculino",
+   "def": "condenação da Igreja que exclui da comunhão dos fiéis",
+   "exemplo": "recusar obedecer-lhe, é digno de anátema. Se alguém, portanto,",
+   "capitulo": 1
+  },
+  {
+   "lema": "incolumidade",
+   "formas": [
+    "incolumidade"
+   ],
+   "classe": "substantivo feminino",
+   "def": "estado do que se conserva intacto e seguro",
+   "exemplo": "é necessário para zelar pela sua incolumidade e arrancá-las aos",
+   "capitulo": 1
+  },
+  {
+   "lema": "pertinazmente",
+   "formas": [
+    "pertinazmente"
+   ],
+   "classe": "advérbio",
+   "def": "com teimosia, obstinadamente",
+   "exemplo": "o mesmo Patriarca se recusa pertinazmente a obedecer às Nossas",
+   "capitulo": 1
+  },
+  {
+   "lema": "augúrio",
+   "formas": [
+    "augúrio"
+   ],
+   "classe": "substantivo masculino",
+   "def": "sinal do que vai acontecer; presságio",
+   "exemplo": "que miseravelmente erram; e, como augúrio de celeste amparo e",
+   "capitulo": 1
+  }
+ ]
+}

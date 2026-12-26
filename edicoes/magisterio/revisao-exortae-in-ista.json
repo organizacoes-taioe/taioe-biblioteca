@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-exortae-in-ista",
+ "rotulo": "Exortae in ista (1876)",
+ "url": "/biblioteca/igreja-catolica/exortae-in-ista/",
+ "escolhas": [
+  {
+   "id": "tuto",
+   "titulo": "«Tuto posse … partem habere»: os maçons podem participar das irmandades «sem perigo» ou «com segurança»?",
+   "ref": "«eosdem sectarios tuto posse in piorum christianorum sodalitatibus partem habere»",
+   "contexto": "É a falsa conclusão que o papa desmente: a revogação dos interditos teria liberado os maçons nas irmandades. *Tuto* pode ser lido como «sem perigo» (para as próprias irmandades) ou «com segurança» (de consciência, sem incorrer em censura). Hoje no texto: «sem perigo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«podem sem perigo tomar parte», como está",
+     "nota": "Fica perto da letra e deixa as duas leituras possíveis.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«podem com segurança de consciência tomar parte»",
+     "nota": "Explicita a leitura canônica (sem censura), mas acrescenta ao texto."
+    },
+    {
+     "id": "c",
+     "texto": "«podem licitamente tomar parte»",
+     "nota": "Aponta a licitude moral, mas é mais forte que *tuto*."
+    }
+   ]
+  },
+  {
+   "id": "ratio",
+   "titulo": "«Quae ratio providentiae nostrae»: «critério», «modo de proceder» ou «plano»?",
+   "ref": "«Quae ratio providentiae nostrae non aliud habuit neque habere potuit propositum»",
+   "contexto": "Aqui o papa explica o sentido da condição posta na carta ao Imperador (afastar os maçons dos cargos das irmandades). *Ratio* pode ser o princípio que guiou a decisão ou a maneira como ela foi conduzida. Hoje no texto: «Este critério da Nossa providência».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Este critério da Nossa providência», como está",
+     "nota": "Dá a razão da medida, que é o que a frase explica.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Este modo de proceder da Nossa providência»",
+     "nota": "Mais próximo do uso comum, mas fala do método, não da razão."
+    },
+    {
+     "id": "c",
+     "texto": "«Este plano da Nossa providência»",
+     "nota": "Sugere um desígnio mais amplo do que a frase afirma."
+    }
+   ]
+  }
+ ]
+}

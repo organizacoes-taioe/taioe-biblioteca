@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quod-nunquam",
+ "rotulo": "Quod nunquam (Pio IX, 1875)",
+ "url": "/biblioteca/igreja-catolica/quod-nunquam/",
+ "escolhas": [
+  {
+   "id": "irritas",
+   "titulo": "*Leges illas irritas esse*: «aquelas leis são nulas» ou «írritas»?",
+   "ref": "«denunciantes omnibus … et universo Catholico Orbi leges illas irritas esse, utpote quae divinae Ecclesiae constitutioni prorsus adversantur»",
+   "contexto": "É a declaração central da encíclica. *Irritus*, no latim jurídico e canônico, é o ato sem efeito, nulo desde a origem; «írrito» existe em português, mas é raro e soa arcaico ao leitor de hoje. Hoje no texto: «nulas», que dá o sentido jurídico sem a palavra rara.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«aquelas leis são nulas», como está",
+     "nota": "Claro e exato: sem força de lei, por contrárias à constituição divina da Igreja.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«aquelas leis são írritas»",
+     "nota": "Mais próxima do latim e do uso canônico, mas a palavra é pouco conhecida e exigiria verbete."
+    }
+   ]
+  },
+  {
+   "id": "sacra",
+   "titulo": "*Ad eorum sacra haud accedant*: «não se aproximem dos seus ritos» ou «das suas funções sagradas»?",
+   "ref": "«monentes pios fideles, ut ad eorum sacra haud accedant, neque ab iis sacramenta suscipiant»",
+   "contexto": "O Papa fala dos intrusos nas paróquias (excomungados por ele). *Sacra* é neutro plural e abrange o culto que eles celebram (a missa, os ofícios), à parte dos sacramentos, que vêm em seguida. Hoje no texto: «ritos», que cobre o culto em geral e distingue dos sacramentos.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«não se aproximem dos seus ritos», como está",
+     "nota": "Palavra curta e geral, como o latim; os sacramentos vêm à parte, na oração seguinte.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«não assistam às suas funções sagradas»",
+     "nota": "Mais explícito (assistir ao culto), mas troca *accedant* («aproximar-se») por «assistir» e acrescenta «funções»."
+    }
+   ]
+  }
+ ]
+}

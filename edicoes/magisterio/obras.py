@@ -1546,6 +1546,23 @@ DOCS = {
         '6 de janeiro de 1873', 1873, 'latim', 'la', 'ASS 7 (1872-1873), p. 244-274',
         'https://www.vatican.va/content/pius-ix/la/documents/enciclica-quartus-supra-6-gennaio-1873.html',
         'https://www.vatican.va/archive/ass/documents/ASS-07-1872-73-ocr.pdf'),
+    'quae-in-patriarchatu': ('Quae in Patriarchatu', 'Sobre a Igreja caldeia e o Patriarca José Audo', 'Carta encíclica', 'Pio IX',
+        '1.º de setembro de 1876', 1876, 'latim', 'la', 'ASS 10 (1877), p. 3-37', None,
+        'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1877_10'),
+    'exortae-in-ista': ('Exortae in ista', 'Sobre a maçonaria nas irmandades do Brasil', 'Carta apostólica', 'Pio IX',
+        '29 de abril de 1876', 1876, 'latim', 'la', 'ASS 9 (1876), p. 338-342', None,
+        'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1876_9'),
+    'graves-ac-diuturnae': ('Graves ac diuturnae', 'Sobre a Igreja na Suíça', 'Carta apostólica', 'Pio IX',
+        '23 de março de 1875', 1875, 'latim', 'la', 'ASS 8 (1874-1875), p. 369-373',
+        'https://www.vatican.va/content/pius-ix/la/documents/litterae-apostolicae-graves-ac-diuturnae-23-martii-1875.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-08-1874-75-ocr.pdf'),
+    'quod-nunquam': ('Quod nunquam', 'Sobre a Igreja na Prússia', 'Carta encíclica', 'Pio IX',
+        '5 de fevereiro de 1875', 1875, 'latim', 'la', 'ASS 8 (1874-1875), p. 251-255', None,
+        'https://www.vatican.va/archive/ass/documents/ASS-08-1874-75-ocr.pdf'),
+    'gravibus-ecclesiae': ('Gravibus Ecclesiae', 'Sobre o Jubileu de 1875', 'Carta encíclica', 'Pio IX',
+        '24 de dezembro de 1874', 1874, 'latim', 'la', 'ASS 8 (1874-1875), p. 181-192',
+        'https://www.vatican.va/content/pius-ix/la/documents/epistola-encyclica-gravibus-ecclesiae-24-decembris-1874.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-08-1874-75-ocr.pdf'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -3683,6 +3700,28 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
                     {'nome': 'Pii IX Pontificis Maximi Acta, parte I, vol. 6 (Roma)',
                      'url': 'https://archive.org/details/piiixpontificis01_5',
                      'nota': 'a edição usada na conferência'}]),
+    'quae-in-patriarchatu': (
+        'O texto de base é o latim oficial das _Acta Sanctae Sedis_ (vol. 10, 1877, p. 3-37, na edição estereotipada de 1908), '
+        'transcrito das imagens do volume (o site da Santa Sé só tem a encíclica em italiano). ',
+        [{'nome': 'Acta Sanctae Sedis, vol. 10 (1877), p. 3-37',
+          'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1877_10',
+          'nota': 'o texto de base, em fac-símile'}]),
+    'exortae-in-ista': (
+        'O texto de base é o latim oficial das _Acta Sanctae Sedis_ (vol. 9, 1876, p. 338-342), transcrito das imagens do '
+        'volume (o site da Santa Sé não tem o documento). ',
+        [{'nome': 'Acta Sanctae Sedis, vol. 9 (1876), p. 338-342',
+          'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1876_9',
+          'nota': 'o texto de base, em fac-símile'}]),
+    'quod-nunquam': (
+        'O texto de base é o latim oficial, publicado nas _Acta Sanctae Sedis_ (ASS 8 (1874-1875), p. 251-255), '
+        'transcrito das imagens das páginas do volume (o site da Santa Sé só tem a encíclica em italiano) e conferido '
+        'palavra por palavra com o texto digital do mesmo volume. ',
+        [{'nome': 'Acta Sanctae Sedis, ASS 8 (1874-1875), p. 251-255',
+          'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1874-1875_8',
+          'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Acta Sanctae Sedis, ASS 8 (1874-1875)',
+          'url': 'https://www.vatican.va/archive/ass/documents/ASS-08-1874-75-ocr.pdf',
+          'nota': 'o mesmo volume, em versão digital (o texto relido por máquina, sem a imagem das páginas)'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -4252,6 +4291,15 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'etsi-multa': 'A encíclica não numera os parágrafos, e o site do Vaticano não a tem em inglês; por isso não há marca à margem.',
     'quartus-supra': 'Os parágrafos (1 a 51) são numerados pelo próprio documento, e esses números estão no começo de '
                       'cada um; por isso não há marca à margem.',
+    'quae-in-patriarchatu': 'O documento numera os seus próprios parágrafos (de 1 a 31, e o impresso pula o 12); vale a '
+                             'numeração dele, e o site do Vaticano só o tem em italiano; por isso não há marca à margem.',
+    'exortae-in-ista': 'O documento não numera os parágrafos, e o site do Vaticano não o tem; por isso não há marca à margem.',
+    'graves-ac-diuturnae': 'O documento não numera os parágrafos, e o site da Santa Sé não tem a versão inglesa; por isso '
+                           'a página não traz numeração à margem. ',
+    'quod-nunquam': 'O documento não numera os parágrafos, e o site da Santa Sé só tem a encíclica em italiano; por isso '
+                    'a página não traz numeração à margem. ',
+    'gravibus-ecclesiae': 'O documento não numera os parágrafos, e o site da Santa Sé não tem a versão inglesa; por isso '
+                          'a página não traz numeração à margem. ',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -6423,6 +6471,26 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                       '_Reversurus_ (a eleição dos bispos e dos patriarcas, a administração dos bens da Igreja). O Papa '
                       'responde às acusações dos «neocismáticos» (disciplina e não dogma, direitos nacionais, direitos do Imperador Otomano), mostra com a tradição que a autoridade da Sé Apostólica alcança também a disciplina e '
                       'exorta os fiéis à firmeza.',
+    'quae-in-patriarchatu': 'Carta encíclica de Pio IX ao patriarcado de Babilônia dos Caldeus, de 1.º de setembro de 1876: '
+                             'o histórico do caso do Patriarca José Audo (o Malabar, as sagrações ilegítimas, a constituição '
+                             '_Cum ecclesiastica disciplina_), a suspensão do Patriarca e o prazo de quarenta dias para se submeter.',
+    'exortae-in-ista': 'Carta apostólica de Pio IX aos bispos do Brasil, de 29 de abril de 1876, sobre a maçonaria nas irmandades '
+                        'leigas, a reserva das censuras e a sujeição dos leigos aos pastores, no tempo da prisão de Dom Vital e '
+                        'de Dom Macedo Costa.',
+    'graves-ac-diuturnae': 'Carta apostólica de Pio IX, de 23 de março de 1875, aos bispos, ao clero e aos fiéis da '
+                           'Suíça, contra os «velhos católicos», que, com o apoio das leis civis, ocupavam paróquias '
+                           'e ensinavam teologia na universidade de Berna. O Papa exorta os bispos a defender a unidade '
+                           'da fé, adverte sobre as leis civis do matrimônio, anima os párocos e pede aos fiéis que se '
+                           'mantenham unidos aos seus legítimos pastores.',
+    'quod-nunquam': 'Carta encíclica de Pio IX, de 5 de fevereiro de 1875, aos arcebispos e bispos da Prússia, sobre as '
+                    'leis de perseguição à Igreja (o _Kulturkampf_). O Papa lamenta a deposição dos bispos de Gnesna e '
+                    'Posnânia e de Paderborn, declara nulas as leis por contrárias à constituição divina da Igreja, '
+                    'condena os que ocupam paróquias com o apoio do Estado, distingue a lealdade devida a César da devida '
+                    'a Deus e anima bispos, clero e fiéis à firmeza.',
+    'gravibus-ecclesiae': 'Carta encíclica de Pio IX, de 24 de dezembro de 1874, que proclama o Jubileu universal de '
+                          '1875: as condições para ganhar a indulgência (visitas às igrejas, confissão, Comunhão e '
+                          'oração), as faculdades dos confessores e as dispensas, e a exortação aos bispos, ao clero '
+                          'e aos fiéis para que aproveitem este tempo de graça.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -6430,7 +6498,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte', 'saepe-venerabiles-fratres', 'beneficia-dei', 'levate', 'maximae-quidem', 'nullis-certe-verbis'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte', 'saepe-venerabiles-fratres', 'beneficia-dei', 'levate', 'maximae-quidem', 'nullis-certe-verbis', 'exortae-in-ista'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -7970,6 +8038,25 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                       'um deles numa nota que repetia a anterior) foram corrigidos pelo impresso. Duas correções '
                       'do próprio impresso: _catholicae_, partido em «catho-cae» no fim de uma linha, e '
                       '_iniustitiae_, impresso _iniustitae_.',
+    'quae-in-patriarchatu': 'Os erros evidentes da leitura digital (centenas, de letra) foram corrigidos pela gramática e '
+                             'pela imagem; o ano de uma carta do Patriarca (12 de maio) foi emendado de 1872 para 1873. '
+                             'Ficaram como impressos alguns lapsos de letra (ver as notas do tradutor), o salto da numeração (do 11 ao 13) e o dia da carta de 1872 (XVI e XIV de novembro).',
+    'exortae-in-ista': 'Um só erro do impresso foi corrigido («scse» por «sese»). Ficou como está «Paranensis»: em 1876 só '
+                        'pode ser o bispo do Pará (a diocese do Paraná é de 1892).',
+    'graves-ac-diuturnae': 'O texto do site foi conferido com a imagem das _Acta_ e traz erros de leitura (uns dez), '
+                           'corrigidos. Em três a palavra muda: _reiicere_ («rejeitar»), onde o site tem _reficere_; '
+                           '_confringat_ («quebre»), onde o site tem _contingat_; e _Venerabiles Fratres_ na saudação, '
+                           'onde o site tem _Admirabiles_. A citação de São Leão, que o site põe entre parênteses, é no '
+                           'impresso uma nota ao pé da página. Do próprio impresso só uma forma foi emendada: '
+                           '_nostris_ («às Nossas»), onde falta o _s_ no fim de _nostri_.',
+    'quod-nunquam': 'Não houve correção: o impresso não tem erro evidente. As notas, que nas _Acta_ recomeçam a cada '
+                    'página, vão numeradas em sequência.',
+    'gravibus-ecclesiae': 'O texto do site foi conferido com a imagem das _Acta_ e traz seis erros de leitura, corrigidos: '
+                          '_adniteretur_ (o site tem _adniferetur_), _solemnitati_, _advenientibus_, _Nec non_, '
+                          '_absolutionum_ («de absolvições») e _Hom._ XCI. Em dois lugares a palavra muda: _impendite_ '
+                          '(«aplicai»), onde o site tem _intendite_, e _repellentur_ («serão repelidos»), onde o site '
+                          'tem _repetuntur_. As duas referências que o site dá entre parênteses (Mc 9,41 e São Máximo de '
+                          'Turim) são no impresso notas ao pé da página.',
 }
 
 
@@ -8317,6 +8404,11 @@ FACSIMILE = {
     'in-magnis-illis': 'https://archive.org/details/piiixpontificis01_5',
     'etsi-multa': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1872-1873_7',
     'quartus-supra': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1872-1873_7',
+    'quae-in-patriarchatu': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1877_10',
+    'exortae-in-ista': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1876_9',
+    'graves-ac-diuturnae': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1874-1875_8',
+    'quod-nunquam': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1874-1875_8',
+    'gravibus-ecclesiae': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1874-1875_8',
 }
 
 

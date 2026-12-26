@@ -846,6 +846,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-omnem-s
 | *Etsi multa* (a Igreja na Itália, na Alemanha e na Suíça) | Pio IX | 1873 | latim | ~4,1 mil | pronto (ASS 7) |
 | *Quartus supra* (a Igreja armênia) | Pio IX | 1873 | latim | ~8,3 mil | pronto (ASS 7) |
 
+## Pedidos de 2026-12-26 (contínuo, L28)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quae-in-patriarchatu`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L28/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Quae in patriarchatu* (a Igreja caldeia) | Pio IX | 1876 | latim | ~9,4 mil | pronto (ASS 10) |
+| *Exortae in ista* (a maçonaria nas irmandades do Brasil) | Pio IX | 1876 | latim | ~0,9 mil | pronto (ASS 9) |
+| *Graves ac diuturnae* (a Igreja na Suíça) | Pio IX | 1875 | latim | ~1,4 mil | pronto (ASS 8) |
+| *Quod nunquam* (a Igreja na Prússia) | Pio IX | 1875 | latim | ~1,7 mil | pronto (ASS 8) |
+| *Gravibus Ecclesiae* (o jubileu de 1875) | Pio IX | 1874 | latim | ~2,9 mil | pronto (ASS 8) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

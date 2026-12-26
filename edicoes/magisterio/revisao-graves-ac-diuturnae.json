@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-graves-ac-diuturnae",
+ "rotulo": "Graves ac diuturnae (Pio IX, 1875)",
+ "url": "/biblioteca/igreja-catolica/graves-ac-diuturnae/",
+ "escolhas": [
+  {
+   "id": "legatione",
+   "titulo": "*Legatione funguntur*: «exercem a legação por Cristo» ou «são embaixadores de Cristo»?",
+   "ref": "«Graves quidem sunt labores quos sustinere debent hoc tempore qui pro Christo legatione funguntur»",
+   "contexto": "O Papa alude a 2Cor 5,20 (Vulgata: *pro Christo legatione fungimur*), aplicado aos párocos que sustentam a luta. «Legação» é o calco do latim, mas soa pesado em português; «embaixadores» é o termo corrente das Bíblias portuguesas e diz o mesmo. Hoje no texto: «exercem a legação por Cristo», o mais próximo da letra.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«os que exercem a legação por Cristo», como está",
+     "nota": "Fiel à letra e à Vulgata; a palavra é rara, mas o sentido se entende pelo contexto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os que são embaixadores de Cristo»",
+     "nota": "Mais natural e conhecido, mas apaga o verbo *fungor* («desempenhar um encargo») e usa palavra de Bíblia moderna."
+    }
+   ]
+  },
+  {
+   "id": "velhos-catolicos",
+   "titulo": "*Veteres catholicos*: «velhos católicos» ou «antigos católicos»?",
+   "ref": "«Neo-haeretici qui se veteres catholicos dicunt»",
+   "contexto": "É o nome que a seita se dá (*Altkatholiken*), que o Papa cita com ironia ao lado de «neo-hereges». «Velhos católicos» é a forma corrente em português e a que já usa a *Iampridem nobis*; «antigos católicos» marcaria menos o jogo com *neo-* e *avitae fidei*, mas é menos usada. Hoje no texto: «velhos católicos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«velhos católicos», como está",
+     "nota": "Forma corrente e igual à da *Iampridem nobis*; mantém o contraste com «neo-hereges».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«antigos católicos»",
+     "nota": "Também se encontra, mas destoa do outro documento da Biblioteca e do uso comum."
+    }
+   ]
+  }
+ ]
+}

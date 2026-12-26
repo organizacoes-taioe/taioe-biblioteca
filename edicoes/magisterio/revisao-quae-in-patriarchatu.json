@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quae-in-patriarchatu",
+ "rotulo": "Quae in patriarchatu (1876)",
+ "url": "/biblioteca/igreja-catolica/quae-in-patriarchatu/",
+ "escolhas": [
+  {
+   "id": "data-carta-1872",
+   "titulo": "A carta de 1872: «16 de novembro» (como diz o texto) ou «14 de novembro» (como diz o fecho da própria carta)?",
+   "ref": "§ 11: «has dedimus ad eum Apostolicas litteras die XVI Novembris ann. MDCCCLXXII»; § 13, fecho: «Datum Romae apud S. Petrum die XIV Novembris an. MDCCCLXXII»; § 18: «litteris quas … die XVI, ad te dedimus»",
+   "contexto": "O impresso das Acta (lido na imagem) dá o dia 16 em duas passagens do corpo (§ 11 e § 18) e o dia 14 no fecho da carta citada. Pode ser data de redação e de expedição (14 e 16), ou lapso. Hoje no texto: cada data como impressa, sem emenda, e a divergência dita na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Deixar cada data como impressa, como está",
+     "nota": "Respeita o impresso; o leitor vê a divergência na página «Sobre» e nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Emendar as duas do corpo para «14», como no fecho",
+     "nota": "Dá uma data só, mas altera o texto sem outra edição que a confirme."
+    }
+   ]
+  },
+  {
+   "id": "emenda-1873",
+   "titulo": "A carta do Patriarca «de 12 de maio»: o impresso diz 1872; manter ou emendar para 1873?",
+   "ref": "§ 18: «litterae a te datae fuerunt die decimasecunda Maii an. MDCCCLXXII ad memoratam nostram Congregationem»; § 14 e nota [7]: «Lett. dat. die 12 Maii 1873»",
+   "contexto": "O impresso (lido na imagem) tem MDCCCLXXII no § 18, mas a mesma carta aparece no § 14 e na nota [7] como de 12 de maio de 1873, e o § 18 a coloca depois da adesão de julho de 1872 e do «Post hoc tempus». Hoje no texto: MDCCCLXXIII, emendado (e «1873» na tradução), com a emenda dita na página «Sobre».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Emendar para 1873, como está",
+     "nota": "Coerente com o § 14 e com a nota [7]; a emenda fica registrada.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Deixar 1872, como impresso",
+     "nota": "Respeita o impresso, mas a data contradiz o resto do documento."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-gravibus-ecclesiae",
+ "rotulo": "Gravibus Ecclesiae (Pio IX, 1874)",
+ "url": "/biblioteca/igreja-catolica/gravibus-ecclesiae/",
+ "escolhas": [
+  {
+   "id": "obligationis",
+   "titulo": "Votos excetuados da comutação: «castitatis, religionis, et obligationis»: «de obrigação» ou outra leitura?",
+   "ref": "«vota quaecumque etiam iurata ac Sedi Apostolicae reservata (castitatis, religionis, et obligationis, quae a tertio acceptata fuerint, seu in quibus agatur de praeiudicio tertii semper exceptis…)»",
+   "contexto": "A cláusula, de fórmula tradicional nos jubileus, exclui da comutação três classes de votos: castidade, religião (entrar em religião) e *obligationis*, termo técnico que a frase seguinte explica (os aceitos por terceiro ou em prejuízo de terceiro). *Obligationis* pode ser lido como categoria própria («de obrigação») ou como o adjetivo que já introduz os votos aceitos por terceiro. Hoje no texto: «de castidade, de religião e de obrigação, que tiverem sido aceitos por terceiro».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de castidade, de religião e de obrigação, que tiverem sido aceitos por terceiro», como está",
+     "nota": "Segue a letra: três termos coordenados, e a oração relativa qualifica o último.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«de castidade e de religião, e os de obrigação aceita por terceiro»",
+     "nota": "Faz a relativa restringir só os votos de obrigação; é a leitura dos comentadores, mas traz mais interpretação ao texto."
+    }
+   ]
+  },
+  {
+   "id": "ad-instar",
+   "titulo": "«De Indulgentiis non concedendis ad instar»: «não conceder Indulgências por imitação» ou «por extensão»?",
+   "ref": "«non obstantibus de Indulgentiis non concedendis ad instar, aliisque Apostolicis… constitutionibus, ordinationibus»",
+   "contexto": "*Indulgentiae ad instar* é o termo técnico da cláusula derrogatória: concessão de indulgência «à semelhança» de outra já concedida a outra igreja ou ordem, o que as constituições apostólicas proibiam. O português não tem fórmula fixada. Hoje no texto: «sobre não conceder Indulgências por imitação».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«por imitação», como está",
+     "nota": "Literal quanto a *ad instar* («à maneira de»); fica compreensível pelo contexto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«por extensão» ou «à semelhança de outras»",
+     "nota": "Diz melhor o mecanismo (estender a outra igreja uma indulgência já concedida), mas se afasta da letra."
+    }
+   ]
+  }
+ ]
+}

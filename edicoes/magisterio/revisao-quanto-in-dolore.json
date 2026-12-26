@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-quanto-in-dolore",
+ "rotulo": "Quanto in Dolore (Clemente XIII, 1762)",
+ "url": "/biblioteca/igreja-catolica/quanto-in-dolore/",
+ "escolhas": [
+  {
+   "id": "divina",
+   "titulo": "§ 1, *divina*: ligada a *potestate* («autoridade divina») ou a *aquae*?",
+   "ref": "§ 1",
+   "contexto": "O impresso diz: *imminuta Ecclesiae majestate, ejusque proculcata protritaque potestate, divina super ejus caput propemodum inundaverint aquae*, com vírgula antes de *divina*. Como *divina … aquae* («águas divinas») não faz sentido, leio *divina* como adjetivo de *potestate*, com a vírgula fora do lugar. Hoje no texto: «diminuída entre vós a majestade da Igreja e calcada e esmagada a sua autoridade divina, as águas quase lhe inundaram a cabeça».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a sua autoridade divina», como está",
+     "nota": "Gramática limpa (ablativo absoluto com *potestate divina*) e o sentido combina com o § 2 (os decretos e a autoridade da Igreja); a vírgula do impresso fica como erro de pontuação.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«as águas divinas» (seguindo a vírgula do impresso)",
+     "nota": "Fiel à pontuação, mas deixa a frase sem sentido: não se entende por que as águas seriam «divinas»."
+    },
+    {
+     "id": "c",
+     "texto": "«por desígnio divino, as águas quase lhe inundaram a cabeça»",
+     "nota": "Lê *divina* como «por vontade de Deus», o que o latim não diz; acrescenta ao documento uma ideia (a de que Deus permitiu)."
+    }
+   ]
+  },
+  {
+   "id": "falsa-spe",
+   "titulo": "§ 1, *ea, quae in hominum est praesidio, falsa spe duci*: o que é conduzido pela falsa esperança?",
+   "ref": "§ 1",
+   "contexto": "Depois de dizer que esperou em silêncio, o Papa diz que já não é hora de esperar: *ne patiamur amplius, ea, quae in hominum est praesidio, falsa spe duci; Sed in Deo tantum fidentes … oremus*. A construção é dura: *ea* pode ser o objeto de uma esperança posta na proteção humana, ou o sujeito de *duci*. Hoje no texto: «não consintamos mais em deixar-nos levar por uma falsa esperança naquilo que repousa na proteção dos homens».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«não consintamos mais em deixar-nos levar por uma falsa esperança naquilo que repousa na proteção dos homens», como está",
+     "nota": "O contraste com *Sed in Deo tantum fidentes* pede isto: parar de esperar na proteção humana (o rei, os poderosos) e confiar só em Deus.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«não consintamos mais que as coisas que dependem da proteção dos homens sejam conduzidas por uma falsa esperança»",
+     "nota": "Segue a letra de *patiamur ea duci* (acusativo com infinitivo), mas o sentido fica vago: não diz quem tem a esperança nem em quê."
+    }
+   ]
+  }
+ ]
+}

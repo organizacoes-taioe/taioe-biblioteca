@@ -1,0 +1,31 @@
+{
+ "id": "magisterio-ubi-primum-accepimus",
+ "rotulo": "Ubi Primum Accepimus (Clemente XIII, 1764)",
+ "url": "/biblioteca/igreja-catolica/ubi-primum-accepimus/",
+ "escolhas": [
+  {
+   "id": "comitia",
+   "titulo": "§ 2, *Comitia*: «assembleia» ou «dieta»?",
+   "ref": "§ 2",
+   "contexto": "O Papa diz que envia o núncio *ad vestra Comitia*, isto é, à reunião dos príncipes eleitores em Frankfurt para eleger o Rei dos Romanos. Em português histórico, a reunião do Império chama-se «dieta»; a palavra latina é só «assembleia». Hoje no texto: «que enviamos à vossa assembleia como Nosso Núncio e da Sé Apostólica». *Comitia* é a mesma palavra que o outro documento deste lote usa para a assembleia do Clero da França.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«assembleia», como está",
+     "nota": "Traduz a palavra do latim sem pôr nada que ela não tenha, e fica igual ao outro documento (*Quanto in dolore*).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«dieta»",
+     "nota": "É o termo histórico do Império, mas é vocábulo de especialista; o leitor comum não o reconhece, e o Papa não o usa."
+    },
+    {
+     "id": "c",
+     "texto": "«dieta eleitoral»",
+     "nota": "Diz mais claramente o que era, mas acrescenta uma qualificação que o latim não dá."
+    }
+   ]
+  }
+ ]
+}

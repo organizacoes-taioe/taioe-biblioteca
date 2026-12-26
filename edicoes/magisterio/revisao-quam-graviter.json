@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-quam-graviter",
+ "rotulo": "Quam Graviter (Clemente XIII, 1766)",
+ "url": "/biblioteca/igreja-catolica/quam-graviter/",
+ "escolhas": [
+  {
+   "id": "arresta",
+   "titulo": "§ 1, *Arresta*: como dizer os decretos do Conselho Real?",
+   "ref": "§ 1",
+   "contexto": "O Papa escreve «cum tria legimus, ut vocant, *Arresta*»: os três *arrêts* do Conselho Real, de 24 de maio de 1766, que o Papa condena. *Arresta* é o francês *arrêts* em latim, com o «como os chamam» do próprio Papa. Hoje no texto: «os três decretos, que chamam *Arrêts*, publicados no dia 24 do mês passado, maio, pelo Conselho Real».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«decretos, que chamam *Arrêts*», como está",
+     "nota": "Conserva o «ut vocant» e o nome francês, em itálico, que o leitor acha em qualquer história do galicanismo; «decretos» diz o que são.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os chamados *arrestos*» (forma portuguesa)",
+     "nota": "Mais ao pé da letra, mas «arresto» em português é termo jurídico de outro sentido (apreensão de bens) e confunde."
+    },
+    {
+     "id": "c",
+     "texto": "só «decretos», sem o termo estrangeiro",
+     "nota": "Mais limpo, mas perde o «como os chamam», que mostra que a palavra não é da língua da Igreja."
+    }
+   ]
+  },
+  {
+   "id": "religionem",
+   "titulo": "§ 2, *obtestamur Religionem*: «religiosidade», «religião» ou «piedade»?",
+   "ref": "§ 2",
+   "contexto": "O Papa diz aos bispos que escreve ao Rei, anunciando-lhe a sua dor, «*ejusque obtestamur Religionem*, ut vos aequo animo audiat»: apela ao zelo religioso do próprio Rei. Hoje no texto: «e conjuramos a sua religiosidade a que vos ouça com ânimo benévolo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«conjuramos a sua religiosidade», como está",
+     "nota": "Diz o que o latim quer: o zelo religioso do Rei, e não a religião como instituição.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«conjuramos a sua religião»",
+     "nota": "Mais literal, mas em português soa como se o Papa invocasse a religião em geral."
+    },
+    {
+     "id": "c",
+     "texto": "«conjuramos a sua piedade»",
+     "nota": "Natural, mas *pietas* é outra palavra do latim pontifício (na *Quanta auxilii*: «vestram Religionem, vestram pietatem») e as duas se confundiriam."
+    }
+   ]
+  }
+ ]
+}

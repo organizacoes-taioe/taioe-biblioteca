@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-etsi-multa",
+ "rotulo": "Etsi Multa (Pio IX, 1873)",
+ "url": "/biblioteca/igreja-catolica/etsi-multa/",
+ "escolhas": [
+  {
+   "id": "ut-consecutivo",
+   "titulo": "Duas orações em que o impresso tem «et»: emendar para «ut» (e «improbari»), como a edição romana, ou deixar como está?",
+   "ref": "Sobre as leis de Genebra: «contrárias aos dogmas da fé católica e à disciplina eclesiástica […], que Nós devemos reprová-las e condená-las por completo»; e sobre a América: «são de tal modo hostis aos católicos, que seus governos parecem negar, com os fatos, a fé católica que professam»",
+   "contexto": "No ASS, a primeira frase diz «sic adversari… et eas omnino a Nobis improbare damnarique oporteat» e a segunda «ita Catholicis infestae sunt, et earum Gubernia… videantur». Com «et» a construção não fecha (o verbo está no subjuntivo e falta o «sic… ut»). Pio IX, na edição romana (Acta, I, 6), traz «ut» nos dois lugares e «improbari». Hoje no texto: emendado para «ut» (e «improbari»), com a correção dita na página «Sobre». A diferença muda a leitura: com «ut», o dever de reprovar decorre da oposição das leis à fé; com «et», seria uma afirmação à parte.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Emendar para «ut» (e «improbari»), como a edição romana, com a correção dita na página «Sobre»",
+     "nota": "Dá a construção latina correta (sic… ut; ita… ut) e coincide com a edição romana; a emenda fica registrada.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Deixar o «et» e o «improbare» do ASS e traduzir como duas afirmações coordenadas",
+     "nota": "Fiel à letra do impresso do ASS, mas o latim fica sem consecutiva e o português, forçado."
+    }
+   ]
+  },
+  {
+   "id": "caput-defecisse",
+   "titulo": "O que os velhos católicos dizem do Cabeça visível: «falhou na pessoa dos Bispos» ou outra leitura?",
+   "ref": "«blasfemando que ela pereceu em todo o mundo e que, por conseguinte, o seu Cabeça visível falhou na pessoa dos Bispos»",
+   "contexto": "O latim é «proindeque visibile eius Caput in Episcopos defecisse». O sentido é obscuro: o Cabeça visível (o Papa) teria «desfalecido», e a construção «in Episcopos» pode indicar «para os Bispos», «entre os Bispos» ou «no caso dos Bispos». O contexto (a frase seguinte diz que, por isso, precisaram «instaurar o legítimo episcopado» no seu pseudobispo) faz entender que a Igreja inteira, com o Papa e os Bispos, teria caído na heresia ao definir o Vaticano I. Hoje no texto: «falhou na pessoa dos Bispos», que mantém a letra.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o seu Cabeça visível falhou na pessoa dos Bispos», como está",
+     "nota": "Guarda a ambiguidade do latim, sem interpretar; a nota explicativa fica para o leitor.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o seu Cabeça visível, juntamente com os Bispos, deixou de existir»",
+     "nota": "Mais claro, mas já interpreta «in Episcopos» como «com os Bispos» e acrescenta o que o latim não diz."
+    }
+   ]
+  }
+ ]
+}

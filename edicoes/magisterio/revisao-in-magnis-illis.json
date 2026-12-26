@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-in-magnis-illis",
+ "rotulo": "In Magnis Illis (Pio IX, 1873)",
+ "url": "/biblioteca/igreja-catolica/in-magnis-illis/",
+ "escolhas": [
+  {
+   "id": "iansenianae-sectae",
+   "titulo": "«Iansenianae sectae» liga-se a Heycamp (atributo) ou ao que foi cometido (agente)?",
+   "ref": "«os atrevimentos sacrílegos que, nessa região, foram cometidos por Hermann Heycamp, pseudobispo de Deventer, da seita jansenista»",
+   "contexto": "O latim é «sacrilegi ausus, qui in regione ista ab Hermanno Heycamp pseudo-episcopo Daventriensi Iansenianae sectae patrati sunt». «Iansenianae sectae» (genitivo) pode qualificar o pseudobispo («da seita jansenista») ou o conjunto («cometidos pela seita jansenista»). A ordem das palavras e o que se diz depois («jansenistas de Utrecht», que consagraram Reinkens) favorecem a primeira. Hoje no texto: atributo de Heycamp.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«cometidos por Hermann Heycamp, pseudobispo de Deventer, da seita jansenista», como está",
+     "nota": "Segue a ordem do latim: o complemento fica junto do nome que o antecede.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«cometidos pela seita jansenista na pessoa de Hermann Heycamp, pseudobispo de Deventer»",
+     "nota": "Faz do genitivo o agente coletivo; é possível, mas obriga a mover a seita para antes do nome."
+    }
+   ]
+  },
+  {
+   "id": "animadversio",
+   "titulo": "«Poenam canonicae animadversionis»: «pena do castigo canônico» ou «pena de censura canônica»?",
+   "ref": "«a solene pena de castigo canônico que Nós, como guardas e defensores da fé e da unidade da Igreja de Deus, tivemos de pronunciar contra ele»",
+   "contexto": "O latim é «solemnem poenam canonicae animadversionis». «Animadversio» é «reprimenda, castigo» e, no direito canônico, a sanção infligida pela autoridade; a carta usa à parte «censurarum» («ecclesiasticarum censurarum vinculis»), de modo que as duas palavras não parecem sinônimas. Hoje no texto: «pena do castigo canônico». «Pena de castigo» soa redundante em português.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a solene pena do castigo canônico», como está (com «do»)",
+     "nota": "Mantém «animadversio» = «castigo» e distingue-o de «censura» (que traduz «censurae»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a solene pena da censura canônica»",
+     "nota": "Mais corrente no direito canônico, mas confunde com «censurarum», que a carta emprega mais adiante."
+    }
+   ]
+  }
+ ]
+}

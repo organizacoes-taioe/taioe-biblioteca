@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-omnem-sollicitudinem",
+ "rotulo": "Omnem sollicitudinem (Pio IX, 1874)",
+ "url": "/biblioteca/igreja-catolica/omnem-sollicitudinem/",
+ "escolhas": [
+  {
+   "id": "expurgetur",
+   "titulo": "*Ritus expurgetur*, o pretexto dos inovadores: «purificado» ou «expurgado»?",
+   "ref": "Parágrafo 11º, «ut orientalis ritus expurgetur et ad nativam integritatem restituatur»",
+   "contexto": "O Papa cita, para rejeitá-lo, o pretexto dos que mexem na liturgia: o rito oriental seria *expurgari* («limpo» do que veio do Ocidente) e restituído à sua integridade original. Mais adiante repete com *ritus expurgandi*, e diz que os ritos foram de fato livrados (*eximerentur*) de toda mancha herética e cismática. Hoje no texto: «purificado» e «purificar os ritos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«purificado», como está",
+     "nota": "Mantém a ideia de limpeza e soa como o pretexto que os inovadores alegavam, sem a carga de censura do «expurgo».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«expurgado»",
+     "nota": "Calca o latim e lembra o expurgo de livros, mas em português traz a ideia de cortar passagens, que o texto não diz."
+    }
+   ]
+  },
+  {
+   "id": "pseudo-administrator",
+   "titulo": "*Pseudo-administrator*, o homem que governa a Diocese de Chelm: «pseudoadministrador» ou «falso administrador»?",
+   "ref": "Parágrafos 7º a 12º",
+   "contexto": "O Papa usa quatro vezes o composto latino *pseudo-administrator*, sem lhe dar outro nome: é o administrador posto sem jurisdição legítima, e o texto o chama também «intruso» (*intrusum*). Hoje no texto: «pseudoadministrador», uma palavra só, calcada no latim.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«pseudoadministrador», como está",
+     "nota": "Segue o composto do original, a mesma forma nas quatro vezes, e deixa o «intruso» do parágrafo 9 como segundo nome.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«falso administrador»",
+     "nota": "Mais natural em português, mas some o prefixo *pseudo-* que o Papa repete e soa menos como título do cargo."
+    }
+   ]
+  }
+ ]
+}

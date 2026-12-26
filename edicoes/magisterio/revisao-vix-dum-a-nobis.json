@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-vix-dum-a-nobis",
+ "rotulo": "Vix dum a nobis (Pio IX, 1874)",
+ "url": "/biblioteca/igreja-catolica/vix-dum-a-nobis/",
+ "escolhas": [
+  {
+   "id": "societas-perfecta",
+   "titulo": "*Societas perfecta*, a Igreja como reino de Deus na terra: «sociedade perfeita» ou «sociedade completa»?",
+   "ref": "Parágrafo 2, «regnum est societatis perfectae»",
+   "contexto": "Pio IX diz que o reino de Deus na terra é o de uma *societas perfecta*, que se governa com leis, direitos e superiores próprios, independente do poder civil. É a expressão técnica da eclesiologia da época: sociedade que tem em si todos os meios para o seu fim. Hoje no texto: «sociedade perfeita».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sociedade perfeita», como está",
+     "nota": "É a forma consagrada em português para o termo técnico; o contexto do período (leis, direitos, superiores próprios) mostra o sentido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sociedade completa»",
+     "nota": "Diz melhor o que *perfecta* quer dizer (a que não lhe falta nada), mas foge do termo que o leitor reconhece."
+    }
+   ]
+  },
+  {
+   "id": "ambrosio-ecclesiae",
+   "titulo": "Santo Ambrósio: «ao sacerdote, *ecclesiae*». «As igrejas» (os templos) ou «a Igreja»?",
+   "ref": "Parágrafo 7, a citação de Santo Ambrósio",
+   "contexto": "A frase de Ambrósio (Carta 20, 19, na resposta a Valentiniano) é «ad imperatorem palatia pertinent, ad sacerdotem Ecclesiae», com *ecclesiae* em contraste com *palatia*. O sentido é o dos edifícios, os templos, e não a Igreja como corpo. O *Magistério temático* não a traz. Hoje no texto: «Ao imperador pertencem os palácios, ao sacerdote, as igrejas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«as igrejas», como está",
+     "nota": "Cabe no paralelo com «os palácios» e é como se lê a frase na carta de Ambrósio.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a Igreja»",
+     "nota": "Mais próximo da maiúscula do impresso (*Ecclesiae*), mas desfaz o contraste palácios-templos e diz mais do que Ambrósio quis dizer."
+    }
+   ]
+  }
+ ]
+}

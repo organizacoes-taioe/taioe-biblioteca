@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-maximam-gravissimamque",
+ "rotulo": "Maximam gravissimamque (Pio XI, 1924)",
+ "url": "/biblioteca/igreja-catolica/maximam-gravissimamque/",
+ "escolhas": [
+  {
+   "id": "laicitas",
+   "titulo": "§ 17, *laicitas*, entre aspas: «laicidade» ou «laicismo»?",
+   "ref": "§ 17",
+   "contexto": "O Papa reprova a «laicidade» quando nela há «sentido ou propósito infenso a Deus e à Religião». O latim põe *laicitas* entre aspas (é o francês *laïcité*, termo da lei de 1905) e a distingue, com um *quotiescumque*, da laicidade que não tem esse sentido, de modo que a palavra aqui não é só o nome de uma ideologia. Em português, «laicismo» é o termo que a doutrina da Igreja reprova; «laicidade» é neutra. Hoje no texto: «laicidade».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«laicidade», entre aspas, como está",
+     "nota": "Copia as aspas do Papa e a distinção dele: só se reprova a laicidade que traz sentido ou propósito contrário a Deus e à Religião.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«laicismo»",
+     "nota": "É o termo português do que a Igreja condena, mas apaga a distinção do Papa e a referência à palavra francesa."
+    },
+    {
+     "id": "c",
+     "texto": "«laicité», como no francês, em itálico",
+     "nota": "Fiel à palavra citada, mas deixa o leitor sem a tradução do termo."
+    }
+   ]
+  },
+  {
+   "id": "praeceptio",
+   "titulo": "§ 16, *praeceptio plenae libertatis*: «antecipação» da liberdade plena ou outro termo?",
+   "ref": "§ 16",
+   "contexto": "O Papa diz que o termo desta causa deverá ser visto, de um lado, como *quasi quamdam praeceptionem plenae illius perfectaeque libertatis* e, de outro, como *certam quandam in itinere mansionem*, de onde se avançará para a liberdade inteira. *Praeceptio* é o ato de tomar de antemão. A palavra decide se o Papa chama as associações de um primeiro gozo da liberdade, de uma garantia dela ou apenas de uma etapa. Hoje no texto: «uma antecipação daquela plena e perfeita liberdade».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«antecipação», como está",
+     "nota": "Traduz o sentido de tomar de antemão e combina com a «estação no caminho» que vem em seguida.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«penhor»",
+     "nota": "Dá a ideia de garantia, que o latim não tem; vem de outra palavra (*pignus*)."
+    },
+    {
+     "id": "c",
+     "texto": "«prenúncio»",
+     "nota": "Natural em português, mas diz só que a liberdade virá, não que já se tem parte dela."
+    }
+   ]
+  }
+ ]
+}

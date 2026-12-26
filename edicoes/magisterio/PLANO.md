@@ -930,6 +930,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quod-ho
 | *Ad nostras manus* (o manifesto do exército da Vendeia) | Pio VI | 1793 | latim | ~0,9 mil | pronto (Bullarii Romani Continuatio, IX) |
 | *Ex quo Ecclesiam* (o jubileu de 1800) | Pio VII | 1800 | — | — | adiado (original não achado) |
 
+## Pedidos de 2026-12-26 (contínuo, L38)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-ignotae-nemini`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L38/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Ignotae nemini* (o clero francês exilado) | Pio VI | 1792 | latim | ~1 mil | pronto (Bullarii Romani Continuatio, IX) |
+| *Ubi Lutetiam* (os bispos intrusos da França) | Pio VI | 1792 | latim | ~2,7 mil | pronto (Bullarii Romani Continuatio, IX) |
+| *Dum nos* (Avinhão) | Pio VI | 1792 | latim | ~2,1 mil | pronto (Bullarii Romani Continuatio, IX) |
+| *In gravissimis* (faculdades aos bispos da França) | Pio VI | 1792 | latim | ~1,7 mil | pronto (Bullarii Romani Continuatio, IX) |
+| *Novae hae litterae* (a Constituição Civil do Clero) | Pio VI | 1792 | italiano | ~5,6 mil | pronto (Bullarii Romani Continuatio, IX) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-ignotae-nemini",
+ "rotulo": "Pio VI, Ignotae nemini (1792)",
+ "url": "/biblioteca/igreja-catolica/ignotae-nemini/",
+ "escolhas": [
+  {
+   "id": "exules",
+   "titulo": "*Exules*, os clérigos franceses que fogem da Revolução: «exilados» ou outra palavra?",
+   "ref": "«hospites exulibus hisce infelicibus, qui in Nostrum sinum se conjecerunt»; «extorres Gallicanos sacerdotes»",
+   "contexto": "É a palavra central da carta: o Papa usa *exules* (e, uma vez, *extorres*, «desterrados») para os clérigos e religiosos franceses que fugiram. A fonte não diz «emigrados» (a palavra da época, *émigrés*) nem «refugiados». Hoje no texto: «exilados», e «desterrados» para *extorres*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«exilados», como está",
+     "nota": "Fiel ao latim *exules* e já corrente em português para o caso; o leitor não a toma por «os que emigraram por vontade própria».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«refugiados»",
+     "nota": "Mais atual, mas dá ao texto um sentido de asilo político moderno que o latim não tem."
+    },
+    {
+     "id": "c",
+     "texto": "«emigrados», como se dizia na época",
+     "nota": "A palavra histórica, mas soa hoje a quem saiu por escolha, o contrário do que o Papa diz."
+    }
+   ]
+  },
+  {
+   "id": "pontifices",
+   "titulo": "*Praesules, pontifices*: «prelados, pontífices» ou outra distinção entre os dois termos?",
+   "ref": "«apud ecclesiae Germanicae praesules, pontifices, abbates, et capitula»",
+   "contexto": "Na enumeração dos que o Papa pede que acolham os exilados, *praesules* e *pontifices* vêm lado a lado, antes dos abades e capítulos. O latim não distingue; pode ser só sinonímia (os bispos) ou arcebispos e bispos. Hoje no texto: «prelados, pontífices».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«prelados, pontífices», como está",
+     "nota": "Mantém os dois termos do latim, sem decidir quem é quem.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«prelados, bispos»",
+     "nota": "Mais claro em português hoje, mas «pontífices» deixa de aparecer e a leitura fica fixada."
+    },
+    {
+     "id": "c",
+     "texto": "«prelados e pontífices» entendidos como arcebispos e bispos",
+     "nota": "Reparte os dois termos pelos graus, o que o latim não diz."
+    }
+   ]
+  }
+ ]
+}

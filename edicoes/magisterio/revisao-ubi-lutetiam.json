@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-ubi-lutetiam",
+ "rotulo": "Pio VI, Ubi Lutetiam (1792)",
+ "url": "/biblioteca/igreja-catolica/ubi-lutetiam/",
+ "escolhas": [
+  {
+   "id": "idoneos",
+   "titulo": "*Idoneos reddendi* (§ 12): «tornar aptos» ou «habilitar» os absolvidos para ter benefícios e paróquias?",
+   "ref": "«reservataque Nobis facultate idoneos reddendi eos, qui absolventur, habendis, retinendisque beneficiis, atque parochiis»",
+   "contexto": "O Papa reserva a si a faculdade de tornar *idôneos* os absolvidos para ter e reter benefícios e paróquias (o que a absolvição da censura não faz por si). É termo canônico de habilitação, e a escolha decide se o leitor entende uma simples aptidão ou uma reabilitação formal. Hoje no texto: «tornar aptos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«tornar aptos», como está",
+     "nota": "Fiel ao latim *idoneos reddere*, sem termo técnico moderno.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«habilitar»",
+     "nota": "Mais técnico e curto, mas traz um sentido de habilitação canônica posterior ao latim."
+    },
+    {
+     "id": "c",
+     "texto": "«tornar idôneos»",
+     "nota": "Calco do latim; soa estranho a quem não conhece o uso canônico."
+    }
+   ]
+  },
+  {
+   "id": "intrusi",
+   "titulo": "*Intrusi*: «intrusos», «usurpadores» ou «constitucionais»?",
+   "ref": "«facultatem absolvendi ecclesiasticos intrusos»; «ecclesiarum episcopalium, et parochialium invasores»",
+   "contexto": "*Intrusi* é o termo-chave do breve: os clérigos que ocupam sedes e paróquias da Igreja «constitucional» (eleitos pelo povo, sem missão legítima). O texto os chama também *invasores* e, ao falar do clero, «constitucionais». Hoje no texto: *intrusi* = «intrusos», *invasores* = «usurpadores/invasores», *constitutionalis* = «constitucional».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«intrusos», como está",
+     "nota": "Calco do latim e do uso corrente da época em português (o clero «intruso»); distingue-os do clero que só jurou.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«usurpadores»",
+     "nota": "Soa mais claro hoje, mas apaga a diferença entre *intrusi* e *invasores*, que o texto usa lado a lado."
+    }
+   ]
+  }
+ ]
+}

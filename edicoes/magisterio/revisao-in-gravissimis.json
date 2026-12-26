@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-in-gravissimis",
+ "rotulo": "In gravissimis (Pio VI, 1792)",
+ "url": "/biblioteca/igreja-catolica/in-gravissimis/",
+ "escolhas": [
+  {
+   "id": "reservatis",
+   "titulo": "§. 4: «reservatis, si quae sint, quibusque fruantur sedes aliquae episcopales super alias»: o que o Papa ressalva?",
+   "ref": "§. 4",
+   "contexto": "O Papa concede as faculdades «pro tempore, et modo in adnexo indulto reservatis, si quae sint, quibusque fruantur sedes aliquae episcopales super alias». O fim da frase admite duas leituras: acrescentar às faculdades do indulto as que, se as houver, algumas sedes episcopais já gozam além das outras; ou ressalvar essas faculdades próprias de certas sedes, que não se tocam. Hoje no texto: «as faculdades reservadas, pelo tempo e do modo constantes do indulto anexo, e ainda aquelas, se as houver, de que algumas sedes episcopais gozam além das demais».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«e ainda aquelas, se as houver, de que algumas sedes gozam além das demais», como está",
+     "nota": "Mantém a construção do latim sem decidir se é acréscimo ou ressalva; o efeito prático é o mesmo: as faculdades particulares de certas sedes não se perdem.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«salvas as faculdades que, se as houver, algumas sedes episcopais têm além das outras»",
+     "nota": "Lê «reservatis» como ressalva; é mais clara, mas escolhe uma das duas leituras."
+    }
+   ]
+  },
+  {
+   "id": "puellarum",
+   "titulo": "§. 15: *domibus puellarum*: «casas de moças» ou «casas de religiosas»?",
+   "ref": "§. 15",
+   "contexto": "A décima faculdade dá aos bispos a direção, como delegados da Sé Apostólica, «in domibus puellarum directioni regularium subjectarum», quando faltam os superiores. *Puellae* é «moças»; aqui designa comunidades religiosas femininas (a frase seguinte fala de «religiosos de ambos os sexos»). Hoje no texto: «casas de moças sujeitas à direção de regulares».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«casas de moças sujeitas à direção de regulares», como está",
+     "nota": "Fiel à palavra do latim; o contexto deixa claro de que casas se trata.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«casas de religiosas sujeitas à direção de regulares»",
+     "nota": "Mais claro, mas troca a palavra do original por uma glosa do sentido."
+    }
+   ]
+  }
+ ]
+}

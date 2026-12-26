@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-dum-nos",
+ "rotulo": "Dum nos (Pio VI, 1792)",
+ "url": "/biblioteca/igreja-catolica/dum-nos/",
+ "escolhas": [
+  {
+   "id": "conventus",
+   "titulo": "*Conventus nationalis Gallicanus*: «assembleia nacional francesa» ou «convenção nacional»?",
+   "ref": "§. 1 e seguintes",
+   "contexto": "O breve chama de *conventus nationalis* a assembleia que anexou Avinhão e o Condado. Em abril de 1792 era a Assembleia Legislativa; a Convenção Nacional só se reuniu em setembro. Mas *conventus* é a palavra que o latim da Cúria usaria depois para a Convenção, e o relatório citado no §. 4 é da mesma assembleia. Hoje no texto: «assembleia nacional francesa».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«assembleia nacional francesa», como está",
+     "nota": "Corresponde à instituição de 1792 e evita o anacronismo; é o termo corrente.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«convenção nacional»",
+     "nota": "Literal, mas induz o leitor a pensar na Convenção de 1792-1795, que ainda não existia."
+    }
+   ]
+  },
+  {
+   "id": "pseudo",
+   "titulo": "*Pseudo-vicarius capitularis*, *pseudo-parochi*: «falso vigário» e «falsos párocos», ou «vigário e párocos intrusos»?",
+   "ref": "§. 3 e §. 9",
+   "contexto": "O Papa chama Malierio *pseudo-vicarius capitularis* e os eclesiásticos nomeados por ele *pseudo-parochi*: pessoas sem delegação dos legítimos pastores, que «invadiram» o governo espiritual (*invasissent*, §. 9). *Pseudo-* diz que o título é falso; «intruso» diria que o cargo foi tomado à força. O mesmo vale para o nome do vigário, que no impresso vem latinizado (*Benedictum Franciscum Malierium*) e cuja forma francesa não se achou. Hoje no texto: «falso vigário capitular», «falsos párocos», «Bento Francisco Malierio».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«falso vigário capitular» e «falsos párocos», como está",
+     "nota": "Segue o prefixo do latim e é a forma corrente nas traduções do Magistério para esses casos; o sentido de usurpação vem do verbo *invadere*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«vigário capitular intruso» e «párocos intrusos»",
+     "nota": "Acentua a usurpação, mas troca o prefixo do latim por um termo canônico que o Papa não usa aqui."
+    }
+   ]
+  }
+ ]
+}

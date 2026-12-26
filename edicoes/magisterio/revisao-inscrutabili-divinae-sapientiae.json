@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-inscrutabili-divinae-sapientiae",
+ "rotulo": "Inscrutabili divinae sapientiae (Clemente XIV, 1769)",
+ "url": "/biblioteca/igreja-catolica/inscrutabili-divinae-sapientiae/",
+ "escolhas": [
+  {
+   "id": "votos-religiao",
+   "titulo": "§ 4: «vota… (religionis, et castitatis exceptis)»: «votos de religião» ou «votos religiosos»?",
+   "ref": "«vota quaecumque (religionis, et castitatis exceptis) in alia pia, et salutaria opera commutare»",
+   "contexto": "O confessor escolhido pode comutar votos, menos os *religionis* e os de castidade. No direito antigo, o «voto de religião» é o de entrar numa ordem aprovada e professar; «votos religiosos» em português corrente soa como os votos já feitos pelos religiosos (pobreza, castidade e obediência), o que repetiria a castidade. Hoje no texto: «quaisquer votos (exceto os de religião e de castidade)».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«os de religião e de castidade», como está",
+     "nota": "Segue o termo do direito (voto de entrar na religião, isto é, numa ordem); a leitura técnica fica ao leitor.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os de entrar em ordem religiosa e de castidade»",
+     "nota": "Mais claro para o leitor comum, mas explica o que o latim não explica e fixa uma só leitura do termo."
+    }
+   ]
+  },
+  {
+   "id": "nota",
+   "titulo": "Irregularidades: «nota» deixa-se como no latim ou se explica («nota de infâmia»)?",
+   "ref": "«super aliqua irregularitate publica, vel occulta, nota, defectu, incapacitate, seu inhabilitate quoquomodo contracta dispensare»",
+   "contexto": "Na lista de impedimentos que o Jubileu não dispensa, *nota* (no direito canônico, a «mancha» de infâmia, de origem ou de conduta) vem entre *irregularitate* e *defectu*, sem explicação. Hoje no texto: «irregularidade pública ou oculta, nota, defeito, incapacidade ou inabilidade».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«nota», como está",
+     "nota": "A palavra do original, sem acrescentar o que o texto não diz; o leitor de direito canônico a reconhece, e o conjunto («irregularidade… incapacidade ou inabilidade») basta para o sentido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«nota de infâmia»",
+     "nota": "Mais claro para o leitor comum, mas acrescenta um termo técnico ao original e fixa uma leitura que o Papa não dá."
+    }
+   ]
+  }
+ ]
+}

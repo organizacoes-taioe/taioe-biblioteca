@@ -966,6 +966,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quam-gr
 | *Quanto in dolore* (a perseguição à Sociedade de Jesus) | Clemente XIII | 1762 | latim | ~1,0 mil | pronto (Bullarii Romani Continuatio, II) |
 | *In dominico agro* (o Catecismo Romano) | Clemente XIII | 1761 | latim | ~1,6 mil | pronto (Bullarii Romani Continuatio, II) |
 
+## Pedidos de 2026-12-26 (contínuo, L40)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-inscrutabili-divinae-sapientiae`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L40/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Inscrutabili divinae sapientiae* (o jubileu universal de 1769) | Clemente XIV | 1769 | latim | ~1,1 mil | pronto (Bullarii Romani Continuatio, IV) |
+| *Decet quam maxime* (as taxas das cúrias da Sardenha) | Clemente XIV | 1769 | latim | ~8,3 mil | pronto (Bullarii Romani Continuatio, IV) |
+| *Accedamus cum fiducia* (o jubileu para Roma e o Estado Pontifício) | Clemente XIII | 1768 | latim | ~0,9 mil | pronto (Bullarii Romani Continuatio, III) |
+| *Summa quae* (aos bispos da Polônia) | Clemente XIII | 1768 | latim | ~0,9 mil | pronto (Bullarii Romani Continuatio, III) |
+| *Christianae reipublicae* (os livros contra a fé e os costumes) | Clemente XIII | 1766 | latim | ~1,0 mil | pronto (Bullarii Romani Continuatio, III) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

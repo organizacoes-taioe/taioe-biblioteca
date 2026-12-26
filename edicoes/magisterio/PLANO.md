@@ -858,6 +858,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quae-in
 | *Quod nunquam* (a Igreja na Prússia) | Pio IX | 1875 | latim | ~1,7 mil | pronto (ASS 8) |
 | *Gravibus Ecclesiae* (o jubileu de 1875) | Pio IX | 1874 | latim | ~2,9 mil | pronto (ASS 8) |
 
+## Pedidos de 2026-12-26 (contínuo, L32)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-qui-nuper`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L32/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Qui nuper* (o principado civil, 1859) | Pio IX | 1859 | latim | ~0,5 mil | pronto (Pii IX Acta I/3) |
+| *Cum Sancta Mater Ecclesia* (orações públicas) | Pio IX | 1859 | latim | ~0,6 mil | pronto (Pii IX Acta I/3) |
+| *Amantissimi Redemptoris* (a Missa pelo povo) | Pio IX | 1858 | latim | ~2,2 mil | pronto (Pii IX Acta I/3) |
+| *Cum nuper* (aos bispos das Duas Sicílias) | Pio IX | 1858 | latim | ~1,8 mil | pronto (Pii IX Acta I/3) |
+| *Singulari quidem* (aos bispos da Áustria) | Pio IX | 1856 | latim | ~4,3 mil | pronto (Pii IX Acta I/2) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

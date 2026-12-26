@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-qui-nuper",
+ "rotulo": "Qui nuper (Pio IX, 1859)",
+ "url": "/biblioteca/igreja-catolica/qui-nuper/",
+ "escolhas": [
+  {
+   "id": "arx",
+   "titulo": "*Arcem, et propugnaculum*: «fortaleza e baluarte» ou «cidadela e baluarte»?",
+   "ref": "«Supremam hanc Apostolorum Principis Sedem, arcem, et propugnaculum Catholicae fidei»",
+   "contexto": "*Arx* é a parte alta e fortificada da cidade (cidadela) e, em sentido amplo, fortaleza; *propugnaculum* é a defesa avançada (baluarte). Hoje no texto: «fortaleza e baluarte da fé católica».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«fortaleza e baluarte»",
+     "nota": "Par corrente em português para a imagem da defesa da fé; mantém a ordem do original.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«cidadela e baluarte»",
+     "nota": "Mais próximo do sentido próprio de *arx*, mas menos usual na linguagem eclesiástica."
+    }
+   ]
+  }
+ ]
+}

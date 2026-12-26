@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-ad-plurimas",
+ "rotulo": "Ad plurimas (Leão XII, 1825)",
+ "url": "/biblioteca/igreja-catolica/ad-plurimas/",
+ "escolhas": [
+  {
+   "id": "aurea-porta",
+   "titulo": "Como traduzir *aurea basilicae illius porta* em «ut proximo anno sacro aurea basilicae illius porta recludi de more posset»?",
+   "ref": "aurea porta",
+   "contexto": "No jubileu abre-se a porta santa de cada basílica patriarcal; o Papa a chama de «áurea». Hoje no texto: «a porta de ouro daquela basílica».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«porta de ouro», como está",
+     "nota": "Guarda o epíteto do latim; o leitor entende pelo contexto do ano santo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Porta Santa»",
+     "nota": "É o nome corrente do rito, mas troca o epíteto do documento."
+    },
+    {
+     "id": "c",
+     "texto": "«Porta Santa (de ouro)»",
+     "nota": "Junta os dois, com uma glosa que o texto não tem."
+    }
+   ]
+  },
+  {
+   "id": "hoc-est-eorum-ipsorum",
+   "titulo": "Como entender *hoc est eorum ipsorum* em «religione atque amore apostoli gentium, hoc est eorum ipsorum, inflammentur»?",
+   "ref": "hoc est eorum ipsorum",
+   "contexto": "A glosa pode dizer que Paulo, apóstolo das gentes, é o apóstolo dos próprios fiéis a quem os bispos pregam, ou que o amor e a devoção que se pedem são os deles mesmos. Hoje no texto: «ao apóstolo das gentes, isto é, deles mesmos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o apóstolo das gentes, isto é, deles mesmos», como está",
+     "nota": "Mantém a glosa curta e ambígua do latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o apóstolo das gentes, isto é, o apóstolo deles mesmos»",
+     "nota": "Explicita a leitura mais provável, mas acrescenta palavras."
+    },
+    {
+     "id": "c",
+     "texto": "Omitir a glosa",
+     "nota": "Tira do texto algo que o Papa disse."
+    }
+   ]
+  }
+ ]
+}

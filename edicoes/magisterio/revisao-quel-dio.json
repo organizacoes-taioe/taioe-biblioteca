@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quel-dio",
+ "rotulo": "Gregório XVI, Quel Dio (1831)",
+ "url": "/biblioteca/igreja-catolica/quel-dio/",
+ "escolhas": [
+  {
+   "id": "penali-cecita",
+   "titulo": "«nuove penali cecità» dos chefes dos facciosos: «cegueiras penais» ou outra leitura?",
+   "ref": "«permise egli ne’ capi de’ faziosi nuove penali cecità. Avverandosi nei medesimi ch’essi fallirono nei loro vaneggiamenti…»",
+   "contexto": "O Papa diz que Deus, que tira do mal verdadeiros bens, permitiu nos cabeças da revolta novas cegueiras «penali». O adjetivo pode ser «de castigo» (a cegueira é a pena do pecado deles, no sentido bíblico) ou «de pena» no sentido jurídico («cegueiras puníveis»); o que se segue (falharam nos delírios, buscaram novos meios para a sua culpa) pede a primeira. Hoje no texto: «cegueiras penais».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«cegueiras penais», como está",
+     "nota": "Fica na letra e conserva a leitura de castigo, que o contexto pede.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«cegueiras como castigo»",
+     "nota": "Mais claro, mas desfaz o adjetivo do Papa e fixa uma só leitura."
+    }
+   ]
+  },
+  {
+   "id": "sede-del-cristianesimo",
+   "titulo": "«La Sede del Cristianesimo»: «Sé da Cristandade» ou «Sé do Cristianismo»?",
+   "ref": "«La Sede del Cristianesimo, che per singolare predilezione volle Dio che si reggesse da chi principe fosse e pontefice»",
+   "contexto": "No italiano do tempo, «Cristianesimo» designa o conjunto dos povos cristãos (a Cristandade), e «Sede» é Roma como cabeça dela; «Cristianismo» em português soaria como a religião. Hoje no texto: «Sé da Cristandade».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Sé da Cristandade», como está",
+     "nota": "É o sentido do italiano oitocentista e o que Roma é para o mundo cristão.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Sé do Cristianismo»",
+     "nota": "Mais literal, mas o leitor entende a religião, não os povos."
+    }
+   ]
+  }
+ ]
+}

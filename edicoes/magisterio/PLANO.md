@@ -906,6 +906,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-augusti
 | *Cum primum* (aos bispos da Polônia) | Gregório XVI | 1832 | latim | ~0,9 mil | pronto (Acta Gregorii XVI, I) |
 | *Le armi valorose* (aos súditos das Legações) | Gregório XVI | 1831 | italiano | ~0,6 mil | pronto (Acta Gregorii XVI, I) |
 
+## Pedidos de 2026-12-26 (contínuo, L36)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quel-dio`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L36/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Quel Dio* (aos súditos dos Estados Pontifícios) | Gregório XVI | 1831 | italiano | ~1,5 mil | pronto (Acta Gregorii XVI, I) |
+| *Quo graviora* (as sociedades secretas) | Leão XII | 1825 | latim | ~6,3 mil | pronto (Bullarii Romani Continuatio, VIII) |
+| *Charitate Christi* (a extensão do jubileu) | Leão XII | 1825 | latim | ~4,1 mil | pronto (Bullarii Romani Continuatio, VIII) |
+| *Ad plurimas* (a reconstrução de São Paulo fora dos Muros) | Leão XII | 1825 | latim | ~1,1 mil | pronto (Bullarii Romani Continuatio, VIII) |
+| *Etsi iam diu* (América, 1824) | Leão XII | 1824 | — | — | adiado (latim sem fac-símile) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

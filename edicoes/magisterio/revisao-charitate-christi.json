@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-charitate-christi",
+ "rotulo": "Charitate Christi (Leão XII, 1825)",
+ "url": "/biblioteca/igreja-catolica/charitate-christi/",
+ "escolhas": [
+  {
+   "id": "qua-integritas",
+   "titulo": "Como entender *qua* em «qua semel imbuti per vos fuerint homines, vitae morumque integritas»?",
+   "ref": "qua … integritas (§ 20)",
+   "contexto": "O relativo *qua* está no ablativo, concordando com *integritas*, que vem depois; o sentido é ou «a integridade de que os homens forem imbuídos» (ablativo de matéria, atraído) ou «a integridade pela qual…» (meio). Hoje no texto: «a integridade de vida e de costumes de que os homens tiverem sido uma vez imbuídos por vós».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de que os homens tiverem sido imbuídos», como está",
+     "nota": "Lê *imbuere* com ablativo da coisa (imbuir de algo), o regime usual do verbo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«pela qual os homens tiverem sido imbuídos»",
+     "nota": "Faz do relativo o meio; menos natural com *imbuere*."
+    },
+    {
+     "id": "c",
+     "texto": "Reordenar a frase sem fixar o caso",
+     "nota": "Foge da escolha, mas apaga a ambiguidade que o latim tem."
+    }
+   ]
+  },
+  {
+   "id": "pii-coetus",
+   "titulo": "Como traduzir *pii coetus* em «si pii coetus, quibus utrumque sit in primis propositum, vel provehantur… vel novi etiam instituantur»?",
+   "ref": "pii coetus (§ 15)",
+   "contexto": "O Papa pede que se promovam ou se criem *pii coetus* cujo fim é ouvir a palavra de Deus e frequentar os sacramentos: reuniões piedosas ou confrarias e associações estáveis. Hoje no texto: «as piedosas associações».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«piedosas associações», como está",
+     "nota": "Cobre grupos que se fundam e se promovem (*instituantur*), o que o verbo pede.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«piedosas reuniões»",
+     "nota": "Mais literal de *coetus*, mas «instituir reuniões» soa menos preciso."
+    },
+    {
+     "id": "c",
+     "texto": "«confrarias piedosas»",
+     "nota": "Termo técnico do tempo, porém acrescenta uma instituição determinada que o texto não nomeia."
+    }
+   ]
+  }
+ ]
+}

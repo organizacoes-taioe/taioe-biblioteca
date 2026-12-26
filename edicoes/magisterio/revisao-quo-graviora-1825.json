@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quo-graviora-1825",
+ "rotulo": "Quo graviora (Leão XII, 1825)",
+ "url": "/biblioteca/igreja-catolica/quo-graviora-1825/",
+ "escolhas": [
+  {
+   "id": "inscricao-universitaria",
+   "titulo": "«Universitaria» (§ 7): «Universitária» ou «da Universidade»?",
+   "ref": "§ 7: «ea praesertim memoranda est quae “_Universitaria_” dicitur, quod sedem et domicilium in pluribus studiorum universitatibus habeat»",
+   "contexto": "O Papa dá o nome da seita (a «Universitaria») e explica-o: tem sede nas universidades, onde mestres iniciam jovens. Hoje: «Universitária», adjetivo em itálico e aspas, como nome próprio da seita, sem artigo.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Universitária», como está",
+     "nota": "Mantém o adjetivo do original, que a explicação logo esclarece.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Universitária» com «seita» antes, ou «Sociedade Universitária»",
+     "nota": "Mais claro sozinho, mas acrescenta palavra ao original."
+    }
+   ]
+  },
+  {
+   "id": "principatus",
+   "titulo": "Sé Apostólica (§ 6, Pio VII): «principado da cátedra apostólica» ou «primado»?",
+   "ref": "§ 6: «in ea apostolicae cathedrae semper viguit principatus» (Santo Agostinho, Carta 43)",
+   "contexto": "A frase é de Agostinho; «principatus» é «primazia» no latim eclesiástico, e «principado» é o cognato. Hoje: «principado da cátedra apostólica», literal, com a nota 3 para Agostinho.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«principado da cátedra apostólica», como está",
+     "nota": "Fiel ao termo e à tradição das versões de Agostinho.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«primado da cátedra apostólica»",
+     "nota": "Mais corrente hoje; perde o termo exato."
+    }
+   ]
+  }
+ ]
+}

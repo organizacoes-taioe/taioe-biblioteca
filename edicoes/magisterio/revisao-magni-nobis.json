@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-magni-nobis",
+ "rotulo": "Magni Nobis (Leão XIII, 1889)",
+ "url": "/biblioteca/igreja-catolica/magni-nobis/",
+ "escolhas": [
+  {
+   "id": "liceu",
+   "titulo": "*Lycaeum magnum* (o título das ASS e o texto): «Grande Liceu», como o latim, ou «Universidade», o nome que a instituição tem hoje?",
+   "ref": "título e § único",
+   "contexto": "A carta aprova a Universidade Católica da América, em Washington. O latim usa três nomes para a mesma coisa: *Lycaeum magnum* (no título e duas vezes no corpo), *Universitas studiorum* e *Academia*. Hoje no site: «Grande Liceu» no título e em «o Grande Liceu, ou Universidade de estudos», e «Universidade» e «Academia» nos outros lugares.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Grande Liceu», como está",
+     "nota": "Fiel ao título do impresso e à mudança de nome dentro do texto; o leitor vê que é a mesma instituição pela explicação «ou Universidade de estudos».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Grande Universidade» (e «Universidade» no título)",
+     "nota": "Claro desde o título, mas apaga a palavra *Lycaeum* que o Papa e as ASS escolheram."
+    },
+    {
+     "id": "c",
+     "texto": "«Grande Liceu» só no título e «Universidade» no corpo",
+     "nota": "Mais leve, mas perde a equivalência que o texto estabelece."
+    }
+   ]
+  },
+  {
+   "id": "nedum",
+   "titulo": "*ne dum admittantur ii … verum et ii etiam* (§ único): «não só … mas também», ou «quanto menos … mas também»?",
+   "ref": "§ único, a meio",
+   "contexto": "*Nedum* costuma ser «quanto mais / quanto menos»; aqui o impresso o separa (*ne dum*) e o faz seguir de *verum et ii etiam*, o que pede o sentido aditivo. O Papa quer que as escolas teológicas e filosóficas recebam não só quem concluiu esses estudos, como exige o Concílio de Baltimore, mas também quem queira começá-los ou prosseguir. Hoje no texto: «sejam admitidos não só os que tiverem concluído esses estudos … mas também os que quiserem dedicar-se a começar ou a prosseguir o curso dessa ciência».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«não só … mas também», como está",
+     "nota": "Segue o par *ne dum … verum et*; é o único sentido que a frase comporta.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«muito menos os que concluíram … do que também os que quiserem começar»",
+     "nota": "É o valor clássico de *nedum*, mas deixa a frase sem lógica com *verum et*."
+    }
+   ]
+  }
+ ]
+}

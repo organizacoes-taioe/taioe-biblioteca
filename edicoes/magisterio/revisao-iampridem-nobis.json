@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-iampridem-nobis",
+ "rotulo": "Iampridem Nobis (Leão XIII, 1886)",
+ "url": "/biblioteca/igreja-catolica/iampridem-nobis/",
+ "escolhas": [
+  {
+   "id": "sectarum-asseclis",
+   "titulo": "§ 13, *sectarum asseclis*: «sequazes das seitas» ou «adeptos das sociedades secretas»?",
+   "ref": "§ 13",
+   "contexto": "O Papa diz que os governantes procuram fechar o caminho *sectarum asseclis*, que aproveitam os males públicos para maquinar novidades; *sectarum* vem em itálico no impresso. Não nomeia a sociedade. Em 1886, a «seita» designava em geral as sociedades subversivas (maçonaria, socialismo, anarquismo), como em *Humanum genus* (1884). Hoje no texto: «sequazes das _seitas_».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sequazes das _seitas_», como está",
+     "nota": "Fica no termo do Papa e mantém o itálico do impresso; o leitor da época entendia.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«adeptos das sociedades secretas»",
+     "nota": "Explicita o alvo, mas o Papa não o nomeia aqui; sai da tradução e entra na interpretação."
+    }
+   ]
+  },
+  {
+   "id": "operariorum-caussa",
+   "titulo": "§ 13, *operariorum caussa*: «a questão operária» ou «a causa dos operários»?",
+   "ref": "§ 13",
+   "contexto": "O Papa enumera as sementes de perturbação na sociedade, entre as quais *se effert operariorum caussa, quae rei publicae moderatorum sollicitos habet animos*. Em 1886 a «questão operária» já era o nome corrente do problema social (a *Rerum novarum* é de 1891, e esta carta é anterior a ela). *Caussa* é a mesma palavra que o texto traduz por «causa» em *caussa Ecclesiae*. Hoje no texto: «a questão operária».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a questão operária», como está",
+     "nota": "É o sentido do contexto (o que inquieta os governantes é o problema, não a defesa dos operários) e o nome da época.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a causa dos operários»",
+     "nota": "Literal e coerente com «causa católica», mas sugere uma bandeira defendida, e não o problema que preocupa os governantes."
+    }
+   ]
+  }
+ ]
+}

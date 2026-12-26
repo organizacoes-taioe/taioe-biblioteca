@@ -749,6 +749,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-paterna
 | *Sancta Dei civitas* (as obras missionárias) | Leão XIII | 1880 | latim | ~1,7 mil | pronto (ASS 13) |
 | *Insignes Deo* (o milênio da Hungria) | Leão XIII | 1896 | latim | ~2,5 mil | pronto (ASS 28) |
 
+## Pedidos de 2026-12-26 (contínuo, L22)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-constanti-hungarorum`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L22/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Constanti Hungarorum* (aos bispos da Hungria) | Leão XIII | 1893 | latim | ~2,5 mil | pronto (ASS 26) |
+| *Iampridem nobis* (aos bispos da Prússia) | Leão XIII | 1886 | latim | ~2,7 mil | pronto (ASS 18) |
+| *Quod anniversarius* (o jubileu sacerdotal e o dia pelos defuntos) | Leão XIII | 1888 | latim | ~0,8 mil | pronto (ASS 20) |
+| *Magni nobis* (a Universidade Católica de Washington) | Leão XIII | 1889 | latim | ~0,8 mil | pronto (ASS 21) |
+| *Etsi cunctas* (Irlanda, 1888) | Leão XIII | 1888 | — | — | adiado (só o italiano do vatican.va) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

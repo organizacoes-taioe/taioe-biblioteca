@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quod-anniversarius",
+ "rotulo": "Quod anniversarius (Leão XIII, 1888)",
+ "url": "/biblioteca/igreja-catolica/quod-anniversarius/",
+ "escolhas": [
+  {
+   "id": "imperium",
+   "titulo": "*cuius omnino imperium* (§ 1): manter o impresso, sem verbo, ou supri-lo com *est*?",
+   "ref": "§ 1",
+   "contexto": "No fac-símile das ASS a oração «cuius omnino imperium et in hominum mentes et voluntates et corda, quique eventus rerum … dirigit et moderatur» não tem verbo para *imperium* (falta um *est* ou *pertinet*). Não há outra edição latina para conferir. Hoje no texto: o impresso intacto, e a tradução liga as orações: «cujo império se estende por inteiro às mentes, às vontades e aos corações dos homens, e que dirige e modera o curso dos acontecimentos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter o impresso e ligar as orações na tradução, como está",
+     "nota": "Não se corrige o que o impresso diz sem outra edição; o anacoluto é de estilo e o sentido sai igual.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Emendar o latim para *cuius omnino est imperium*",
+     "nota": "Dá verbo à oração, mas é conjectura nossa, sem apoio em edição."
+    }
+   ]
+  },
+  {
+   "id": "sacro",
+   "titulo": "*in solemni Sacro Canonizationis mox celebratae* (§ 3): «no solene rito sagrado da canonização», ou «no solene sacrifício (a missa) da canonização»?",
+   "ref": "§ 3",
+   "contexto": "*Sacrum*, neutro, pode ser «rito sagrado» (a cerimônia inteira) ou, como é comum no latim eclesiástico, o próprio «sacrifício» da missa em que o Papa canoniza. O Papa diz que, nele, suplicou com gemidos a Cristo pela reunião dos povos num só redil. Hoje no texto: «no solene rito sagrado da canonização há pouco celebrada».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«rito sagrado da canonização», como está",
+     "nota": "Cobre a cerimônia toda e não decide mais do que o latim diz.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sacrifício solene da canonização» (a missa)",
+     "nota": "Mais preciso se o Papa pensa na missa; mas o latim não diz *sacrificium* nem *missa*."
+    }
+   ]
+  }
+ ]
+}

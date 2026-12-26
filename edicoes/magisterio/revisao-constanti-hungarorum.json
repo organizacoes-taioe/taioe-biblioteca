@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-constanti-hungarorum",
+ "rotulo": "Constanti Hungarorum (Leão XIII, 1893)",
+ "url": "/biblioteca/igreja-catolica/constanti-hungarorum/",
+ "escolhas": [
+  {
+   "id": "fides",
+   "titulo": "*Implorate fidem sancti Stephani* (§ 22): «implorai a proteção de santo Estêvão», ou a tradução mais literal, «implorai a fé de santo Estêvão»?",
+   "ref": "§ 22",
+   "contexto": "Na última exortação, o Papa pede aos bispos que invoquem a Virgem e *fidem sancti Stephani Apostoli vestri*, para que do céu ele olhe a Hungria. *Fides* é aqui o amparo que se espera de quem merece confiança (*fidem implorare*, «invocar a proteção»); «fé» soaria como a virtude, que não é o caso. Hoje no site: «implorai a proteção de santo Estêvão».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«implorai a proteção de santo Estêvão», como está",
+     "nota": "Dá o sentido da expressão latina (invocar o amparo fiel do santo) em português corrente.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«implorai a fé de santo Estêvão»",
+     "nota": "Literal, mas em português «fé» sugere a virtude, e a frase fica obscura."
+    }
+   ]
+  },
+  {
+   "id": "clero",
+   "titulo": "*Cleri utriusque disciplinam* (§ 19): «a disciplina de um e de outro clero», como o latim, ou «do clero secular e do regular», o que o Papa quer dizer?",
+   "ref": "§ 19",
+   "contexto": "O Papa fala dos assuntos que os bispos devem tratar em conferências periódicas: a defesa da religião, o incremento das instituições católicas e «a disciplina de ambos os cleros». O latim não diz «secular» nem «regular»; é o que a expressão costuma designar, mas pode ser outra divisão (por exemplo, o clero latino e o greco-católico, também presente na Hungria). Hoje no site: «à disciplina de um e de outro clero».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de um e de outro clero», como está",
+     "nota": "Fiel ao latim e sem afirmar o que o texto não diz.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«do clero secular e do regular»",
+     "nota": "Mais claro, mas é leitura nossa: o latim não diz quais são os dois cleros."
+    }
+   ]
+  }
+ ]
+}

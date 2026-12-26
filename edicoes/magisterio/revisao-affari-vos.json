@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-affari-vos",
+ "rotulo": "Affari vos (Leão XIII, 1897)",
+ "url": "/biblioteca/igreja-catolica/affari-vos/",
+ "escolhas": [
+  {
+   "id": "estados-federados",
+   "titulo": "*Foederatae civitates Canadenses* e *foederatis civitatibus ... praesunt*: «Estados federados do Canadá», palavra por palavra, ou «Canadá» e «o governo federal»?",
+   "ref": "Título («aos Ordinários dos Estados federados do Canadá») e § 8 («Os que presidem com poder os Estados federados e a Província»)",
+   "contexto": "No endereço, o Papa escreve aos Ordinários das *foederatae civitates Canadenses*; no § 8, distingue os que governam *foederatis civitatibus* dos que governam a *Provincia* (Manitoba). O Canadá era então uma confederação de províncias, não de «Estados» no sentido americano, e o latim usa o plural. Hoje no texto: «Estados federados do Canadá» e «os Estados federados e a Província», na letra do latim; o inglês do site diz «Federal Government» e «Province».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Estados federados», como está",
+     "nota": "Fiel às palavras do Papa, que fala no plural; a nota nas notas do tradutor explica a que corresponde.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Canadá» no título e «o governo federal» no § 8",
+     "nota": "Diz o que o Papa tem em mente e é claro para o leitor, mas troca a palavra do latim por uma interpretação."
+    }
+   ]
+  },
+  {
+   "id": "liceu",
+   "titulo": "*Lyceum Quebecense*: «Liceu de Quebec», como diz o latim, ou «Universidade Laval»?",
+   "ref": "§ 3",
+   "contexto": "Entre as casas de ensino fundadas sob a guarda da Igreja, o Papa cita o *magnum Lyceum Quebecense*, «enriquecido e engrandecido com todo o direito legítimo segundo o costume das leis pontifícias». É a Universidade Laval, de Quebec (o inglês do site diz «University of Quebec»), a que Leão XIII concedera o título de universidade pontifícia. Hoje no texto: «o grande Liceu de Quebec».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o grande Liceu de Quebec», como está",
+     "nota": "É a palavra do Papa; o leitor, porém, pode estranhar «liceu» para uma universidade.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a grande Universidade de Quebec» (ou «Laval»)",
+     "nota": "Identifica a instituição, mas põe no texto um nome que o Papa não escreveu."
+    }
+   ]
+  }
+ ]
+}

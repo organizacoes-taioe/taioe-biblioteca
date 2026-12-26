@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-insignes-deo",
+ "rotulo": "Insignes Deo (Leão XIII, 1896)",
+ "url": "/biblioteca/igreja-catolica/insignes-deo/",
+ "escolhas": [
+  {
+   "id": "hunyadi-opibus",
+   "titulo": "A frase de Hunyadi (*nisi stetisset fide, opibus, reor, non fuisset statura*): «pelos recursos» liga-se ao segundo verbo, ou «fé» e «recursos» são os dois apoios da pátria?",
+   "ref": "§ 11",
+   "contexto": "O Papa cita a frase do regente João Hunyadi, do século XV. Em latim, «fide» e «opibus» vêm lado a lado, separados por vírgula, e «reor» (penso eu) vem depois. Dá-se à frase o sentido de que a pátria subsistiu pela fé, e não teria subsistido pelos recursos materiais; a outra leitura faz da fé e dos recursos os dois apoios, sem o contraste. Hoje no texto: «Esta pátria, se não se tivesse mantido pela fé, não se haveria, penso eu, de manter pelos recursos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«se não se tivesse mantido pela fé, não se haveria, penso eu, de manter pelos recursos», como está",
+     "nota": "Segue a construção latina («fide» no 1º verbo, «opibus» no 2º) e o contexto, em que o Papa exalta a fé como o que sustentou a Hungria.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«se não se tivesse mantido pela fé e pelos recursos, não se haveria, penso eu, de manter»",
+     "nota": "Lê «fide, opibus» como par; mais leve em português, mas apaga o contraste e dá aos recursos um papel que a frase não afirma."
+    }
+   ]
+  },
+  {
+   "id": "sede-comitiorum",
+   "titulo": "*Sedem Comitiorum* (o edifício que seria dedicado): «Sede da Dieta», «Parlamento» ou «Sede dos Comícios»?",
+   "ref": "§ 17",
+   "contexto": "O Papa fala de levar o diadema de Santo Estêvão em procissão, em dia certo, pela capital, «ad Sedem Comitiorum dedicandam», isto é, para a inauguração do novo edifício das assembleias do reino (o Parlamento de Budapeste). Os *comitia* eram a assembleia dos estamentos, a Dieta húngara. A palavra está em itálico no impresso. Hoje no texto: «Sede da Dieta», em itálico.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Sede da Dieta», em itálico, como está",
+     "nota": "Conserva o termo histórico da assembleia húngara e o itálico do original, sem dar nome moderno ao que o Papa não nomeia.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o edifício do Parlamento»",
+     "nota": "Imediato para o leitor de hoje, mas diz o que o latim não diz («Parlamento») e perde o itálico."
+    },
+    {
+     "id": "c",
+     "texto": "«Sede dos Comícios», palavra por palavra",
+     "nota": "O mais literal, mas «comícios» em português sugere reunião política de rua."
+    }
+   ]
+  }
+ ]
+}

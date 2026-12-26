@@ -737,6 +737,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-ad-extr
 | *Singulari quadam* (os sindicatos na Alemanha) | Pio X | 1912 | latim | ~1,6 mil | pronto (AAS 4) |
 | *Inter graves* (aos bispos do Peru) | Leão XIII | 1894 | latim | ~1,7 mil | pronto (ASS 26) |
 
+## Pedidos de 2026-12-26 (contínuo, L21)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-paterna-caritas`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L21/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Paterna caritas* (aos armênios católicos: a união com Roma) | Leão XIII | 1888 | latim | ~1,7 mil | pronto (ASS 21) |
+| *Affari vos* (as escolas de Manitoba) | Leão XIII | 1897 | latim | ~1,8 mil | pronto (ASS 30) |
+| *Maximam gravissimamque* (as associações diocesanas na França) | Pio XI | 1924 | latim | ~2 mil | pronto (AAS 16) |
+| *Sancta Dei civitas* (as obras missionárias) | Leão XIII | 1880 | latim | ~1,7 mil | pronto (ASS 13) |
+| *Insignes Deo* (o milênio da Hungria) | Leão XIII | 1896 | latim | ~2,5 mil | pronto (ASS 28) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

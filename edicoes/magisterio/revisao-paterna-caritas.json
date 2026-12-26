@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-paterna-caritas",
+ "rotulo": "Paterna caritas (Leão XIII, 1888)",
+ "url": "/biblioteca/igreja-catolica/paterna-caritas/",
+ "escolhas": [
+  {
+   "id": "deprecator",
+   "titulo": "*Deprecator* (§ 5): emendar o *Deprecatur* do site, para «seja invocado como intercessor o mártir Gregório», ou deixar o verbo como o site o dá?",
+   "ref": "§ 5",
+   "contexto": "O site traz «Deprecatur cum ea adhibeatur martyr illustris Gregorius Illuminator, ut opus … perficiat solidetque»; as Acta (imagem da p. 72) trazem *Deprecator*, predicativo de *martyr*, o que dá o sentido «seja invocado com ela, como intercessor, o ilustre mártir» e deixa «perficiat» com o mártir por sujeito. Com *Deprecatur*, o período fica com dois verbos finitos sem ligação e «adhibeatur» sem sentido claro. Hoje no texto: «Seja invocado com ela, como intercessor, o ilustre mártir Gregório Iluminador».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "*Deprecator*, como nas Acta (imagem)",
+     "nota": "É o que está impresso, e é a única leitura que dá construção ao período; a emenda está registrada nas notas do tradutor.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "*Deprecatur*, como no site",
+     "nota": "Segue o vatican.va, mas é erro de reconhecimento de texto e deixa a frase sem construção."
+    }
+   ]
+  },
+  {
+   "id": "principe-otomano",
+   "titulo": "O soberano otomano: «o supremo Príncipe do Império Otomano», como diz o latim, ou «o Sultão»?",
+   "ref": "§ 1",
+   "contexto": "O Papa pede aos armênios a observância e a submissão ao *supremum Othomanici imperii Principem*, de cuja equidade e boa vontade para com a Santa Sé diz ter provas. O latim evita a palavra «Sultão». Hoje no texto: «o supremo Príncipe do Império Otomano».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o supremo Príncipe do Império Otomano», como está",
+     "nota": "Segue o latim palavra por palavra; «Príncipe» é o termo com que Leão XIII e os documentos da época designam o governante supremo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o Sultão do Império Otomano»",
+     "nota": "É o nome que o leitor reconhece logo, mas o Papa não o usou."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-sancta-dei-civitas",
+ "rotulo": "Sancta Dei civitas (Leão XIII, 1880)",
+ "url": "/biblioteca/igreja-catolica/sancta-dei-civitas/",
+ "escolhas": [
+  {
+   "id": "adiutor-dei",
+   "titulo": "§ 12, *adiutor fit Dei*: «cooperador de Deus» ou «auxiliar de Deus»?",
+   "ref": "§ 12",
+   "contexto": "Na conclusão o Papa diz que quem ajuda as missões com a esmola e a oração, «o que os santos Padres disseram ser o mais divino de todos os divinos, torna-se *adiutor Dei* na salvação dos próximos». É eco de 1Cor 3,9 (*Dei sumus adiutores*) e da sentença dos Padres de que cooperar com Deus na salvação das almas é o mais divino dos ofícios. Hoje no texto: «cooperador de Deus».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«cooperador de Deus», como está",
+     "nota": "É a palavra que o português usa para 1Cor 3,9 e para essa sentença patrística; diz que o homem colabora, sem pôr Deus como quem precisa de ajuda.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«auxiliar de Deus»",
+     "nota": "Mais perto do latim *adiutor*, mas soa como se Deus carecesse de socorro."
+    },
+    {
+     "id": "c",
+     "texto": "«colaborador de Deus»",
+     "nota": "Equivale a «cooperador», mas é mais corrente e menos litúrgico."
+    }
+   ]
+  },
+  {
+   "id": "barbarae-gentes",
+   "titulo": "§ 6, *barbaras gentes*: «nações bárbaras» ou «povos pagãos»?",
+   "ref": "§ 6",
+   "contexto": "Leão XIII diz que as tempestades contra a Igreja prejudicaram também as obras «instituídas para cultivar as *barbaras gentes*» (as missões); no § 10 fala de quem passa do «cultivo agreste e costumes selvagens» à humanidade da vida civil. *Barbarus* é o termo de época para os povos de fora da civilização cristã e greco-romana, sem o tom ofensivo que «bárbaro» tem hoje. Decide se a tradução guarda a palavra do Papa ou o seu sentido. Hoje no texto: «nações bárbaras».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«nações bárbaras», como está",
+     "nota": "Fiel ao latim e ao vocabulário do século XIX; o contexto (missões, «civil humanidade») mostra o sentido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«povos pagãos»",
+     "nota": "Evita o peso moderno de «bárbaro», mas troca a palavra do Papa por outra, que o latim tem em outros lugares (*gentes*, sem adjetivo)."
+    },
+    {
+     "id": "c",
+     "texto": "«nações bárbaras», com nota do tradutor",
+     "nota": "Mantém a palavra e avisa o leitor do sentido de época."
+    }
+   ]
+  }
+ ]
+}

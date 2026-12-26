@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-tribus-circiter",
+ "rotulo": "Tribus Circiter (São Pio X, 1906)",
+ "url": "/biblioteca/igreja-catolica/tribus-circiter/",
+ "escolhas": [
+  {
+   "id": "ludificatio",
+   "titulo": "*Ludificationes* (§§ 6, 11, 12): «ilusões» ou «embustes»?",
+   "ref": "§§ 6, 11 e 12",
+   "contexto": "O Papa usa três vezes a palavra *ludificatio*: os sacerdotes devem deixar as *praeteritas ludificationes* (§ 6); os fiéis não devem ser enganados pelas *ludificationibus* da mulher e de Kowalski (§ 11); os fiéis estão *ignoscenda ludificatione decepti*, enganados por uma *ludificatio* que se lhes deve perdoar (§ 12). A palavra quer dizer logro, burla: no § 11 é o engano que a mulher e o padre armam; no § 12 é o engano de que os fiéis são vítimas. Hoje no texto: «ilusões».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ilusões», como está",
+     "nota": "Serve nos três lugares, tanto do engano que se sofre quanto do que se arma, e soa natural em português.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«embustes» (§ 11) e «logro» (§ 12)",
+     "nota": "Mais forte e mais perto de *ludificatio* onde o Papa acusa a mulher; mas varia a palavra que o latim repete."
+    }
+   ]
+  },
+  {
+   "id": "praepositus",
+   "titulo": "§ 5, *Praepositum suum*: «Superior» ou «Prepósito»?",
+   "ref": "§ 5",
+   "contexto": "Os dois padres que vêm a Roma são Próchniewski e Kowalski, «a quem todos os membros reconhecem como seu *Praepositus*», por delegação da mulher. A associação se dizia quase monástica (*pseudomonasticam*) e *Praepositus* é o título do chefe de uma comunidade; em português, «prepósito» é o termo próprio, mas raro. Hoje no texto: «Superior».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Superior», como está",
+     "nota": "Claro para o leitor e fiel ao cargo; perde o título latino de chefe de uma comunidade religiosa.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Prepósito»",
+     "nota": "É a palavra exata do cargo, mas pouca gente a conhece fora do vocabulário monástico."
+    }
+   ]
+  }
+ ]
+}

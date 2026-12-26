@@ -725,6 +725,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quam-ae
 | *Vi è ben noto* (aos bispos da Itália) | Leão XIII | 1887 | italiano | ~1,4 mil | pronto (ASS 20) |
 | *Catholicae Ecclesiae* (a escravidão na África) | Leão XIII | 1890 | latim | ~1,3 mil | pronto (ASS 23) |
 
+## Pedidos de 2026-12-26 (contínuo, L20)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-ad-extremas-orientis`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L20/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Ad extremas Orientis* (o clero nativo nas Índias) | Leão XIII | 1893 | latim | ~1,6 mil | pronto (ASS 25) |
+| *Tribus circiter* (os mariavitas na Polônia) | Pio X | 1906 | latim | ~1,6 mil | pronto (ASS 39) |
+| *In ipso* (aos bispos da Áustria) | Leão XIII | 1891 | latim | ~1,5 mil | pronto (ASS 23) |
+| *Singulari quadam* (os sindicatos na Alemanha) | Pio X | 1912 | latim | ~1,6 mil | pronto (AAS 4) |
+| *Inter graves* (aos bispos do Peru) | Leão XIII | 1894 | latim | ~1,7 mil | pronto (ASS 26) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

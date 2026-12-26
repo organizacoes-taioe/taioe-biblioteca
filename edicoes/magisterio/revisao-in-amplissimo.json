@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-in-amplissimo",
+ "rotulo": "In amplissimo (Leão XIII, 1902)",
+ "url": "/biblioteca/igreja-catolica/in-amplissimo/",
+ "escolhas": [
+  {
+   "id": "par-fuerat",
+   "titulo": "*Quae omnino par fuerat*: a docilidade «inteiramente de esperar» ou «inteiramente devida»?",
+   "ref": "§ 3: «aquela docilidade de espírito e aquela presteza de ânimo que eram inteiramente de esperar»",
+   "contexto": "*Par* é «igual, proporcionado, conveniente»: o Papa achou nos fiéis a docilidade que *era a justa*, a que convinha. O português pode dizer isso de dois modos, um que olha a expectativa dele, outro a medida da coisa. Hoje no texto: «inteiramente de esperar».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«que eram inteiramente de esperar», como está",
+     "nota": "Natural em português e fiel ao tom de louvor sem exagero.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«que convinha por inteiro»",
+     "nota": "Mais perto de *par*, mas soa a norma, e não a constatação de um fato."
+    }
+   ]
+  },
+  {
+   "id": "reviravolta",
+   "titulo": "*Conversio atque inclinatio* das outras nações católicas: «reviravolta e decadência»?",
+   "ref": "§ 3: «enquanto a reviravolta e a decadência de quase todas as outras nações, que durante longo curso de séculos praticam os ritos católicos, lançam a tristeza»",
+   "contexto": "*Conversio* pode ser «mudança», «reviravolta» ou «conversão» (de rumo); *inclinatio*, «declínio» ou «inclinação». Aqui o Papa lamenta o que se passa com as velhas nações católicas, em contraste com a juventude das igrejas americanas. Hoje no texto: «a reviravolta e a decadência».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a reviravolta e a decadência», como está",
+     "nota": "Dá o sentido de mudança para pior e de declínio, o que pede o contraste com o *florenti iuventa* seguinte.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a mudança e a inclinação»",
+     "nota": "Mais literal, mas «inclinação» soa a «tendência» em português e perde a nota de queda."
+    }
+   ]
+  }
+ ]
+}

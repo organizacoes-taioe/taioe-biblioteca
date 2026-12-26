@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-quod-votis",
+ "rotulo": "Quod votis (Leão XIII, 1902)",
+ "url": "/biblioteca/igreja-catolica/quod-votis/",
+ "escolhas": [
+  {
+   "id": "lyceum",
+   "titulo": "*Lyceum* (o «magnum illud Lyceum», a futura universidade católica): «grande Liceu», «grande Instituto» ou «grande Universidade»?",
+   "ref": "§ 1: «ad magnum illud Lyceum constituendum» e «ad hoc tale Lyceum pertinere»",
+   "contexto": "O Papa chama a mesma instituição de *catholica Studiorum Universitas*, *magnum Lyceum* e *Universitas*. Em português do Brasil «liceu» é escola de nível médio; mas a *Longinqua* (também de Leão XIII) já traduziu *Lyceum magnum Washingtoniense* por «grande Liceu», para guardar as duas palavras do latim. Hoje no texto: «Universidade católica de estudos» e «grande Liceu».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«grande Liceu» para *Lyceum*, «Universidade» para *Universitas*, como está",
+     "nota": "Guarda as duas palavras do Papa e concorda com a *Longinqua*; o contexto (estudos superiores) mostra o nível.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«grande Instituto» (ou «grande Ateneu») para *Lyceum*",
+     "nota": "Evita a ideia de escola média, mas troca a palavra do Papa e destoa da *Longinqua*."
+    },
+    {
+     "id": "c",
+     "texto": "«Universidade» para as duas",
+     "nota": "Claro para o leitor, mas apaga o jogo das duas palavras."
+    }
+   ]
+  },
+  {
+   "id": "ad-canones",
+   "titulo": "*Scholarum catholici nominis ad Sacros Canones constituendarum*: «escolas de nome católico, segundo os Sagrados Cânones» ou «escolas de nome católico, a constituir segundo os cânones»?",
+   "ref": "§ 1, o poder da Congregação dos Estudos",
+   "contexto": "A Congregação deve expor o estado do projeto e usar o poder, que lhe foi confiado, de constituir escolas que levem o nome de católicas segundo os Sagrados Cânones. *Ad Sacros Canones* liga-se a *constituendarum*: ou diz como se erigem (canonicamente), ou diz de que modo o poder é exercido. Hoje no texto: «constituir, segundo os Sagrados Cânones, escolas de nome católico».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«usar o poder … de constituir, segundo os Sagrados Cânones, escolas de nome católico», como está",
+     "nota": "Liga os cânones ao ato de constituir (erigir canonicamente), que é o sentido mais natural do gerundivo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«escolas de nome católico a constituir de acordo com os Sagrados Cânones», com os cânones como regra da escola",
+     "nota": "Dá o mesmo resultado prático, mas desloca a regra do ato de erigir para a escola."
+    }
+   ]
+  }
+ ]
+}

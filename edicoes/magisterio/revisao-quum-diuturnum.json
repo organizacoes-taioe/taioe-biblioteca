@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-quum-diuturnum",
+ "rotulo": "Quum diuturnum (Leão XIII, 1898)",
+ "url": "/biblioteca/igreja-catolica/quum-diuturnum/",
+ "escolhas": [
+  {
+   "id": "nome-latino",
+   "titulo": "*Latini nominis*: «o nome latino», «os povos latinos» ou «o mundo latino»?",
+   "ref": "§ 2: «os interesses comuns do nome latino, que ocupa mais da metade do Novo Mundo»",
+   "contexto": "O Papa diz *communibus rationibus latini nominis, novum orbem plus dimidia parte obtinentis*: o «nome latino» é a América de língua e cultura latinas, mas o texto não diz «povos». Hoje no texto: «do nome latino», literal, como em outras cartas da época.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«do nome latino», como está",
+     "nota": "Fiel à expressão do original e à de outros textos de Leão XIII; o leitor entende pelo contexto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«dos povos latinos»",
+     "nota": "Mais claro, mas troca *nomen* por *gentes*, e o original usa *gentes* para outra coisa (§ 1 e § 2)."
+    }
+   ]
+  },
+  {
+   "id": "estirpe",
+   "titulo": "*Idem aut certe cognatum genus*: «estirpe», «raça» ou «origem»?",
+   "ref": "§ 2: «os povos a que uma mesma estirpe, ou ao menos uma estirpe aparentada, mantém unidos»",
+   "contexto": "*Genus* pode ser «estirpe», «raça» ou «origem». O Papa fala da comunidade de origem dos povos ibéricos e dos que deles descendem. Hoje no texto: «estirpe», que não carrega o sentido biológico moderno de «raça».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«estirpe», como está",
+     "nota": "Neutro e do registro do texto; guarda a ideia de ascendência comum.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«raça»",
+     "nota": "É o uso corrente da época, mas pesa hoje de outro modo."
+    },
+    {
+     "id": "c",
+     "texto": "«origem»",
+     "nota": "Mais leve, mas perde a ideia de família de povos (*cognatum*)."
+    }
+   ]
+  }
+ ]
+}

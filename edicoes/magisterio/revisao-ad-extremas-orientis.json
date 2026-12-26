@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ad-extremas-orientis",
+ "rotulo": "Ad Extremas Orientis (Leão XIII, 1893)",
+ "url": "/biblioteca/igreja-catolica/ad-extremas-orientis/",
+ "escolhas": [
+  {
+   "id": "indi",
+   "titulo": "*Indi*, *Indiae* (§§ 1 a 10): «indianos» e «Índias», ou «índios»?",
+   "ref": "§§ 1 a 10",
+   "contexto": "A carta fala dos *Indi* e das *Indiae* (*Indiae Orientales*): a Índia propriamente dita, mas também o Ceilão (Colombo), de onde sai a lista das oito províncias eclesiásticas (Goa, Agra, Bombaim, Verapoly, Calcutá, Madras, Pondicherry, Colombo). O latim usa o mesmo plural para a região e para o seu povo. Hoje no texto: «as Índias», «as Índias Orientais», «indianos»; «Índia» no singular só onde o latim diz *India* (§ 4, «nascidos na Índia»).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«indianos» e «Índias (Orientais)», como está",
+     "nota": "Distingue do «índio» americano e guarda o plural do latim, que cobre a Índia, o Ceilão e as regiões vizinhas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«hindus» / «Índia» sempre no singular",
+     "nota": "Soa mais atual, mas «hindus» é religião (a carta fala de cristãos indianos) e o singular restringe o que o Papa abrange."
+    }
+   ]
+  },
+  {
+   "id": "clerus",
+   "titulo": "*Clerus indigena*, *indigenae* (§§ 4 a 7): «clero nativo» ou «clero indígena»?",
+   "ref": "§§ 4 a 7",
+   "contexto": "O tema da carta é o *Clerus indigena*, o clero formado entre os naturais da terra. Em português de hoje «indígena» evoca os povos originários (no Brasil, os índios), e a carta fala de indianos, chineses, japoneses, etíopes; «nativo» é mais neutro, mas «clero nativo» é um uso menos corrente nos documentos da Igreja, que diziam «clero indígena». Hoje no texto: «Clero nativo», «sacerdotes nativos», «entre os nativos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«clero nativo», como está",
+     "nota": "Evita a confusão com os índios da América e dá o sentido do latim (os nascidos na terra).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«clero indígena»",
+     "nota": "É a expressão tradicional dos documentos e das missões, mas hoje soa a outra coisa e, aplicada à Índia, estranha."
+    }
+   ]
+  }
+ ]
+}

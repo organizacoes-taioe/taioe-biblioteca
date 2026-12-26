@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-in-ipso",
+ "rotulo": "In ipso (Leão XIII, 1891)",
+ "url": "/biblioteca/igreja-catolica/in-ipso/",
+ "escolhas": [
+  {
+   "id": "tollant",
+   "titulo": "§ 1: *comitesque improbitas et seditio spiritus tollant*: como entender *spiritus tollant*?",
+   "ref": "§ 1",
+   "contexto": "O Papa lamenta que «se alastre a perversidade das opiniões, e que, suas companheiras, a *improbitas* e a *seditio* *spiritus tollant*». *Spiritus tollere* é expressão latina de «ganhar ânimo, tornar-se arrogante»; a outra leitura toma *seditio spiritus* como «espírito de sedição». Na tradução está «ergam a cabeça».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a maldade e a sedição ergam a cabeça», como está",
+     "nota": "Segue a locução *spiritus tollere* (insolentar-se); *improbitas* e *seditio* são os dois sujeitos do verbo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a maldade e o espírito de sedição se levantem»",
+     "nota": "Lê *spiritus* como complemento de *seditio*; deixa *tollant* sem objeto e achata a imagem."
+    },
+    {
+     "id": "c",
+     "texto": "«a maldade e a sedição tomem ousadia»",
+     "nota": "Dá o sentido da locução com palavras mais literais, mas perde a imagem do levantar-se."
+    }
+   ]
+  },
+  {
+   "id": "suffragiis",
+   "titulo": "§ 9: *Episcoporum sollicitudini et suffragiis*: «solicitude e apoio» ou «solicitude e votos» dos Bispos?",
+   "ref": "§ 9",
+   "contexto": "A causa dos operários «se dá a defender à solicitude e aos *suffragiis* dos Bispos». *Suffragium* é o voto, mas também o apoio, o parecer favorável; e o contexto são as reuniões anuais em que os Bispos deliberam (§ 10). Na tradução está «apoio».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«solicitude e apoio», como está",
+     "nota": "Claro em português, e cabe no sentido geral de *suffragium* (favor, apoio) sem prejulgar a votação.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«solicitude e votos»",
+     "nota": "Mais literal e liga-se às deliberações dos congressos, mas «votos» soa a eleição e pode ser lido como «desejos» (palavra que o Papa usa no § 10: *votis*)."
+    },
+    {
+     "id": "c",
+     "texto": "«solicitude e sufrágios»",
+     "nota": "Decalque; em português «sufrágio» lembra primeiro as orações pelos mortos e as eleições."
+    }
+   ]
+  }
+ ]
+}

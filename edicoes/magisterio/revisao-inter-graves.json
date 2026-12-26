@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-inter-graves",
+ "rotulo": "Inter graves (Leão XIII, 1894)",
+ "url": "/biblioteca/igreja-catolica/inter-graves/",
+ "escolhas": [
+  {
+   "id": "derelictis",
+   "titulo": "§ 6, *derelictis fratribus*: quem são os «irmãos» deixados?",
+   "ref": "§ 6",
+   "contexto": "Os missionários, *nec carni et sanguini acquiescentes derelictis fratribus omnia fiant, ut eos Christo lucrifaciant*. O particípio pode se referir aos missionários que deixam os seus (família, pátria), ou aos índios que ficaram abandonados e que se querem ganhar para Cristo (*eos*). Na tradução está «deixados os irmãos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«deixados os irmãos», como está",
+     "nota": "Mantém a ambiguidade do latim: o ablativo absoluto não diz quem deixou nem quem foi deixado.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«deixando os seus irmãos» (os missionários deixam a família)",
+     "nota": "Combina com «carne e sangue» (laços de sangue), mas fixa um sujeito que o latim não dá."
+    },
+    {
+     "id": "c",
+     "texto": "«os irmãos abandonados» (os índios)",
+     "nota": "Combina com *eos Christo lucrifaciant*, mas a imagem de «carne e sangue» fica solta."
+    }
+   ]
+  },
+  {
+   "id": "iustitiam",
+   "titulo": "§ 7, *ad iustitiam aperte profitendam*: «em vista da justiça» ou ligado a «professar»?",
+   "ref": "§ 7",
+   "contexto": "Os leitores despertados abraçarão *fidemque, quam corde colunt ad iustitiam aperte profitendam, strenue tuendam*. A construção ecoa Rm 10, 10 (*corde creditur ad iustitiam*). Na tradução está «a fé que cultivam de coração, para a professar abertamente e a defender com denodo, em vista da justiça».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«…de coração, para a professar abertamente e a defender com denodo, em vista da justiça», como está",
+     "nota": "Guarda o eco de Rm 10, 10 e deixa a justiça como fim da fé cultivada.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«…a fé que cultivam de coração para a justiça, e a professar abertamente e defender com denodo»",
+     "nota": "Segue a ordem do latim e de Rm 10, 10, mas deixa o gerundivo *profitendam* dependente de «para»."
+    },
+    {
+     "id": "c",
+     "texto": "«…a fé que cultivam de coração, a fim de professar abertamente a justiça e defendê-la com denodo»",
+     "nota": "Lê *iustitiam* como objeto de *profitendam*; claro, mas muda o objeto da profissão (a fé passa a ser a justiça)."
+    }
+   ]
+  }
+ ]
+}

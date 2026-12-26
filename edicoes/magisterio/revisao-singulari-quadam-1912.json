@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-singulari-quadam-1912",
+ "rotulo": "Singulari quadam (Pio X, 1912)",
+ "url": "/biblioteca/igreja-catolica/singulari-quadam-1912/",
+ "escolhas": [
+  {
+   "id": "tolerancia-enquanto",
+   "titulo": "A tolerância dos Sindicatos mistos vale «enquanto não deixar de ser oportuna ou justa» ou «enquanto for oportuna e justa»?",
+   "ref": "parágrafo «Nos igitur mere catholicas»: «quoad ex novis rerum adiunctis non desinat huiusmodi tolerantia aut opportuna esse aut iusta»",
+   "contexto": "O Papa concede que os católicos alemães participem dos Sindicatos mistos «enquanto, por novas circunstâncias, a tolerância não deixar de ser oportuna ou justa» (_aut … aut_ depois de _non desinat_). O latim admite as duas leituras: a tolerância acaba quando deixar de ser uma das duas coisas (basta faltar uma), ou só quando deixar de ser as duas. Em português «não deixar de ser oportuna ou justa» guarda a ambiguidade do latim. Hoje no texto: a forma literal, com o «ou».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«enquanto … não deixar de ser oportuna ou justa», literal, como está",
+     "nota": "Guarda a letra e a ambiguidade do latim; a decisão sobre o alcance fica com quem lê.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«enquanto … continuar a ser oportuna e justa»",
+     "nota": "Lê o texto no sentido mais restritivo (basta faltar uma das condições para cessar), mas escolhe por conta própria uma das leituras possíveis."
+    }
+   ]
+  },
+  {
+   "id": "potestas-sacra",
+   "titulo": "«Potestas sacra»: «poder sagrado» ou «autoridade eclesiástica»?",
+   "ref": "parágrafo «Praeterea, Syndicatus iidem»: «quae cum doctrinis mandatisque Ecclesiae legitimaeve potestatis sacrae non conveniat»; também § 8: «ubi … potestati sacrae visum est»",
+   "contexto": "O Papa fala da _potestas sacra_ legítima, ao lado da Igreja, e no § 8 diz que ela permitiu os Sindicatos mistos onde as circunstâncias o pediam. O sentido é a autoridade da Igreja (aqui, os bispos). Hoje no texto: «poder sagrado», a forma literal, como nas outras traduções do Magistério.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«poder sagrado», como está",
+     "nota": "Guarda o termo do latim; o leitor entende pelo contexto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«autoridade eclesiástica»",
+     "nota": "Mais claro, mas troca o termo do Papa por uma explicação."
+    }
+   ]
+  }
+ ]
+}

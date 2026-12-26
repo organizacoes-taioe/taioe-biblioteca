@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-appetente-sacro",
+ "rotulo": "Appetente Sacro (Clemente XIII, 1759)",
+ "url": "/biblioteca/igreja-catolica/appetente-sacro/",
+ "escolhas": [
+  {
+   "id": "atterenda",
+   "titulo": "§ 3, *atterenda carnis concupiscentia*: «tendo de ser quebrantada a concupiscência da carne» ou «para quebrantá-la»?",
+   "ref": "§ 3",
+   "contexto": "O Papa diz que, ensinada a doutrina da satisfação, haverá menos a temer que os que lavaram os pecados pela Confissão «não queiram expiar pelo jejum os mesmos pecados, *atterenda carnis concupiscentia*». O impresso (nos três exemplares) traz *atterenda*, gerundivo no ablativo, que forma um ablativo absoluto; com *atterendo* (gerúndio) a frase seria «quebrantando a concupiscência da carne». Hoje no texto: «não queiram expiar pelo jejum os mesmos pecados, tendo de ser quebrantada a concupiscência da carne».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Seguir o impresso: «tendo de ser quebrantada a concupiscência da carne» (a concupiscência a domar é uma razão a mais para expiar)",
+     "nota": "Respeita a letra, sem emenda; a construção é regular em latim. Já está no texto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Emendar para *atterendo* e traduzir «para quebrantar a concupiscência da carne»",
+     "nota": "Dá ao jejum um fim (domar a carne), o que combina com o resto do parágrafo; mas supõe um erro de impressão que as três edições repetem."
+    },
+    {
+     "id": "c",
+     "texto": "Traduzir sem marcar a relação: «quebrantada a concupiscência da carne»",
+     "nota": "Deixa as duas leituras abertas, mas perde o gerundivo («tendo de ser»)."
+    }
+   ]
+  },
+  {
+   "id": "minus-dubie",
+   "titulo": "§ 3, *minus dubie poenitere*: «arrepender-se com menos dúvida» ou «sem dúvida alguma»?",
+   "ref": "§ 3",
+   "contexto": "O Papa fala dos que se persuadiram *se peccatorum minus dubie poenitere*, e que por isso, *cum se impunitos esse non sinant*, se alegram de poder jejuar. *Minus dubie* é comparativo (arrependimento «menos duvidoso», isto é, mais seguro) e não exprime certeza absoluta. Hoje no texto: «se arrependem dos seus pecados com menos dúvida».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«com menos dúvida», como está",
+     "nota": "Guarda o comparativo: o arrependimento é mais certo porque se pune a si mesmo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«com mais certeza» / «de modo mais seguro»",
+     "nota": "Mais corrente em português, mesmo sentido; apaga a negação."
+    },
+    {
+     "id": "c",
+     "texto": "«sem dúvida alguma»",
+     "nota": "Leitura elativa, que o comparativo latino não dá com naturalidade."
+    }
+   ]
+  }
+ ]
+}

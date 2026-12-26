@@ -1,0 +1,79 @@
+{
+ "id": "magisterio-cum-primum-1759",
+ "rotulo": "Cum Primum (Clemente XIII, 1759)",
+ "url": "/biblioteca/igreja-catolica/cum-primum-1759/",
+ "escolhas": [
+  {
+   "id": "adinventas",
+   "titulo": "§ 8, a palavra truncada *adventas*: emendar para *adinventas* («tiradas de»), para *adventicias*, ou manter o impresso?",
+   "ref": "§ 8",
+   "contexto": "O Papa manda os bispos não deixarem valer «interpretações perversas das leis canônicas… *ex privatis opinionibus adventas*, e sem o assentimento do legítimo superior, acomodadas à conveniência de cada caso». As três edições conferidas (Roma 1835, nos dois exemplares, e Prato 1842) trazem *adventas*, que não é palavra latina. Hoje no texto: *adinventas*, «tiradas de opiniões privadas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "*adinventas*, «tiradas de opiniões privadas», como está",
+     "nota": "Letra caída (*in*); dá o sentido e a construção (particípio de *adinvenire*, ao lado de *accommodatas*). Registrado nas notas e na página «Sobre».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "*adventicias*, «vindas de fora, de opiniões privadas»",
+     "nota": "Também restaura uma palavra, mas supõe sílabas caídas no fim, não uma letra só; o sentido muda pouco."
+    },
+    {
+     "id": "c",
+     "texto": "Manter *adventas* no original e traduzir pelo contexto",
+     "nota": "Fiel à letra do impresso, mas deixa no original uma palavra inexistente; a tradução seria a mesma da opção a."
+    }
+   ]
+  },
+  {
+   "id": "inhaerentes",
+   "titulo": "§ 3, *inhaerentes*: quem adere ao pensamento dos Predecessores, «Nós» ou «vós»?",
+   "ref": "§ 3",
+   "contexto": "O Papa julga que nada lhe resta senão advertir os bispos «da Nossa vontade constante e firme», *Praedecessorum Nostrorum menti, Ecclesiaeque spiritui per omnia inhaerentes*. A forma *inhaerentes* serve ao nominativo (Nós) e ao acusativo (vós, concordando com *Vos… commonefactos*). Hoje no texto: «aderindo em tudo ao pensamento dos Nossos Predecessores e ao espírito da Igreja» (sujeito: Nós).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Sujeito «Nós»: o Papa adere ao pensamento dos Predecessores, como está",
+     "nota": "Combina com o tom da frase («Nossa vontade»), em que o Papa justifica a própria iniciativa; é a leitura do resumo italiano do site.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Sujeito «vós»: «vós, que aderis em tudo…»",
+     "nota": "Também gramatical, concordando com *Vos*; faria da adesão uma qualidade dos bispos já presumida, e o verbo *excitaremus* os exortaria a mais."
+    },
+    {
+     "id": "c",
+     "texto": "Manter a ambiguidade: «aderindo em tudo…», sem marcar o sujeito",
+     "nota": "Fiel à letra, mas o português obriga a escolher, pela posição do gerúndio."
+    }
+   ]
+  },
+  {
+   "id": "quoad-tempus",
+   "titulo": "§ 12, *quoad tempus revocationi obnoxias*: as faculdades são revogáveis «quanto à duração» ou revogáveis a qualquer tempo?",
+   "ref": "§ 12",
+   "contexto": "O Papa decreta que as faculdades de socorrer os parentes com negócios, mesmo obtidas, sejam *semper quoad tempus revocationi obnoxias*, e nulas de pleno direito quando cessar a necessidade alegada. *Quoad tempus* pode dizer «quanto à duração» (valem só enquanto dura a necessidade) ou «por tempo determinado, ad nutum». Hoje no texto: «sempre tidas por sujeitas a revogação, quanto à sua duração».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sujeitas a revogação, quanto à sua duração», como está",
+     "nota": "Literal; combina com a frase seguinte, em que cessam de pleno direito com a necessidade.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sempre revogáveis, enquanto durarem»",
+     "nota": "Explicita a leitura temporal; mais claro, mas já interpreta."
+    },
+    {
+     "id": "c",
+     "texto": "«sempre revogáveis a qualquer tempo»",
+     "nota": "Leitura mais forte (arbítrio do superior), que a frase seguinte não pede."
+    }
+   ]
+  }
+ ]
+}

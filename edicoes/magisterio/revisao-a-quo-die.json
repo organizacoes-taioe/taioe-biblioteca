@@ -1,0 +1,64 @@
+{
+ "id": "magisterio-a-quo-die",
+ "rotulo": "A quo die (Clemente XIII, 1758)",
+ "url": "/biblioteca/igreja-catolica/a-quo-die/",
+ "escolhas": [
+  {
+   "id": "cristo-nos-obtulit",
+   "titulo": "§ 11: ler «justitiae divinae simulque nos itidem obtulisse» como Cristo oferecendo também a Nós, junto com a sua carne?",
+   "ref": "§ 11: «Christum carnem suam… justitiae divinae simulque nos itidem obtulisse: eam item et nos eodem tempore omnibus objecisse cruciatibus…»",
+   "contexto": "O período é denso e sem verbo próprio para «nos»: Cristo ofereceu à justiça divina a sua carne «e também a Nós», e a expôs a todos os tormentos «e a Nós ao mesmo tempo». Hoje no texto: «ao mesmo tempo Nos ofereceu também a Nós; que ele a expôs, e a Nós ao mesmo tempo, a todos os tormentos», com «possibilem» vertido por «passível».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Cristo ofereceu a sua carne e, nela, a Nós (como está)",
+     "nota": "Segue a letra e a doutrina da incorporação dos fiéis na Paixão, que a continuação do período confirma («morrer com Cristo, que morreu por eles e em nome deles»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Cristo ofereceu a sua carne como representante de todos Nós, sem oferecer-Nos de fato",
+     "nota": "Mais cauteloso, mas enfraquece «nos itidem obtulisse» e «et nos eodem tempore objecisse»."
+    }
+   ]
+  },
+  {
+   "id": "principe-da-igreja",
+   "titulo": "§ 5 e § 16: traduzir «Ecclesiae Princeps» (o Bispo) e «principatus» por «Príncipe da Igreja» e «principado»?",
+   "ref": "§ 5: «non ad Ecclesiae principatum, sed ad Ecclesiae servitutem nos venisse existimemus»; § 16: «perfectum Ecclesiae Principem»",
+   "contexto": "O Papa fala de si e dos bispos como «Príncipes» da Igreja, no mesmo parágrafo em que Cristo proíbe o domínio aos Apóstolos; a palavra vive do contraste com «servitus». Hoje no texto: «principado da Igreja… servidão» e «perfeito Príncipe da Igreja».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Príncipe» e «principado», como está",
+     "nota": "Mantém o jogo com «servidão» e a letra do latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Chefe» e «governo»",
+     "nota": "Soa mais atual, mas perde o contraste de poder e serviço que o Papa constrói."
+    }
+   ]
+  },
+  {
+   "id": "servitus",
+   "titulo": "§ 19: «tempora nostrae servitutis» por «tempo da Nossa servidão» (e não «do Nosso serviço»)?",
+   "ref": "§ 19: «ad hoc tempora nostrae servitutis extendere, ut proficiat devotioni, quod fuerit largius aetati»",
+   "contexto": "O Papa pede que Deus prolongue o tempo do seu pontificado, que ele chama «servitus», palavra que já usou no § 5 («Ecclesiae servitutem»). Hoje no texto: «estenda o tempo da Nossa servidão, a fim de que aproveite à devoção o que for concedido de mais à idade».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Servidão», como está",
+     "nota": "Repete o termo do § 5 e deixa ver o pontificado como serviço humilde.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Serviço»",
+     "nota": "Mais natural em português, mas apaga a ligação com o § 5."
+    }
+   ]
+  }
+ ]
+}

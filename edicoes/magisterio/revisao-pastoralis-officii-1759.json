@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-pastoralis-officii-1759",
+ "rotulo": "Pastoralis officii (Clemente XIII, 1759)",
+ "url": "/biblioteca/igreja-catolica/pastoralis-officii-1759/",
+ "escolhas": [
+  {
+   "id": "securitas",
+   "titulo": "*Securitate a saeculari potestate* (§ 4): «garantia do poder secular» ou «salvo-conduto do poder secular»?",
+   "ref": "§ 4 («implorata, obtentaque prius ad praemissum effectum in eorum favorem necessaria a saeculari potestate securitate»)",
+   "contexto": "Antes de os réus serem tirados dos lugares que perdem a imunidade e levados aos que a conservam, os bispos devem ter pedido e obtido, em favor deles, a *securitas* do poder civil. O texto não diz de quê: segurança contra a pena (imunidade), ou só proteção na transferência. A palavra decide o alcance do favor dado aos réus. Hoje no texto: «a necessária garantia do poder secular».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«garantia», como está",
+     "nota": "Deixa aberto, como o latim, o que é garantido (a vida, a pena, o trajeto).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«salvo-conduto»",
+     "nota": "Limita a garantia à transferência; é o sentido provável, mas o latim não o diz."
+    }
+   ]
+  },
+  {
+   "id": "profanazione",
+   "titulo": "*Profanazione* das igrejas arruinadas: «profanação» ou «redução a uso profano»?",
+   "ref": "§ 3 («Le Chiese dirute, ed abbandonate … previa però la profanazione di esse»)",
+   "contexto": "As igrejas arruinadas, abandonadas ou indecentes, quando não úteis ao povo, perdem o asilo, mas só depois da *profanazione*, que os bispos devem fazer no mais breve prazo. Aqui o termo não é o sacrilégio, e sim o ato canônico de tirar a igreja do culto e devolvê-la ao uso comum. «Profanação» soa a ultraje ao leitor de hoje. Hoje no texto: «depois, porém, da sua profanação».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«profanação», como está",
+     "nota": "É a palavra do texto (e o sentido técnico fica claro pelo contexto: algo que os bispos mandam fazer); sem acrescentar glosa.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«depois de reduzidas a uso profano»",
+     "nota": "Evita a leitura de sacrilégio, mas é paráfrase e desfaz a correspondência com o original ao lado."
+    }
+   ]
+  }
+ ]
+}

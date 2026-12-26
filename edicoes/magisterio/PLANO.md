@@ -978,6 +978,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-inscrut
 | *Summa quae* (aos bispos da Polônia) | Clemente XIII | 1768 | latim | ~0,9 mil | pronto (Bullarii Romani Continuatio, III) |
 | *Christianae reipublicae* (os livros contra a fé e os costumes) | Clemente XIII | 1766 | latim | ~1,0 mil | pronto (Bullarii Romani Continuatio, III) |
 
+## Pedidos de 2026-12-26 (contínuo, L42)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-appetente-sacro`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L42/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Appetente sacro* (o jejum da Quaresma) | Clemente XIII | 1759 | latim | ~0,8 mil | pronto (Bullarii Romani Continuatio, I) |
+| *Cum primum* (o comércio e os negócios seculares dos clérigos) | Clemente XIII | 1759 | latim | ~2,7 mil | pronto (Bullarii Romani Continuatio, I) |
+| *Pastoralis officii* (o asilo eclesiástico na Sardenha) | Clemente XIII | 1759 | latim e italiano | ~1,5 mil | pronto (Bullarii Romani Continuatio, I) |
+| *A quo die* (a primeira encíclica) | Clemente XIII | 1758 | latim | ~4,2 mil | pronto (Bullarii Romani Continuatio, I) |
+| *Venimus in altitudinem* (o jubileu do início do pontificado) | Clemente XIII | 1758 | latim | ~1,3 mil | pronto (Bullarii Romani Continuatio, I) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

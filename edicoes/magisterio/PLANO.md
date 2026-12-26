@@ -810,6 +810,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quod-mu
 | *Fin dal principio* (o clero na Itália) | Leão XIII | 1902 | italiano | ~2,9 mil | pronto (ASS 35) |
 | *Spesse volte* (os ataques à Igreja na Itália) | Leão XIII | 1898 | italiano | ~3,1 mil | pronto (ASS 31) |
 
+## Pedidos de 2026-12-26 (contínuo, L30)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-saepe-venerabiles-fratres`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L30/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Saepe venerabiles fratres* (ação de graças pelos 25 anos de pontificado) | Pio IX | 1871 | latim | ~0,9 mil | pronto (ASS 6) |
+| *Beneficia Dei* (os 25 anos de pontificado) | Pio IX | 1871 | latim | ~1,3 mil | pronto (ASS 6) |
+| *Ubi nos* (a lei das garantias) | Pio IX | 1871 | latim | ~2 mil | pronto (ASS 6) |
+| *Respicientes* (a tomada de Roma) | Pio IX | 1870 | latim | ~2,8 mil | pronto (ASS 6) |
+| *Levate* (a situação da Igreja) | Pio IX | 1867 | latim | ~1,6 mil | pronto (ASS 3) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

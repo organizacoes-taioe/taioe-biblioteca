@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-levate",
+ "rotulo": "Levate (Pio IX, 1867)",
+ "url": "/biblioteca/igreja-catolica/levate/",
+ "escolhas": [
+  {
+   "id": "efemerides",
+   "titulo": "*Nostrae Ephemerides*: «Nossas Efemérides» ou «nosso jornal oficial»?",
+   "ref": "«a inserir nas Nossas Efemérides um Ato com o qual julgamos dever providenciar…»",
+   "contexto": "O Papa diz ter publicado o seu ato de provisão das dioceses polonesas no jornal oficial de Roma, para que a notícia chegasse lá pela imprensa. *Ephemerides* é o nome do periódico (aqui, o *Giornale di Roma*), mas «Efemérides», em português, soa a calendário de datas. Hoje no texto: «Nossas Efemérides».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Nossas Efemérides», como está",
+     "nota": "Mantém o título latino do periódico; o leitor entende pelo contexto (a «arte tipográfica»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o Nosso jornal oficial»",
+     "nota": "Claro de imediato, mas troca o nome pela descrição e deixa de dizer qual periódico."
+    }
+   ]
+  },
+  {
+   "id": "collegium",
+   "titulo": "*Collegium … ecclesiasticum catholicum romanum*: «Colégio» ou «Conselho»?",
+   "ref": "«um Colégio, chamado eclesiástico católico romano, presidido pelo Arcebispo de Mohilev»",
+   "contexto": "O decreto russo criou em Petersburgo um órgão por onde passam todas as petições a Roma; o Papa o chama *Collegium*. «Colégio» pode lembrar escola, e «Conselho» daria a ideia de órgão que decide. Hoje no texto: «Colégio».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Colégio», como está",
+     "nota": "Segue a palavra do Papa (colégio = corpo de membros); a função aparece no texto que se segue.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Conselho eclesiástico católico romano»",
+     "nota": "Mais clara para a função, mas troca o termo e sugere um órgão da própria Igreja."
+    }
+   ]
+  }
+ ]
+}

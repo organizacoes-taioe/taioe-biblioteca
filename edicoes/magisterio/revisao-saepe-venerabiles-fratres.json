@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-saepe-venerabiles-fratres",
+ "rotulo": "Saepe, Venerabiles Fratres (Pio IX, 1871)",
+ "url": "/biblioteca/igreja-catolica/saepe-venerabiles-fratres/",
+ "escolhas": [
+  {
+   "id": "civilitas",
+   "titulo": "«Civilitas»: a restituição do Principado exigida «pela religião, pela justiça e pela própria civilização» ou «pela própria ordem civil»?",
+   "ref": "Os volumes de assinaturas condenavam a invasão e reclamavam a restituição «a religione, iustitia, ipsaque civilitate flagitatam et praeceptam»",
+   "contexto": "O latim de Pio IX usa *civilitas* no sentido do italiano *civiltà*, que na época era «civilização» (o progresso moral e civil das nações), e é o que o Papa contrapõe aos que usurpam; mas também cabe «ordem civil» ou «convivência civil» (*convictus civilis* é «convivência civil» nas CONVENCOES). Hoje no texto: «civilização».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«pela própria civilização», como está",
+     "nota": "Dá a ideia que o Papa quer, de que até a civilização, e não só a religião, pede a restituição; é a leitura corrente do italiano *civiltà*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«pela própria ordem civil»",
+     "nota": "Fica mais perto do sentido jurídico de *civilis* no resto do documento (domínio civil, Principado), mas encolhe a palavra, que vem num crescendo (religião, justiça, civilidade)."
+    }
+   ]
+  },
+  {
+   "id": "configebant",
+   "titulo": "«Acerrime configebant»: os volumes «condenavam com a maior veemência» a invasão, ou «a atacavam com a maior veemência»?",
+   "ref": "«quibus plurima centena millia fidelium ex omni gente, proprio adscripto nomine, Nostri principatus invasionem acerrime configebant»",
+   "contexto": "O site traz *confidebant* («confiavam»), erro de leitura: o impresso das ASS traz *configebant*. O verbo *configere* é «cravar, transpassar» e, no sentido figurado, «ferir» com uma condenação; na *Beneficia Dei*, do mesmo ano, o Papa usa «solemni condemnatione configere». Hoje no texto: «condenavam com a maior veemência».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«condenavam com a maior veemência», como está",
+     "nota": "Segue o uso do próprio Pio IX em *configere* («atingir com condenação») e o sentido do contexto (assinaturas de protesto).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«feriam com a maior veemência» / «atacavam com a maior veemência»",
+     "nota": "Mais perto da imagem do verbo, mas deixa de dizer que o que os fiéis faziam era condenar, por escrito, um ato."
+    }
+   ]
+  }
+ ]
+}

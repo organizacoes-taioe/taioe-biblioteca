@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-respicientes",
+ "rotulo": "Respicientes ea (Pio IX, 1870)",
+ "url": "/biblioteca/igreja-catolica/respicientes/",
+ "escolhas": [
+  {
+   "id": "datas-1867",
+   "titulo": "A lista dos atos citados: «20 de setembro, 17 de outubro e 14 de novembro de 1867» ou o 20 de setembro de outro ano?",
+   "ref": "2.º parágrafo, a lista das Alocuções e Encíclicas",
+   "contexto": "O Papa enumera os seus atos sobre a questão romana, por ordem de datas, até «18 Martii et 30 Sept. 1861 et 20 Septembris 17 Octob. et 14 Nov. 1867». No impresso não há vírgula entre «Septembris» e «17 Octob.», e o ano só vem no fim; o site pôs «17 Octob,». A _Levate_ é de 17 de outubro de 1867, e a lista é cronológica; por isso as três datas parecem ser de 1867. Hoje no site: «e de 20 de setembro, 17 de outubro e 14 de novembro de 1867».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "as três datas de 1867, como está",
+     "nota": "Segue a ordem cronológica da lista e inclui a _Levate_ (17 de outubro de 1867).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«20 de setembro» sem ano, ao lado de 1861, e só as outras duas de 1867",
+     "nota": "A falta de vírgula no impresso admitiria separar o 20 de setembro, mas não deixa a lista em ordem e não há ato conhecido que o confirme."
+    }
+   ]
+  },
+  {
+   "id": "cardeal-secretario",
+   "titulo": "_Cardinalis publicis negotiis praepositus_: «Cardeal encarregado dos negócios públicos» ou «Cardeal Secretário de Estado»?",
+   "ref": "parágrafo «Nos interim qui a Deo»",
+   "contexto": "O protesto de 20 de setembro de 1870 foi entregue aos diplomatas pelo Cardeal Antonelli, que o latim designa pelo cargo, _publicis negotiis praepositus_, o que hoje se chama Secretário de Estado. Hoje no site: «o Cardeal encarregado dos negócios públicos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Cardeal encarregado dos negócios públicos», à letra, como está",
+     "nota": "Fiel ao latim e sem acrescentar o que o texto não diz (nem o nome nem o título moderno).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Cardeal Secretário de Estado»",
+     "nota": "É o cargo conhecido do leitor, mas troca a expressão da encíclica por uma de hoje."
+    }
+   ]
+  }
+ ]
+}

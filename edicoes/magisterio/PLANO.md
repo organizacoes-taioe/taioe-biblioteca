@@ -761,6 +761,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-constan
 | *Magni nobis* (a Universidade Católica de Washington) | Leão XIII | 1889 | latim | ~0,8 mil | pronto (ASS 21) |
 | *Etsi cunctas* (Irlanda, 1888) | Leão XIII | 1888 | — | — | adiado (só o italiano do vatican.va) |
 
+## Pedidos de 2026-12-26 (contínuo, L23)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-non-mediocri`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L23/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Non mediocri* (o Colégio Espanhol em Roma) | Leão XIII | 1893 | latim | ~1,2 mil | pronto (ASS 26) |
+| *Pieni l'animo* (o clero na Itália) | Pio X | 1906 | italiano | ~2,8 mil | pronto (ASS 39) |
+| *Cum multa sint* (aos bispos da Espanha) | Leão XIII | 1882 | latim | ~2,2 mil | pronto (ASS 15) |
+| *Une fois encore* (a separação na França) | Pio X | 1907 | francês | ~2,7 mil | pronto (ASS 40) |
+| *Custodi di quella fede* (aos italianos: a maçonaria) | Leão XIII | 1892 | italiano | ~3,1 mil | pronto (Acta Leonis XIII, Desclée, V) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

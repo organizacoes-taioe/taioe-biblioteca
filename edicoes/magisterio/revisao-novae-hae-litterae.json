@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-novae-hae-litterae",
+ "rotulo": "Novae hae litterae (Pio VI, 1792)",
+ "url": "/biblioteca/igreja-catolica/novae-hae-litterae/",
+ "escolhas": [
+  {
+   "id": "monizione",
+   "titulo": "*Monizione* (§. 1, §. 18, §. 19 e §. 25): «admoestação» ou «advertência»?",
+   "ref": "«l’esito delle Nostre monizioni» (§. 1); «questa nuova, e perentoria monizione, da equivalere alla seconda, e alla terza» (§. 19)",
+   "contexto": "A palavra é a *monitio canonica* do direito, o aviso formal que precede a excomunhão, e a carta a conta por graus (a primeira, de 13 de abril de 1791; a segunda e a terceira, de sessenta dias cada uma). Em *In gravissimis* o mesmo termo saiu como «advertência». O verbo *ammonire* acompanha a escolha. Hoje no texto: «admoestação» e «admoestar», que guardam o sentido jurídico e a ideia de graus.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«admoestação», como está",
+     "nota": "Termo canônico da gradação (primeira, segunda e terceira admoestações) que antecede a excomunhão; destoa de *In gravissimis*, que o texto aproxima em nota.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«advertência», como em *In gravissimis*",
+     "nota": "Uniformiza com o outro documento, mas enfraquece o caráter jurídico de aviso formal, com prazo e consequência."
+    }
+   ]
+  },
+  {
+   "id": "refrattari",
+   "titulo": "*Refrattari* (§. 15 e §. 31): «refratários» ou «rebeldes»?",
+   "ref": "«monumenti falsi, e corrotti, che i refrattari fecero spargere nel volgo a nome Nostro» (§. 15); «cogl’intrusi, e refrattari con qualunque nome si chiamino» (§. 31)",
+   "contexto": "O Papa usa a palavra para os que resistem à sua autoridade (os bispos e padres do lado constitucional), enquanto no francês de 1791 «réfractaires» eram, ao contrário, os padres que recusaram o juramento, os fiéis ao Papa. O português «refratário» tem as duas leituras, e o leitor que conheça a Revolução pode entender o inverso. Hoje no texto: «refratários», a palavra do italiano, sem nota no texto.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«refratários», como está",
+     "nota": "Fiel à palavra do impresso; o contexto (junto dos «intrusos», dos escritos que defendem a constituição) mostra de que lado o Papa os põe.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«rebeldes»",
+     "nota": "Elimina a ambiguidade com o uso francês de 1791, mas troca a palavra do Papa por outra mais forte e menos técnica."
+    }
+   ]
+  }
+ ]
+}

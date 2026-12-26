@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-decet-quam-maxime",
+ "rotulo": "Clemente XIV, Decet quam maxime (1769)",
+ "url": "/biblioteca/igreja-catolica/decet-quam-maxime/",
+ "escolhas": [
+  {
+   "id": "lucens",
+   "titulo": "No batismo de Vaison, o «linteum candidum, atque lucens» é um pano branco e um lume, ou um pano branco e reluzente?",
+   "ref": "§ 20: «ao menos um círio, um pano de linho branco e um lume»",
+   "contexto": "A taxa do bispo de Vaison (1729) pede ao padrinho *cereum unum, et linteum candidum, atque lucens*. Gramaticalmente *lucens* concorda com *linteum* («linho branco e reluzente»), mas um linho que *luz* é estranho junto do círio, e por isso se pode ler *lucens* como a luz (uma vela). O impresso não esclarece. Hoje no texto: «um pano de linho branco e um lume».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«um pano de linho branco e um lume», como está",
+     "nota": "Lê *lucens* como a luz que acompanha o círio; deixa o sentido de objeto a mais, que o uso batismal explicaria.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«um pano de linho branco e reluzente»",
+     "nota": "Fica rente à gramática; porém «reluzente» fica estranho como exigência da cúria."
+    }
+   ]
+  },
+  {
+   "id": "praelectio",
+   "titulo": "Para *praelectio* nos concursos paroquiais, «escolha prévia» ou «preleção»?",
+   "ref": "§ 10: «aprovação e escolha prévia do mais digno»; § 12: «o ato da escolha prévia»; § 13: «de aprovação e de escolha prévia»",
+   "contexto": "*Approbatio et praelectio magis digni* é a fase do concurso em que se escolhe o candidato mais digno entre os aprovados; *praelectio* vem de *praeligere* (preferir). Em português canônico não há termo corrente; «preleção» é a palavra mais próxima da forma, mas dá a ideia de aula. Hoje no texto: «escolha prévia».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«escolha prévia», como está",
+     "nota": "Diz a função do ato (preferir um candidato a outros) sem sugerir aula.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«preleção», transliterado",
+     "nota": "Mais perto do latim; engana quem lê «preleção» como aula."
+    }
+   ]
+  }
+ ]
+}

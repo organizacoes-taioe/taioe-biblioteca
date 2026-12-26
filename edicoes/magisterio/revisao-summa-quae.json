@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-summa-quae",
+ "rotulo": "Summa quae (Clemente XIII, 1768)",
+ "url": "/biblioteca/igreja-catolica/summa-quae/",
+ "escolhas": [
+  {
+   "id": "opinione-timore",
+   "titulo": "§ 1: o impresso diz «opinionem ac tenore nostro incubuit»: emendar para «opinione ac timore nostro» ou deixar como está?",
+   "ref": "«graviusque etiam opinionem ac tenore nostro incubuit»",
+   "contexto": "As duas digitalizações do tomo trazem o mesmo, e a imagem da página também: *opinionem* (acusativo) e *tenore*. Assim não dá sentido (*incubuit* pede dativo, e «tenor» não cabe). A emenda mais simples é um comparativo: «pesou ainda mais gravemente do que a Nossa expectativa e o Nosso temor» (*opinione ac timore nostro*), que combina com «a calamidade que temíamos já chegou». Hoje no texto: emendado, com o erro registrado nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Emendar para «opinione ac timore nostro» («do que a Nossa expectativa e o Nosso temor»), como está",
+     "nota": "Dá a frase que o contexto pede; a emenda fica dita na página «Sobre» e nas notas, com o impresso à vista.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Manter o impresso e traduzir «a Nossa opinião e o Nosso tenor»",
+     "nota": "Fiel à letra, mas a tradução fica sem sentido, e o leitor vai pensar que o erro é nosso."
+    }
+   ]
+  },
+  {
+   "id": "conflari",
+   "titulo": "§ 1: «tempestates quas constari…» emendar para «conflari» («estavam sendo forjadas») ou deixar?",
+   "ref": "«illas animo praevidimus tempestates, quas constari jampridem sentiebamus ad labefactandam regni istius religionem»",
+   "contexto": "*Constari* não existe (*constare* é intransitivo e não tem passivo) e não rege «ad labefactandam». A imagem das tempestades que *se forjam* (*conflari*) é corrente e dá o sentido: tempestades que, havia muito, o Papa sentia que estavam sendo preparadas para abalar a religião do reino. Também podia ser *constrari* (ser cobertas), que não serve. Hoje no texto: emendado para *conflari*, com o erro registrado.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Emendar para «conflari»: «estavam sendo forjadas», como está",
+     "nota": "Sentido claro e confirmado pela construção («ad labefactandam»); a página «Sobre» e as notas registram a emenda.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Manter «constari» e traduzir «estavam se firmando»",
+     "nota": "Fiel à letra do impresso, mas é uma forma que o latim não tem; a tradução teria de adivinhar o verbo sem o dizer."
+    }
+   ]
+  }
+ ]
+}

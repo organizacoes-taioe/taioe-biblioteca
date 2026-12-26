@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-accedamus-cum-fiducia",
+ "rotulo": "Accedamus cum fiducia (Clemente XIII, 1768)",
+ "url": "/biblioteca/igreja-catolica/accedamus-cum-fiducia/",
+ "escolhas": [
+  {
+   "id": "nota",
+   "titulo": "«irregularitate publica, vel occulta, nota, defectu, inhabilitate»: «nota» é «infâmia» ou o adjetivo «notória»?",
+   "ref": "§ 5: «Non intendimus autem per praesentes super aliqua irregularitate publica, vel occulta, nota, defectu, inhabilitate quomodolibet contracta dispensare»",
+   "contexto": "«Nota» tem a mesma forma como substantivo (a «nota» de infâmia, a mancha que o direito canônico une ao defeito e à inabilitação) e como adjetivo no feminino («conhecida, notória»). O impresso põe vírgulas entre todos os termos, o que favorece a série de substantivos (irregularidade pública ou oculta; nota; defeito; inabilitação). Hoje no texto: «irregularidade pública ou oculta, infâmia, defeito ou incapacidade».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«infâmia», em série com «defeito» e «incapacidade», como está",
+     "nota": "Lê «nota» como substantivo, o que combina com a pontuação e com o uso canônico («nota infamiae»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«irregularidade pública, oculta ou notória», com «defeito» e «incapacidade» depois",
+     "nota": "Lê «nota» como adjetivo de «irregularitate»; o sentido da cláusula não muda, mas a série fica com três adjetivos e dois substantivos."
+    }
+   ]
+  }
+ ]
+}

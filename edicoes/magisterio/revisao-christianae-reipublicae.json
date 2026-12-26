@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-christianae-reipublicae",
+ "rotulo": "Christianae reipublicae (Clemente XIII, 1766)",
+ "url": "/biblioteca/igreja-catolica/christianae-reipublicae/",
+ "escolhas": [
+  {
+   "id": "adjuvari",
+   "titulo": "«vestro etiam in tam gravi periculo adjuvari pollicemur»: o Papa promete ajudar o empenho dos bispos, ou ser ajudado por ele?",
+   "ref": "§ 2: «Nos certe, qui sollicitudine omnium ecclesiarum… angimur, et distinemur, nulli parcentes labori, vestro etiam in tam gravi periculo adjuvari pollicemur»",
+   "contexto": "A frase é elíptica: falta o substantivo que «vestro» modifica («vestro conatui» ou parecido), e o infinitivo passivo «adjuvari» deixa em aberto quem ajuda quem. A leitura mais corrente no contexto (o Papa não poupa trabalho) é que Ele promete socorrer o esforço dos bispos; a outra faz do esforço deles a ajuda de que o Papa se valerá. Hoje no texto: «prometemos acudir ao vosso empenho também em tão grave perigo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«prometemos acudir ao vosso empenho também em tão grave perigo», como está",
+     "nota": "O Papa não poupa trabalho e promete auxiliar os bispos; combina com a frase seguinte, em que reza por eles.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«prometemos ser ajudados também pelo vosso empenho em tão grave perigo»",
+     "nota": "Mais próxima da letra do passivo, mas faz o Papa pedir ajuda logo depois de oferecê-la, e o «etiam» perde o apoio."
+    }
+   ]
+  },
+  {
+   "id": "imperii",
+   "titulo": "«Sacerdotii, et Imperii auctoritate»: «Sacerdócio e Império» ou «poder sacerdotal e poder civil»?",
+   "ref": "§ 2: «ut, quoniam non sine causa gladium portant, conjuncta Sacerdotii, et Imperii auctoritate, perditos homines contra phalanges Israel pugnantes strenue compescant, et eliminent»",
+   "contexto": "*Imperium* é, nas CONVENCOES, «poder ou mando, conforme o caso». Aqui o Papa pede aos príncipes católicos que usem a espada, unindo a autoridade do Sacerdócio e a do poder civil (o par clássico «Sacerdotium et Imperium»). Hoje no texto: «unida a autoridade do Sacerdócio e do Império».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a autoridade do Sacerdócio e do Império», como está",
+     "nota": "Guarda o par tradicional e a letra; o leitor entende «Império» como o poder civil pela oposição com o Sacerdócio.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a autoridade do Sacerdócio e a do poder civil»",
+     "nota": "Mais clara para quem não conhece o par, mas explica em vez de traduzir e perde a simetria do latim."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quam-aerumnosa",
+ "rotulo": "Quam aerumnosa (Leão XIII, 1888)",
+ "url": "/biblioteca/igreja-catolica/quam-aerumnosa/",
+ "escolhas": [
+  {
+   "id": "monito",
+   "titulo": "*Monito Parocho*: «com aviso prévio ao pároco» ou «avisado o pároco»?",
+   "ref": "§ 4",
+   "contexto": "O Papa espera que os bispos deem aos padres vindos de Placência as faculdades para exercer o ministério entre os seus compatriotas, *monito Parocho*. O ablativo absoluto pode dizer que o pároco deve ser avisado antes, a cada vez, ou só que é informado. Hoje no texto: «com aviso prévio ao pároco».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«com aviso prévio ao pároco», como está",
+     "nota": "Guarda a ideia de o pároco ser avisado antes de o padre agir, sem fazer disso um pedido de licença.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«avisado o pároco»",
+     "nota": "Mais literal e neutro quanto ao momento, mas deixa menos claro que o aviso vem antes."
+    }
+   ]
+  },
+  {
+   "id": "legatio",
+   "titulo": "*Legatione pro Christo fungantur*: «a legação em nome de Cristo» ou «a embaixada de Cristo»?",
+   "ref": "§ 3",
+   "contexto": "Os sacerdotes do Colégio de Placência vão exercer *legatio pro Christo* entre os italianos distantes: eco de 2Cor 5,20, *pro Christo legatione fungimur*, em que Paulo se diz embaixador de Cristo. Hoje no texto: «desempenhar… a legação em nome de Cristo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a legação em nome de Cristo», como está",
+     "nota": "Guarda o termo e o eco de Paulo, e coincide com o uso de «legado» em outros documentos da Biblioteca.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a embaixada de Cristo»",
+     "nota": "Mais corrente em português para 2Cor 5,20, mas muda o sentido para «representar Cristo» e perde «em nome de»."
+    }
+   ]
+  }
+ ]
+}

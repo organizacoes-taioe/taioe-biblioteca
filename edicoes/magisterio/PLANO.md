@@ -713,6 +713,18 @@ Trabalho contínuo, fila 2. Branch `pedido-paterno-iam-diu`, brief em `/mnt/arqu
 | *Christi nomen* (a Propagação da Fé) | Leão XIII | 1894 | latim | ~0,9 mil | pronto (ASS 27) |
 | *Licet multa* (aos bispos da Bélgica) | Leão XIII | 1881 | latim | ~1 mil | pronto (ASS 14) |
 
+## Pedidos de 2026-12-26 (contínuo, L19)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quam-aerumnosa`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L19/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Quam aerumnosa* (os imigrantes italianos na América) | Leão XIII | 1888 | latim | ~1,1 mil | pronto (ASS 21) |
+| *Annus iam plenus* (as crianças da Europa Central) | Bento XV | 1920 | latim | ~1,1 mil | pronto (AAS 12) |
+| *Inimica vis* (a maçonaria na Itália) | Leão XIII | 1892 | latim | ~1,2 mil | pronto (ASS 25) |
+| *Vi è ben noto* (aos bispos da Itália) | Leão XIII | 1887 | italiano | ~1,4 mil | pronto (ASS 20) |
+| *Catholicae Ecclesiae* (a escravidão na África) | Leão XIII | 1890 | latim | ~1,3 mil | pronto (ASS 23) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

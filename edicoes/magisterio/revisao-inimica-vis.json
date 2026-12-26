@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-inimica-vis",
+ "rotulo": "Inimica Vis (Leão XIII, 1892)",
+ "url": "/biblioteca/igreja-catolica/inimica-vis/",
+ "escolhas": [
+  {
+   "id": "vim-rationem",
+   "titulo": "*Non vim non rationem in Ecclesia perfectae societatis inesse*: como dizer *vim* e *rationem*?",
+   "ref": "§ 4",
+   "contexto": "O Papa resume a doutrina dos governos que se dizem acima da Igreja: na Igreja não haveria *vim* nem *rationem* de sociedade perfeita. *Ratio* tem aqui o sentido de natureza, condição própria (*ratio societatis*), e não de «razão» no sentido de raciocínio. Hoje no texto: «nem a força nem a natureza de uma sociedade perfeita».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«nem a força nem a natureza de uma sociedade perfeita», como está",
+     "nota": "Guarda o par do latim e dá a *ratio* o sentido técnico de natureza própria.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«nem a força nem a razão de uma sociedade perfeita»",
+     "nota": "Mais literal, mas em português «razão» sugere raciocínio e o trecho fica obscuro."
+    },
+    {
+     "id": "c",
+     "texto": "«nem o poder nem o caráter de uma sociedade perfeita»",
+     "nota": "Claro, mas *vis* não é *potestas* (o texto usa as duas palavras em outros pontos) e «caráter» interpreta."
+    }
+   ]
+  },
+  {
+   "id": "scrupulus-societatis-occultae",
+   "titulo": "A sentença de Félix III (*non caret scrupulo societatis occultae*): como dizer o *scrupulo*?",
+   "ref": "§ 7",
+   "contexto": "O Papa cita Félix III para animar os tímidos: quem deixa de opor-se a um crime evidente «não carece de *scrupulus* de *societas occulta*». O *scrupulus* é a pedra pontiaguda, a mancha, a suspeita; a *societas occulta*, uma sociedade secreta, que aqui ressoa com a maçonaria. Hoje no texto: «Não se livra da suspeita de uma sociedade oculta quem deixa de opor-se a um crime evidente».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«não se livra da suspeita de uma sociedade oculta», como está",
+     "nota": "Guarda as duas palavras do latim e deixa ao leitor a ligação com a seita.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«não está livre da suspeita de cumplicidade secreta»",
+     "nota": "Mais claro, mas já interpreta *societas* como cumplicidade e perde o eco com a «sociedade» maçônica."
+    },
+    {
+     "id": "c",
+     "texto": "«não carece de escrúpulo de sociedade oculta» (literal)",
+     "nota": "Colado ao latim, mas em português «escrúpulo» tem outro sentido e a frase soa enigmática."
+    }
+   ]
+  }
+ ]
+}

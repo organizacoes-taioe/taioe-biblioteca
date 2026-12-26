@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-catholicae-ecclesiae",
+ "rotulo": "Catholicae Ecclesiae (Leão XIII, 1890)",
+ "url": "/biblioteca/igreja-catolica/catholicae-ecclesiae/",
+ "escolhas": [
+  {
+   "id": "suae",
+   "titulo": "§ 3, fim: «revelatione divinitatis suae»: de quem é a divindade revelada, e como traduzir «aggressio»?",
+   "ref": "«Verum tanti operis aggressio revelatione divinitatis suae etiam miserrimam illam humani generis partem illustret…»",
+   "contexto": "O impresso das Acta (p. 259), conferido na imagem, é igual ao site. «Suae» concordaria com «aggressio» (a obra), mas só Cristo tem «divinitas» a revelar; «Verum», no começo de um optativo, também é duro. Pelo contexto (a doutrina de Cristo levada à África), o sentido é: que o empreendimento missionário, revelando a divindade de Cristo, ilumine também esse povo. Hoje no texto: «Que o empreendimento de tão grande obra ilumine, pela revelação da divindade de Cristo, também essa parte miserabilíssima do gênero humano…» («Verum» não se traduz).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«pela revelação da divindade de Cristo», como está",
+     "nota": "Explicita o genitivo que o latim deixa a cargo do leitor; o sentido é o do contexto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«pela revelação da sua divindade», ambíguo como o latim",
+     "nota": "Mais literal, mas em português «sua» passa a ser da obra e o leitor tropeça."
+    },
+    {
+     "id": "c",
+     "texto": "«com a revelação de sua divindade» e «Mas» no começo, mantendo a oposição ao parágrafo anterior",
+     "nota": "Acompanha o «Verum», mas a oposição com o que precede (a falta de operários) é fraca."
+    }
+   ]
+  },
+  {
+   "id": "ornamus",
+   "titulo": "«novo ornamus laudis testimonio» (§ 6): manter «ornamus», como no impresso, ou emendar?",
+   "ref": "«ut Christus Dominus permotus caritate et precibus filiorum, qui veritatis lucem acceperunt, novo ornamus laudis testimonio, optantes ut late porrigat beneficentiam suam…»",
+   "contexto": "O impresso das Acta e o site trazem «ornamus» (indicativo, «nós adornamos/honramos»), solto, sem pronome relativo, entre a oração de «Christus» e o particípio «optantes». A sintaxe pediria algo como «ornemus» ou «ornamur», mas nenhuma edição o dá, e as Acta, na imagem, leem «ornamus». Hoje no texto: «ornamus» mantido, com a tradução «— Nós os honramos com novo testemunho de louvor —».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter «ornamus», como no impresso",
+     "nota": "O texto de base é o que as Acta imprimem; a frase se entende (Nós honramos os filhos com este testemunho de louvor), e a dificuldade fica dita nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Emendar a sintaxe na tradução, sem mudar o latim",
+     "nota": "Dá uma frase mais lisa em português («para que Cristo… seja honrado com novo testemunho de louvor»), mas atribui ao Papa uma construção que o impresso não confirma."
+    }
+   ]
+  }
+ ]
+}

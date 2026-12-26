@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-vi-e-ben-noto",
+ "rotulo": "Vi è ben noto (Leão XIII, 1887)",
+ "url": "/biblioteca/igreja-catolica/vi-e-ben-noto/",
+ "escolhas": [
+  {
+   "id": "texto-de-base",
+   "titulo": "Esta carta tem duas formas oficiais no mesmo impresso, o italiano e o latim (*Vos probe nostis*): de qual traduzir?",
+   "ref": "o documento todo",
+   "contexto": "As _Acta Sanctae Sedis_ imprimem as duas em colunas paralelas, sob o rótulo «Litterae … ad Episcopos Italiae». O italiano é mais curto (4 parágrafos, o latim 9 por dividir os períodos de outro modo) e traz a data «Dal Vaticano li 20 Sett. 1887»; o latim traz «Ex Aedibus Vaticanis, die vicesima septembris anno 1887». Hoje no site: a tradução do italiano, com o italiano ao lado.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "traduzir do italiano, como está",
+     "nota": "A carta é dirigida aos bispos italianos e o italiano vem em primeiro lugar nas Acta; o latim é a versão que o acompanha.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "traduzir do latim (*Vos probe nostis*)",
+     "nota": "Combina com o título que o pedido deu e com a maioria dos documentos da série, mas é a versão, não o texto em que o Papa falou aos bispos."
+    }
+   ]
+  },
+  {
+   "id": "doce-violencia",
+   "titulo": "*Faccia dolce violenza al suo cuore di Madre*: «doce violência» ou «suave violência»?",
+   "ref": "§ 3",
+   "contexto": "O Papa pede aos italianos que, em outubro, se voltem para a Virgem e «façam violência» ao coração materno dela rezando-lhe pela Igreja. A frase é a do italiano; a versão latina ao lado diz *dulcem suavemque vim inferat* («doce e suave violência»), que mostra como a chancelaria entendeu o adjetivo. Hoje no texto: «faça doce violência ao seu coração de Mãe».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«doce violência», como está",
+     "nota": "Literal, e conserva o contraste entre «doce» e «violência».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«suave violência»",
+     "nota": "Segue o *suavem* do latim, mas «suave» deixa a imagem mais fraca em português e se afasta do adjetivo do italiano."
+    }
+   ]
+  }
+ ]
+}

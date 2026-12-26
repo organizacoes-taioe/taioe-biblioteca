@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quod-hoc-ineunte",
+ "rotulo": "Quod hoc ineunte (Leão XII, 1824)",
+ "url": "/biblioteca/igreja-catolica/quod-hoc-ineunte/",
+ "escolhas": [
+  {
+   "id": "res-sacra",
+   "titulo": "*Res sacra* (§ 12): «coisa sagrada» ou «causa da religião»?",
+   "ref": "§ 12: «os direitos santíssimos da coisa sagrada e da coisa pública» e «a incolumidade da coisa sagrada»",
+   "contexto": "O Papa fala dos príncipes e da conspiração que atacou os direitos da *res sacra et publica*, isto é, da Igreja e do Estado. *Res sacra* é a esfera das coisas ligadas ao culto e à Igreja; *res publica*, a do governo civil. Hoje no texto: «coisa sagrada» e «coisa pública», literal, como nas CONVENCOES para *res* nessas duplas; o sentido de «causa» ou «interesse» fica ao leitor.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«coisa sagrada» e «coisa pública», como está",
+     "nota": "Literal e simétrico, mantém a dupla do original; o leitor entende «coisa» no sentido antigo de assunto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a causa da religião e a causa do Estado»",
+     "nota": "Mais corrente em português, mas interpreta o termo e desfaz a dupla *sacra*/*publica*."
+    }
+   ]
+  },
+  {
+   "id": "severa-disciplina",
+   "titulo": "§ 8: o impresso traz «*severi*, et sancta disciplina»: emendar para *severa* ou manter?",
+   "ref": "§ 8: «aos quais antes cause admiração a disciplina severa e santa, pela qual cada qual, composto no porte do corpo, declare que assiste às coisas divinas também com a mente»",
+   "contexto": "O texto é *quibus imo admirationi sit severi, et sancta disciplina*. *Severi* (genitivo ou plural masculino) não concorda com *disciplina*, nominativo feminino; a leitura natural é *severa et sancta disciplina*, sujeito de *sit*. Outra saída, *severae et sanctae disciplinae*, daria o genitivo («seja objeto de admiração a severidade e santidade da disciplina»), mas exigiria mexer em duas palavras. Hoje no texto: *severa*, com a emenda registrada nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "*severa et sancta disciplina*, como está",
+     "nota": "Mexe numa letra e dá a sintaxe mais simples; o sentido é o mesmo das outras leituras.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "*severae et sanctae disciplinae*",
+     "nota": "Dá também sentido, mas altera duas palavras e deixa o texto mais distante do impresso."
+    }
+   ]
+  }
+ ]
+}

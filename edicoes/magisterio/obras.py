@@ -1644,6 +1644,19 @@ DOCS = {
         '25 de janeiro de 1825', 1825, 'latim', 'la',
         'Bullarii Romani continuatio, t. VIII (Prato, 1854), const. LXXIX, p. 278-280', None,
         'https://archive.org/details/bub_gb_LyRTtyaBPxoC'),
+    'quod-hoc-ineunte': ('Quod Hoc Ineunte', 'Anúncio do Jubileu de 1825', 'Bula', 'Leão XII',
+        '24 de maio de 1824', 1824, 'latim', 'la', 'Bullarii Romani continuatio, t. VIII (Prato, 1854), const. XXXVI, p. 64-68',
+        None, 'https://archive.org/details/bub_gb_LyRTtyaBPxoC'),
+    'il-trionfo': ('Il Trionfo', 'Derrota de Napoleão: o regresso do Papa aos seus súditos', 'Proclamação', 'Pio VII',
+        '4 de maio de 1814', 1814, 'italiano', 'it', 'Cesena, 4 de maio de 1814 (Placucci, Forlì, 1822, p. 50-52)',
+        'https://www.vatican.va/content/pius-vii/it/documents/enciclica-il-trionfo-4-maggio-1814.html',
+        'https://archive.org/details/bub_gb_GT2zfL2aP9UC'),
+    'diu-satis': ('Diu Satis', 'Sobre a situação difícil da Igreja', 'Carta encíclica', 'Pio VII',
+        '15 de maio de 1800', 1800, 'latim', 'la', 'Bullarium, t. XI (Roma, 1846), p. 21-25', None, None),
+    'ad-nostras-manus': ('Ad Nostras Manus', 'Contra o falso bispo de Agra, «vigário apostólico»', 'Carta apostólica',
+        'Pio VI', '31 de julho de 1793', 1793, 'latim', 'la',
+        'Bullarii Romani continuatio, t. IX (Roma, 1845), const. CMXLIX, p. 334-335', None,
+        'https://archive.org/details/BRC-Tomo-09'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -3946,6 +3959,36 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
         'tradução italiana). ',
         [{'nome': 'Bullarii Romani continuatio, t. VIII (Prato, 1854), const. LXXIX, p. 278-280',
           'url': 'https://archive.org/details/bub_gb_LyRTtyaBPxoC', 'nota': 'o texto de base, em fac-símile'}]),
+    'quod-hoc-ineunte': (
+        'O texto de base é o latim da _Bullarii Romani continuatio_ (t. VIII, Prato, 1854, const. XXXVI, p. 64-68), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o texto). ',
+        [{'nome': 'Bullarii Romani continuatio, t. VIII (Prato, Typographia Aldina, 1854), const. XXXVI, p. 64-68',
+          'url': 'https://archive.org/details/bub_gb_LyRTtyaBPxoC', 'nota': 'o texto de base, em fac-símile'}]),
+    'il-trionfo': (
+        'O texto de base é o italiano do impresso de época (M. Placucci, _Memorie storiche sul passaggio per la città di '
+        'Forlì di Pio VII_, Forlì, 1822, p. 50-52), lido na imagem das páginas do fac-símile, com a grafia modernizada. '
+        'O texto do site da Santa Sé, que não diz de que edição vem, modernizou a redação em umas doze passagens e '
+        'numerou os parágrafos; seguimos o impresso nas palavras e nos parágrafos. ',
+        [{'nome': 'Il trionfo (Cesena, 4 de maio de 1814), no site da Santa Sé',
+          'url': 'https://www.vatican.va/content/pius-vii/it/documents/enciclica-il-trionfo-4-maggio-1814.html'},
+         {'nome': 'M. Placucci, Memorie storiche sul passaggio per la città di Forlì di Pio VII (Forlì, 1822), p. 50-52',
+          'url': 'https://archive.org/details/bub_gb_GT2zfL2aP9UC', 'nota': 'o texto de base, em fac-símile'}]),
+    'diu-satis': (
+        'O texto de base é o latim do _Bullarii Romani continuatio_ (t. XI, Roma, 1846, const. V de Pio VII, p. '
+        '21-25), transcrito das imagens do volume (o site da Santa Sé só tem o documento em italiano) e conferido '
+        'com a cópia do mesmo volume no Google Books. ',
+        [{'nome': 'Bullarii Romani continuatio, t. XI (Roma, 1846), const. V de Pio VII, p. 21-25',
+          'url': 'https://archive.org/details/BRC-Tomo-11', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarii Romani continuatio, t. XI, cópia do Google Books',
+          'url': 'https://archive.org/details/bub_gb_9Jd6UdDs2aoC', 'nota': 'a cópia usada na conferência'}]),
+    'ad-nostras-manus': (
+        'O texto de base é o latim do _Bullarii Romani continuatio_ (t. IX, Roma, 1845, const. CMXLIX, p. 334-335), '
+        'transcrito das imagens do volume e conferido com outro exemplar da mesma edição; o site da Santa Sé só tem '
+        'o documento em italiano. ',
+        [{'nome': 'Bullarii Romani continuatio, t. IX (Roma, 1845), const. CMXLIX, p. 334-335',
+          'url': 'https://archive.org/details/BRC-Tomo-09', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarii Romani continuatio, t. IX (outro exemplar, digitalização do Google)',
+          'url': 'https://archive.org/details/bub_gb_OUU--dWw46EC', 'nota': 'a conferência'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -4570,6 +4613,13 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quo-graviora-1825': 'Os números à margem (1 a 21) são os dos parágrafos no _Bullarium_ de Leão XII; o § 2 é a constituição _In eminenti_, o § 4 a _Providas Romanorum_ e o § 6 a constituição _Ecclesiam a Jesu Christo_, que o Papa transcreve (a numeração própria delas não se marca).',
     'charitate-christi': 'Os números à margem (1 a 20) são os dos parágrafos na _Bullarii Romani continuatio_.',
     'ad-plurimas': 'O documento não numera os parágrafos, e o site do Vaticano só tem tradução italiana; por isso não há marca à margem.',
+    'quod-hoc-ineunte': 'Os números à margem (1 a 15) são os dos parágrafos na _Bullarii Romani continuatio_; o texto '
+                         'não tem outros.',
+    'il-trionfo': 'O documento não numera os parágrafos, e o impresso de época não os numera (os «1.» a «4.» do site da Santa Sé são do editor); por isso não há marca à margem.',
+    'diu-satis': 'O documento não numera os parágrafos, e o site do Vaticano não o tem em inglês, cuja numeração '
+                  'seguimos nos outros documentos; por isso não há marca à margem.',
+    'ad-nostras-manus': 'Os números à margem (1 a 5) são os dos parágrafos no _Bullarium_ (a única numeração do '
+                         'documento).',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -6876,6 +6926,28 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                    'basílica de São Paulo fora dos Muros, o Papa decide reconstruí-la desde os alicerces e pede aos bispos '
                    'que recolham esmolas entre os fiéis. Lembra o que São Paulo fez e sofreu pelo Evangelho, os '
                    'precedentes das basílicas de São Pedro e de São Paulo, e o sepulcro do Apóstolo, que o fogo poupou.',
+    'quod-hoc-ineunte': 'Bula de Leão XII, de 24 de maio de 1824, que anuncia o Jubileu universal de 1825, a começar na '
+                         'vigília do Natal de 1824. Concede a indulgência plena aos que, confessados e comungados, visitarem '
+                         'as quatro basílicas de Roma, quinze ou trinta dias, e a quem for impedido de a cumprir; exorta o povo '
+                         'de Roma, os bispos e os príncipes católicos, convida os separados a voltarem à Igreja e pede orações '
+                         'pela fé e pela paz depois das perturbações do tempo.',
+    'il-trionfo': 'Proclamação de Pio VII aos seus súditos, escrita em Cesena em 4 de maio de 1814, quando ele, libertado '
+                   'do cativeiro de quase cinco anos sob Napoleão, volta aos Estados da Igreja: agradece a Deus a '
+                   'libertação, anuncia o seu regresso a Roma, manda um delegado retomar a soberania e, com uma comissão '
+                   'de Estado, formar um governo provisório, afirma os seus direitos sobre as terras ainda não '
+                   'devolvidas e exorta à tranquilidade e à obediência.',
+    'diu-satis': 'Carta encíclica de Pio VII aos patriarcas, primazes, arcebispos e bispos, escrita em Veneza em 15 de '
+                  'maio de 1800, dois meses depois da eleição: a primeira do pontificado. O Papa lembra a morte de '
+                  'Pio VI no exílio e a eleição em Veneza sob a proteção do imperador, e exorta os bispos a '
+                  'defender a fé contra a falsa filosofia: examinar os candidatos ao clero, vigiar a formação dos '
+                  'jovens, combater os maus livros, guardar as leis da Igreja e reclamar os bens que lhe foram '
+                  'tomados. Termina com a dor pelos povos da França e o pedido de oração por um só rebanho.',
+    'ad-nostras-manus': 'Breve de Pio VI aos cardeais, bispos, clero e povo da França, de 31 de julho de 1793, sobre '
+                         'um manifesto dos chefes do exército católico da Vendeia, que mandava os párocos recorrerem a '
+                         'um «bispo de Agra, vigário apostólico». O Papa declara que esse bispo não existe e que '
+                         'nunca nomeou tal vigário, manda que ninguém o tenha por tal e exorta os bispos a avisar '
+                         'os fiéis e a intimá-lo a deixar o título usurpado e a satisfazer à Igreja. Aos bispos '
+                         'exilados, lembra que, onde faltar superior legítimo, recorram à Sé Apostólica.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -6883,7 +6955,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte', 'saepe-venerabiles-fratres', 'beneficia-dei', 'levate', 'maximae-quidem', 'nullis-certe-verbis', 'exortae-in-ista', 'qui-nuper', 'cum-sancta-mater-ecclesia', 'optime-noscitis-1855', 'probe-noscitis-venerabiles', 'ex-aliis-nostris', 'inter-ea', 'quas-vestro', 'quo-graviora-1833', 'cum-primum-1832', 'le-armi-valorose', 'quel-dio', 'charitate-christi', 'ad-plurimas'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte', 'saepe-venerabiles-fratres', 'beneficia-dei', 'levate', 'maximae-quidem', 'nullis-certe-verbis', 'exortae-in-ista', 'qui-nuper', 'cum-sancta-mater-ecclesia', 'optime-noscitis-1855', 'probe-noscitis-venerabiles', 'ex-aliis-nostris', 'inter-ea', 'quas-vestro', 'quo-graviora-1833', 'cum-primum-1832', 'le-armi-valorose', 'quel-dio', 'charitate-christi', 'ad-plurimas', 'quod-hoc-ineunte', 'il-trionfo'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -8495,6 +8567,14 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'charitate-christi': 'Um erro de impressão foi corrigido (_discuntiantur_ por _discutiantur_, «discutam», no § 16); '
                          'não muda o sentido.',
     'ad-plurimas': 'Não houve erro de impressão a corrigir.',
+    'quod-hoc-ineunte': 'Dois erros do impresso foram corrigidos: _severi_ por _severa_ (§ 8) e, na citação de '
+                         'Isaías (§ 9), _se_ por _te_, como na Vulgata; o segundo muda o sentido da frase.',
+    'il-trionfo': 'O texto segue o impresso de época; o do site da Santa Sé o modernizou em umas doze passagens, listadas nas notas.',
+    'diu-satis': 'Corrigimos um erro de impressão (_penderibus_ por _ponderibus_, «pesos»), a citação de 2Pd 3,1 '
+                  '(_commotione_ por _commonitione_, «exortação») e o nome do livro que faltava em duas notas '
+                  '(_Ezech._, _Isai._); nenhuma muda doutrina.',
+    'ad-nostras-manus': 'Um erro de impressão foi corrigido, no título francês da rubrica (_pramier_ por _premier_, '
+                         'como no § 1); isso não muda o sentido.',
 }
 
 
@@ -8871,6 +8951,10 @@ FACSIMILE = {
     'quo-graviora-1825': 'https://archive.org/details/bub_gb_LyRTtyaBPxoC',
     'charitate-christi': 'https://archive.org/details/bub_gb_LyRTtyaBPxoC',
     'ad-plurimas': 'https://archive.org/details/bub_gb_LyRTtyaBPxoC',
+    'quod-hoc-ineunte': 'https://archive.org/details/bub_gb_LyRTtyaBPxoC',
+    'il-trionfo': 'https://archive.org/details/bub_gb_GT2zfL2aP9UC',
+    'diu-satis': 'https://archive.org/details/BRC-Tomo-11',
+    'ad-nostras-manus': 'https://archive.org/details/BRC-Tomo-09',
 }
 
 

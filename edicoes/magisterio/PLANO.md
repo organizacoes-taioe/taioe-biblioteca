@@ -918,6 +918,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quel-di
 | *Ad plurimas* (a reconstrução de São Paulo fora dos Muros) | Leão XII | 1825 | latim | ~1,1 mil | pronto (Bullarii Romani Continuatio, VIII) |
 | *Etsi iam diu* (América, 1824) | Leão XII | 1824 | — | — | adiado (latim sem fac-símile) |
 
+## Pedidos de 2026-12-26 (contínuo, L37)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quod-hoc-ineunte`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L37/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Quod hoc ineunte* (o jubileu de 1825) | Leão XII | 1824 | latim | ~2,3 mil | pronto (Bullarii Romani Continuatio, VIII) |
+| *Il trionfo* (aos súditos, na volta a Roma) | Pio VII | 1814 | italiano | ~0,7 mil | pronto (Placucci, Memorie storiche, Forlì 1822) |
+| *Diu satis* (o começo do pontificado) | Pio VII | 1800 | latim | ~2,6 mil | pronto (Bullarii Romani Continuatio, XI) |
+| *Ad nostras manus* (o manifesto do exército da Vendeia) | Pio VI | 1793 | latim | ~0,9 mil | pronto (Bullarii Romani Continuatio, IX) |
+| *Ex quo Ecclesiam* (o jubileu de 1800) | Pio VII | 1800 | — | — | adiado (original não achado) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

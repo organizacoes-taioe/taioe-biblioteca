@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-il-trionfo",
+ "rotulo": "Il trionfo (Pio VII, 1814)",
+ "url": "/biblioteca/igreja-catolica/il-trionfo/",
+ "escolhas": [
+  {
+   "id": "patria-potesta",
+   "titulo": "«Nenhum deles ouse arrogar-se sobre o outro a *patria potestà*»: «pátrio poder» ou «poder paterno»?",
+   "ref": "§ 7: «nenhum dos quais ousa arrogar-se sobre o outro o pátrio poder, mas todos estão subordinados às leis e à vontade do comum genitor»",
+   "contexto": "O Papa proíbe que um súdito faça justiça sobre outro, comparando o Estado a uma família em que só o pai tem o poder de julgar e punir. *Patria potestà* é o termo jurídico romano e italiano do poder do pai sobre os filhos. Hoje no texto: «pátrio poder», que em português é também o nome (já antigo) do poder dos pais sobre os filhos.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«pátrio poder», como está",
+     "nota": "Reproduz o termo jurídico e a imagem do pai comum («comum genitor»); o leitor atual reconhece a expressão.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«poder paterno»",
+     "nota": "Mais claro para quem não conhece o termo jurídico, mas perde a ressonância do direito romano que o texto evoca."
+    }
+   ]
+  },
+  {
+   "id": "alleanza",
+   "titulo": "*Augusta Alleanza* (§ 1): «augusta Aliança» ou «augusta Coalizão»?",
+   "ref": "§ 1: «a Nossa libertação, a que também visavam os generosos esforços da augusta Aliança»",
+   "contexto": "O Papa alude à coligação de Rússia, Áustria, Prússia, Inglaterra e outros (a Sexta Coligação) que derrotou Napoleão e libertou os Estados da Igreja. O texto diz só *Alleanza*, com maiúscula. Hoje no texto: «Aliança», que traduz a palavra tal qual; «Coligação» ou «Coalizão» são os nomes da historiografia.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«augusta Aliança», como está",
+     "nota": "Fiel à palavra do Papa e à maiúscula; o contexto («Monarcas aliados», § 3) esclarece quem é.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«augusta Coligação»",
+     "nota": "Nome corrente do conjunto das potências contra Napoleão, mas é termo do historiador, não do texto."
+    }
+   ]
+  }
+ ]
+}

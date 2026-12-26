@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ad-nostras-manus",
+ "rotulo": "Ad nostras manus (Pio VI, 1793)",
+ "url": "/biblioteca/igreja-catolica/ad-nostras-manus/",
+ "escolhas": [
+  {
+   "id": "leonensis",
+   "titulo": "§ 3: o impresso diz «diocese de Léon» (_Leonensis_): manter ou trocar por Luçon, a diocese vizinha de verdade?",
+   "ref": "§ 3: «a qual não fica longe da diocese de Léon, convém que vós, Veneráveis Irmãos bispos de Poitiers e de Léon»",
+   "contexto": "O breve manda avisar os fiéis perto de Saint-Laurent-sur-Sèvre (diocese de Poitiers) e nomeia, como vizinha, a diocese _Leonensis_, duas vezes, no impresso do _Bullarium_ (confirmado no outro exemplar). O italiano do site lê Saint-Pol-de-Léon. Mas Léon fica no extremo da Bretanha; a diocese que de fato confinava com Poitiers ali era a de Luçon (_Lucionensis_). Pode ser engano do próprio texto latino. Hoje no texto: «Léon», como o impresso, com a dúvida dita nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Léon», como o impresso, com a dúvida nas notas",
+     "nota": "Fiel à edição de base e ao italiano do site; não se corrige nome de diocese sem prova.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Luçon», corrigindo",
+     "nota": "Seria o mais provável historicamente, mas é conjetura nossa, sem nenhuma edição que a sustente."
+    }
+   ]
+  },
+  {
+   "id": "pseudo-episcopus",
+   "titulo": "_Pseudo-episcopus_: «falso bispo» ou «pseudobispo»?",
+   "ref": "§ 2 a § 4: «esse falso bispo e vigário apostólico»; título: «o falso bispo e vigário apostólico»",
+   "contexto": "É o termo-chave do breve: o texto o usa quatro vezes, ora _pseudo episcopus_, ora _pseudo-episcopus_, sempre junto de «vigário apostólico». Em português cabem os dois; o italiano do site tem «pseudo-vescovo». Hoje no texto: «falso bispo», que se lê sem estranheza, na linha dos «falsos profetas» e dos «falsos doutores» das outras traduções.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«falso bispo», como está",
+     "nota": "Português corrente; mantém a leitura de quem não tem o título, e não de um «quase bispo».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«pseudobispo»",
+     "nota": "Mais perto do grego-latino _pseudo-_ e do italiano, mas soa a termo técnico, e o breve usa a palavra em linguagem simples."
+    }
+   ]
+  }
+ ]
+}

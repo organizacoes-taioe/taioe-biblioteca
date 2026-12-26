@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-saepe-nos",
+ "rotulo": "Saepe Nos (Leão XIII, 1888)",
+ "url": "/biblioteca/igreja-catolica/saepe-nos/",
+ "escolhas": [
+  {
+   "id": "professio",
+   "titulo": "*Professio christiani nominis* (título e § 3): «profissão do nome cristão», como o latim, ou «profissão cristã»?",
+   "ref": "título e § 3",
+   "contexto": "O Papa diz que o agir dos agitadores «dista muitíssimo» da *professio christiani nominis*, de que são companheiras a moderação, o recato e a obediência ao poder legítimo. Hoje no texto: «profissão do nome cristão». O mesmo *christiani nominis* volta no nome da Congregação das Missões (*christiano nomini propagando*).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«profissão do nome cristão», como está",
+     "nota": "Guarda a expressão do latim e a ligação com «propagação do nome cristão»; soa um pouco arcaico.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«profissão cristã»",
+     "nota": "Mais fluente, mas apaga o «nome» (ser chamado cristão, a profissão pública)."
+    }
+   ]
+  },
+  {
+   "id": "deterrere",
+   "titulo": "*Id quod non esset honestum, catholicosque ab omni re deterrere* (§ 5): um verbo para dois complementos, como ler?",
+   "ref": "§ 5",
+   "contexto": "*Deterrere* rege aqui «o que não fosse honesto» (acusativo: afastar, impedir) e «os católicos, de tudo o que…» (*ab omni re*). Hoje no texto: «procuramos afastar o que não fosse honesto e dissuadir os católicos de tudo o que a disciplina cristã dos costumes não aprova».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«afastar o que não fosse honesto e dissuadir os católicos de tudo…», como está",
+     "nota": "Dá a cada complemento o seu verbo, como o latim pede.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«afastar os católicos do que não fosse honesto e de tudo…»",
+     "nota": "Mais corrido, mas funde os dois complementos em um só e muda a construção."
+    }
+   ]
+  }
+ ]
+}

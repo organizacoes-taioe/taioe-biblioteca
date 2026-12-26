@@ -701,6 +701,18 @@ português no vatican.va). Branch `pedido-paternae-providaeque`, brief em `/mnt/
 | *Pastoralis vigilantiae* (aos bispos de Portugal) | Leão XIII | 1891 | latim | ~1,7 mil | pronto (ASS 24) |
 | *Iamdudum* (a lei de separação em Portugal) | Pio X | 1911 | latim | ~2 mil | pronto (AAS 3) |
 
+## Pedidos de 2026-12-26 (contínuo, L18)
+
+Trabalho contínuo, fila 2. Branch `pedido-paterno-iam-diu`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L18/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Paterno iam diu* (as crianças da Europa Central) | Bento XV | 1919 | latim | ~0,7 mil | pronto (AAS 11) |
+| *Spectata fides* (aos bispos da Inglaterra: as escolas) | Leão XIII | 1885 | latim | ~0,8 mil | pronto (ASS 18) |
+| *Saepe nos* (aos bispos da Irlanda) | Leão XIII | 1888 | latim | ~1 mil | pronto (ASS 21) |
+| *Christi nomen* (a Propagação da Fé) | Leão XIII | 1894 | latim | ~0,9 mil | pronto (ASS 27) |
+| *Licet multa* (aos bispos da Bélgica) | Leão XIII | 1881 | latim | ~1 mil | pronto (ASS 14) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

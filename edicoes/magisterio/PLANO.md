@@ -894,6 +894,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-ex-alii
 | *Inter ea* (aos bispos da Suíça) | Gregório XVI | 1842 | latim | ~0,7 mil | pronto (Acta Gregorii XVI, III) |
 | *Quas vestro* (aos prelados da Hungria: os casamentos mistos) | Gregório XVI | 1841 | latim | ~1,6 mil | pronto (Acta Gregorii XVI, III) |
 
+## Pedidos de 2026-12-26 (contínuo, L35)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-augustissimam-beatissimi`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L35/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Augustissimam beatissimi* (a reconstrução de São Paulo fora dos Muros) | Gregório XVI | 1840 | latim | ~1,4 mil | pronto (Acta Gregorii XVI, III) |
+| *Probe nostis* (a Propagação da Fé) | Gregório XVI | 1840 | latim | ~1,8 mil | pronto (Acta Gregorii XVI, III) |
+| *Quo graviora* (os reformadores de Offenburg) | Gregório XVI | 1833 | latim | ~2,4 mil | pronto (Acta Gregorii XVI, I) |
+| *Cum primum* (aos bispos da Polônia) | Gregório XVI | 1832 | latim | ~0,9 mil | pronto (Acta Gregorii XVI, I) |
+| *Le armi valorose* (aos súditos das Legações) | Gregório XVI | 1831 | italiano | ~0,6 mil | pronto (Acta Gregorii XVI, I) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

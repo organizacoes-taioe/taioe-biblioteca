@@ -1612,6 +1612,23 @@ DOCS = {
     'quas-vestro': ('Quas Vestro', 'Sobre os matrimônios mistos na Hungria', 'Carta', 'Gregório XVI',
         '30 de abril de 1841', 1841, 'latim', 'la', 'Acta Gregorii Papae XVI, vol. 3, n. LXXXIV, p. 122-124', None,
         'https://archive.org/details/actagregoriipapa0003vinc'),
+    'augustissimam-beatissimi': ('Augustissimam Beatissimi', 'Sobre a restauração da basílica de São Paulo fora dos Muros', 'Carta encíclica',
+        'Gregório XVI', '21 de dezembro de 1840', 1840, 'latim', 'la',
+        'Acta Gregorii Papae XVI, vol. 3 (1902), n. LVIII, p. 95-97', None,
+        'https://archive.org/details/actagregoriipapa0003vinc'),
+    'probe-nostis': ('Probe Nostis', 'Sobre a propagação da fé', 'Carta encíclica', 'Gregório XVI',
+        '18 de setembro de 1840', 1840, 'latim', 'la', 'Acta Gregorii Papae XVI, vol. 3 (1902), n. XLIV, p. 83-86', None,
+        'https://archive.org/details/actagregoriipapa0003vinc'),
+    'quo-graviora-1833': ('Quo Graviora', 'Contra os novadores da província do Alto Reno', 'Carta encíclica', 'Gregório XVI',
+        '4 de outubro de 1833', 1833, 'latim', 'la', 'vol. 1 (1901), n. CCLXXIII, p. 307-310', None,
+        'https://archive.org/details/actagregoriipapa0001vinc'),
+    'cum-primum-1832': ('Cum Primum', 'Sobre a obediência aos poderes constituídos (a insurreição polonesa)', 'Carta encíclica',
+        'Gregório XVI', '9 de junho de 1832', 1832, 'latim', 'la', 'vol. 1 (1901), n. CXL, p. 143-144', None,
+        'https://archive.org/details/actagregoriipapa0001vinc'),
+    'le-armi-valorose': ('Le Armi Valorose', 'Aos súditos das Legações, na retirada das tropas austríacas', 'Carta encíclica',
+        'Gregório XVI', '12 de julho de 1831', 1831, 'italiano', 'it',
+        'Acta Gregorii Papae XVI, vol. 1 (1901), n. XLII, p. 31-32', None,
+        'https://archive.org/details/actagregoriipapa0001vinc'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -3856,6 +3873,35 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
         'transcrito das imagens do volume (o site da Santa Sé não tem o documento). ',
         [{'nome': 'Acta Gregorii Papae XVI, vol. 3 (Roma, 1901), n. LXXXIV, p. 122-124',
           'url': 'https://archive.org/details/actagregoriipapa0003vinc', 'nota': 'o texto de base, em fac-símile'}]),
+    'augustissimam-beatissimi': (
+        'O texto de base é o latim das _Acta Gregorii Papae XVI_ (vol. 3, Roma, 1902, n. LVIII, p. 95-97), '
+        'transcrito das imagens do volume (o site da Santa Sé só tem a carta em italiano). ',
+        [{'nome': 'Acta Gregorii Papae XVI, vol. 3 (Roma, 1902), n. LVIII, p. 95-97',
+          'url': 'https://archive.org/details/actagregoriipapa0003vinc', 'nota': 'o texto de base, em fac-símile'}]),
+    'probe-nostis': (
+        'O texto de base é o latim das _Acta Gregorii Papae XVI_ (vol. 3, Roma, 1902, n. XLIV, p. 83-86), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o documento). ',
+        [{'nome': 'Acta Gregorii Papae XVI, vol. 3 (Roma, 1902), n. XLIV, p. 83-86',
+          'url': 'https://archive.org/details/actagregoriipapa0003vinc', 'nota': 'o texto de base, em fac-símile'}]),
+    'quo-graviora-1833': (
+        'O texto de base é o latim das _Acta Gregorii Papae XVI_ (vol. 1, Roma, 1901, n. CCLXXIII, p. 307-310), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o documento). ',
+        [{'nome': 'Acta Gregorii Papae XVI, vol. 1 (Roma, 1901), n. CCLXXIII, p. 307-310',
+          'url': 'https://archive.org/details/actagregoriipapa0001vinc', 'nota': 'o texto de base, em fac-símile'}]),
+    'cum-primum-1832': (
+        'O texto de base é o latim das _Acta Gregorii Papae XVI_ (vol. 1, Roma, 1901, n. CXL, p. 143-144), '
+        'transcrito das imagens do volume (o site da Santa Sé só tem o documento em italiano). ',
+        [{'nome': 'Acta Gregorii Papae XVI, vol. 1 (Roma, 1901), n. CXL, p. 143-144',
+          'url': 'https://archive.org/details/actagregoriipapa0001vinc', 'nota': 'o texto de base, em fac-símile'}]),
+    'le-armi-valorose': (
+        'O texto de base é o italiano das _Acta Gregorii Papae XVI_ (vol. 1, Roma, 1901, n. XLII, p. 31-32), '
+        'transcrito das imagens do volume; o site da Santa Sé tem o documento, mas em italiano atualizado, que serviu só '
+        'de conferência. ',
+        [{'nome': 'Acta Gregorii Papae XVI, vol. 1 (Roma, 1901), n. XLII, p. 31-32',
+          'url': 'https://archive.org/details/actagregoriipapa0001vinc', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Site da Santa Sé, texto em italiano',
+          'url': 'https://www.vatican.va/content/gregorius-xvi/it/documents/enciclica-le-armi-valorose-12-luglio-1831.html',
+          'nota': 'usado na conferência (italiano modernizado)'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -4466,6 +4512,16 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                  'numeração seguimos nos outros documentos; por isso não há marca à margem.',
     'quas-vestro': 'O documento não numera os parágrafos, e o site do Vaticano não o tem; por isso não há marca à '
                     'margem.',
+    'augustissimam-beatissimi': 'O documento não numera os parágrafos, e o site do Vaticano não o tem em inglês, cuja '
+                                 'numeração seguimos nos outros documentos; por isso não há marca à margem.',
+    'probe-nostis': 'O documento não numera os parágrafos, e o site do Vaticano não o tem em inglês, cuja '
+                     'numeração seguimos nos outros documentos; por isso não há marca à margem.',
+    'quo-graviora-1833': 'O documento não numera os parágrafos, e o site do Vaticano não o tem em inglês, cuja '
+                          'numeração seguimos nos outros documentos; por isso não há marca à margem.',
+    'cum-primum-1832': 'O documento não numera os parágrafos (é um só), e o site do Vaticano não o tem em inglês, cuja '
+                        'numeração seguimos nos outros documentos; por isso não há marca à margem.',
+    'le-armi-valorose': 'O documento não numera os parágrafos, e o site do Vaticano não o tem em inglês, cuja '
+                         'numeração seguimos nos outros documentos; por isso não há marca à margem.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -6729,6 +6785,29 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                     'católicos e acatólicos: o Papa recorda que a Igreja sempre os reprovou, louva os bispos por '
                     'terem acabado com o costume de abençoá-los sem dispensa nem cautelas e, ante a dificuldade '
                     'dos tempos, permite que o pároco assista a eles apenas como testemunha, sem nenhum rito.',
+    'augustissimam-beatissimi': 'Carta encíclica de Gregório XVI aos bispos de toda a Igreja, de 21 de dezembro de 1840: o '
+                                 'Papa conta como Leão XII e Pio VIII começaram a reconstruir a basílica de São Paulo fora '
+                                 'dos Muros, destruída por um incêndio, anuncia a consagração do transepto e do altar-mor '
+                                 'e pede aos bispos que recolham ofertas dos fiéis para terminar a obra.',
+    'probe-nostis': 'Carta encíclica de Gregório XVI a todos os bispos, de 18 de setembro de 1840, sobre a propagação '
+                     'da fé: o Papa lembra os assaltos dos hereges e dos incrédulos, alegra-se com as missões, com os '
+                     'mártires do Tonquim e da Cochinchina e com as associações piedosas, e recomenda sobretudo a '
+                     'Sociedade da Propagação da Fé, nascida em Lyon em 1822.',
+    'quo-graviora-1833': 'Carta encíclica de Gregório XVI aos bispos da província eclesiástica do Alto Reno, de 4 de outubro '
+                          'de 1833, contra os clérigos «reformadores» que, a partir de Offenburg, pediam a reforma da Igreja: '
+                          'o aperfeiçoamento da religião pela mudança da disciplina, a autonomia das Igrejas particulares, '
+                          'o fim do celibato eclesiástico, uma doutrina nova das indulgências e da penitência, a abolição '
+                          'das espórtulas e o ritual em língua vulgar. O Papa os condena com as proposições da '
+                          '_Auctorem fidei_ (Pio VI) e exorta os bispos a defender a Igreja. Não é a constituição '
+                          '_Quo graviora_ de Leão XII (1825), sobre as sociedades secretas.',
+    'cum-primum-1832': 'Carta encíclica de Gregório XVI aos arcebispos e bispos do reino da Polônia, de 9 de junho de 1832, '
+                        'sobre as calamidades da insurreição de 1830-1831: o Papa os exorta a desmascarar os que, sob '
+                        'pretexto de religião, levantam os povos contra o poder legítimo, e lembra, com são Paulo, são '
+                        'Pedro, santo Agostinho e Tertuliano, a obediência devida aos poderes constituídos por Deus.',
+    'le-armi-valorose': 'Carta encíclica de Gregório XVI aos seus súditos das quatro Legações (Bolonha, Ferrara, '
+                         'Ravena e Forlì), de 12 de julho de 1831, no dia em que as tropas austríacas, chamadas pelo '
+                         'Papa contra a insurreição daquele ano, deixavam as províncias: ele os exorta à obediência e à '
+                         'concórdia e anuncia o perdão a quem der provas de arrependimento.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -6736,7 +6815,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte', 'saepe-venerabiles-fratres', 'beneficia-dei', 'levate', 'maximae-quidem', 'nullis-certe-verbis', 'exortae-in-ista', 'qui-nuper', 'cum-sancta-mater-ecclesia', 'optime-noscitis-1855', 'probe-noscitis-venerabiles', 'ex-aliis-nostris', 'inter-ea', 'quas-vestro'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte', 'saepe-venerabiles-fratres', 'beneficia-dei', 'levate', 'maximae-quidem', 'nullis-certe-verbis', 'exortae-in-ista', 'qui-nuper', 'cum-sancta-mater-ecclesia', 'optime-noscitis-1855', 'probe-noscitis-venerabiles', 'ex-aliis-nostris', 'inter-ea', 'quas-vestro', 'quo-graviora-1833', 'cum-primum-1832', 'le-armi-valorose'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -8329,6 +8408,21 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                           'variantes de grafia (_iccirco_ e _idcirco_, _unquam_ e _numquam_) são as das _Acta_.',
     'quas-vestro': 'Um erro evidente do impresso foi corrigido: _constantissimae curae_ onde as _Acta_ têm '
                     '_constantissime curae_ (o genitivo que o sentido pede); não muda o sentido.',
+    'augustissimam-beatissimi': 'O texto saiu do OCR do fac-símile e foi conferido página por página na imagem; os erros '
+                                 'do OCR foram desfeitos, e o impresso não tem erro evidente. O sumário da redação das '
+                                 '_Acta_ não é do documento e ficou de fora.',
+    'probe-nostis': 'O texto saiu do OCR do fac-símile e foi conferido página por página na imagem; os erros do OCR '
+                     'foram desfeitos. Um erro do próprio impresso foi corrigido, sem mudar o sentido: _sermonem hic '
+                     'esset_, onde o latim pede _esse_. O sumário da redação das _Acta_ não é do documento e ficou de fora.',
+    'quo-graviora-1833': 'Corrigimos na imagem os erros evidentes do impresso (letras trocadas, pontuação, a grafia '
+                          '_Offemburg_/_Offenburg_). Um deles muda um pouco o sentido: «perfici in die» (_Acta_) lido _in dies_, '
+                          '«dia após dia»; e «condemnantes» e «Nos non licet» (§ 1), lidos _conclamantes_ e _Nos non latet_ pelo extrato do _Enchiridion_ de Pécs (1847). O trecho «ut praesens ab Ecclesia, ut antiquae poenae canonicae…» parece '
+                          'mutilado no impresso e ficou como está.',
+    'cum-primum-1832': 'A imagem das _Acta_ dá «propter constantiam» na citação de Romanos 13,5; pela Vulgata, '
+                        'lemos «propter conscientiam» («por causa da consciência»), e a correção fica registrada. '
+                        'As variantes das citações de Tertuliano ficam como no impresso.',
+    'le-armi-valorose': 'O site do Vaticano atualiza o italiano de 1831 em quase todas as frases; seguimos o impresso, '
+                         'com a sua grafia, e nenhuma diferença muda o sentido. O impresso não tem erro evidente.',
 }
 
 
@@ -8696,6 +8790,11 @@ FACSIMILE = {
     'ubi-primum-1849': 'https://archive.org/details/atti-del-sommo-pontefice-pio-ix-feliceme',
     'inter-ea': 'https://archive.org/details/actagregoriipapa0003vinc',
     'quas-vestro': 'https://archive.org/details/actagregoriipapa0003vinc',
+    'augustissimam-beatissimi': 'https://archive.org/details/actagregoriipapa0003vinc',
+    'probe-nostis': 'https://archive.org/details/actagregoriipapa0003vinc',
+    'quo-graviora-1833': 'https://archive.org/details/actagregoriipapa0001vinc',
+    'cum-primum-1832': 'https://archive.org/details/actagregoriipapa0001vinc',
+    'le-armi-valorose': 'https://archive.org/details/actagregoriipapa0001vinc',
 }
 
 

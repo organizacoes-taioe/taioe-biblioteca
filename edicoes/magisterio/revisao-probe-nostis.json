@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-probe-nostis",
+ "rotulo": "Probe Nostis (Gregório XVI, 1840)",
+ "url": "/biblioteca/igreja-catolica/probe-nostis/",
+ "escolhas": [
+  {
+   "id": "santa-cidade",
+   "titulo": "*Sanctae civitatis aedificium*: «santa cidade» ou «Igreja»?",
+   "ref": "«para arrancar, se fosse possível, desde os alicerces o edifício inabalável da santa cidade»",
+   "contexto": "No primeiro parágrafo, o Papa diz que os inimigos tentam derrubar o edifício da *sancta civitas*, imagem da Igreja (a cidade santa, a Jerusalém de Deus). A tabela das CONVENCOES traduz *civitas* por «Estado» ou «cidade» quando o texto fala da cidade. Hoje no texto: «santa cidade», sem glosa.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«santa cidade», como está",
+     "nota": "Guarda a imagem do original; o leitor a entende pelo contexto (a «Igreja Católica» é nomeada na frase anterior).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«santa Igreja», dizendo o referente",
+     "nota": "Mais claro, mas troca a imagem do Papa por uma explicação, o que a regra de não acrescentar proíbe."
+    }
+   ]
+  },
+  {
+   "id": "sacramento-da-cruz",
+   "titulo": "Leão Magno citado: «mistério da Cruz» ou «sacramento da Cruz»?",
+   "ref": "«por nenhum gênero de crueldade pode ser destruída a religião fundada no mistério da Cruz de Cristo»",
+   "contexto": "O Papa cita São Leão Magno (*Sacramento Crucis Christi fundata religio*). Pela tabela das CONVENCOES, *sacramentum* em Leão Magno se traduz «mistério». Hoje no texto: «mistério da Cruz de Cristo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«mistério da Cruz de Cristo», como está",
+     "nota": "Segue a regra fixada para Leão Magno e é o sentido que a frase tem em Leão; o mesmo termo fica igual nos outros documentos.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sacramento da Cruz de Cristo»",
+     "nota": "Fiel à palavra latina, que Gregório XVI repete, mas pode levar o leitor a ler um dos sete sacramentos."
+    }
+   ]
+  }
+ ]
+}

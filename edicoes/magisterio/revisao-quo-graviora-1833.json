@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quo-graviora-1833",
+ "rotulo": "Quo graviora (Gregório XVI, 1833)",
+ "url": "/biblioteca/igreja-catolica/quo-graviora-1833/",
+ "escolhas": [
+  {
+   "id": "remedio",
+   "titulo": "«Tampouco podemos inferir que não faltastes… pelo fato de se ter trazido algum remédio»: o literal ou o sentido contrário?",
+   "ref": "«Nec vero vos vestro muneri haud defuisse ex eo possumus coniicere, quod vulneribus catholicae Ecclesiae istic inflictis aliquod ab eo tempore allatum fuerit salutare remedium; cum e contrario inde Nobis acerbioris suppetat doloris occasio»",
+   "contexto": "O Papa se queixa de que os bispos não lhe mandaram relatórios e de que nada melhorou. Ao pé da letra, o período diz que o fato de ter vindo um remédio não permite concluir que eles cumpriram o dever, mas o que se segue («pelo contrário, daí Nos vem dor mais amarga») pede o sentido oposto: nenhum remédio veio, logo nada indica que cumpriram. O impresso não traz «non». Hoje no texto: o literal, «pelo fato de se ter trazido, desde então, algum remédio salutar».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "O literal, como está",
+     "nota": "Fiel ao impresso; o leitor percebe a ironia pelo que vem depois, e a nota do tradutor explica.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Verter pelo sentido do contexto («visto que nenhum remédio foi trazido»)",
+     "nota": "Mais claro, mas acrescenta uma negação que o impresso não tem e decide por nós um ponto em que o texto pode estar defeituoso."
+    }
+   ]
+  },
+  {
+   "id": "synaxis",
+   "titulo": "«privatam synaxim et quotidiana sacra»: «comunhão particular» ou «missa privada»?",
+   "ref": "«quasi nempe annuam confessionem praecipiens, indulgentias… concedens, privatam synaxim et quotidiana sacra permittens»",
+   "contexto": "O Papa lista o que, segundo os reformadores, enfraqueceu a penitência: a confissão anual, as indulgências com condição de confissão, a *privata synaxis* e os *quotidiana sacra*. *Synaxis* é «reunião», e no latim eclesiástico serve para a comunhão e para a própria Missa; a coordenação com *quotidiana sacra* (missas diárias) e o tema (frequência dos sacramentos sem confissão) favorecem a comunhão. Hoje no texto: «a comunhão particular e as missas cotidianas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a comunhão particular e as missas cotidianas», como está",
+     "nota": "O argumento é sobre a comunhão fora da confissão; *synaxis* como comunhão é uso corrente.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a missa privada e as missas cotidianas»",
+     "nota": "Lê *synaxis* como Missa; repete «missa» e perde o contraste com *sacra*."
+    }
+   ]
+  }
+ ]
+}

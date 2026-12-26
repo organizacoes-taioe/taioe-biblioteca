@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-le-armi-valorose",
+ "rotulo": "Le armi valorose (1831)",
+ "url": "/biblioteca/igreja-catolica/le-armi-valorose/",
+ "escolhas": [
+  {
+   "id": "legacoes",
+   "titulo": "«Legações»: manter a palavra ou dizer «províncias de Bolonha, Ferrara, Ravena e Forlì»?",
+   "ref": "Endereço: «Aos seus diletíssimos súditos das quatro Legações»",
+   "contexto": "*Legazioni* são as quatro províncias pontifícias do norte (Bolonha, Ferrara, Ravena, Forlì), governadas por um cardeal legado. O texto não as nomeia, e acrescentar os nomes seria glosa. Hoje no texto: «Legações», com a explicação nas notas e na apresentação.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«quatro Legações», como está",
+     "nota": "Fiel ao termo; a página «Sobre» diz quais são.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«quatro províncias (Legações)»",
+     "nota": "Mais claro de imediato, mas acrescenta uma palavra que o texto não tem."
+    }
+   ]
+  }
+ ]
+}

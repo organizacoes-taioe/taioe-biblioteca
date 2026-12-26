@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-cum-primum-1832",
+ "rotulo": "Cum primum (Gregório XVI, 1832)",
+ "url": "/biblioteca/igreja-catolica/cum-primum-1832/",
+ "escolhas": [
+  {
+   "id": "fortissimus",
+   "titulo": "Como traduzir *Fortissimus imperator vester* (o imperador, rei da Polônia)?",
+   "ref": "«Fortissimus imperator vester benignum se erga vos geret»",
+   "contexto": "O Papa chama o imperador Nicolau I, que acabara de esmagar a insurreição, de *fortissimus*, superlativo de cortesia que em latim pode ser «valoroso», «poderoso» ou o simples título de louvor. O texto não o nomeia. Hoje no texto: «O vosso fortíssimo imperador».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«fortíssimo imperador», como está",
+     "nota": "Literal, com a mesma ambiguidade do latim entre força e valor.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«poderosíssimo imperador»",
+     "nota": "Aponta a força política, mais clara, mas escolhe um dos sentidos."
+    }
+   ]
+  },
+  {
+   "id": "nec-dum",
+   "titulo": "«nec dum imperatoris» (Tertuliano): «quanto menos do imperador» ou «nem ainda do imperador»?",
+   "ref": "«Christianus nullius est hostis, nec dum imperatoris»",
+   "contexto": "O impresso separa em duas palavras o que em Tertuliano (*Apologético* 35) é *nedum*, «quanto menos, e muito menos». Lidas separadas, *nec dum* seria «e ainda não». O contexto (o cristão não é inimigo de ninguém, e muito menos do imperador) pede *nedum*. Hoje no texto: «quanto menos do imperador».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«quanto menos do imperador», lendo «nedum», como está",
+     "nota": "É a frase de Tertuliano e o que o argumento pede.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«nem ainda do imperador», lendo as duas palavras separadas",
+     "nota": "Segue a letra do impresso, mas dá um sentido que a frase não tem."
+    }
+   ]
+  }
+ ]
+}

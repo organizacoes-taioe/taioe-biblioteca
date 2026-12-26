@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-diu-satis",
+ "rotulo": "Diu Satis (Pio VII, 1800)",
+ "url": "/biblioteca/igreja-catolica/diu-satis/",
+ "escolhas": [
+  {
+   "id": "sacramentum",
+   "titulo": "O «sacramentum» ilícito e nefando: «juramento» ou «sacramento»?",
+   "ref": "«quam illiciti, ac nefarii sacramenti labe pollui, ac scelere alligari»",
+   "contexto": "Em latim, *sacramentum* é tanto o juramento (militar, solene) quanto o sacramento. Aqui o Papa louva os que preferiram a morte a se manchar com ele e a desobedecer à Sé Apostólica: alude ao juramento exigido ao clero na França revolucionária (a Constituição Civil do Clero), mas o texto não o nomeia. Hoje no texto: «juramento».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«juramento», como está",
+     "nota": "É o sentido que o contexto pede (manchar-se, ligar-se ao crime); «sacramento ilícito» soaria a rito sacrílego.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sacramento», calcado no latim",
+     "nota": "Guarda a ambiguidade do termo, mas em português só se entende como sacramento, e o Papa não fala de sacramento falso."
+    }
+   ]
+  },
+  {
+   "id": "nutricios",
+   "titulo": "Os reis, «nutricios» da Igreja (Is 49,23): «nutrícios», «amas» ou «protetores»?",
+   "ref": "«qui se Ecclesiae nutricios per Isaiam fuisse dictos, optime tenent, atque esse gloriantur»",
+   "contexto": "Is 49,23 diz, na Vulgata, que os reis serão *nutricii* da Igreja e as rainhas, *nutrices* («ama» é a palavra do hebraico). O Papa usa o masculino plural, *nutricios*, no sentido de quem sustenta e alimenta. Hoje no texto: «nutrícios», calcado no latim, que é palavra dicionarizada (de *nutrício*, que nutre).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«nutrícios», como está",
+     "nota": "Guarda a imagem de quem alimenta e o termo bíblico; é palavra rara, mas clara pelo contexto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«amas» (de leite)",
+     "nota": "É o termo corrente das Bíblias portuguesas, mas fica estranho para reis e sugere mulheres."
+    },
+    {
+     "id": "c",
+     "texto": "«protetores»",
+     "nota": "Claro, mas perde a imagem de alimentar e o eco do profeta."
+    }
+   ]
+  }
+ ]
+}

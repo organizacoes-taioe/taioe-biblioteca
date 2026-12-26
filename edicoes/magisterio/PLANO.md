@@ -773,6 +773,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-non-med
 | *Une fois encore* (a separação na França) | Pio X | 1907 | francês | ~2,7 mil | pronto (ASS 40) |
 | *Custodi di quella fede* (aos italianos: a maçonaria) | Leão XIII | 1892 | italiano | ~3,1 mil | pronto (Acta Leonis XIII, Desclée, V) |
 
+## Pedidos de 2026-12-26 (contínuo, L24)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quod-votis`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L24/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Quod votis* (a universidade católica de Salzburgo) | Leão XIII | 1902 | latim | ~0,3 mil | pronto (Acta Leonis XIII 22) |
+| *Quae ad nos* (a Boêmia e a Morávia) | Leão XIII | 1902 | latim | ~0,3 mil | pronto (Acta Leonis XIII 22) |
+| *Quum diuturnum* (o Concílio Plenário da América Latina) | Leão XIII | 1898 | latim | ~0,5 mil | pronto (ASS 31) |
+| *Dum multa* (o casamento civil no Equador) | Leão XIII | 1902 | latim | ~0,6 mil | pronto (Acta Leonis XIII 22) |
+| *In amplissimo* (a Igreja nos Estados Unidos) | Leão XIII | 1902 | latim | ~0,8 mil | pronto (ASS 34) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

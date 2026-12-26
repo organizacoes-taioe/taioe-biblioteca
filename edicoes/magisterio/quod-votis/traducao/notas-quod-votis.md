@@ -1,0 +1,16 @@
+# Notas do tradutor: *Quod votis* (Leão XIII, 30 de abril de 1902)
+
+Carta aos cardeais e aos bispos da Áustria (Viena, Breslávia, Praga, Cracóvia), em latim, sobre a universidade católica que se projetava fundar (a de Salzburgo; o vatican.va a chama «sobre a universidade católica proposta»). Base: o latim de *Leonis XIII P. M. Acta*, vol. XXII (Typis Vaticanis), p. 104-105, lido **na imagem das páginas** do fac-símile do Internet Archive (`leonis13pontific0013vari`, folhas 113 e 114 do volume) e conferido, palavra por palavra e por script, com o reconhecimento de texto do mesmo volume: todas as divergências são erro do OCR (*fililz*, *mpcccctt* etc.). O vatican.va só tem a versão inglesa (tradução), que não traz o latim e serviu só para achar a numeração. Segunda edição para conferir não houve (o texto das *Acta* é o oficial). Nada no *Magistério temático* nem na Biblioteca a aproveitar (procurado por palavras-chave).
+
+- **Cabeçalho.** O das *Acta*: «Epistola», os quatro cardeais e «ceterisque Venerabilibus Fratribus Archiepiscopis et Episcopis Austriae», «Leo PP. XIII», «Dilecti Filii Nostri et Venerabiles Fratres, salutem et apostolicam benedictionem». Os cardeais: Antônio José Gruscha (Viena), Jorge Kopp (Breslávia, forma portuguesa de *Vratislavia*), Leão de Skrbensky (Praga) e João Puzyna (Cracóvia); os nomes próprios de família ficam na forma original. «S. R. E.» → «S. I. R.» (Santa Igreja Romana), como mandam as lições do lote anterior. O dativo do cabeçalho vira «aos Nossos diletos filhos…».
+- **Numeração.** A versão inglesa só numera o segundo parágrafo («2.»); a marca `{§ 1}` está no começo do primeiro, que lá não leva número, e a `{§ 2}` em «Mentem interea».
+- **Sem notas, sem títulos de seção.** O impresso não tem correção a fazer. *Operâ* (ablativo, com circunflexo no impresso) ficou sem o sinal na tradução, que não o pede.
+
+## Termos e passagens
+
+- *Studiorum Universitas* e *Lyceum* (o «magnum illud Lyceum»): o latim dá duas palavras à mesma instituição, como a *Longinqua* a dá a Washington (*Gymnasium magnum* e *Lyceum magnum*). Aqui: «Universidade católica de estudos» e «grande Liceu», com «Liceu» em maiúscula, como em *Longinqua*; «liceu» é, em português do Brasil, escola de nível médio, e por isso é a decisão 1.
+- *Studiis domicilia*: «casas de estudo». *Fidelibus vestris*: «aos vossos fiéis»; *opemque conferendo perficiant*: «e a levem à perfeição prestando o seu auxílio» (com a sua ajuda, isto é, com o que derem para a obra).
+- *Sacra studiis regendis Congregatio*: «Sagrada Congregação dos Estudos», o nome corrente da Congregação romana que então tinha a seu cargo as universidades e os estudos; a tradução literal («para a direção dos estudos») está no nome.
+- *Scholarum catholici nominis ad Sacros Canones constituendarum*: «escolas de nome católico, segundo os Sagrados Cânones»: o poder de erigir canonicamente escolas que possam levar o nome de católicas. *Ad Sacros Canones* liga-se a *constituendarum* (decisão 2).
+- *Mentem laetam ac benevolentem*: «ânimo alegre e benévolo»; *impertimus*: «concedemos». Plural do Papa em maiúscula (Nós, Nosso), como na tabela.
+- Fecho: «Datum Romae apud S. Petrum die XXX Aprilis MDCCCCII, Pontificatus Nostri anno vicesimo quinto» → «Dado em Roma, junto de São Pedro, no dia 30 de abril de 1902, no ano vigésimo quinto do Nosso Pontificado».

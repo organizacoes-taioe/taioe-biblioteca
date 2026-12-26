@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-dum-multa",
+ "rotulo": "Dum multa (Leão XIII, 1902)",
+ "url": "/biblioteca/igreja-catolica/dum-multa/",
+ "escolhas": [
+  {
+   "id": "oratores",
+   "titulo": "*Publici oratores legibus ferendis*: «oradores públicos, a quem cabia fazer as leis» ou «legisladores» (os deputados)?",
+   "ref": "§ 1: «os oradores públicos, a quem cabia fazer as leis, fossem desviados do pernicioso intento»",
+   "contexto": "*Oratores publici* são, na linguagem da época, os que falam em nome do povo nas assembleias (os parlamentares); *legibus ferendis* diz que a função deles era fazer as leis. O inglês do site traduz «public orators». Hoje no texto: «os oradores públicos, a quem cabia fazer as leis».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«os oradores públicos, a quem cabia fazer as leis», como está",
+     "nota": "Guarda a palavra do Papa e deixa a função explícita, sem acrescentar «deputados».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os legisladores»",
+     "nota": "Natural em português, mas troca *oratores* por uma palavra que o Papa não usou."
+    },
+    {
+     "id": "c",
+     "texto": "«os oradores públicos» e nada mais",
+     "nota": "Literal, mas o leitor pode entender «pregadores» ou «tribunos», perdendo a função."
+    }
+   ]
+  },
+  {
+   "id": "ratio-contractus",
+   "titulo": "*Ratio contractus a sacramenti ratione*: «a razão de contrato» e «a razão de sacramento», ou «o aspecto» / «a natureza»?",
+   "ref": "§ 2: «nec ratio contractus a sacramenti ratione seiungi nullo modo potest»",
+   "contexto": "É o termo-chave da doutrina de que, entre batizados, contrato e sacramento são inseparáveis (como na *Arcanum*, de 1880). *Ratio* é aqui o «conceito», o «aspecto sob o qual se considera» o matrimônio. Hoje no texto: «a razão de contrato … a razão de sacramento».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a razão de contrato» e «a razão de sacramento», como está",
+     "nota": "Guarda o termo escolástico do latim e o paralelismo das duas *rationes*; o leitor do Magistério o reconhece.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o aspecto de contrato» e «o aspecto de sacramento»",
+     "nota": "Mais claro hoje, mas apaga a palavra técnica."
+    },
+    {
+     "id": "c",
+     "texto": "«a natureza de contrato» e «a natureza de sacramento»",
+     "nota": "Natural em português, mas diz mais do que *ratio* (que não é *natura*)."
+    }
+   ]
+  }
+ ]
+}

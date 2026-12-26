@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-quae-ad-nos",
+ "rotulo": "Quae ad nos (Leão XIII, 1902)",
+ "url": "/biblioteca/igreja-catolica/quae-ad-nos/",
+ "escolhas": [
+  {
+   "id": "sacra",
+   "titulo": "*Discessio complurium a catholicorum sacris*: «afastamento da religião dos católicos», «dos ritos» ou «dos sacramentos»?",
+   "ref": "Abertura: «o afastamento de muitos da religião dos católicos»",
+   "contexto": "*Sacra* (plural) designa o culto, os ritos, a prática religiosa; o inglês do site diz «from the rites and practices of Catholicism». O Papa fala da debandada de muitos católicos boêmios e morávios. Hoje no texto: «da religião dos católicos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«da religião dos católicos», como está",
+     "nota": "Cobre culto e prática sem exagerar nem restringir (não é só apostasia, não é só deixar de ir à missa).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«dos ritos dos católicos»",
+     "nota": "Mais literal para *sacra*, mas soa a abandono só do culto externo."
+    },
+    {
+     "id": "c",
+     "texto": "«da comunhão dos católicos»",
+     "nota": "Aproxima do sentido de ruptura com a Igreja, mas *sacra* não diz comunhão."
+    }
+   ]
+  },
+  {
+   "id": "studia",
+   "titulo": "*Contraria studia … in quae homines sacri cleri scinduntur*: «partidarismos contrários», «tendências opostas» ou «facções»?",
+   "ref": "Perto do fim: «eliminar de todo os partidarismos contrários em que se dividem… os homens do sagrado clero»",
+   "contexto": "*Studia* é o zelo de partido: o clero boêmio estava dividido em correntes (nacionais e de tendência) que enfraqueciam a defesa da fé. O inglês do site traduz «partisan zeal». Hoje no texto: «partidarismos contrários».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«partidarismos contrários», como está",
+     "nota": "Guarda a ideia de zelo de partido, sem trocar *studia* por «facções», que já é interpretação.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«tendências opostas»",
+     "nota": "Mais neutro, mas perde o tom de censura do Papa."
+    },
+    {
+     "id": "c",
+     "texto": "«facções rivais»",
+     "nota": "Mais forte e claro, mas dá ao texto uma palavra que o Papa não usa."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-inscrutabile-divinae-sapientiae",
+ "rotulo": "Inscrutabile Divinae Sapientiae (Pio VI, 1775)",
+ "url": "/biblioteca/igreja-catolica/inscrutabile-divinae-sapientiae/",
+ "escolhas": [
+  {
+   "id": "colegio-de-clerigos",
+   "titulo": "§ 4: o «collegium clericorum» de cada diocese é «colégio de clérigos» ou «seminário»?",
+   "ref": "«ut in unaquaque dioecesi clericorum collegium pro modo facultatum, si deesset, institueretur»",
+   "contexto": "O Papa recorda a norma de que cada diocese tenha uma casa de formação do clero, e depois fala dos «collegia hujusmodi» e da recomendação de Bento XIV. O latim não diz «seminarium», palavra que o Concílio de Trento usou; diz «colégio de clérigos». Hoje no texto: «um colégio de clérigos», e a página «Sobre» já diz, ao apresentar o documento, que são os colégios ou seminários.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«colégio de clérigos», como está",
+     "nota": "Segue a palavra do impresso, sem decidir pelo leitor que a instituição é o seminário tridentino; a apresentação explica.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«seminário»",
+     "nota": "Mais claro para o leitor de hoje, mas troca o termo do latim por outro, que o texto não usa."
+    }
+   ]
+  },
+  {
+   "id": "nostra-curantem",
+   "titulo": "§ 6: «nihil Nostra curantem» é «sem se importar com as coisas nossas» ou «sem se importar conosco»?",
+   "ref": "«aut non esse Deum, aut otiosum esse et desidem, nihil Nostra curantem, nihil hominibus revelantem»",
+   "contexto": "Os filósofos incrédulos dizem que Deus não existe ou é ocioso, «nihil Nostra curantem». O impresso grafa «Nostra» com maiúscula, como o «Nós» do Papa, mas o contexto («nihil hominibus revelantem») pede o sentido geral: das coisas dos homens. Hoje no texto: «sem se importar com as coisas nossas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sem se importar com as coisas nossas», como está",
+     "nota": "Lê «Nostra» como neutro plural, as coisas dos homens, em paralelo com «hominibus»; a maiúscula é só uso da tipografia papal.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sem se importar conosco»",
+     "nota": "Mais corrente em português, mas apaga o neutro plural e arrisca ler o «Nós» do Papa."
+    }
+   ]
+  }
+ ]
+}

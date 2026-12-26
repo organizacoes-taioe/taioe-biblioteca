@@ -942,6 +942,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-ignotae
 | *In gravissimis* (faculdades aos bispos da França) | Pio VI | 1792 | latim | ~1,7 mil | pronto (Bullarii Romani Continuatio, IX) |
 | *Novae hae litterae* (a Constituição Civil do Clero) | Pio VI | 1792 | italiano | ~5,6 mil | pronto (Bullarii Romani Continuatio, IX) |
 
+## Pedidos de 2026-12-26 (contínuo, L39)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-adeo-nota`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L39/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Adeo nota* (Avinhão e o Condado Venaissino) | Pio VI | 1791 | latim | ~4,8 mil | pronto (Bullarii Romani Continuatio, IX) |
+| *Charitas* (a Constituição Civil do Clero) | Pio VI | 1791 | latim | ~4,7 mil | pronto (Bullarii Romani Continuatio, IX) |
+| *Inscrutabile divinae sapientiae* (o começo do pontificado) | Pio VI | 1775 | latim | ~3,3 mil | pronto (Bullarii Romani Continuatio, V) |
+| *Salutis nostrae* (o jubileu de 1775) | Clemente XIV | 1774 | latim | ~1,7 mil | pronto (Bullarii Romani Continuatio, IV) |
+| *Cum summi apostolatus* (o começo do pontificado) | Clemente XIV | 1769 | latim | ~2,3 mil | pronto (Bullarii Romani Continuatio, IV) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

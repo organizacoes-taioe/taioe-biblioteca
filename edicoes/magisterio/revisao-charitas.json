@@ -1,0 +1,26 @@
+{
+  "id": "magisterio-charitas",
+  "rotulo": "Charitas (1791)",
+  "url": "/biblioteca/igreja-catolica/charitas/",
+  "escolhas": [
+    {
+      "id": "segunda-ordem",
+      "titulo": "«Pastores de segunda ordem» (literal) ou «párocos»?",
+      "ref": "§ 6: «parochorum sive pastorum secundi ordinis»; § 7: «tum secundi ordinis pastores omnes»; § 20, § 30",
+      "contexto": "O documento chama os bispos de *pastores primi ordinis* e os párocos de *pastores secundi ordinis*, e define a expressão no § 6 («párocos, ou seja, pastores da segunda ordem»). Aparece também em *parochi* e *pastores secundi ordinis* lado a lado no § 30. Hoje no texto: «pastores de primeira ordem» e «pastores de segunda ordem», com «párocos» onde o latim diz *parochi*.",
+      "opcoes": [
+        {
+          "id": "a",
+          "texto": "«Pastores de primeira / de segunda ordem», como está",
+          "nota": "Fiel ao latim; o leitor vê a equivalência no § 6.",
+          "recomendada": true
+        },
+        {
+          "id": "b",
+          "texto": "«Bispos» e «párocos» sempre",
+          "nota": "Mais claro, mas apaga a expressão do documento (que inclui também outros pastores com cura de almas)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quas-vestro",
+ "rotulo": "Quas vestro (Gregório XVI, 1841)",
+ "url": "/biblioteca/igreja-catolica/quas-vestro/",
+ "escolhas": [
+  {
+   "id": "qualificado",
+   "titulo": "«Testemunha qualificada ou autorizável» (*qualificati seu auctorizabilis*): guardar as duas palavras ou dizer «testemunha oficial»?",
+   "ref": "«como se fosse unicamente simples testemunha, como dizem, _qualificada_ ou _autorizável_» (*meri testis, ut aiunt, qualificati seu auctorizabilis*)",
+   "contexto": "As duas palavras estão em itálico no impresso, como termos do italiano jurídico da época (*testimone qualificato*, *autorizzabile*), com «como dizem» (*ut aiunt*). *Auctorizabilis* não é latim clássico. Hoje no texto: «_qualificada_ ou _autorizável_», com o itálico e o «como dizem».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«_qualificada_ ou _autorizável_», como está",
+     "nota": "Guarda as duas palavras técnicas, calcadas no impresso, e o «como dizem» que marca o jargão.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«testemunha oficial»",
+     "nota": "Mais claro hoje, mas funde dois termos em um e apaga o jargão que o Papa cita com reserva."
+    }
+   ]
+  },
+  {
+   "id": "ministro-herege",
+   "titulo": "«Ministro herege» (*minister haereticus*) ou «ministro não católico»?",
+   "ref": "«diante do pároco católico antes que diante do ministro herege, a quem as partes facilmente recorreriam»",
+   "contexto": "O Papa usa *haereticus* para o pastor de outra confissão, enquanto em todo o resto da carta fala de *acatholici* (que traduzimos «acatólicos»). Hoje no texto: «ministro herege», literal, para guardar a diferença de palavra do original.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ministro herege», como está",
+     "nota": "Literal; guarda o contraste entre *haereticus* (o ministro) e *acatholicus* (o cônjuge).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ministro não católico» ou «de outra confissão»",
+     "nota": "Mais suave para o leitor de hoje, mas suaviza a palavra do Papa e apaga o contraste."
+    }
+   ]
+  }
+ ]
+}

@@ -882,6 +882,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-optime-
 | *Neminem vestrum* (a perseguição dos armênios) | Pio IX | 1854 | latim | ~3,9 mil | pronto (Atti di Pio IX, I) |
 | *Probe noscitis* (aos bispos da Espanha) | Pio IX | 1852 | latim | ~1 mil | pronto (Pii IX Acta I/1) |
 
+## Pedidos de 2026-12-26 (contínuo, L34)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-ex-aliis-nostris`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L34/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Ex aliis Nostris* (o jubileu de 1851) | Pio IX | 1851 | latim | ~1 mil | pronto (Atti di Pio IX, I) |
+| *Quibus quantisque* (alocução sobre os acontecimentos de Roma) | Pio IX | 1849 | latim | ~6 mil | pronto (Acta… ex quibus excerptus est Syllabus, 1865) |
+| *Ubi primum* (a consulta sobre a Imaculada Conceição) | Pio IX | 1849 | latim | ~1 mil | pronto (Atti di Pio IX, I) |
+| *Inter ea* (aos bispos da Suíça) | Gregório XVI | 1842 | latim | ~0,7 mil | pronto (Acta Gregorii XVI, III) |
+| *Quas vestro* (aos prelados da Hungria: os casamentos mistos) | Gregório XVI | 1841 | latim | ~1,6 mil | pronto (Acta Gregorii XVI, III) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

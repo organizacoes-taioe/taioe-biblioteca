@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-urbanitatis-veteris",
+ "rotulo": "Urbanitatis veteris (Leão XIII, 1901)",
+ "url": "/biblioteca/igreja-catolica/urbanitatis-veteris/",
+ "escolhas": [
+  {
+   "id": "rito-origem",
+   "titulo": "O seminário para clérigos «*ritu latino, genere graeco*»: «de rito latino e de origem grega» ou outra forma?",
+   "ref": "§ 4",
+   "contexto": "O Papa aprova um seminário para jovens clérigos católicos gregos de Atenas, que seguem o rito latino mas são gregos de raça (*genere*), «sem excluir os demais orientais de língua grega». *Genus* pode ser a origem étnica ou a nação; o latim opõe *ritu* a *genere*. Hoje no texto: «de rito latino e de origem grega».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de rito latino e de origem grega», como está",
+     "nota": "Guarda a oposição entre o rito e a estirpe, sem dizer mais do que o latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«de rito latino e nação grega»",
+     "nota": "Mais curto, mas *nação* soa a cidadania, e o texto fala de estirpe."
+    }
+   ]
+  },
+  {
+   "id": "toda-santa",
+   "titulo": "A Virgem «*usquequaque sanctam*» (o grego *Panagía*): «toda santa» ou «santa em tudo»?",
+   "ref": "§ 6",
+   "contexto": "O Papa diz que os gregos honram a Mãe de Deus com culto especial e a chamam, em itálico no impresso, *usquequaque sanctam*, «com nome gracioso e sentença verdadeiríssima». É o título grego *Panagía*, «toda santa». Hoje no texto: «_toda santa_».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«toda santa», como está",
+     "nota": "É o nome com que o título é conhecido em português (*Panagia*, a Toda Santa).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«santa em tudo»",
+     "nota": "Traduz o advérbio latino à letra, mas perde o nome do título."
+    }
+   ]
+  }
+ ]
+}

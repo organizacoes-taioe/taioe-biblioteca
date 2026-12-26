@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-reputantibus",
+ "rotulo": "Reputantibus (Leão XIII, 1901)",
+ "url": "/biblioteca/igreja-catolica/reputantibus/",
+ "escolhas": [
+  {
+   "id": "sacra",
+   "titulo": "«a comunhão da fé e dos mesmos *sacra*»: «ritos sagrados», «sacramentos» ou «mistérios sagrados»?",
+   "ref": "§ 5",
+   "contexto": "O Papa pede que os fiéis de línguas diferentes conservem o vínculo mais nobre, o que nasce *ex communione fidei eorumdemque sacrorum*. *Sacra*, no plural, é o culto e as coisas sagradas em geral (os ritos, os sacramentos), e o texto não diz qual. Hoje no texto: «da comunhão da fé e dos mesmos ritos sagrados».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«dos mesmos ritos sagrados», como está",
+     "nota": "Guarda a amplitude do latim: o culto comum, e não só os sacramentos.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«dos mesmos sacramentos»",
+     "nota": "Mais familiar ao leitor e mais preciso, mas restringe o que o Papa deixou aberto."
+    },
+    {
+     "id": "c",
+     "texto": "«dos mesmos mistérios sagrados»",
+     "nota": "Tem sabor litúrgico, mas desloca *sacra* para uma palavra que o latim aqui não usa."
+    }
+   ]
+  },
+  {
+   "id": "labii-unius",
+   "titulo": "«se não podem ser de um só lábio» (*labii unius*): manter a imagem ou dizer «de uma só língua»?",
+   "ref": "§ 8",
+   "contexto": "Os seminaristas, diz o Papa, se por causa da origem *labii unius esse nequeunt*, sejam ao menos «um só coração e uma só alma». A expressão é a de Gn 11,1 na Vulgata (*labii unius*, no relato de Babel, «de um só lábio»), e aqui significa «de uma só língua», o tema da carta. Hoje no texto: «de um só lábio».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de um só lábio», como está",
+     "nota": "Guarda a imagem e o eco bíblico, e o leitor entende pelo contexto das línguas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«de uma só língua»",
+     "nota": "Mais claro, mas perde a alusão a Babel e repete «língua», que já pesa na carta."
+    }
+   ]
+  }
+ ]
+}

@@ -785,6 +785,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quod-vo
 | *Dum multa* (o casamento civil no Equador) | Leão XIII | 1902 | latim | ~0,6 mil | pronto (Acta Leonis XIII 22) |
 | *In amplissimo* (a Igreja nos Estados Unidos) | Leão XIII | 1902 | latim | ~0,8 mil | pronto (ASS 34) |
 
+## Pedidos de 2026-12-26 (contínuo, L25)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quam-religiosa`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L25/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Quam religiosa* (o casamento civil no Peru) | Leão XIII | 1898 | latim | ~1 mil | pronto (Acta Leonis XIII 18) |
+| *Omnibus compertum* (os greco-melquitas) | Leão XIII | 1900 | latim | ~1 mil | pronto (ASS 33) |
+| *Reputantibus* (a questão das línguas na Boêmia) | Leão XIII | 1901 | latim | ~0,9 mil | pronto (ASS 34) |
+| *Urbanitatis veteris* (o seminário de Atenas) | Leão XIII | 1901 | latim | ~1,3 mil | pronto (ASS 34) |
+| *Permoti nos* (a questão social na Bélgica) | Leão XIII | 1895 | latim | ~1,4 mil | pronto (ASS 28) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

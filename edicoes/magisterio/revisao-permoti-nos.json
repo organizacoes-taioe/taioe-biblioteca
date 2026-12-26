@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-permoti-nos",
+ "rotulo": "Permoti Nos (Leão XIII, 1895)",
+ "url": "/biblioteca/igreja-catolica/permoti-nos/",
+ "escolhas": [
+  {
+   "id": "etiam-aliis",
+   "titulo": "§ 2, *etiam aliis … inierint, teneant*: como entender a frase que explica a causa da desunião?",
+   "ref": "§ 2",
+   "contexto": "O impresso (conferido na imagem) traz «Quum enim ipsi, consiliis licet bonis impulsi, *etiam aliis* de hisce rebus sentiendi agendique rationem *inierint, teneant*; propterea factum…». O sentido é que os católicos belgas, de boa intenção, adotaram e mantêm modos de pensar e agir diferentes uns dos outros, e daí a desunião; mas *aliis* (dativo ou ablativo) e o *teneant* solto após *inierint* deixam a construção dura, e o inglês do site diz «views differing». Hoje no texto: «adotaram, também sobre estas matérias, outros modos de pensar e de agir, e os mantêm».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«adotaram, também sobre estas matérias, outros modos de pensar e de agir, e os mantêm», como está",
+     "nota": "Segue o impresso sem mudá-lo; fica um pouco aberto sobre «outros» em relação a quê.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«adotaram, também sobre estas matérias, modos de pensar e de agir diversos uns dos outros, e os mantêm»",
+     "nota": "Explicita a divergência entre os próprios católicos, que o contexto (dissensão, concórdia perdida) pede; é leitura mais interpretativa."
+    }
+   ]
+  },
+  {
+   "id": "congressio",
+   "titulo": "§ 4, *congressio*: os bispos belgas devem reunir-se em «assembleia» ou em «congresso»?",
+   "ref": "§ 4, 6",
+   "contexto": "O Papa recomenda aos bispos que se reúnam *simul in congressionem*, comuniquem as opiniões e deliberem os remédios; depois, *congressione peracta*, cada um decidirá na sua diocese (§ 6). É uma reunião só de Ordinários (o inglês do site diz «congress»). Em português, «congresso» sugere hoje um encontro amplo e com leigos. Hoje no texto: «assembleia».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«assembleia», como está",
+     "nota": "Diz que é uma reunião deliberativa dos próprios bispos; serve nos dois lugares («terminada a assembleia»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«congresso»",
+     "nota": "Decalque do latim e do inglês; pode lembrar os congressos católicos de leigos da época."
+    },
+    {
+     "id": "c",
+     "texto": "«reunião»",
+     "nota": "Neutra e clara, mas perde o tom formal do latim."
+    }
+   ]
+  }
+ ]
+}

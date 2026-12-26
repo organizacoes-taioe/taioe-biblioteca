@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-amantissimus",
+ "rotulo": "Amantissimus (Pio IX, 1862)",
+ "url": "/biblioteca/igreja-catolica/amantissimus/",
+ "escolhas": [
+  {
+   "id": "unio",
+   "titulo": "«sancta catholica unio»: «união católica» ou «unidade católica»?",
+   "ref": "«quos in vestris Dioecesibus progressus habeat sancta catholica unio»",
+   "contexto": "O Papa pede aos bispos orientais notícia dos progressos da «unio» nas suas dioceses. Aqui o termo designa a volta dos orientais dissidentes à comunhão com Roma (cf. «catholicam unionem… promovendam»), e não a unidade da Igreja, de que o texto fala em outro lugar (unitas). Hoje no texto: «a santa união católica».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«união católica», como está",
+     "nota": "Distingue unio (o ato de reunir-se a Roma) de unitas (a unidade da fé), como o latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«unidade católica»",
+     "nota": "Mais corrente, mas confunde com unitas e apaga o sentido de reunião dos dissidentes."
+    }
+   ]
+  },
+  {
+   "id": "legatio",
+   "titulo": "«pro Christo legatione fungi»: «exerceis uma embaixada» ou «sois embaixadores»?",
+   "ref": "«Vos pro Christo legatione fungi»",
+   "contexto": "Eco de 2Cor 5,20 (pro Christo legatione fungimur), aplicado aos bispos. Hoje no texto: «exerceis uma embaixada por Cristo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«exerceis uma embaixada por Cristo», como está",
+     "nota": "Fiel à construção do latim e à Vulgata, que fala do ofício (legatio).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sois embaixadores de Cristo»",
+     "nota": "Mais fluido e conhecido da tradução corrente de 2Cor 5,20, mas perde o verbo fungi e o ofício."
+    }
+   ]
+  }
+ ]
+}

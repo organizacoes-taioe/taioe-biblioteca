@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ubi-nos",
+ "rotulo": "Ubi Nos (Pio IX, 1871)",
+ "url": "/biblioteca/igreja-catolica/ubi-nos/",
+ "escolhas": [
+  {
+   "id": "orbi-fabulam",
+   "titulo": "_Urbem Orbi facere fabulam_: «fazer desta Cidade uma fábula para o mundo» ou «tornar a Cidade objeto de zombaria do mundo»?",
+   "ref": "4.º parágrafo (Governo Subalpino e as _guarentigie_)",
+   "contexto": "O Papa cita São Bernardo (carta 213): _fabula_ é aqui o assunto de falatório e escárnio de todos, não uma narrativa inventada (Cícero: _fabula fieri_). Hoje no site: «fazer desta Cidade uma fábula para o mundo». Em português, «fábula» sozinha pode soar a ficção.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«uma fábula para o mundo», à letra, como está",
+     "nota": "Guarda a imagem de Bernardo e a expressão latina; «fábula» tem em português o sentido de assunto de falatório (fazer-se «a fábula da cidade»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«objeto de zombaria do mundo»",
+     "nota": "Mais claro, mas perde a imagem da citação e interpreta o texto."
+    }
+   ]
+  },
+  {
+   "id": "regni-ordines",
+   "titulo": "_Supremos Regni Ordines_: «supremas assembleias do Reino» ou «supremas Ordens do Reino»?",
+   "ref": "4.º parágrafo",
+   "contexto": "O Papa diz que o Governo fez discutir as garantias _apud supremos Regni Ordines_, isto é, no Parlamento (Câmara e Senado do Reino da Itália). _Ordines_ é o termo antigo para os corpos políticos do Reino. Hoje no site: «perante as supremas assembleias do Reino».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«as supremas assembleias do Reino», como está",
+     "nota": "Diz com clareza o que o Papa quer dizer (o Parlamento), sem estranheza para o leitor.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«as supremas Ordens do Reino», à letra",
+     "nota": "Fiel ao latim, mas «Ordens» sugere ordens religiosas ou estamentos e confunde o leitor."
+    }
+   ]
+  }
+ ]
+}

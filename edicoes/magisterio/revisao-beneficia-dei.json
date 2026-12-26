@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-beneficia-dei",
+ "rotulo": "Beneficia Dei (Pio IX, 1871)",
+ "url": "/biblioteca/igreja-catolica/beneficia-dei/",
+ "escolhas": [
+  {
+   "id": "ecclesiae-orientalis",
+   "titulo": "«Pluribusque Orientalis Ecclesiae … necessitatibus consulere»: «prover a muitas necessidades da Igreja do Oriente» ou «das Igrejas orientais»?",
+   "ref": "«pluribusque Orientalis Ecclesiae, quam ab initio Apostolici Nostri ministerii paterno semper cum affectu respeximus, necessitatibus consulere curavimus»",
+   "contexto": "*Orientalis Ecclesia* está no singular, com *quam* («a qual sempre olhamos com afeto paterno»), e *pluribus* concorda com *necessitatibus*, não com *Ecclesiae*. O Papa fala das Igrejas de rito oriental como um só corpo, e hoje o português diria «as Igrejas orientais». Hoje no texto: «prover a muitas necessidades da Igreja do Oriente».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a muitas necessidades da Igreja do Oriente», como está",
+     "nota": "Guarda o singular do original e a concordância de *pluribus* com *necessitatibus*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«às necessidades de várias Igrejas orientais»",
+     "nota": "É a forma de hoje, mas troca o singular coletivo por um plural que o Papa não usa e muda a quem se refere *pluribus*."
+    }
+   ]
+  },
+  {
+   "id": "substantiam",
+   "titulo": "«Veluti substantiam, quae ipsum contingat»: a Cidade é retida «como um bem que lhe coubesse» ou «como se fosse propriedade sua»?",
+   "ref": "«hanc quoque Urbem Nostram … vi et armis expugnavit, eamque nunc in sua potestate contra omne fas retinet, veluti substantiam, quae ipsum contingat»",
+   "contexto": "A oração é obscura (*contingere* é «tocar», «caber em sorte», «pertencer»): o Papa diz que o invasor retém Roma «como um bem que lhe tivesse tocado», isto é, como coisa herdada ou conquistada de direito. Hoje no texto: «como um bem que lhe coubesse».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«como um bem que lhe coubesse», como está",
+     "nota": "Guarda o verbo (*contingere*, «caber em sorte») e a ideia de um bem que lhe tivesse tocado por direito.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«como propriedade sua»",
+     "nota": "Mais claro para o leitor, mas perde a ideia de coisa «caída em sorte» e dá ao Papa uma palavra jurídica que ele não usa."
+    }
+   ]
+  }
+ ]
+}

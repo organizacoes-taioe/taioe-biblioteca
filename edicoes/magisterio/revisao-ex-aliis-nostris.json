@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ex-aliis-nostris",
+ "rotulo": "Ex aliis Nostris (Pio IX, 1851)",
+ "url": "/biblioteca/igreja-catolica/ex-aliis-nostris/",
+ "escolhas": [
+  {
+   "id": "votos-terceiro",
+   "titulo": "Votos que não se comutam: «aceita por um terceiro» vale só para a obrigação, ou para todos os votos de castidade, religião e obrigação?",
+   "ref": "«excetuados sempre os de castidade, os de religião e os de obrigação aceita por um terceiro, ou aqueles em que se trate de prejuízo de terceiro»",
+   "contexto": "O latim diz *castitatis, religionis et obligationis, quae a tertio accepta fuerit, seu in quibus agatur de praejudicio tertii semper exceptis*. Pela gramática, *quae … accepta fuerit* (feminino singular) liga-se a *obligationis*; a tradução italiana do site da Santa Sé estende a ressalva a todos os votos citados. Hoje no texto: a ressalva «aceita por um terceiro» só nos votos de obrigação.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Só a obrigação aceita por terceiro é exceção, como a gramática do latim",
+     "nota": "É o que o texto latino diz; a leitura que o site da Santa Sé faz em italiano não se vê no impresso.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Estender «aceitos por um terceiro» aos três votos, como o italiano",
+     "nota": "Dá uma regra mais simples, mas acrescenta ao latim uma amplitude que ele não diz."
+    }
+   ]
+  },
+  {
+   "id": "plenissimam",
+   "titulo": "*Plenissimam … Indulgentiam*: «plenaríssima», como o superlativo do latim, ou «plenária», como na *Quanta Cura*?",
+   "ref": "«a indulgência plenaríssima de todos os pecados»",
+   "contexto": "O latim diz *plenissimam omnium peccatorum Indulgentiam* e, mais adiante, *eamdem Plenariam Indulgentiam*: o superlativo e o adjetivo comum aparecem na mesma carta. Na *Quanta Cura* a mesma fórmula está traduzida como «plenária». Hoje no texto: «plenaríssima» na concessão e «plenária» na segunda menção.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Plenaríssima» na concessão e «plenária» depois, como no latim",
+     "nota": "Segue o superlativo do impresso; destoa da *Quanta Cura*, o que fica dito nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Plenária» nos dois lugares, como na *Quanta Cura*",
+     "nota": "Uniformiza o termo entre os documentos, mas apaga o superlativo do latim."
+    }
+   ]
+  }
+ ]
+}

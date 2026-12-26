@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ubi-primum-1849",
+ "rotulo": "Ubi primum (Pio IX, 1849)",
+ "url": "/biblioteca/igreja-catolica/ubi-primum-1849/",
+ "escolhas": [
+  {
+   "id": "veluti-definire",
+   "titulo": "*Ut veluti Catholicae Ecclesiae doctrinam definire vellemus*: «definir, como doutrina da Igreja Católica» ou «definir como que doutrina»?",
+   "ref": "Segundo parágrafo da carta: «ut veluti Catholicae Ecclesiae doctrinam definire vellemus, Beatissimae Virginis Mariae conceptum immaculatum omnino fuisse»",
+   "contexto": "Os bispos pedem que o Papa defina a imaculada conceição. *Veluti* («como», «à maneira de», «por assim dizer») pode ser lido como a simples função de *doutrina da Igreja* (definir isto como doutrina católica) ou com o matiz de «como que», de comparação. O contexto (pedido de definição solene, *solemni judicio*) pede a primeira leitura. Hoje no texto: «que quiséssemos definir, como doutrina da Igreja Católica, que a conceição … foi inteiramente imaculada».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«definir, como doutrina da Igreja Católica», como está",
+     "nota": "Lê *veluti* como «na qualidade de», o sentido de um pedido de definição dogmática, que é o que os bispos pediam.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«definir como que por doutrina da Igreja»",
+     "nota": "Mais literal na palavra, mas dá ao pedido um ar de aproximação que o contexto não tem."
+    }
+   ]
+  },
+  {
+   "id": "horae-canonicae",
+   "titulo": "*Peculiares canonicas horas de Beatissimae Virginis Conceptione*: «horas canônicas particulares» ou «ofício próprio»?",
+   "ref": "Parágrafo da consulta: «peculiares canonicas horas de Beatissimae Virginis Conceptione recentissime compositas, ac typis editas … loco earum, quae in communi Breviario continentur»",
+   "contexto": "O Papa permite que o clero rece, em lugar do Breviário comum, um novo conjunto de horas da Conceição, já em uso em Roma. O latim diz *canonicae horae*, «horas canônicas», que é o nome técnico do Breviário; «ofício» é o termo corrente em português para esse conjunto próprio, mas o texto não o usa. Hoje no texto: «horas canônicas particulares sobre a Conceição da beatíssima Virgem».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«horas canônicas particulares», como está",
+     "nota": "Fiel à letra e ao contraste com o «Breviário comum» que o próprio texto faz.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ofício próprio da Conceição»",
+     "nota": "Mais corrente em português, mas troca a palavra do documento (e a página «Sobre» já resume como «ofício»)."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-inter-ea",
+ "rotulo": "Inter ea (Gregório XVI, 1842)",
+ "url": "/biblioteca/igreja-catolica/inter-ea/",
+ "escolhas": [
+  {
+   "id": "causa-sagrada",
+   "titulo": "«Favorecer e patrocinar a causa sagrada» ou «a ordem sagrada» (*sacrae rei*)?",
+   "ref": "Aos cantões fiéis: «continuem, com zelo sempre mais ardente, a favorecer e a patrocinar a causa sagrada» (*sacrae rei favere ac patrocinari pergant*)",
+   "contexto": "*Res sacra* é aqui a coisa da religião que está em jogo (os mosteiros e os seus bens), com o verbo *favere ac patrocinari*, de quem toma partido. No *Mirari vos*, *res sacra et civilis* ficou «a ordem sagrada e a civil», que não serve a um verbo de patrocínio. Hoje no texto: «causa sagrada».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a causa sagrada», como está",
+     "nota": "Lê *res* no sentido de «causa», de quem se favorece e se patrocina; fica claro em português.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a ordem sagrada», como no *Mirari vos*",
+     "nota": "Uniformiza com o outro documento de Gregório XVI, mas «patrocinar a ordem sagrada» soa estranho."
+    }
+   ]
+  },
+  {
+   "id": "nuncio",
+   "titulo": "Um núncio ou dois: «o Nosso núncio e desta Sé Apostólica»?",
+   "ref": "«reclamar, por meio do Nosso núncio e desta Sé Apostólica, a inviolabilidade dos mosteiros» (*per Nostrum atque huius Apostolicae Sedis nuntium*)",
+   "contexto": "Há só um *nuntium*, com dois genitivos coordenados: é o núncio que fala por Gregório XVI e pela Sé. O latim não diz se é a mesma pessoa que a pessoa do Papa e a Sé representam, mas o singular pede um só núncio. Hoje no texto: «o Nosso núncio e desta Sé Apostólica».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«por meio do Nosso núncio e desta Sé Apostólica», como está",
+     "nota": "Guarda o singular e a ordem do latim; deixa a ligação dos dois genitivos como no original.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«por meio do núncio, em Nosso nome e no desta Sé Apostólica»",
+     "nota": "Desfaz a ambiguidade, mas explica o que o latim não explicita."
+    }
+   ]
+  }
+ ]
+}

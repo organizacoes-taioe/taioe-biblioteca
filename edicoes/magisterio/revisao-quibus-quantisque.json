@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quibus-quantisque",
+ "rotulo": "Quibus quantisque (Pio IX, 1849)",
+ "url": "/biblioteca/igreja-catolica/quibus-quantisque/",
+ "escolhas": [
+  {
+   "id": "venia",
+   "titulo": "*Memoranda illa et amplissima venia*: «indulto» ou «anistia»?",
+   "ref": "Segundo parágrafo: «memoranda illa et amplissima venia a Nobis ad familiarum pacem, tranquillitatem, felicitatemque procurandam concessa»",
+   "contexto": "Trata-se da anistia que Pio IX concedeu em 16 de julho de 1846, perdoando os condenados e exilados políticos dos Estados Pontifícios. O texto diz *venia* («perdão», «indulgência»), não *amnestia*; mais adiante fala dos «plures ea venia donati» (os agraciados). Hoje no texto: «indulto» e «agraciados com esse indulto».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«indulto», como está",
+     "nota": "Acompanha a palavra do original (*venia*, o ato de graça do Príncipe) e o que o texto diz, que é uma clemência, não uma reconciliação política.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«anistia»",
+     "nota": "É o nome corrente do ato em português e na história, mas põe no texto uma palavra que o Papa não usa."
+    }
+   ]
+  },
+  {
+   "id": "giunta-di-stato",
+   "titulo": "*Giunta di Stato*: manter o termo italiano do impresso ou traduzir por «Junta de Estado»?",
+   "ref": "Parágrafo «Memineritis, Venerabiles Fratres, qui clamores»: «novam illam Gubernii formam, ab ipsis _Giunta di Stato_ appellatam»",
+   "contexto": "É o governo provisório que os republicanos de Roma formaram depois da fuga do Papa. O impresso põe o nome em italiano e em itálico, no meio do latim, como o nome que eles mesmos davam à coisa (*ab ipsis … appellatam*). O mesmo vale para *Constituentis Romanae*, que o texto dá em latim e que vertemos «Constituinte Romana». Hoje no texto: «_Giunta di Stato_», em itálico, sem tradução.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "manter «_Giunta di Stato_», como está",
+     "nota": "Segue o impresso, que cita o nome como o dos próprios autores do governo («por eles chamada»); o leitor vê que é nome estrangeiro, e o contexto explica o que era.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Junta de Estado»",
+     "nota": "Lê-se de corrido em português, mas apaga a marca de que o Papa cita o nome italiano dos adversários, e perde o itálico do impresso."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-apostolicae-nostrae-caritatis",
+ "rotulo": "Apostolicae Nostrae Caritatis (Pio IX, 1854)",
+ "url": "/biblioteca/igreja-catolica/apostolicae-nostrae-caritatis/",
+ "escolhas": [
+  {
+   "id": "instituto-nominando",
+   "titulo": "«cuiusvis instituti, etiam specialiter nominandi»: o que a ressalva modifica?",
+   "ref": "«fidelibus tum laicis, tum ecclesiasticis secularibus et regularibus, et cuiusvis instituti, etiam specialiter nominandi, facultatem, ut sibi … eligere possint quemcumque Presbyterum Confessarium»",
+   "contexto": "A faculdade de escolher confessor é dada aos fiéis de qualquer instituto, «etiam specialiter nominandi». O gerúndio pode dizer que o instituto seria daqueles que o direito manda nomear expressamente (isto é, mesmo os institutos que exigiriam menção especial num rescrito), ou, mais vagamente, «ainda que se deva nomeá-los em particular». O latim da cúria não resolve. Hoje no texto: «de qualquer instituto, ainda que devam ser nomeados expressamente».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de qualquer instituto, ainda que devam ser nomeados expressamente», como está",
+     "nota": "Leitura literal do gerúndio, sem decidir de que casos se trata; fica próxima da letra.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«de qualquer instituto, ainda que seja daqueles que exigem menção especial»",
+     "nota": "Explica o que o gerúndio provavelmente quer dizer na prática da cúria, mas acrescenta uma interpretação que o texto não dá."
+    }
+   ]
+  },
+  {
+   "id": "comunhao-criancas",
+   "titulo": "«dispensandi super Communione cum pueris»: dispensar de quê?",
+   "ref": "«cum facultate etiam dispensandi super Communione cum pueris, qui nondum ad primam Communionem fuerint admissi»",
+   "contexto": "Os confessores podem comutar as obras do Jubileu (confissão, comunhão, visitas, jejum, esmola) para quem não as pode cumprir, e também «dispensar sobre a Comunhão» no caso das crianças ainda não admitidas à primeira Comunhão. Lê-se: dispensá-las da Comunhão exigida para lucrar a indulgência (opção a), ou dispensar, quanto à Comunhão, a idade ou o preparo exigidos (opção b). Hoje no texto: «dispensar também da Comunhão as crianças que ainda não tiverem sido admitidas à primeira Comunhão».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«dispensar também da Comunhão as crianças que ainda não tiverem sido admitidas à primeira Comunhão», como está",
+     "nota": "É a leitura natural: quem ainda não comunga não pode cumprir essa condição do Jubileu.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«dispensar também, quanto à Comunhão, as crianças …» (mais neutro)",
+     "nota": "Mantém a ambiguidade do latim, ao custo de uma frase menos clara em português."
+    }
+   ]
+  }
+ ]
+}

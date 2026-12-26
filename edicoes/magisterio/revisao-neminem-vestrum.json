@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-neminem-vestrum",
+ "rotulo": "Neminem Vestrum (Pio IX, 1854)",
+ "url": "/biblioteca/igreja-catolica/neminem-vestrum/",
+ "escolhas": [
+  {
+   "id": "societas-connationalis",
+   "titulo": "«Societas Connationalis»: como dizer em português o nome da sociedade reprovada?",
+   "ref": "«decreta a VV. FF. NN. S. R. E. Cardinalibus … edita, atque inter alia illud etiam quo improbata fuit Societas Connationalis appellata, ex qua damna plurima oritura esse merito praevidebantur»",
+   "contexto": "O Papa aprova o decreto da Propaganda que reprovou a associação chamada, em latim, _Societas Connationalis_ (a agremiação armênia dos «conacionais», isto é, compatriotas). O impresso a põe em itálico, como nome próprio, sem dar a forma original. Hoje no texto: «_Sociedade Conacional_», com o adjetivo raro mas dicionarizado (*conacional* = compatriota).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«_Sociedade Conacional_», como está",
+     "nota": "Fica rente ao latim e ao adjetivo do impresso, e não inventa um sentido; o leitor entende «conacional» como «dos compatriotas».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«_Sociedade dos Compatriotas_»",
+     "nota": "Mais clara em português, mas traduz por inteiro um nome que o impresso trata como nome próprio, e se afasta do latim."
+    }
+   ]
+  },
+  {
+   "id": "mandata-dei-in-ecclesiae",
+   "titulo": "«singula Dei in Ecclesiae mandata»: «de Deus na Igreja» ou «de Deus e da Igreja»?",
+   "ref": "«singula Dei in Ecclesiae mandata sedulo exsequi»",
+   "contexto": "O impresso traz «in» onde se esperaria «et» («mandata Dei et Ecclesiae»), talvez erro de composição; mas «in» também se lê com sentido (os mandamentos de Deus, dados na Igreja). Hoje no texto: «cumprir diligentemente cada um dos mandamentos de Deus na Igreja», fiel ao impresso.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«os mandamentos de Deus na Igreja», como está",
+     "nota": "Segue o impresso, que vale sobre a emenda; o sentido é possível.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os mandamentos de Deus e da Igreja» (emenda «in» → «et»)",
+     "nota": "Dá a expressão corrente, mas corrige o impresso por conjetura."
+    }
+   ]
+  }
+ ]
+}

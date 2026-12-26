@@ -1,0 +1,45 @@
+{
+  "id": "magisterio-optime-noscitis-1854",
+  "rotulo": "Optime noscitis (Pio IX, 20 de março de 1854)",
+  "url": "/biblioteca/igreja-catolica/optime-noscitis-1854/",
+  "escolhas": [
+    {
+      "id": "liceu-universidade",
+      "titulo": "*Lyceum*, *Gymnasium* e *Universitas*: traduzir cada palavra à letra ou dizer sempre «Universidade»?",
+      "ref": "«um Liceu católico», «o Ginásio católico», «essa Universidade católica»",
+      "contexto": "O Papa fala da mesma instituição (a futura Universidade Católica da Irlanda) por *catholicum Lyceum*, *catholicum Gymnasium* e *Universitas catholica*, usando-as como sinônimos («catholicum hoc Lyceum, seu Universitas»). *Ginásio*, hoje, é uma escola de nível médio. Hoje no texto: «Liceu», «Ginásio» e «Universidade», palavra por palavra.",
+      "opcoes": [
+        {
+          "id": "a",
+          "texto": "«Liceu», «Ginásio», «Universidade», como o latim, como está",
+          "nota": "Guarda a variação do original e a equivalência que ele mesmo dá («Liceu, ou Universidade»); o leitor entende pelo contexto.",
+          "recomendada": true
+        },
+        {
+          "id": "b",
+          "texto": "«Universidade» nas três",
+          "nota": "Mais clara, mas apaga a variação e a primeira aparição, em que o Papa diz «Liceu» do projeto do Sínodo."
+        }
+      ]
+    },
+    {
+      "id": "sociedade-missoes",
+      "titulo": "*Ecclesiasticorum hominum … societatem*: «sociedade» ou «associação» de eclesiásticos para as missões?",
+      "ref": "«não deixeis de constituir devidamente uma sociedade de homens eclesiásticos, tanto do Clero Secular como do Regular»",
+      "contexto": "O latim pede que se constitua *societatem* de eclesiásticos do clero secular e regular, para ter operários das «sagradas Missões» (pregação ao povo). Pode ser uma associação de padres, uma congregação ou apenas um corpo organizado; o texto não diz. Hoje no texto: «sociedade», palavra por palavra.",
+      "opcoes": [
+        {
+          "id": "a",
+          "texto": "«uma sociedade de homens eclesiásticos», como está",
+          "nota": "Fiel à letra e sem decidir a forma jurídica que o Papa deixa aberta.",
+          "recomendada": true
+        },
+        {
+          "id": "b",
+          "texto": "«uma associação de eclesiásticos»",
+          "nota": "Soa mais natural, mas já lê no texto uma forma de agrupamento que o latim não precisa."
+        }
+      ]
+    }
+  ]
+}

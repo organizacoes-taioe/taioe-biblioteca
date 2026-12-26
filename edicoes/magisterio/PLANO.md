@@ -870,6 +870,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-qui-nup
 | *Cum nuper* (aos bispos das Duas Sicílias) | Pio IX | 1858 | latim | ~1,8 mil | pronto (Pii IX Acta I/3) |
 | *Singulari quidem* (aos bispos da Áustria) | Pio IX | 1856 | latim | ~4,3 mil | pronto (Pii IX Acta I/2) |
 
+## Pedidos de 2026-12-26 (contínuo, L33)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-optime-noscitis-1855`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L33/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Optime noscitis* (aos bispos da Áustria, sobre a execução da Convenção) | Pio IX | 1855 | latim | ~1,4 mil | pronto (Pii IX Acta I/2) |
+| *Apostolicae Nostrae caritatis* (o jubileu de 1854) | Pio IX | 1854 | latim | ~1,3 mil | pronto (Atti di Pio IX, I) |
+| *Optime noscitis* (aos bispos da Irlanda: a Universidade Católica) | Pio IX | 1854 | latim | ~1,4 mil | pronto (Atti di Pio IX, I) |
+| *Neminem vestrum* (a perseguição dos armênios) | Pio IX | 1854 | latim | ~3,9 mil | pronto (Atti di Pio IX, I) |
+| *Probe noscitis* (aos bispos da Espanha) | Pio IX | 1852 | latim | ~1 mil | pronto (Pii IX Acta I/1) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

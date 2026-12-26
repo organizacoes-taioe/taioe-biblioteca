@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-probe-noscitis-venerabiles",
+ "rotulo": "Probe Noscitis Venerabiles (Pio IX, 1852)",
+ "url": "/biblioteca/igreja-catolica/probe-noscitis-venerabiles/",
+ "escolhas": [
+  {
+   "id": "conventio",
+   "titulo": "§ 1, *Conventio* (a de 1851 com a Rainha da Espanha): «Convenção» ou «Concordata»?",
+   "ref": "§ 1, § 2, § 4",
+   "contexto": "O Papa nunca diz *Concordatum*: diz sempre *Conventio*, «a Convenção concluída com a Rainha Católica», de que cada artigo é invocado como «a própria Convenção». É o que hoje se chama a Concordata de 1851 entre a Santa Sé e a Espanha. Hoje no site: «e que Convenção foi concluída, depois de longa e laboriosa negociação, com a Nossa Caríssima Filha em Cristo Isabel».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Convenção», como está",
+     "nota": "Segue a palavra do Papa; a página «Sobre» e a apresentação já dizem que é a Concordata de 1851.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Concordata»",
+     "nota": "É o nome que o leitor reconhece, mas troca a palavra do texto por um nome técnico que o Papa não usa."
+    }
+   ]
+  },
+  {
+   "id": "administri",
+   "titulo": "§ 3, *ejusque Administri*: «os seus ministros» (do governo) ou «os seus administradores»?",
+   "ref": "§ 3",
+   "contexto": "O Papa confia que a Rainha «e os seus *Administri*», vendo quanto a religião serve à felicidade dos povos, hão de apoiar os bispos. A palavra latina é genérica (quem administra o reino); no contexto de 1852, são os ministros do governo. Hoje no site: «por sua piedade herdada dos avós, e os seus ministros, vendo quanto a nossa santíssima religião…».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«os seus ministros», como está",
+     "nota": "Diz o que o latim quer dizer neste contexto, o governo da Rainha, em português corrente.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os seus administradores»",
+     "nota": "Mais literal, mas em português soa a gestores e deixa a referência ao governo menos clara."
+    }
+   ]
+  }
+ ]
+}

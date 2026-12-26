@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-optime-noscitis-1855",
+ "rotulo": "Optime noscitis (Pio IX, 5 de novembro de 1855)",
+ "url": "/biblioteca/igreja-catolica/optime-noscitis-1855/",
+ "escolhas": [
+  {
+   "id": "multa-nulla",
+   "titulo": "Emenda do impresso: «ac nulla sane et gravissima ecclesiastica negotia ... componere potuimus» lido como «multa» (muitos) ou mantido «nulla»?",
+   "ref": "«e compor muitos e gravíssimos negócios eclesiásticos nos vastíssimos domínios de todo aquele Império»",
+   "contexto": "As Acta (vol. 2, p. 486) trazem *nulla*, que, no contexto, diria o contrário do que o Papa quer dizer: que a Convenção permitiu resolver «nenhum» negócio. A mesma leitura aparece nas duas leituras digitais e na imagem. Hoje no texto: emendado para *multa*, com a correção dita na página «Sobre» e nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«muitos e gravíssimos negócios», com a emenda *multa*, como está",
+     "nota": "Só *multa* dá sentido ao período («pudemos tutelar a liberdade da Igreja e compor muitos negócios»); a troca de n por m é a falha comum de composição.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«nenhum, e gravíssimos, negócios», como o impresso (*nulla*)",
+     "nota": "Fiel à letra, mas faz o Papa dizer que a Convenção não resolveu nada, o oposto do contexto."
+    }
+   ]
+  },
+  {
+   "id": "rito-aprovado",
+   "titulo": "*Formulae ... in lingua cuiusque ritus ... iam probati*: o que a Santa Sé já aprovou, o rito ou as fórmulas?",
+   "ref": "«as fórmulas da Igreja, na língua de cada rito já aprovado por esta Sé Apostólica»",
+   "contexto": "O impresso traz *probati*, masculino, concordando com *ritus*: os ritos (e suas línguas litúrgicas) já aprovados pela Sé Apostólica. O sentido natural pediria talvez *probatae*, concordando com *formulae*: fórmulas já aprovadas. Hoje no texto: «de cada rito já aprovado», como o impresso.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«na língua de cada rito já aprovado», como o impresso, como está",
+     "nota": "Segue a concordância do impresso: a aprovação recai sobre o rito e a sua língua litúrgica.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«as fórmulas ... já aprovadas», com a emenda *probatae*",
+     "nota": "Dá o sentido de fórmulas aprovadas, mas corrige o impresso sem erro evidente."
+    }
+   ]
+  }
+ ]
+}

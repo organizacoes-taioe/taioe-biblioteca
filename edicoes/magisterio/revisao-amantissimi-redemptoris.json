@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-amantissimi-redemptoris",
+ "rotulo": "Amantissimi Redemptoris (Pio IX, 1858)",
+ "url": "/biblioteca/igreja-catolica/amantissimi-redemptoris/",
+ "escolhas": [
+  {
+   "id": "aplicar",
+   "titulo": "«Missam pro populo applicare»: «aplicar a Missa pelo povo» ou «oferecer a Missa pelo povo»?",
+   "ref": "Os párocos devem «Missae sacrificium pro populo… celebrare, et applicare»: «celebrar e aplicar o sacrossanto sacrifício da Missa pelo povo»",
+   "contexto": "A carta usa *applicare* (termo técnico do direito canônico: dirigir a intenção da Missa) junto de *celebrare*, *peragere* e *offerre* (no texto de Trento). Hoje no texto: «aplicar» para *applicare*, «celebrar» para *celebrare*, «oferecer» para *offerre*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«aplicar a Missa pelo povo», como está",
+     "nota": "Expressão consagrada em português e mantém a distinção do latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«oferecer a Missa pelo povo» em todos os casos",
+     "nota": "Mais simples, mas apaga a diferença entre celebrar a Missa e dirigi-la a uma intenção, que é o objeto da carta."
+    }
+   ]
+  },
+  {
+   "id": "actu",
+   "titulo": "«Curam animarum actu habentes»: «que exercem de fato» ou «que têm atualmente a cura de almas»?",
+   "ref": "«parochos, aliosque omnes animarum curam actu habentes / gerentes»: «os párocos e todos os demais que exercem de fato a cura de almas»",
+   "contexto": "*Actu* distingue quem exerce de verdade a cura de almas (atualmente) de quem só tem o título ou o benefício, e delimita a quem a obrigação de aplicar a Missa se impõe. Hoje no texto: «exercem de fato».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«exercem de fato a cura de almas», como está",
+     "nota": "Realça o exercício efetivo, em oposição ao mero título.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«têm atualmente a cura de almas»",
+     "nota": "Mais fiel à letra de *actu*; porém «atualmente» pode ser lido só como «hoje», sem a ideia de exercício."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-cum-sancta-mater-ecclesia",
+ "rotulo": "Cum sancta Mater Ecclesia (Pio IX, 1859)",
+ "url": "/biblioteca/igreja-catolica/cum-sancta-mater-ecclesia/",
+ "escolhas": [
+  {
+   "id": "sacramento-pascal",
+   "titulo": "*Paschalis Sacramenti solemnia*: «Sacramento pascal» ou «mistério pascal»?",
+   "ref": "Abertura: «anniversaria Paschalis Sacramenti solemnia»",
+   "contexto": "As CONVENCOES só fixam *sacramentum* = «mistério» em Leão Magno. Aqui a expressão é a Páscoa (a ressurreição), em forma de solenidade anual. Hoje no texto: «solenidade anual do Sacramento pascal».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Sacramento pascal», literal",
+     "nota": "Guarda a palavra do original e não cria um termo novo; soa mais solene que corrente.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«mistério pascal»",
+     "nota": "Mais usual em português, mas acrescenta o sentido moderno de «mistério pascal» e foge da letra."
+    }
+   ]
+  }
+ ]
+}

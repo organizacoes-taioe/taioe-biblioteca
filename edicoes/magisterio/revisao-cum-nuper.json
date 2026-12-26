@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-cum-nuper",
+ "rotulo": "Cum nuper (Pio IX, 1858)",
+ "url": "/biblioteca/igreja-catolica/cum-nuper/",
+ "escolhas": [
+  {
+   "id": "sarta-tecta",
+   "titulo": "«Sartam tectamque tueri»: «íntegra e intacta» ou «em bom estado»?",
+   "ref": "O clero: «eiusque disciplinam ad sacrorum canonum normam sartam tectamque tueri ac fovere»: «proteger e promover a sua disciplina, íntegra e intacta, segundo a norma dos sagrados cânones»",
+   "contexto": "*Sarta tecta* é expressão antiga do direito romano: o edifício conservado «remendado e coberto», isto é, sem dano nem ruína. O Papa a aplica à disciplina do clero. Hoje no texto: «íntegra e intacta», que dá o sentido, mas não a imagem da casa conservada.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«íntegra e intacta», como está",
+     "nota": "Diz em português corrente o que a expressão quer dizer; perde a imagem do edifício.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«conservada e a salvo» (ou «sem dano e abrigada»)",
+     "nota": "Mais perto da imagem de casa coberta, mas mais livre e menos usual para a disciplina."
+    }
+   ]
+  },
+  {
+   "id": "res-sacra-publica",
+   "titulo": "«Rei sacrae et publicae damno»: «da coisa sagrada e da coisa pública» ou «da religião e do Estado»?",
+   "ref": "Se os párocos descuram o ofício, os costumes decaem «cum maximo rei sacrae et publicae damno»: «com enorme dano da coisa sagrada e da coisa pública»",
+   "contexto": "O par *res sacra* e *res publica* tem sentido preciso: o bem da Igreja e o da comunidade civil. A tabela das CONVENCOES manda traduzir *res publica* por «Estado» e deixa «coisa pública» só quando o texto joga com a expressão. Hoje no texto: «coisa sagrada e coisa pública», que mantém a simetria do latim, mas soa estranho a quem lê hoje.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«da coisa sagrada e da coisa pública», como está",
+     "nota": "Mantém o par e a simetria; exige do leitor perceber que «coisa pública» é a comunidade civil.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«da religião e do Estado»",
+     "nota": "Claro, e de acordo com a tabela; mas desfaz o par de coisas e traz um conceito moderno de «Estado»."
+    }
+   ]
+  }
+ ]
+}

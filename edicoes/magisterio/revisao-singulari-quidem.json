@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-singulari-quidem",
+ "rotulo": "Singulari Quidem (Pio IX, 1856)",
+ "url": "/biblioteca/igreja-catolica/singulari-quidem/",
+ "escolhas": [
+  {
+   "id": "nove-nova",
+   "titulo": "*Ut cum dicantur nove, non dicantur nova* (Vicente de Lérins): como verter o jogo de palavras?",
+   "ref": "Parágrafo do *rationalismi*, última frase, com a nota 19 (Vicente de Lérins, *Commonitório*)",
+   "contexto": "Fecho do trecho sobre o progresso da religião: a inteligência cresce «no mesmo dogma, no mesmo sentido e na mesma sentença», para que, dizendo-se *nove* (de modo novo), não se diga *nova* (coisas novas). A fórmula é famosa e o Concílio Vaticano I a retoma. Hoje no texto: «para que, ainda que se diga de modo novo, não se diga coisa nova».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ainda que se diga de modo novo, não se diga coisa nova», como está",
+     "nota": "Mantém o contraste advérbio × objeto e lê-se com naturalidade.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«para que, dizendo-se de maneira nova, não se digam coisas novas»",
+     "nota": "Mais próxima da forma conhecida do *Commonitório* em português e do plural *nova*, mas mais pesada."
+    }
+   ]
+  },
+  {
+   "id": "citra-ignorantiae",
+   "titulo": "*Citra invincibilis ignorantiae excusationem*: «a não ser por escusa de ignorância invencível» ou «salva a escusa»?",
+   "ref": "Parágrafo do *rationalismi*: «et Dei templum extra quod, citra invincibilis ignorantiae excusationem, quisquis fuerit, est a spe vitae, et salutis alienus»",
+   "contexto": "Trecho doutrinal sobre a salvação fora da Igreja. *Citra* pode significar «salvo, exceto» (a ignorância invencível desculpa) ou «à parte, sem considerar». Hoje no texto: «fora do qual todo aquele que esteja, a não ser por escusa de ignorância invencível, é alheio à esperança da vida e da salvação».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a não ser por escusa de ignorância invencível», como está",
+     "nota": "Lê *citra* como exceção: a ignorância invencível desculpa.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«posta de parte a escusa da ignorância invencível»",
+     "nota": "Mais neutra e literal, mas deixa o leitor sem saber se a exceção vale."
+    }
+   ]
+  }
+ ]
+}

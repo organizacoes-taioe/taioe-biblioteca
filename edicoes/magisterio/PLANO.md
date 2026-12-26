@@ -834,6 +834,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-maximae
 | *Amantissimus* (o cuidado das igrejas) | Pio IX | 1862 | latim | ~2,7 mil | pronto (Pii IX Acta I/3) |
 | *Nullis certe verbis* (o principado civil da Santa Sé) | Pio IX | 1860 | latim | ~1,5 mil | pronto (Pii IX Acta I/3) |
 
+## Pedidos de 2026-12-26 (contínuo, L29)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-omnem-sollicitudinem`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L29/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Omnem sollicitudinem* (o rito greco-ruteno) | Pio IX | 1874 | latim | ~1,4 mil | pronto (ASS 7) |
+| *Vix dum a nobis* (a Igreja na Áustria) | Pio IX | 1874 | latim | ~2,5 mil | pronto (ASS 7) |
+| *In magnis illis* (a Igreja na Holanda: os velhos católicos) | Pio IX | 1873 | latim | ~1 mil | pronto (Pii IX Acta I/6) |
+| *Etsi multa* (a Igreja na Itália, na Alemanha e na Suíça) | Pio IX | 1873 | latim | ~4,1 mil | pronto (ASS 7) |
+| *Quartus supra* (a Igreja armênia) | Pio IX | 1873 | latim | ~8,3 mil | pronto (ASS 7) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

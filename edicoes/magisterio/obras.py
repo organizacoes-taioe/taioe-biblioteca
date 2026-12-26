@@ -1530,6 +1530,22 @@ DOCS = {
     'nullis-certe-verbis': ('Nullis certe verbis', 'Sobre o principado civil da Santa Sé', 'Carta encíclica', 'Pio IX',
     '19 de janeiro de 1860', 1860, 'latim', 'la', 'Pii IX P. M. Acta, parte I, vol. 3, p. 129-136', None,
     'https://archive.org/details/piiixpontificis00ixgoog'),
+    'omnem-sollicitudinem': ('Omnem Sollicitudinem', 'Sobre o rito greco-rutênio e a Diocese de Chelm', 'Carta', 'Pio IX',
+        '13 de maio de 1874', 1874, 'latim', 'la', 'ASS 7 (1872-1873), p. 629-634', None,
+        'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1872-1873_7'),
+    'vix-dum-a-nobis': ('Vix Dum a Nobis', 'Sobre as leis eclesiásticas do Império Austríaco', 'Carta encíclica', 'Pio IX',
+        '7 de março de 1874', 1874, 'latim', 'la', 'ASS 7 (1872-1873), p. 565-573', None,
+        'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1872-1873_7'),
+    'in-magnis-illis': ('In Magnis Illis', 'Sobre o pseudobispo de Haarlem, consagrado pelo jansenista de Deventer', 'Carta encíclica',
+        'Pio IX', '27 de dezembro de 1873', 1873, 'latim', 'la', 'Pii IX P. M. Acta, parte I, vol. 6, p. 287-291', None,
+        'https://archive.org/details/piiixpontificis01_5'),
+    'etsi-multa': ('Etsi Multa', 'A Igreja na Itália, Alemanha e Suíça', 'Carta encíclica', 'Pio IX',
+        '21 de novembro de 1873', 1873, 'latim', 'la', 'ASS 7 (1872-1873), p. 496-512', None,
+        'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1872-1873_7'),
+    'quartus-supra': ('Quartus supra', 'Sobre o cisma da Igreja armênia', 'Carta encíclica', 'Pio IX',
+        '6 de janeiro de 1873', 1873, 'latim', 'la', 'ASS 7 (1872-1873), p. 244-274',
+        'https://www.vatican.va/content/pius-ix/la/documents/enciclica-quartus-supra-6-gennaio-1873.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-07-1872-73-ocr.pdf'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -3642,6 +3658,31 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
     'imagens do volume (o site da Santa Sé só tem a encíclica em italiano). ',
     [{'nome': 'Pii IX Pontificis Maximi Acta, parte I, vol. 3, p. 129-136',
       'url': 'https://archive.org/details/piiixpontificis00ixgoog', 'nota': 'o texto de base, em fac-símile'}]),
+    'omnem-sollicitudinem': (
+        'O texto de base é o latim das _Acta Sanctae Sedis_ (vol. 7, p. 629-634), lido na imagem das páginas '
+        '(o site da Santa Sé só tem a carta em italiano). ',
+        [{'nome': 'Acta Sanctae Sedis, vol. 7 (1872-1873), p. 629-634',
+          'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1872-1873_7',
+          'nota': 'o texto de base, em fac-símile'}]),
+    'vix-dum-a-nobis': (
+        'O texto de base é o latim das _Acta Sanctae Sedis_ (vol. 7, p. 565-573), lido na imagem das páginas '
+        '(o site da Santa Sé só tem a encíclica em italiano). ',
+        [{'nome': 'Acta Sanctae Sedis, vol. 7 (1872-1873), p. 565-573',
+          'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1872-1873_7',
+          'nota': 'o texto de base, em fac-símile'}]),
+    'in-magnis-illis': ('O texto de base é o latim de _Pii IX Pontificis Maximi Acta_ (parte I, vol. 6, Roma, p. 287-291), transcrito '
+                        'das imagens do volume (o site da Santa Sé não tem o texto, e as _Acta Sanctae Sedis_ não o trazem). ',
+                        [{'nome': 'Pii IX Pontificis Maximi Acta, parte I, vol. 6, p. 287-291',
+                          'url': 'https://archive.org/details/piiixpontificis01_5',
+                          'nota': 'o texto de base, em fac-símile'}]),
+    'etsi-multa': ('O texto de base é o latim das _Acta Sanctae Sedis_ (vol. 7, 1872-1873, p. 496-512), transcrito das imagens do '
+                   'volume (o site da Santa Sé só tem a encíclica em italiano). ',
+                   [{'nome': 'Acta Sanctae Sedis 7 (1872-1873), p. 496-512',
+                     'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1872-1873_7',
+                     'nota': 'o texto de base, em fac-símile'},
+                    {'nome': 'Pii IX Pontificis Maximi Acta, parte I, vol. 6 (Roma)',
+                     'url': 'https://archive.org/details/piiixpontificis01_5',
+                     'nota': 'a edição usada na conferência'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -4203,6 +4244,14 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                      'marca à margem.',
     'nullis-certe-verbis': 'A encíclica não numera os parágrafos, e o site do Vaticano não a tem em latim '
     'nem em inglês; por isso não há marca à margem.',
+    'omnem-sollicitudinem': 'O documento não numera os parágrafos, e o site do Vaticano não o tem em inglês, cuja '
+                             'numeração seguimos nos outros documentos; por isso não há marca à margem.',
+    'vix-dum-a-nobis': 'O documento não numera os parágrafos, e o site do Vaticano não o tem em inglês, cuja '
+                        'numeração seguimos nos outros documentos; por isso não há marca à margem.',
+    'in-magnis-illis': 'A carta não numera os parágrafos, e o site do Vaticano não a tem em outra língua; por isso não há marca à margem.',
+    'etsi-multa': 'A encíclica não numera os parágrafos, e o site do Vaticano não a tem em inglês; por isso não há marca à margem.',
+    'quartus-supra': 'Os parágrafos (1 a 51) são numerados pelo próprio documento, e esses números estão no começo de '
+                      'cada um; por isso não há marca à margem.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -6353,6 +6402,27 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
     'publicada no _Moniteur_, lhe aconselhara renunciar a essas províncias. O Papa declara que não pode ceder o que '
     'não é seu, pois o principado civil lhe foi dado pela Providência para exercer livre de todo poder civil o '
     'ministério apostólico, e pede orações e firmeza na defesa da causa.',
+    'omnem-sollicitudinem': 'Carta de Pio IX, de 13 de maio de 1874, ao arcebispo de Leópolis e aos Bispos rutenos: contra o '
+                             'pseudoadministrador que, na Diocese de Chelm, quis impor a liturgia dos cismáticos; a '
+                             'liturgia dos Rutenos é a aprovada pela Sé Apostólica, e nada nela se inova sem a sua '
+                             'autoridade.',
+    'vix-dum-a-nobis': 'Carta encíclica de Pio IX, de 7 de março de 1874, aos Cardeais, Arcebispos e Bispos do Império '
+                        'Austríaco: contra os projetos de lei que submetiam a Igreja ao Governo civil, revogavam a '
+                        'Concordata de 1855 e ameaçavam as ordens religiosas e os bens da Igreja; e a exortação aos '
+                        'Bispos a defender a liberdade da Igreja, reunidos em conselho.',
+    'in-magnis-illis': 'Carta encíclica de Pio IX, de 27 de dezembro de 1873, ao Arcebispo de Utrecht, aos seus sufragâneos e aos '
+                        'católicos da Holanda: o Papa declara nulas a eleição e a consagração, em Roterdã, de Gaspar João Rinkel como '
+                        'pseudobispo de Haarlem pelo jansenista Hermann Heycamp, de Deventer, que no mesmo dia consagrou José Humberto '
+                        'Reinkens, escolhido pelos «velhos católicos» da Alemanha; excomunga-os e exorta à conversão.',
+    'etsi-multa': 'Carta encíclica de Pio IX, de 21 de novembro de 1873, a todos os Bispos: o Papa lamenta a ocupação de Roma e a '
+                   'supressão de ordens e escolas religiosas, e condena as leis dos cantões suíços de Genebra e da diocese de Basileia '
+                   'sobre a eleição dos párocos, o exílio do Bispo Eugênio, as leis prussianas contra a Igreja, a eleição do «bispo» '
+                   'velho-católico Reinkens e as seitas maçônicas, e convida o clero e o povo à oração e à confiança.',
+    'quartus-supra': 'Carta encíclica de Pio IX, de 6 de janeiro de 1873, ao Patriarca da Cilícia e ao clero e ao povo '
+                      'do rito armênio, contra o cisma aberto em Constantinopla em 1870, que não aceitava a bula '
+                      '_Reversurus_ (a eleição dos bispos e dos patriarcas, a administração dos bens da Igreja). O Papa '
+                      'responde às acusações dos «neocismáticos» (disciplina e não dogma, direitos nacionais, direitos do Imperador Otomano), mostra com a tradição que a autoridade da Sé Apostólica alcança também a disciplina e '
+                      'exorta os fiéis à firmeza.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -7882,6 +7952,24 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                      'sequência.',
     'nullis-certe-verbis': 'Os erros da leitura digital do volume (uns trinta) foram corrigidos pelas imagens; são só da máquina, e o '
     'impresso não tem erro evidente. ',
+    'omnem-sollicitudinem': 'O impresso tem poucos erros: «incolsultis» foi lido «inconsultis». A nota 2 traz, como o impresso, '
+                             'o ano 1735 para _Allatae sunt_, que o próprio texto data de 1755 (Bento XIV só foi eleito em 1740): '
+                             'lapso do impresso, mantido. As duas últimas notas da página 632 '
+                             'estão trocadas no impresso, e as pusemos nos lugares das chamadas.',
+    'vix-dum-a-nobis': 'O único erro evidente do impresso é «commnnicatis», lido «communicatis». As notas, que recomeçam a '
+                        'cada página, vão numeradas em sequência. O proêmio data de 24 de novembro a encíclica anterior (_Etsi multa_), '
+                        'que as próprias _Acta_ datam de 21 de novembro de 1873; mantivemos o 24 do impresso.',
+    'in-magnis-illis': 'O texto foi lido na imagem de cada página; os erros da leitura digital foram corrigidos, e no impresso só '
+                        'se acertou _suat_ por _sunt_. Não há outra edição para conferir.',
+    'etsi-multa': 'O texto das _Acta_ foi lido na imagem de cada página e comparado com a edição romana de Pio IX. Corrigiram-se '
+                   'erros evidentes do impresso (_socialam_, _mandationibus_, _prosecutio_, _ob oculis_, _vexationibns_, _potuisset_, '
+                   '_cui eo_ numa citação de Leão Magno), e três emendas ao sentido: _munitis_ no lugar de _muniti_ e, em dois '
+                   'lugares, _ut_ (e _improbari_) onde o impresso tem _et_ (e _improbare_).',
+    'quartus-supra': 'O site da Santa Sé põe as notas de rodapé entre parênteses, no meio do texto; no impresso são '
+                      'notas de rodapé, e voltaram a ser notas. Os erros de digitalização do site (uns quarenta, '
+                      'um deles numa nota que repetia a anterior) foram corrigidos pelo impresso. Duas correções '
+                      'do próprio impresso: _catholicae_, partido em «catho-cae» no fim de uma linha, e '
+                      '_iniustitiae_, impresso _iniustitae_.',
 }
 
 
@@ -8224,6 +8312,11 @@ FACSIMILE = {
     'incredibili': 'https://archive.org/details/piiixpontificis00ixgoog',
     'amantissimus': 'https://archive.org/details/piiixpontificis00ixgoog',
     'nullis-certe-verbis': 'https://archive.org/details/piiixpontificis00ixgoog',
+    'omnem-sollicitudinem': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1872-1873_7',
+    'vix-dum-a-nobis': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1872-1873_7',
+    'in-magnis-illis': 'https://archive.org/details/piiixpontificis01_5',
+    'etsi-multa': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1872-1873_7',
+    'quartus-supra': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1872-1873_7',
 }
 
 

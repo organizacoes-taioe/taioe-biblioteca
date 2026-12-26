@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quartus-supra",
+ "rotulo": "Quartus supra (Pio IX, 1873)",
+ "url": "/biblioteca/igreja-catolica/quartus-supra/",
+ "escolhas": [
+  {
+   "id": "neocismaticos",
+   "titulo": "Como traduzir *Neoschismatici*: «neocismáticos» ou «novos cismáticos»?",
+   "ref": "§ 3: «outro dos sacerdotes neocismáticos, João Kupelian»; todo o documento",
+   "contexto": "O Papa chama assim, ao longo de toda a carta, o grupo que se separou em 1870 (cerca de trinta ocorrências). O português não tem a palavra; o calco «neocismáticos» é o que os documentos da época e a historiografia da Igreja armênia usam, e soa como termo técnico. Hoje no texto: «neocismáticos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«neocismáticos», como está",
+     "nota": "Calca o latim, é curto e se lê como nome de um grupo definido, que é o que a carta faz.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«novos cismáticos»",
+     "nota": "Mais corrente para o leitor de hoje, mas parece só um adjetivo, e não o nome dado ao grupo."
+    }
+   ]
+  },
+  {
+   "id": "audire-maximo",
+   "titulo": "Em São Máximo, *haereticus non esse neque audire*: «nem ser chamado como tal» ou «nem ouvir»?",
+   "ref": "§ 9: «Si vult haereticus non esse neque audire, non isti aut illi satisfaciat»",
+   "contexto": "A frase vem de uma tradução latina antiga de Máximo, o Confessor, e é a ponte da prova de que quem quer deixar de ser tido por herege deve dar satisfação a Roma. *Audire* pode ser o sentido literal («ouvir») ou o do grego e do latim tardio, onde ouvir dizer vale por «ser chamado» (*audire haereticum*, «ser ouvido como herege»). O Papa só a cita; o sentido decide se o herege quer «deixar de ser herege e de ser chamado herege» ou «deixar de ser herege e de ouvir». Hoje no texto: «nem ser chamado como tal», com a razão dita nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«nem ser chamado como tal», como está",
+     "nota": "É o uso de *audire* com predicado (ser chamado, passar por) e o que dá sentido ao resto da frase: o herege que quer deixar de ser tido por herege.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«nem ouvir»",
+     "nota": "Calca o verbo, mas deixa a frase sem objeto («querer não ouvir»), e o leitor não sabe o que se deixa de ouvir."
+    }
+   ]
+  }
+ ]
+}

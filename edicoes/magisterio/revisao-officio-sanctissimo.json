@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-officio-sanctissimo",
+ "rotulo": "Officio sanctissimo (Leão XIII, 1887)",
+ "url": "/biblioteca/igreja-catolica/officio-sanctissimo/",
+ "escolhas": [
+  {
+   "id": "non-omisso",
+   "titulo": "No § 1, o impresso não traz o «non» que o sentido pede: traduzir como se existisse ou como está?",
+   "ref": "§ 1: «Pois não é por julgarmos que a situação religiosa esteja na Baviera no mesmo pé em que estava na Prússia; mas desejamos e queremos que também nesse reino…»",
+   "contexto": "As _Acta_ (p. 257, vista na imagem) e o site imprimem *Nam ea quidem caussa quod rem sacram eodem esse loco in Bavaria atque in Borussia erat, putemus; sed hoc optamus…*, sem o «non» que o sentido exige (*non … quod … putemus*, seguido de *sed*). A emenda muda o sentido (sem ela, a frase diria que o Papa julga a situação igual). Hoje: traduzido como se o «non» existisse, com a falta registrada nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Traduzir «não é por julgarmos…», como está, com a falta anotada nas notas",
+     "nota": "É o único sentido possível com o «sed» que segue; a falta é lapso evidente do impresso.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Traduzir literalmente, sem «não» («é por julgarmos que…; mas desejamos…»)",
+     "nota": "Fiel à letra, mas contradiz o resto do parágrafo e o propósito da carta."
+    }
+   ]
+  },
+  {
+   "id": "doctus",
+   "titulo": "«Será douto e apto para os sagrados combates» (emenda de _ductus_ para _doctus_) ou manter _ductus_?",
+   "ref": "§ 8: «Na escola dele, pois, cresça e se exercite o clero na filosofia e na teologia: será, na verdade, douto e apto para os sagrados combates como poucos»",
+   "contexto": "O impresso (e o site) dão *existet enimvero ductus et ad sacra praelia valens quam qui maxime*. *Ductus* («guiado», «conduzido») não faz sentido ali, e o par «douto e apto para os combates» é o que o contexto pede (o clero formado em Tomás). Hoje no texto: emendado para *doctus*, «douto», com a emenda registrada nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«douto», com a emenda para _doctus_, como está",
+     "nota": "Dá ao período o sentido que o contexto exige; é erro tipográfico evidente (u por o), registrado nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Manter _ductus_ e traduzir «guiado» («guiado e apto…»)",
+     "nota": "Fiel à letra do impresso, mas o sentido fica forçado: o clero já é «guiado» pela escola de Tomás, e o que a frase louva é a sua preparação."
+    }
+   ]
+  }
+ ]
+}

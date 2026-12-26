@@ -797,6 +797,19 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quam-re
 | *Urbanitatis veteris* (o seminário de Atenas) | Leão XIII | 1901 | latim | ~1,3 mil | pronto (ASS 34) |
 | *Permoti nos* (a questão social na Bélgica) | Leão XIII | 1895 | latim | ~1,4 mil | pronto (ASS 28) |
 
+## Pedidos de 2026-12-26 (contínuo, L26)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quod-multum`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L26/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Quod multum* (aos bispos da Hungria) | Leão XIII | 1886 | latim | ~3,2 mil | pronto (ASS 19) |
+| *Caritatis providentiaeque* (aos bispos da Polônia) | Leão XIII | 1894 | latim | ~3,4 mil | pronto (ASS 26) |
+| *Dilectissima nobis* (a Igreja na Espanha) | Pio XI | 1933 | latim | ~3 mil | pronto (AAS 25) |
+| *Officio sanctissimo* (aos bispos da Baviera) | Leão XIII | 1887 | latim | ~5,1 mil | pronto (ASS 20) |
+| *Fin dal principio* (o clero na Itália) | Leão XIII | 1902 | italiano | ~2,9 mil | pronto (ASS 35) |
+| *Spesse volte* (os ataques à Igreja na Itália) | Leão XIII | 1898 | italiano | ~3,1 mil | pronto (ASS 31) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

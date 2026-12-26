@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-spesse-volte",
+ "rotulo": "Spesse volte (Leão XIII, 1898)",
+ "url": "/biblioteca/igreja-catolica/spesse-volte/",
+ "escolhas": [
+  {
+   "id": "dissidio",
+   "titulo": "*Il dissidio* (a questão entre o Papado e o Estado italiano): «dissensão», «dissídio» ou «conflito»?",
+   "ref": "§§ 22 e 23",
+   "contexto": "O Papa chama assim, sem dar-lhe o nome de «Questão Romana», o desacordo aberto desde 1870 («il lungo dissidio», «ogni vera e feconda soluzione del dissidio», «renderlo sempre più lungo e più acerbo»). O italiano usa *conflitto* para outra coisa (§ 17, o «conflitto religioso»; § 22, o «conflitto con quella grande istituzione»). Hoje no site: «dissensão», nos dois parágrafos.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«dissensão», como está",
+     "nota": "Corrente e neutra; mantém a diferença em relação a *conflitto*, traduzido por «conflito».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«dissídio»",
+     "nota": "Mais próximo do italiano e do uso jurídico, mas em português soa a questão trabalhista ou de tribunal."
+    },
+    {
+     "id": "c",
+     "texto": "«conflito»",
+     "nota": "Claro, porém apaga a diferença entre *dissidio* e *conflitto*, que o texto usa em lugares distintos."
+    }
+   ]
+  },
+  {
+   "id": "subiranno",
+   "titulo": "*Subiranno l’attuale ordine di cose*: «suportarão», «acatarão» ou «sofrerão» a atual ordem de coisas?",
+   "ref": "§ 20",
+   "contexto": "É a frase que define a posição dos católicos italianos diante do regime nascido de 1870: eles *subiranno* a ordem atual, mas não podem concorrer para sustentá-la «com a sua adesão e o seu apoio». O verbo italiano *subire* é suportar sem consentir; «acatar» daria consentimento, e «sofrer» perderia o tom de resignação voluntária. Hoje no site: «eles suportarão a atual ordem de coisas, mas, enquanto esta tiver por fim o abatimento do Papado … não poderão nunca … concorrer para sustentá-la».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«suportarão a atual ordem de coisas», como está",
+     "nota": "Guarda a distância entre suportar e apoiar, que é o centro do argumento.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«acatarão a atual ordem de coisas»",
+     "nota": "Mais corrente, mas sugere obediência de consciência, mais do que o Papa quer dizer."
+    },
+    {
+     "id": "c",
+     "texto": "«sofrerão a atual ordem de coisas»",
+     "nota": "O mais literal (*subire*), porém ambíguo em português: parece dizer que serão vítimas dela."
+    }
+   ]
+  }
+ ]
+}

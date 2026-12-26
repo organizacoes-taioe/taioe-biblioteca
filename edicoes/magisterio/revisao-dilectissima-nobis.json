@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-dilectissima-nobis",
+ "rotulo": "Dilectissima nobis (Pio XI, 1933)",
+ "url": "/biblioteca/igreja-catolica/dilectissima-nobis/",
+ "escolhas": [
+  {
+   "id": "propriedade-edificios",
+   "titulo": "Como traduzir *quorum integrum proprietatis ius Ecclesia eiusque administri obtinuere*, que parece contradizer o que vem antes?",
+   "ref": "§ 10: «circumscriptum aedificiorum usum, quorum integrum proprietatis ius Ecclesia eiusque administri obtinuere»",
+   "contexto": "O parágrafo anterior diz que a lei declara os edifícios «posse pública da Nação»; aqui o Papa diz que a Igreja e os seus ministros *obtinuere* (perfeito) a plena propriedade deles. O espanhol das _Acta_ diz que os edifícios «foram sempre legítima propriedade» das entidades eclesiásticas. Hoje no texto: «de que a Igreja e os seus ministros tinham a plena propriedade».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de que a Igreja e os seus ministros tinham a plena propriedade», como está",
+     "nota": "Lê o perfeito como propriedade anterior à lei, que a lei agora só deixa em uso; combina com o espanhol das _Acta_ e com «por aqueles bens arrebatados à força».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«de que a Igreja e os seus ministros obtiveram a plena propriedade», à letra",
+     "nota": "Fiel ao perfeito, mas soa como aquisição recente e deixa o período obscuro."
+    }
+   ]
+  },
+  {
+   "id": "confissoes",
+   "titulo": "Como traduzir o nome da lei: *lex in religiosae fidei professiones Congregationesque*?",
+   "ref": "§§ 2 e 6: «in religiosae fidei professiones Congregationesque» e «de religiosae fidei professionibus deque Congregationibus»",
+   "contexto": "É a lei espanhola de 2 de junho de 1933, que no seu texto original se chama «de Confissões e Congregações religiosas»; o latim da encíclica diz, mais por extenso, *religiosae fidei professiones*, «profissões de fé religiosa». Hoje no texto: «sobre as confissões de fé religiosa e as Congregações».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sobre as confissões de fé religiosa e as Congregações», como está",
+     "nota": "Guarda as palavras do latim e deixa ver que se trata do nome da lei, entre aspas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sobre as confissões e Congregações religiosas», o nome corrente da lei",
+     "nota": "É como a lei é conhecida, mas é o título espanhol, que o latim não diz, e a encíclica fica menos fiel ao texto."
+    }
+   ]
+  }
+ ]
+}

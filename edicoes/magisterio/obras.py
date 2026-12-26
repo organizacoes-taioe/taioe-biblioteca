@@ -1471,6 +1471,30 @@ DOCS = {
     'permoti-nos': ('Permoti Nos', 'Sobre a causa social na Bélgica', 'Carta encíclica', 'Leão XIII',
         '10 de julho de 1895', 1895, 'latim', 'la', 'ASS 28 (1895-1896), p. 4-7', None,
         'https://www.vatican.va/archive/ass/documents/ASS-28-1895-96-ocr.pdf'),
+    'quod-multum': ('Quod multum', 'Sobre a liberdade da Igreja', 'Carta encíclica', 'Leão XIII',
+        '22 de agosto de 1886', 1886, 'latim', 'la', 'ASS 19 (1886-1887), p. 97-106',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_22081886_quod-multum.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-19-1886-87-ocr.pdf'),
+    'caritatis-providentiaeque': ('Caritatis providentiaeque', 'Aos bispos da Polônia: perseguições e constância na fé',
+        'Carta encíclica', 'Leão XIII', '19 de março de 1894', 1894, 'latim', 'la', 'ASS 26 (1893-1894), p. 523-532',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_19031894_caritatis.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-26-1893-94-ocr.pdf'),
+    'dilectissima-nobis': ('Dilectissima nobis', 'Sobre a injusta condição da Igreja Católica na Espanha', 'Carta encíclica', 'Pio XI',
+        '3 de junho de 1933', 1933, 'latim', 'la', 'AAS 25 (1933), p. 261-274',
+        'https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_03061933_dilectissima-nobis.html',
+        'https://www.vatican.va/archive/aas/documents/AAS-25-1933-ocr.pdf'),
+    'officio-sanctissimo': ('Officio sanctissimo', 'Aos bispos da Baviera, sobre a situação da Igreja', 'Carta encíclica',
+        'Leão XIII', '22 de dezembro de 1887', 1887, 'latim', 'la', 'ASS 20 (1887-1888), p. 257-271',
+        'https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_22121887_officio-sanctissimo.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-20-1887-ocr.pdf'),
+    'fin-dal-principio': ('Fin dal principio', 'Sobre a formação do clero italiano', 'Carta encíclica', 'Leão XIII',
+        '8 de dezembro de 1902', 1902, 'italiano', 'it', 'ASS 35 (1902-1903), p. 257-265',
+        'https://www.vatican.va/content/leo-xiii/it/encyclicals/documents/hf_l-xiii_enc_08121902_fin-dal-principio.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-35-1902-3-ocr.pdf'),
+    'spesse-volte': ('Spesse volte', 'Sobre a supressão das associações católicas na Itália', 'Carta encíclica',
+        'Leão XIII', '5 de agosto de 1898', 1898, 'italiano', 'it', 'ASS 31 (1898-1899), p. 129-137',
+        'https://www.vatican.va/content/leo-xiii/it/encyclicals/documents/hf_l-xiii_enc_05081898_spesse-volte.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-31-1898-99-ocr.pdf'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -6172,6 +6196,35 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                     'remédio, expõe o que ele deve buscar (a religião, a ordem civil, o acordo entre patrões e '
                     'operários), pede a todos que cessem as polêmicas e que obedeçam aos bispos, e os exorta a unir '
                     'forças contra o socialismo.',
+    'quod-multum': 'Carta encíclica de Leão XIII aos bispos da Hungria, de 22 de agosto de 1886, no segundo '
+                    'centenário da libertação de Buda: o Papa louva a fidelidade húngara desde Santo Estêvão, pede '
+                    'para a Igreja a liberdade plena no reino e, contra o socialismo, aponta a religião; trata do '
+                    'matrimônio, da escola e da formação do clero, e recomenda as expedições sagradas, a boa imprensa '
+                    'e o combate às sociedades condenadas.',
+    'caritatis-providentiaeque': 'Carta encíclica de Leão XIII aos bispos da Polônia, de 19 de março de 1894, que '
+                                  'louva a constância do povo polonês na fé, sob três impérios, e o exorta a perseverar: '
+                                  'o benefício da religião e o lugar da Igreja na sociedade, a obediência devida aos '
+                                  'governantes, a família, a educação da juventude, a formação do clero e a caridade '
+                                  'social. Depois o Papa fala a cada região (o império russo, a Galícia, a Posnânia) e '
+                                  'recorda as gestões que fez em favor da Igreja junto ao Imperador.',
+    'officio-sanctissimo': 'Carta de Leão XIII aos arcebispos e bispos da Baviera, de 22 de dezembro de 1887: a fé dos bávaros desde são Ruperto e são '
+                            'Bonifácio; a formação do clero (seminários, filosofia e teologia de santo Tomás, o exemplo '
+                            'sacerdotal e a obediência ao poder civil); a educação da juventude e o direito dos pais; o '
+                            'perigo da maçonaria; a liberdade da Igreja; e as convenções entre a Sé Apostólica e a Baviera.',
+    'fin-dal-principio': 'Carta encíclica de Leão XIII aos bispos da Itália, de 8 de dezembro de 1902, festa da '
+                          'Imaculada Conceição, escrita em italiano, sobre a formação do clero. O Papa recorda a '
+                          'natureza divina e sobrenatural do sacerdócio e a separação em que a Igreja sempre manteve a '
+                          'educação sacerdotal; admite as mudanças que tornem o clero mais eficaz, mas condena as '
+                          'inovações que ferem o essencial; dá normas sobre os Seminários, os estudos, a escolha dos '
+                          'alunos, a piedade e a formação dos jovens sacerdotes; e pede ao clero que vá ao povo, para '
+                          'o formar na fé e na justiça cristã, sempre sob a autoridade dos Bispos.',
+    'spesse-volte': 'Carta encíclica de Leão XIII aos bispos, ao clero e ao povo da Itália, de 5 de agosto de 1898, '
+                    'escrita em italiano (as _Acta_ a imprimem com a versão latina em seguida): o Papa protesta contra '
+                    'a dissolução, decretada pelo governo depois dos tumultos daquele ano, de centenas de associações, '
+                    'comitês e jornais católicos, que acusa de calúnia e de arbítrio; afirma que os católicos italianos '
+                    'não conspiram contra os poderes públicos, mas não podem apoiar uma ordem de coisas que se funda na '
+                    'depressão do Papado; mostra a sua condição de falta de liberdade e exorta bispos e fiéis à '
+                    'constância na obra social e religiosa.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -6179,7 +6232,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -7631,6 +7684,43 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                      'que erra em algumas palavras; não há erro evidente do impresso que mude o sentido.',
     'urbanitatis-veteris': 'A transcrição, feita da imagem, foi conferida por script com o reconhecimento de texto do '
                             'volume, que erra em algumas palavras; não há erro evidente do impresso que mude o sentido.',
+    'quod-multum': 'A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete alguns erros dele; '
+                    'os evidentes (nove) foram corrigidos pela imagem das páginas, entre eles _civicos_ (§ 5, o site '
+                    'tem «ei vicos»), _prohibendos_ (§ 4), _influere_ (§ 4, o site tem _innuere_) e _incensos_ (§ 12). '
+                    'Nenhuma correção muda o sentido da frase.',
+    'caritatis-providentiaeque': 'A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os '
+                                  'erros dele; os evidentes (uns cinquenta, de palavra e de pontuação) foram corrigidos '
+                                  'pela imagem das páginas. O site divide em dois o parágrafo que as _Acta_ dão inteiro '
+                                  '(«At Ecclesia vero…»); seguimos as _Acta_. As referências, que o site põe entre '
+                                  'parênteses no corpo do texto, voltaram a ser notas, como nas _Acta_, numeradas em '
+                                  'sequência; duas estavam erradas no site ou no impresso e foram corrigidas (nota 4: '
+                                  '1Tm II, 1-2, e não «Tim. III, 1-2»; nota 5: Ef IV, 12). Nenhuma correção muda o '
+                                  'sentido.',
+    'dilectissima-nobis': 'A transcrição do site traz uns quinze erros de letra, corrigidos pela imagem das _Acta_. Em dois '
+                           'a palavra muda: o site traz _retineret_ onde o impresso tem _retinere_ («só pode reter os bens '
+                           'necessários»), e _ediotorum_ onde o impresso tem _edictorum_. O impresso repete uma sílaba '
+                           '(_circumscri-scriptum_), corrigida. Em quatro pontos o site junta parágrafos que o '
+                           'impresso separa; vale o impresso. A data, no impresso, é «anno MDCCCCXXXIII».',
+    'officio-sanctissimo': 'A transcrição do site vem do mesmo reconhecimento de texto das _Acta_ e repete os erros dele; '
+                            'os evidentes (palavras partidas, letras trocadas, pontuação) foram corrigidos pela imagem '
+                            'das _Acta_. As referências, que o site põe entre parênteses no corpo do texto, voltaram a ser '
+                            'notas, como nas _Acta_, numeradas em sequência. Três correções mudam o sentido: «responderitis» '
+                            '(o site tem _respondentis_), «sana et eos» (o site, _sanaret eos_) e «miscetur» (o site, '
+                            '_nascetur_); e cinco erros do próprio impresso foram emendados: «praelia» (impresso '
+                            '_praetia_), «doctus» (_ductus_), «vobis» (_nobis_), «fide» (_fid_) e «liberis» (_libris_).',
+    'fin-dal-principio': 'O texto do site é de outra composição: moderniza a grafia, que ficou a dele, tira as notas do '
+                          'pé da página e as mete entre parênteses no texto (algumas sem o título da obra), troca '
+                          'palavras e põe entre aspas o que as _Acta_ dão em itálico; seguimos as _Acta_ nas palavras, '
+                          'na pontuação, nos itálicos e nas notas, que voltaram ao pé do texto, numeradas em sequência. '
+                          'Correções que mudam o sentido: no § 16, o sacerdote está «posto à frente dos irmãos» '
+                          '(_essendo egli posto a capo_; o site tem _esposto_); no § 17, «aos vossos propósitos e '
+                          'deliberações» (_deliberazioni vostre_; o site tem _nostre_) não faltará o amparo da '
+                          'autoridade do Papa.',
+    'spesse-volte': 'O site traz o italiano das _Acta_ com poucos erros de digitalização, corrigidos pela imagem das '
+                    'páginas: «confìsca», «eh’ esse» (ch’esse) e uma vírgula a mais depois de «libertà». Onde o site '
+                    'difere do impresso, vale o impresso: «non ostante» (o site junta «nonostante»), as divisões de '
+                    'parágrafo (o site funde «Pensammo però» ao parágrafo anterior e separa «Pensammo, almeno») e a '
+                    'grafia com acento grave («nè», «perchè»). Nenhuma correção muda o sentido.',
 }
 
 
@@ -7957,6 +8047,12 @@ FACSIMILE = {
     'reputantibus': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1901-1902_34',
     'urbanitatis-veteris': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1901-1902_34',
     'permoti-nos': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1895-1896_28',
+    'quod-multum': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1886-1887_19',
+    'caritatis-providentiaeque': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1893-1894_26',
+    'dilectissima-nobis': 'https://archive.org/details/sim_acta-apostolicae-sedis_1933-06-05_25_10',
+    'officio-sanctissimo': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1887_20',
+    'fin-dal-principio': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1902-1903_35',
+    'spesse-volte': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1898-1899_31',
 }
 
 

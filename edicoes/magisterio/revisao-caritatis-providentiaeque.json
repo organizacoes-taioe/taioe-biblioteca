@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-caritatis-providentiaeque",
+ "rotulo": "Caritatis providentiaeque (Leão XIII, 1894)",
+ "url": "/biblioteca/igreja-catolica/caritatis-providentiaeque/",
+ "escolhas": [
+  {
+   "id": "apparatiores-copiae",
+   "titulo": "«Tropas mais bem aparelhadas» ou «tropas mais bem equipadas» para *apparatiores copiae*?",
+   "ref": "§ 11: «estão sempre à disposição da Igreja como tropas mais bem aparelhadas»",
+   "contexto": "*Apparatior* é comparativo raro de *apparatus* (preparo, equipamento), dito das ordens religiosas como forças da Igreja; o sentido é de tropas de elite, bem providas e treinadas. Hoje no texto: «tropas mais bem aparelhadas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«tropas mais bem aparelhadas», como está",
+     "nota": "Guarda a ideia de preparo e de equipamento, com o vocabulário militar da imagem.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«tropas mais bem equipadas»",
+     "nota": "Mais corrente, mas puxa só para o material e perde o preparo."
+    },
+    {
+     "id": "c",
+     "texto": "«tropas de reserva bem providas»",
+     "nota": "Interpreta além do latim: *apparatior* não diz «reserva»."
+    }
+   ]
+  },
+  {
+   "id": "importunis-rebus",
+   "titulo": "«Como se de coisas importunas se tratasse» (fora de propósito) ou «como de coisas sem importância» para *importunis rebus*?",
+   "ref": "§ 5: «sobre as instituições e os costumes cristãos, como se de coisas importunas se tratasse, não haja nenhum ensino nem disciplina»",
+   "contexto": "Leão XIII fala das escolas que não ensinam religião nenhuma. *Importunus* é o que vem fora de hora ou de lugar, e a frase diz que se trata a religião como assunto descabido na escola, não como assunto banal. Hoje no texto: «coisas importunas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«coisas importunas», como está",
+     "nota": "Fiel ao latim e ao sentido de coisa que não cabe ali; a explicação fica na nota.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«coisas descabidas»",
+     "nota": "Mais claro hoje, mas afasta-se da palavra do original."
+    },
+    {
+     "id": "c",
+     "texto": "«coisas sem importância»",
+     "nota": "Dá ao texto um tom de desprezo que o latim não traz."
+    }
+   ]
+  }
+ ]
+}

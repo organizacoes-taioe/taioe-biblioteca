@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quod-multum",
+ "rotulo": "Quod multum (Leão XIII, 1886)",
+ "url": "/biblioteca/igreja-catolica/quod-multum/",
+ "escolhas": [
+  {
+   "id": "hebraeis",
+   "titulo": "*Hebraeis* (matrimônios de cristãos com *hebraeis*): «judeus» ou «hebreus»?",
+   "ref": "§ 7",
+   "contexto": "O Papa louva os católicos que, em 1884, na Assembleia dos legisladores da Hungria, rejeitaram o projeto que daria validade civil aos casamentos entre cristãos e *hebraei*. O latim eclesiástico usa a palavra para o povo judeu de todas as épocas; em português corrente, «hebreu» soa a Antigo Testamento, e o projeto de 1884 era sobre os judeus húngaros. Hoje no site: «os matrimônios de cristãos com judeus».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«judeus», como está",
+     "nota": "É o nome que o leitor entende para a lei de 1884; o sentido do latim é o mesmo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«hebreus», como o latim",
+     "nota": "Mais literal, mas, para o leitor de hoje, parece falar de outro povo e de outro tempo."
+    }
+   ]
+  },
+  {
+   "id": "lyceum",
+   "titulo": "*Lyceum catholicum Budapesthinum* (§ 9): «Liceu católico de Budapeste» ou «Universidade católica de Budapeste»?",
+   "ref": "§ 9",
+   "contexto": "O Papa recorda que o cardeal Pázmány fundou o *magnum Lyceum catholicum Budapesthinum* e o dotou de renda amplíssima, e pede que esses estabelecimentos continuem «Institutos católicos» em poder da Igreja e dos bispos. A instituição de Pázmány é a universidade húngara (fundada em Nagyszombat, hoje Trnava, e depois transferida para Buda); o latim, porém, diz *Lyceum*, e em português «liceu» sugere hoje escola secundária. Hoje no site: «o grande Liceu católico de Budapeste», como *Lyceum* em *Longinqua*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Liceu católico de Budapeste», como está",
+     "nota": "Segue a palavra do latim e o uso de *Longinqua*; as notas explicam que se trata da universidade de Pázmány.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Universidade católica de Budapeste»",
+     "nota": "Diz o que a instituição é; mas troca a palavra do Papa e dá à frase um nome que só a história confirma."
+    }
+   ]
+  }
+ ]
+}

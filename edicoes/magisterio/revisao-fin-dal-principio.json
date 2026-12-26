@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-fin-dal-principio",
+ "rotulo": "Fin dal principio (Leão XIII, 1902)",
+ "url": "/biblioteca/igreja-catolica/fin-dal-principio/",
+ "escolhas": [
+  {
+   "id": "operosita-sociale",
+   "titulo": "*Operosità sociale* do clero: «operosidade social» ou «atividade social»?",
+   "ref": "§ 14: «àquela operosidade social do Clero, por Nós inculcada em mais de uma ocasião como necessária nos nossos dias»; § 9: «uma operosidade esclarecida»",
+   "contexto": "É o termo-chave da carta: o Papa defende que a formação austera dos Seminários, longe de prejudicar, serve à *operosità sociale* do clero, isto é, à sua ação junto ao povo e à questão social (§ 15: *azione sociale*, aqui sempre «ação social»). *Operosità* é mais que «atividade»: diz trabalho assíduo e fecundo. Hoje no texto: «operosidade social» (§ 14) e «operosidade esclarecida» (§ 9).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Operosidade social», como está",
+     "nota": "Fiel ao italiano e ao tom do Papa (trabalho assíduo); palavra pouco comum hoje, mas conhecida do leitor culto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Atividade social»",
+     "nota": "Mais corrente em português, mas perde a ideia de empenho e fruto, e se confunde com «ação social», que traduz outra palavra do original."
+    }
+   ]
+  },
+  {
+   "id": "sacri-istituti",
+   "titulo": "*Sacri Istituti*: «sagrados Institutos» ou «institutos eclesiásticos»?",
+   "ref": "§ 8: «fazer o curso dos estudos sempre à sombra dos sagrados Institutos»; § 7: «afastar dos Institutos em que se educam todo perigo»",
+   "contexto": "O Papa chama *Istituti* aos estabelecimentos de formação do clero (Seminários e colégios eclesiásticos); os *sacri Istituti* se opõem às Universidades públicas, que alguns frequentam com licença do Bispo. Hoje no texto: «sagrados Institutos» e «Institutos», com maiúscula, como o original.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Sagrados Institutos» e «Institutos», como está",
+     "nota": "Literal, com a maiúscula do original; o contexto (Seminários, Universidades) deixa claro o sentido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Institutos eclesiásticos» (em minúscula)",
+     "nota": "Explica o sentido, mas acrescenta o que o original não diz e tira o tom solene de «sacri»."
+    }
+   ]
+  }
+ ]
+}

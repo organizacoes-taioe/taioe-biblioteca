@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-in-dominico-agro",
+ "rotulo": "In dominico agro (Clemente XIII, 1761)",
+ "url": "/biblioteca/igreja-catolica/in-dominico-agro/",
+ "escolhas": [
+  {
+   "id": "sapientia-ipsa",
+   "titulo": "Em «qui sapientia ipsa, Dei verbo admonentur», quem adverte os sábios soberbos: a própria Sabedoria ou a palavra de Deus?",
+   "ref": "§ 7: «esses são advertidos pela própria Sabedoria, na palavra de Deus: Tende sal em vós…»",
+   "contexto": "Os dois ablativos, *sapientia ipsa* e *Dei verbo*, podem ser dois agentes ligados (a Sabedoria personificada, que fala na Escritura) ou um agente e o meio (advertidos, justamente no seu saber, pela palavra de Deus). O impresso não resolve a pontuação. Muda a maiúscula e o sentido: Cristo-Sabedoria ou o saber dos mestres. Hoje no texto: «pela própria Sabedoria, na palavra de Deus».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«advertidos pela própria Sabedoria, na palavra de Deus», como está",
+     "nota": "Lê *sapientia ipsa* como agente (a Sabedoria divina) e *Dei verbo* como o meio; combina com a cadeia de textos sapienciais que segue (Mc, Tg).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«advertidos, na própria sabedoria deles, pela palavra de Deus»",
+     "nota": "Lê *sapientia ipsa* como o domínio em que erram (o saber dos mestres) e só a palavra de Deus como agente; sem maiúscula."
+    }
+   ]
+  },
+  {
+   "id": "qui-sint",
+   "titulo": "Em «qui sint Evangelicae veritatis inimici», quem são os inimigos da verdade evangélica: os erros ou os sedutores?",
+   "ref": "§ 1: «aquele insidioso tentador procuraria infectar as mentes incautas com esses erros, que são inimigos da verdade evangélica»",
+   "contexto": "No latim, *qui* (masculino plural) pode retomar *erroribus* (os erros, o mais próximo) ou *homines mali et seductores* (os sedutores, o sujeito da frase anterior). O sentido muda pouco, mas muda o alvo da condenação: ideias ou pessoas. Hoje no texto: os erros.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«esses erros, que são inimigos da verdade evangélica», como está",
+     "nota": "É a leitura da ordem das palavras (o relativo vem logo depois de *erroribus*); o resto da carta condena opiniões, não pessoas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os sedutores, que são inimigos da verdade evangélica»",
+     "nota": "Retoma *seductores*, o sujeito do período; é possível, mas o relativo ficaria longe do antecedente."
+    }
+   ]
+  }
+ ]
+}

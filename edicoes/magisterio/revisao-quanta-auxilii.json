@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-quanta-auxilii",
+ "rotulo": "Quanta Auxilii (Clemente XIII, 1765)",
+ "url": "/biblioteca/igreja-catolica/quanta-auxilii/",
+ "escolhas": [
+  {
+   "id": "gallicana",
+   "titulo": "§ 1, *Gallicana Ecclesia*: «Igreja Galicana» ou «Igreja da França»?",
+   "ref": "§ 1",
+   "contexto": "O Papa escreve aos bispos reunidos em Paris, em 1765, e chama a Igreja deles de *Gallicana Ecclesia*, a Igreja da França (só aparece uma vez no corpo do texto; o resto é «essa Igreja», «o Reino»). Em português, «galicano» ficou ligado ao galicanismo, que o Papa combate; o latim, porém, diz só «da Gália». Hoje no texto: «a Igreja Galicana suportou até agora a sua inquietação».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Igreja Galicana», como está",
+     "nota": "Reproduz o adjetivo do latim e é o nome tradicional dessa Igreja; o leitor entende «da França» pelo contexto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Igreja da França»",
+     "nota": "Livra o leitor da ressonância do galicanismo, mas desfaz a forma do latim."
+    },
+    {
+     "id": "c",
+     "texto": "«Igreja da Gália»",
+     "nota": "Literal, mas arcaico e sugere a Gália antiga."
+    }
+   ]
+  },
+  {
+   "id": "salomao",
+   "titulo": "§ 1, «o que diz Salomão»: o impresso corta a citação; o que fazer?",
+   "ref": "§ 1",
+   "contexto": "O primeiro parágrafo termina «qui illud cogitaverint, quod ait Salomon.» e o seguinte já começa outro assunto: a citação de Salomão que devia vir depois não está no impresso (os três exemplares do t. III são iguais), e não se sabe qual dito o Papa tinha em mente. Hoje no texto: «os que considerarem o que diz Salomão.»",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "traduzir como está, sem acrescentar nada",
+     "nota": "Fiel ao impresso; o leitor vê que a frase fica no ar, e não se inventa um texto que o Papa pode não ter citado.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "pôr reticências depois de «Salomão»",
+     "nota": "Sinaliza a falha, mas o sinal é nosso e o texto latino não o tem."
+    },
+    {
+     "id": "c",
+     "texto": "completar com uma passagem dos Provérbios ou do Eclesiastes",
+     "nota": "Fecha a frase, mas seria conjectura sobre o que o Papa quis dizer."
+    }
+   ]
+  }
+ ]
+}

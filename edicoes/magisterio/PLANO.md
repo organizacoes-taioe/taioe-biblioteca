@@ -954,6 +954,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-adeo-no
 | *Salutis nostrae* (o jubileu de 1775) | Clemente XIV | 1774 | latim | ~1,7 mil | pronto (Bullarii Romani Continuatio, IV) |
 | *Cum summi apostolatus* (o começo do pontificado) | Clemente XIV | 1769 | latim | ~2,3 mil | pronto (Bullarii Romani Continuatio, IV) |
 
+## Pedidos de 2026-12-26 (contínuo, L41)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quam-graviter`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L41/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Quam graviter* (os decretos do Conselho Real da França) | Clemente XIII | 1766 | latim | ~0,5 mil | pronto (Bullarii Romani Continuatio, III) |
+| *Quanta auxilii* (aos bispos da França em assembleia) | Clemente XIII | 1765 | latim | ~0,9 mil | pronto (Bullarii Romani Continuatio, III) |
+| *Ubi primum accepimus* (a eleição do Rei dos Romanos) | Clemente XIII | 1764 | latim | ~0,4 mil | pronto (Bullarii Romani Continuatio, II) |
+| *Quanto in dolore* (a perseguição à Sociedade de Jesus) | Clemente XIII | 1762 | latim | ~1,0 mil | pronto (Bullarii Romani Continuatio, II) |
+| *In dominico agro* (o Catecismo Romano) | Clemente XIII | 1761 | latim | ~1,6 mil | pronto (Bullarii Romani Continuatio, II) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

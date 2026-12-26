@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-maximae-quidem",
+ "rotulo": "Maximae quidem (Pio IX, 1864)",
+ "url": "/biblioteca/igreja-catolica/maximae-quidem/",
+ "escolhas": [
+  {
+   "id": "republica-crista-e-civil",
+   "titulo": "*Christianae civilisque reipublicae*: «república cristã e civil» ou «sociedade cristã e civil»?",
+   "ref": "«cum maximo christianae, civilisque reipublicae detrimento»",
+   "contexto": "O Papa fala do dano da incredulidade à *respublica* cristã e civil: a comunidade dos cristãos e a comunidade política, juntas. Pelas Convenções, *respublica christiana* é «república cristã»; aqui o adjetivo *civilis* se junta a ela. Hoje no texto: «república cristã e civil».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«república cristã e civil», como está",
+     "nota": "Segue a forma fixada nas Convenções e as demais cartas da coleção.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sociedade cristã e civil»",
+     "nota": "Mais corrente hoje, mas perde o termo *respublica* e destoa dos outros documentos."
+    }
+   ]
+  },
+  {
+   "id": "escolas-populares",
+   "titulo": "«Escolas populares» (*populares scholae*) ou «escolas primárias»?",
+   "ref": "«de popularium scholarum bono et regimine… Ecclesiae iura quoad populares tantum scholas»",
+   "contexto": "O Papa distingue as *populares scholae* das *superiores litterarum severiorumque disciplinarum scholae*. Em Baden e na Baviera eram as *Volksschulen*, as escolas elementares do povo, mas o latim não diz «elementares». Hoje no texto: «escolas populares», o que o latim diz, com «escolas superiores» no contraste.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«escolas populares», como está",
+     "nota": "Literal e sem anacronismo; o contraste com «escolas superiores» mostra o sentido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«escolas primárias»",
+     "nota": "Mais claro para o leitor de hoje, mas traduz o sentido, e não a palavra do original."
+    }
+   ]
+  }
+ ]
+}

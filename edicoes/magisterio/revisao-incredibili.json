@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-incredibili",
+ "rotulo": "Incredibili (Pio IX, 1863)",
+ "url": "/biblioteca/igreja-catolica/incredibili/",
+ "escolhas": [
+  {
+   "id": "familias",
+   "titulo": "«Religiosae Familiae»: «Famílias religiosas» ou «Ordens e Institutos religiosos»?",
+   "ref": "«Religiosae utriusque sexus Familiae … de medio sublatae»",
+   "contexto": "O Papa usa Familia religiosa (as comunidades, de um e de outro sexo, suprimidas pelo Governo). Em português corrente diz-se «Ordens» ou «Institutos»; «Famílias» é o calco do latim canônico. Hoje no texto: «Famílias religiosas», com maiúscula, como em amantissimus.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Famílias religiosas», como está",
+     "nota": "Fiel ao latim e ao uso do Papa em outros documentos; abrange ordens, congregações e institutos sem escolher entre eles.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Ordens e Institutos religiosos»",
+     "nota": "Mais corrente, mas restringe o termo e acrescenta distinção que o latim não faz."
+    }
+   ]
+  },
+  {
+   "id": "ab-rogar",
+   "titulo": "«abrogamus»: «ab-rogamos» ou «revogamos»?",
+   "ref": "«leges ac decreta ipsa cum omnibus inde sequutis eadem Nostra auctoritate abrogamus, et irrita prorsus … declaramus»",
+   "contexto": "O Papa condena os atos do Governo, «ab-roga» as leis e decretos e os declara írritos. Em português jurídico, ab-rogar é revogar por inteiro uma lei; «revogar» é o verbo corrente. Hoje no texto: «os ab-rogamos pela mesma Nossa autoridade, e declaramos que foram e hão de ser de todo írritos e sem valor algum».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ab-rogamos», como está",
+     "nota": "Mantém o termo técnico do latim (abrogare), distinto de derogare (revogar em parte), e soa solene como o resto da frase.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«revogamos»",
+     "nota": "Mais corrente, mas apaga a diferença entre ab-rogar e derrogar que o latim canônico faz."
+    }
+   ]
+  }
+ ]
+}

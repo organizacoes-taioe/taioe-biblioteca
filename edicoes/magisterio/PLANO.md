@@ -822,6 +822,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-saepe-v
 | *Respicientes* (a tomada de Roma) | Pio IX | 1870 | latim | ~2,8 mil | pronto (ASS 6) |
 | *Levate* (a situação da Igreja) | Pio IX | 1867 | latim | ~1,6 mil | pronto (ASS 3) |
 
+## Pedidos de 2026-12-26 (contínuo, L31)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-maximae-quidem`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L31/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Maximae quidem* (a Igreja na Baviera) | Pio IX | 1864 | latim | ~1,1 mil | pronto (Pii IX Acta I/3) |
+| *Ubi urbaniano* (a insurreição polonesa) | Pio IX | 1864 | latim | ~1,5 mil | pronto (Pii IX Acta I/3) |
+| *Incredibili* (a perseguição na Nova Granada) | Pio IX | 1863 | latim | ~1,4 mil | pronto (Pii IX Acta I/3) |
+| *Amantissimus* (o cuidado das igrejas) | Pio IX | 1862 | latim | ~2,7 mil | pronto (Pii IX Acta I/3) |
+| *Nullis certe verbis* (o principado civil da Santa Sé) | Pio IX | 1860 | latim | ~1,5 mil | pronto (Pii IX Acta I/3) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

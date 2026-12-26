@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ubi-urbaniano",
+ "rotulo": "Ubi urbaniano (Pio IX, 1864)",
+ "url": "/biblioteca/igreja-catolica/ubi-urbaniano/",
+ "escolhas": [
+  {
+   "id": "convencao",
+   "titulo": "*Conventio* (com a Sé Apostólica): «Convenção» ou «Concordata»?",
+   "ref": "«Conventione cum Nobis, et hac S. Sede inita numquam plenae executioni mandata»",
+   "contexto": "O Papa fala da concordata de 1847 com a Rússia, mas o latim diz *Conventio*, e não *Concordatum*. Hoje no texto: «Convenção», a palavra do original, que o leitor entende como a concordata de 1847.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Convenção», como está",
+     "nota": "Fiel ao latim; o contexto (a «Convenção feita conosco e com esta Sé») basta para o leitor.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Concordata»",
+     "nota": "É o nome histórico do acordo, mas troca a palavra do Papa por uma que ele não usou."
+    }
+   ]
+  },
+  {
+   "id": "motus-male-consulti",
+   "titulo": "*Male consulti motus*: «movimentos imprudentes» ou «movimentos mal aconselhados»?",
+   "ref": "«male consultum motum… male consultos motus in Polonia misere excitatos»",
+   "contexto": "O Papa julga assim a insurreição polonesa de 1863. *Male consultus* é «mal aconselhado, mal pensado»: censura a decisão, sem dizer que os insurgentes agiram de má-fé. Hoje no texto: «imprudente(s)».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«imprudente(s)», como está",
+     "nota": "Português corrente, no mesmo tom de censura sem acusação de malícia.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«mal aconselhado(s)»",
+     "nota": "Mais literal, mas soa estranho a um movimento coletivo e sugere conselheiros que o texto não nomeia."
+    }
+   ]
+  }
+ ]
+}

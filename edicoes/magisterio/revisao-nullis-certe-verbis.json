@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-nullis-certe-verbis",
+ "rotulo": "Nullis certe verbis (Pio IX, 1860)",
+ "url": "/biblioteca/igreja-catolica/nullis-certe-verbis/",
+ "escolhas": [
+  {
+   "id": "praesidiis",
+   "titulo": "«Quibusque pecuniis, ac praesidiis»: «apoios», «forças» ou «auxílios»?",
+   "ref": "«per quos homines, quibusque pecuniis, ac praesidiis recentes rebellionis ausus … excitati ac peracti fuerint»",
+   "contexto": "O Papa diz ao Imperador que este sabe quem, com que dinheiro e com que *praesidia* provocou as revoltas de Bolonha e Ravena. *Praesidium* é «guarnição, tropa» ou, em geral, «apoio, proteção»; aqui há alusão às forças e ao amparo vindos de fora do Estado Pontifício. Hoje no texto: «apoios».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«apoios», como está",
+     "nota": "Mantém a ambiguidade do latim (militar e político) sem acusar expressamente tropas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«forças» (ou «forças armadas»)",
+     "nota": "Mais claro para o leitor, mas fixa um sentido militar que o latim só sugere."
+    }
+   ]
+  },
+  {
+   "id": "possessiones",
+   "titulo": "«Temporales possessiones» da Igreja Romana: «posses temporais» ou «bens temporais»?",
+   "ref": "«civilem Romanae Ecclesiae principatum, eiusque temporales possessiones ac iura»",
+   "contexto": "Ao lado do *principatus* («principado»), o Papa fala das *possessiones temporales*, os territórios e bens que a Igreja possui, distintos dos *iura*. Hoje no texto: «posses temporais».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«posses temporais», como está",
+     "nota": "Próximo do latim e já usado para *possessio* no contexto das províncias («possessão» das províncias).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«bens temporais»",
+     "nota": "Mais corrente, mas pode ser lido como só patrimônio e perder o sentido de domínio territorial."
+    }
+   ]
+  }
+ ]
+}

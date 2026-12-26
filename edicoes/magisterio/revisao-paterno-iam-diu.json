@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-paterno-iam-diu",
+ "rotulo": "Paterno iam diu (Bento XV, 1919)",
+ "url": "/biblioteca/igreja-catolica/paterno-iam-diu/",
+ "escolhas": [
+  {
+   "id": "pueros-conservarent",
+   "titulo": "As sociedades de *pueros conservarent*: «salvar as crianças», «preservar as crianças» ou «conservar as crianças»?",
+   "ref": "§ 2",
+   "contexto": "O Papa diz que homens de bom ânimo se reuniram em sociedades «com o propósito de _pueros conservarent_», com o verbo em itálico no impresso, como o nome de uma empresa. O verbo latino é «guardar, manter vivo»; o inglês do vatican.va traduz «save the children», e é esse o nome das sociedades da época. Hoje no texto: «com o propósito de _salvar as crianças_».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«salvar as crianças», como está",
+     "nota": "Diz o que as sociedades faziam (tirar da fome e da morte) e reconhece o nome; um pouco mais forte do que o verbo latino.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«preservar as crianças»",
+     "nota": "Mais próximo do verbo (*conservare*, guardar do dano), mas soa mais a prevenção do que a socorro, e perde o nome conhecido."
+    },
+    {
+     "id": "c",
+     "texto": "«conservar as crianças», palavra por palavra",
+     "nota": "O mais literal; em português, «conservar» crianças soa estranho."
+    }
+   ]
+  },
+  {
+   "id": "stips",
+   "titulo": "*Stipem fidelium colligendam*: «recolher as esmolas dos fiéis» ou «recolher a coleta (o donativo) dos fiéis»?",
+   "ref": "§ 3, 3.ª frase e seguintes",
+   "contexto": "O Papa manda que, no dia dos Santos Inocentes, os bispos cuidem de que se recolha a *stips* dos fiéis; depois acrescenta que, «além da *stips*», se recolham alimentos, remédios, roupas e tecidos, de modo que *stips* é o dinheiro. A palavra latina é a esmola, o óbolo em dinheiro. Hoje no texto: «esmolas dos fiéis» na 1.ª ocorrência e «além do dinheiro» na 2.ª.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«esmolas dos fiéis» e «além do dinheiro», como está",
+     "nota": "Fiel ao latim na 1.ª e claro na 2.ª, onde o contraste é com os gêneros em espécie.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a coleta dos fiéis» e «além da coleta em dinheiro»",
+     "nota": "É a palavra de hoje para a campanha; mas «coleta» também nomeia a coleta em espécie e apaga o gesto da esmola."
+    },
+    {
+     "id": "c",
+     "texto": "«o óbolo dos fiéis» nas duas",
+     "nota": "Mantém a mesma palavra nas duas, como o latim; é palavra de registro mais antigo."
+    }
+   ]
+  }
+ ]
+}

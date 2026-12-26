@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-licet-multa",
+ "rotulo": "Licet multa (Leão XIII, 1881)",
+ "url": "/biblioteca/igreja-catolica/licet-multa/",
+ "escolhas": [
+  {
+   "id": "principado-politico",
+   "titulo": "«De politico principatu»: «sobre o principado político» (literal) ou «sobre o poder político»?",
+   "ref": "«as Cartas Encíclicas que publicamos contra os erros do socialismo e, há pouco, sobre o principado político»",
+   "contexto": "O Papa remete à *Diuturnum* (29/06/1881), que as edições chamam «sobre a origem do poder civil». *Principatus* é o termo da própria carta, e a Biblioteca já fixou «Principado» para o do Papa; aqui designa o governo civil. Hoje no texto: o literal, «principado político».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sobre o principado político», literal, como está",
+     "nota": "Fiel ao latim e sem decidir o que o Papa entendia por *principatus*; o leitor reconhece a *Diuturnum* pela data.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sobre o poder político»",
+     "nota": "Mais claro em português e próximo do título corrente da *Diuturnum*, mas troca a palavra do texto por outra (*potestas*), que a tabela das convenções reserva a «poder»."
+    }
+   ]
+  },
+  {
+   "id": "magisterium-lovaina",
+   "titulo": "«Magisterium altioris philosophiae» em Lovaina: «cátedra de filosofia superior» ou «magistério de filosofia superior»?",
+   "ref": "«Fomos Nós também os autores de que se constituísse na Academia de Lovaina uma cátedra de filosofia superior segundo o pensamento de São Tomás»",
+   "contexto": "Trata-se do Instituto Superior de Filosofia de Lovaina, que Leão XIII quis tomista (1880). *Magisterium* aqui é o ensino de uma disciplina, uma cátedra, e não o «Magistério» da Igreja, que dá o nome ao gênero da obra. Hoje no texto: «cátedra».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«uma cátedra de filosofia superior», como está",
+     "nota": "Evita confundir com o Magistério da Igreja; é o sentido do contexto (ensino segundo São Tomás).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«um magistério de filosofia superior»",
+     "nota": "Mais próximo da palavra latina, mas soa, no site do Magistério, como ensino da Igreja."
+    }
+   ]
+  }
+ ]
+}

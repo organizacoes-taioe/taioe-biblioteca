@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-christi-nomen",
+ "rotulo": "Christi Nomen (Leão XIII, 1894)",
+ "url": "/biblioteca/igreja-catolica/christi-nomen/",
+ "escolhas": [
+  {
+   "id": "obra",
+   "titulo": "*Institutum a Propagatione Fidei* e *Consociatio*: «Obra da Propagação da Fé» e «Associação», ou «Instituto» e «Sociedade»?",
+   "ref": "§§ 1, 3 e 4",
+   "contexto": "O Papa chama a mesma entidade de *Institutum* (§§ 1 e 3) e, no § 4, de *Consociatio*, e o título do documento diz *Institutum*. A entidade é a Sociedade da Propagação da Fé, fundada em Lião em 1822, e o nome com que é conhecida em português é «Obra da Propagação da Fé». Hoje no texto: «insigne Obra da _Propagação da Fé_», «a Obra que há pouco louvamos», «a própria Associação da _Propagação da Fé_»; e «Obra das _Escolas do Oriente_» para o *Institutum a Scholis Orientis*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Obra» para *Institutum* e «Associação» para *Consociatio*, como está",
+     "nota": "Usa o nome corrente da entidade e guarda a variação de palavras do latim (a mesma coisa vista como obra e como grupo de fiéis).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Instituto» em todo o texto, e «Associação» só no § 4",
+     "nota": "Mais literal, mas «Instituto» soa a corporação e não é como o leitor conhece a Propagação da Fé."
+    }
+   ]
+  },
+  {
+   "id": "expedicoes",
+   "titulo": "*Sacras expeditiones* (§ 1): «expedições sagradas», como o latim, ou «missões sagradas»?",
+   "ref": "§ 1",
+   "contexto": "O Papa fala das «expedições sagradas» pelas quais a luz da sabedoria cristã chega aos que erram. Logo depois, no mesmo parágrafo, e no § 3, usa *Missiones* (com maiúscula) para as mesmas obras. Hoje no texto: «proteger e multiplicar as sagradas expedições» no começo, e «as sagradas Missões» mais adiante.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«expedições sagradas», como está",
+     "nota": "Guarda a imagem do latim (as primeiras expedições missionárias), que o Papa depois resume no termo «Missões».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«missões sagradas»",
+     "nota": "Mais fluente e coerente com o resto do texto, mas apaga a mudança de palavra."
+    }
+   ]
+  }
+ ]
+}

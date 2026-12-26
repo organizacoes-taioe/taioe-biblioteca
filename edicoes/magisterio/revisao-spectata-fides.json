@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-spectata-fides",
+ "rotulo": "Spectata fides (Leão XIII, 1885)",
+ "url": "/biblioteca/igreja-catolica/spectata-fides/",
+ "escolhas": [
+  {
+   "id": "escolas-livres",
+   "titulo": "*Scholas quas appellant liberas*: «as escolas que chamam _livres_», ou «escolas particulares»?",
+   "ref": "§ 4",
+   "contexto": "O Papa elogia as escolas «que chamam *liberas*» (em itálico no impresso), feitas «pelo trabalho e pela generosidade de particulares» na França, na Bélgica, na América e nas colônias britânicas. É o nome de época das escolas católicas fora do ensino do Estado (*écoles libres*, *free schools*). Hoje no texto: «as escolas que chamam _livres_, fundadas pelo trabalho e pela generosidade de particulares».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«escolas que chamam _livres_», como está",
+     "nota": "Guarda o nome entre aspas de época, que o Papa cita; o contexto (fundadas por particulares) explica o sentido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«as escolas, como as chamam, particulares»",
+     "nota": "Mais claro para o leitor de hoje, mas troca o nome que o Papa põe em itálico, e «particular» já é a tradução de *privatorum*, logo depois."
+    }
+   ]
+  },
+  {
+   "id": "civitates",
+   "titulo": "*Non fere aliae futurae sunt civitates, quam quos prima institutio pueros conformarit*: «os Estados do futuro serão os que a primeira instrução moldar nos meninos» ou «as cidades»?",
+   "ref": "§ 4, fim",
+   "contexto": "A frase tem a construção irregular (*quos… pueros* depende de *civitates*) e *civitas* pode ser «Estado» (CONVENCOES) ou «cidade» (a comunidade dos cidadãos). A ideia é que a sociedade política futura será o que a educação dos meninos a fizer; o Papa logo a seguir fala dos «fundamentos das *civitates*». Hoje no texto: «os Estados do futuro não serão, em regra, senão aqueles que a primeira instrução houver moldado nos meninos», e «os próprios fundamentos dos Estados».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Estados», como está, e como pedem as CONVENCOES",
+     "nota": "É o termo fixo do Magistério para *civitas*; o sentido aqui é a comunidade política inteira, o mesmo das duas frases seguintes.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«cidades» nas duas frases",
+     "nota": "Mais próximo da palavra, mas faria o leitor pensar só nas cidades, e o argumento é sobre a sociedade política."
+    }
+   ]
+  }
+ ]
+}

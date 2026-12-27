@@ -1238,6 +1238,7 @@ insert into biblioteca.obras (obra, titulo) values
   ('igreja-catolica/bento-xiii-demissas-preces', 'Demissas Preces'),
   ('igreja-catolica/bento-xiv-beatus-andreas', 'Beatus Andreas'),
   ('igreja-catolica/bento-xiv-matrimonia-quae-in-locis', 'Matrimonia Quae in Locis'),
+  ('igreja-catolica/bento-xiv-postremo-mense', 'Postremo Mense'),
   ('igreja-catolica/bento-xiv-probe-te-meminisse', 'Probe Te Meminisse'),
   ('igreja-catolica/berengario', 'Juramentos de Berengário de Tours'),
   ('igreja-catolica/bonifacio-viii-ausculta-fili', 'Ausculta Fili'),

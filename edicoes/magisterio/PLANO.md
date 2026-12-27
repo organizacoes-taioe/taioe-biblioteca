@@ -1833,6 +1833,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-girona-
 | Concílio de Carpentras | Concílio de Carpentras | 527 | latim | 715 | publicada |
 | Concílio de Vaison II | Concílio de Vaison | 529 | latim | 712 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L122)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-arles-iv-524`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L122/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Arles IV | Concílio de Arles | 524 | latim | 652 | publicada |
+| Concílio de Toledo II | Concílio de Toledo | 527 | latim | 1282 | publicada |
+| Concílio de Lérida | Concílio de Lérida | 546 | latim | 1564 | publicada |
+| Concílio de Epaone | Concílio de Epaone | 517 | latim | 2503 | publicada |
+| Concílio de Orléans II | Concílio de Orléans | 533 | latim | 1079 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

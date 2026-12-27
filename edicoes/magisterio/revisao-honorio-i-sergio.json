@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-honorio-i-sergio",
+ "rotulo": "Cartas de Honório I a Sérgio de Constantinopla (634)",
+ "url": "/biblioteca/igreja-catolica/honorio-i-sergio/",
+ "escolhas": [
+  {
+   "id": "unam-voluntatem",
+   "titulo": "«Confessamos uma só vontade» ou «confessamos uma vontade»?",
+   "ref": "«Unde & unam voluntatem fatemur domini nostri Jesu Christi, quia profecto a divinitate assumpta est nostra natura, non culpa»",
+   "contexto": "A frase mais disputada da carta, citada em 681 para anatematizar Honório. O latim diz só *unam*, que tanto pode ser o numeral («uma única vontade», como os monotelitas) quanto «uma» no sentido de «uma só, sem a contrária»: o contexto (a natureza assumida, não a culpa; sem «outra lei nos membros») e João IV (*Dominus qui dixit*) pedem a segunda leitura, e as atas, a primeira. Hoje no texto: «uma só vontade», sem glosa.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«uma só vontade», como está",
+     "nota": "A forma de todas as traduções do DH e do *Magistério temático*; deixa a ambiguidade do latim, sem glosa.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«uma vontade», sem «só»",
+     "nota": "Mais perto da letra (*unam*, sem *solam*), mas muda a forma consagrada e o leitor pode ler o numeral do mesmo jeito."
+    }
+   ]
+  },
+  {
+   "id": "super-legem",
+   "titulo": "«Nasceu acima da lei» ou «nasceu fora da lei da condição humana»?",
+   "ref": "«Nam lex alia in membris, aut voluntas diversa non fuit, vel contraria salvatori, quia super legem natus est humanæ conditionis»",
+   "contexto": "Justifica a ausência de «outra lei nos membros» e de «vontade diversa ou contrária» em Cristo. *Super legem* pode ser «acima de» (superior a ela) ou «além de» (fora do seu alcance, isento dela). O sentido é que a lei da concupiscência não o atingiu, mas a letra admite as duas coisas. Hoje no texto: «nasceu acima da lei da condição humana».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«acima da lei da condição humana», como está",
+     "nota": "Letra do latim (*super*); o leitor entende «não sujeito a ela».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«fora da lei da condição humana»",
+     "nota": "Dá o sentido de isenção, mas diz mais do que o latim e pode soar a «fora da condição humana», o que Honório não quer."
+    }
+   ]
+  }
+ ]
+}

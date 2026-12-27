@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-dominus-qui-dixit",
+ "rotulo": "Carta de João IV ao imperador Constantino III (641)",
+ "url": "/biblioteca/igreja-catolica/dominus-qui-dixit/",
+ "escolhas": [
+  {
+   "id": "operari-noscuntur",
+   "titulo": "«Operam uma só natureza» ou «afirmam uma só natureza»?",
+   "ref": "«quid aliud, nisi quia & unam naturam Christi Dei secundum Eutichianam & Severianam divisionem operari noscuntur?»",
+   "contexto": "Frase-chave: quem diz uma só vontade e uma só operação da divindade e da humanidade, diz também uma só natureza. O latim, retroversão do grego, usa *operari* de um modo duro («operam uma natureza»), e o sentido só pode ser «produzem», «estabelecem». Hoje no texto: «se sabe que também operam uma só natureza de Cristo Deus, segundo a divisão de Êutiques e de Severo», com a dureza do latim.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«operam uma só natureza», como está",
+     "nota": "Fiel à letra do latim; o leitor entende «operar» no sentido de «produzir».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«afirmam uma só natureza»",
+     "nota": "Mais claro, mas troca o verbo do latim por uma interpretação."
+    }
+   ]
+  },
+  {
+   "id": "vicaria-ope",
+   "titulo": "«Retribuindo com o seu auxílio» ou «com auxílio em lugar de vós»?",
+   "ref": "«quatenus dominus Deus noster vicaria ope omnes, quæ contra vos sunt, conterat nationes»",
+   "contexto": "*Vicaria ope* é expressão rara. *Vicarius* é o que está «em lugar de» outro ou «em troca»; pode ser Deus que responde com o seu auxílio ao serviço do imperador (retribuição, como no verso seguinte, «vós cuidando das coisas de Deus, Deus levará a termo as vossas»), ou o auxílio que Deus dá «em vosso lugar», lutando por vós. Hoje no texto: «retribuindo com o seu auxílio».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«retribuindo com o seu auxílio», como está",
+     "nota": "Combina com a frase seguinte (troca de cuidados entre o imperador e Deus).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«com auxílio em vosso lugar»",
+     "nota": "Mais próximo do *vicarius* como «substituto», mas faz de Deus quem luta no lugar do imperador, o que o contexto não diz."
+    }
+   ]
+  }
+ ]
+}

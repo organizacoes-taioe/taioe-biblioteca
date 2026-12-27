@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quia-caritati-nihil",
+ "rotulo": "Quia caritati nihil (São Gregório Magno, 601)",
+ "url": "/biblioteca/igreja-catolica/quia-caritati-nihil/",
+ "escolhas": [
+  {
+   "id": "occidens-oriens",
+   "titulo": "*Arrianos per impositionem manus occidens, per unctionem… oriens*: a Igreja do Ocidente e a do Oriente?",
+   "ref": "2º parágrafo",
+   "contexto": "Os dois sujeitos (*occidens*, *oriens*) são particípios substantivados sem nome expresso. Podem ser as duas partes da Igreja (Ocidente e Oriente), com *reformat* sobre *oriens*, ou apenas os pontos cardeais ligados a *ecclesia*. Hoje no texto: «o Ocidente recebe os arianos pela imposição das mãos, e o Oriente os restitui…».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o Ocidente… o Oriente», como está",
+     "nota": "Fiel ao latim sem acrescentar palavra; o contexto (práticas das duas Igrejas) torna claro.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a Igreja do Ocidente… a do Oriente»",
+     "nota": "Explicita o sujeito, mas acrescenta ao texto."
+    }
+   ]
+  },
+  {
+   "id": "qua-eius-carne",
+   "titulo": "*Ex sancto Spiritu qua eius carne factus est homo*: como entender «qua»?",
+   "ref": "bloco central",
+   "contexto": "Hartmann imprime *qua eius carne*, com variantes *quia*, *que*; Migne lê *de eiusque carne*. Hoje no texto: «pelo Espírito Santo, se fez homem, enquanto da carne dela», isto é, «enquanto» o Verbo se fez homem de sua carne.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«enquanto da carne dela», como está",
+     "nota": "Dá a Hartmann um sentido ligado ao contexto (a mesma ideia de Migne, «da carne dela»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«da carne dela» (como Migne)",
+     "nota": "Mais claro, mas segue a lição de Migne e não a do texto de base."
+    }
+   ]
+  }
+ ]
+}

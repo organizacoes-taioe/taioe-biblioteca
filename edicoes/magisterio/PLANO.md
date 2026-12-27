@@ -1130,6 +1130,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-alexand
 | A forma do batismo e o batismo sob condição (a Pôncio de Clermont) | Alexandre III | 1159-1181 | latim | ~0,1 mil | pronto (Friedberg, II) |
 | Cartas à Espanha (Constantinopla III e Honório) | São Leão II | 683 | latim | ~2,8 mil | pronto (Mansi 11) |
 
+## Pedidos de 2026-12-26 (contínuo, L56)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-deus-qui-dixit`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L56/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Deus qui dixit* (aos imperadores, sobre as imagens) | Adriano I | 785 | latim | ~4,8 mil | pronto (Mansi 12) |
+| Cartas a Sérgio de Constantinopla (as vontades em Cristo) | Honório I | 634 | latim (versão das atas) | ~1,6 mil | pronto (Mansi 11) |
+| *Dominus qui dixit* (a defesa de Honório) | João IV | 641 | latim | ~1,8 mil | pronto (Mansi 10) |
+| *Quia caritati nihil* (os nestorianos que voltam) | São Gregório Magno | 601 | latim | ~1,1 mil | pronto (MGH, Epistolae II) |
+| Cartas a Sereno de Marselha (as imagens) | São Gregório Magno | 599-600 | latim | ~1,1 mil | pronto (MGH, Epistolae II) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

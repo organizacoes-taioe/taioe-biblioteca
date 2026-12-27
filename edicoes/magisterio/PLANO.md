@@ -1927,6 +1927,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-worms-1
 | Concílio de Pisa (1135) | Inocêncio II | 1135 | latim | 623 | publicada |
 | Concílio de Westminster (1175) | Concílio de Westminster | 1175 | latim | 2419 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L131)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gregorio-vii-a-anselmo-de-luca`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L131/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta a Anselmo de Luca | Gregório VII | 1073 | latim | 206 | publicada |
+| Carta a Henrique IV (1074) | Gregório VII | 1074 | latim | 598 | publicada |
+| Aos reis, condes e príncipes da Hispânia | Gregório VII | 1077 | latim | 1536 | publicada |
+| Carta a Lanfranco | Gregório VII | 1079 | latim | 349 | publicada |
+| Carta a Guilherme, rei dos ingleses | Gregório VII | 1080 | latim | 828 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

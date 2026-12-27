@@ -1630,6 +1630,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-x-m
 | Dei Providentis | Bento XV | 1917 | latim | 742 | publicada |
 | Dès le Début | Bento XV | 1917 | francês | 1202 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L103)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-xiii-vigilantiae`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L103/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Vigilantiae | Leão XIII | 1902 | latim | 1800 | publicada |
+| Provida Sapientique | São Pio X | 1906 | latim | 1227 | publicada |
+| Illibatae Custodiendae | São Pio X | 1910 | latim | 548 | publicada |
+| Orientalium Dignitas | Leão XIII | 1894 | latim | 3069 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

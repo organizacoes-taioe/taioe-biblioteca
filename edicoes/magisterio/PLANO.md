@@ -1641,6 +1641,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-xi
 | Illibatae Custodiendae | São Pio X | 1910 | latim | 548 | publicada |
 | Orientalium Dignitas | Leão XIII | 1894 | latim | 3069 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L105)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-xi-officiorum-omnium`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L105/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Officiorum Omnium | Pio XI | 1922 | latim | 3039 | publicada |
+| Orbem Catholicum | Pio XI | 1923 | latim | 834 | publicada |
+| Misericordia Domini | Pio XI | 1926 | latim | 4889 | publicada |
+| Decreto sobre os «Amigos de Israel» | Santo Ofício | 1928 | latim | 395 | publicada |
+| Pactos de Latrão | Pio XI | 1929 | italiano | 8886 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

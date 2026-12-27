@@ -2162,6 +2162,18 @@ DOCS = {
     'sixto-v-effraenatam': ('Effraenatam', 'Contra o aborto e a esterilização provocada', 'Constituição apostólica', 'Sisto V',
         '29 de outubro de 1588', 1588, 'latim', 'la', 'Bullarium (Turim), t. IX, const. CXXXIV, p. 39-42', None,
         'https://archive.org/details/bullarumdiplomat09cath'),
+    'toledo-iii-589': ('Concílio de Toledo III', 'A conversão dos visigodos do arianismo: a profissão de fé de Recaredo, os anátemas e os cânones',
+        'Atas conciliares', 'Concílio de Toledo III', '8 de maio de 589', 589, 'latim', 'la',
+        'González, Collectio canonum Ecclesiae Hispanae (Madri, 1808), p. 337-356', None,
+        'https://archive.org/details/A28009301'),
+    'toledo-xv-688': ('Concílio de Toledo XV', 'As atas: o tomo do rei Égica, a defesa de Juliano de Toledo («vontade da vontade» e as três substâncias em Cristo) e a decisão sobre os juramentos',
+        'Atas do concílio', 'Concílio de Toledo XV', '11 de maio de 688', 688, 'latim', 'la',
+        'Mansi, t. XII (Florença, 1766), col. 7-22', None,
+        'https://archive.org/details/sacrorumconcilio0012vari'),
+    'frankfurt-794': ('Sínodo de Frankfurt', 'O capitular dos cinquenta e seis capítulos: o adocionismo, as imagens e a disciplina do clero',
+        'Capitular sinodal', 'Sínodo de Frankfurt', 'junho de 794', 794, 'latim', 'la',
+        'Boretius, Capitularia regum Francorum, t. I (MGH, Legum sectio II; Hanôver, 1883), n. 28, p. 73-78', None,
+        'https://archive.org/details/capitulariaregum01bore'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -2287,6 +2299,9 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'gregorio-ix-parens-scientiarum': 'Parens scientiarum',
     'eugenio-iv-sicut-dudum': 'Sicut dudum',
     'alexandre-vi-inter-caetera-1493': 'Inter Caetera',
+    'toledo-iii-589': 'Concilium Toletanum III',
+    'toledo-xv-688': 'Concilium Toletanum XV',
+    'frankfurt-794': 'Synodus Franconofurtensis',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
@@ -2359,6 +2374,8 @@ DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolo
     'gregorio-ix-parens-scientiarum': 'Gregório IX, 13 de abril de 1231',
     'eugenio-iv-sicut-dudum': 'Eugênio IV, 13 de janeiro de 1435 (pelo cômputo florentino; 1436 pelo atual)',
     'alexandre-vi-inter-caetera-1493': 'Alexandre VI, 4 de maio de 1493 (a segunda bula Inter caetera)',
+    'toledo-iii-589': 'Concílio de Toledo III, 589',
+    'frankfurt-794': 'Sínodo de Frankfurt, 794',
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego', 'fr': 'francês'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -5496,6 +5513,30 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
         'transcrito das imagens do volume (o site da Santa Sé não tem o texto). ',
         [{'nome': 'Bullarium, t. IX (Turim, 1865), const. CXXXIV, p. 39-42',
           'url': 'https://archive.org/details/bullarumdiplomat09cath', 'nota': 'o texto de base, em fac-símile'}]),
+    'toledo-iii-589': (
+        'O texto de base é o latim da _Collectio canonum Ecclesiae Hispanae_ de F. A. González (Madri, 1808, p. 337-356), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido, palavra a palavra, com a '
+        '_Patrologia Latina_ de Migne (t. 84, Paris, 1850), que traz o mesmo texto. ',
+        [{'nome': 'F. A. González, Collectio canonum Ecclesiae Hispanae (Madri, 1808), p. 337-356',
+          'url': 'https://archive.org/details/A28009301', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Migne, Patrologia Latina, t. 84 (Paris, 1850), «Concilium Toletanum tertium»',
+          'url': 'https://archive.org/details/patrologiaecursu0084mign', 'nota': 'a edição usada na conferência'}]),
+    'toledo-xv-688': (
+        'O texto de base é o latim da coleção de Mansi (_Sacrorum conciliorum nova et amplissima collectio_, t. XII, '
+        'Florença, 1766, col. 7-22), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido, '
+        'palavra a palavra, com a _Collectio canonum Ecclesiae Hispanae_ na _Patrologia Latina_ de Migne (t. 84, Paris, '
+        '1850, col. 511-525). ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. XII (Florença, 1766), col. 7-22',
+          'url': 'https://archive.org/details/sacrorumconcilio0012vari', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Migne, Patrologia Latina, t. 84 (Paris, 1850), col. 511-525',
+          'url': 'https://archive.org/details/patrologiaecursu0084mign', 'nota': 'a edição usada na conferência'}]),
+    'frankfurt-794': (
+        'O texto de base é o latim da edição de Alfred Boretius (_Capitularia regum Francorum_, t. I, _Monumenta '
+        'Germaniae historica_, Hanôver, 1883, n. 28, p. 73-78), feita sobre os códices de Paris, transcrito das imagens '
+        'do volume; o site da Santa Sé não tem o texto. ',
+        [{'nome': 'A. Boretius (ed.), Capitularia regum Francorum, t. I (MGH, Legum sectio II; Hanôver, 1883), '
+                  'n. 28, p. 73-78',
+          'url': 'https://archive.org/details/capitulariaregum01bore', 'nota': 'o texto de base, em fac-símile'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -6367,6 +6408,14 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                                     'parágrafo, o exórdio, não tem número.',
     'sixto-v-effraenatam': 'Os números à margem (1 a 12) são os dos parágrafos no _Bullarium_; o primeiro '
                             'parágrafo, longo, não tem número.',
+    'toledo-iii-589': 'Os números romanos dos anátemas e dos cânones são os da edição; o texto não tem outra '
+                      'numeração, e por isso não há marca à margem. Os parágrafos longos da edição foram divididos em mais '
+                      'blocos, nos pontos em que o assunto muda.',
+    'toledo-xv-688': 'As edições não numeram os parágrafos, e as atas se citam pelas colunas de Mansi; por isso não há '
+                     'marca à margem. Os parágrafos longos de Mansi foram divididos em 57 blocos, nos pontos em que o '
+                     'assunto muda.',
+    'frankfurt-794': 'Os números à margem (1 a 56) são os dos capítulos na edição de Boretius; o texto não tem outra '
+                     'numeração. A linha do título e a da data são as do cabeçalho do editor.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -9403,6 +9452,31 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                             'aborto, de feto animado ou inanimado, e às mulheres que o fazem sabendo, as penas do homicídio; '
                             'estende-as aos que dão ou tomam poções de esterilidade e aos que ajudam ou aconselham, e '
                             'acrescenta a excomunhão, reservada à Sé Apostólica, e a inabilitação dos clérigos.',
+    'toledo-iii-589': 'Atas do III Concílio de Toledo, reunido em 8 de maio de 589, no quarto ano do rei Recaredo, com '
+                       'os bispos da Hispânia e da Gália, para selar a conversão dos visigodos do arianismo. O rei fala '
+                       'ao concílio e entrega o seu _tomus_, a profissão de fé: a Trindade, o Espírito que procede do Pai '
+                       'e do Filho, a aceitação dos quatro primeiros concílios. Os bispos, os presbíteros e os '
+                       'nobres godos respondem com a sua profissão e com vinte e três anátemas contra o arianismo, '
+                       'e os símbolos são recitados (a edição só traz as primeiras palavras). Segue a exortação do rei, '
+                       'que manda recitar o símbolo de Constantinopla antes da oração dominical em todas as igrejas, e '
+                       'os vinte e três cânones de disciplina (os clérigos, os libertos, os judeus, a idolatria, o '
+                       'infanticídio, o sínodo anual, os funerais), com o edito do rei que os confirma. Ficam de '
+                       'fora as listas de subscrições e a homilia de São Leandro. Concílio local, sem confirmação romana.',
+    'toledo-xv-688': 'Atas do Concílio de Toledo XV, sínodo nacional de 61 bispos do reino visigodo, reunido em Toledo '
+                     'em 11 de maio de 688, sob o rei Égica. Abrem com o _tomus_ do rei, que expõe aos Padres os dois '
+                     'juramentos contrários que o prendem (o que fez ao rei Ervígio, a favor dos filhos deste, e o que '
+                     'fez ao subir ao trono, de dar justiça a todos) e lhes pede que o resolvam; os Padres professam o '
+                     'símbolo e respondem ao papa Bento II, que censurara pontos da _Resposta de fé_ de Juliano, arcebispo de Toledo, sobretudo: '
+                     'a frase «a vontade gerou a vontade» e as «três substâncias em Cristo» (a divindade, a alma e a '
+                     'carne), que Juliano defende com Atanásio, Agostinho, Cirilo, Isidoro e a definição de Calcedônia; '
+                     'por fim o concílio absolve o rei do primeiro juramento e confirma o segundo, e uma lei do rei dá '
+                     'força às decisões. Concílio local, sem confirmação romana. ',
+    'frankfurt-794': 'Capitular do sínodo reunido em Frankfurt, em junho de 794, por Carlos Magno e com legados do '
+                      'Papa Adriano I, com bispos de todo o reino. O texto abre com a condenação da heresia adocionista '
+                      'de Elipando de Toledo e de Félix de Urgel e do sínodo grego sobre as imagens (o II de Niceia); '
+                      'depois vêm o perdão a Tassilo da Baviera, o preço do grão e a moeda, e uma série de '
+                      'capítulos sobre o clero, os mosteiros e os costumes. A carta sinodal aos bispos da Hispânia, '
+                      'que condena o adocionismo, é outro escrito do concílio e não entra aqui.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -9410,7 +9484,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte', 'saepe-venerabiles-fratres', 'beneficia-dei', 'levate', 'maximae-quidem', 'nullis-certe-verbis', 'exortae-in-ista', 'qui-nuper', 'cum-sancta-mater-ecclesia', 'optime-noscitis-1855', 'probe-noscitis-venerabiles', 'ex-aliis-nostris', 'inter-ea', 'quas-vestro', 'quo-graviora-1833', 'cum-primum-1832', 'le-armi-valorose', 'quel-dio', 'charitate-christi', 'ad-plurimas', 'quod-hoc-ineunte', 'il-trionfo', 'in-gravissimis', 'charitas', 'salutis-nostrae', 'cum-summi-apostolatus', 'quam-graviter', 'quanta-auxilii', 'ubi-primum-accepimus', 'quanto-in-dolore', 'inscrutabili-divinae-sapientiae', 'decet-quam-maxime', 'accedamus-cum-fiducia', 'summa-quae', 'christianae-reipublicae', 'appetente-sacro', 'cum-primum-1759', 'pastoralis-officii-1759', 'venimus-in-altitudinem', 'quod-provinciale', 'cum-religiosi-aeque', 'a-quo-primum', 'magno-cum-animi', 'elapso-proxime-anno', 'quam-grave', 'ex-omnibus-christiani', 'ex-quo-primum', 'allatae-sunt', 'peregrinantes', 'prodiit-jamdudum', 'celebrationem-magni', 'inter-praeteritos', 'gravissimo-animi', 'apostolica-constitutio', 'annus-qui-hunc', 'magnae-nobis', 'inter-caetera', 'accepimus-praestantium', 'gravissimum-supremi', 'libentissime-quidem', 'cum-semper-oblatas', 'inter-omnigenas', 'nimiam-licentiam', 'quemadmodum-preces', 'cum-illud-semper', 'certiores-effecti', 'etsi-minime', 'satis-vobis-compertum', 'quamvis-paternae', 'ubi-primum-1740', 'quanta-cura-1741', 'pro-eximia-tua', 'etsi-longissimo-terrarum', 'vineam-quam-plantavit', 'comissao-biblica-1913-1914', 'comissao-biblica-1915', 'ne-temere', 'alexandre-viii-pecado-filosofico-1690', 'alexandre-vii-atricao-1667', 'comissao-biblica-1910', 'clemente-viii-confissao-ausente-1602', 'inocencio-xi-probabiliorismo-1680', 'inocencio-xi-ciencia-confessionario-1682', 'regis-pacifici', 'cum-inter-nonnullos', 'nequaquam-sine-dolore', 'ad-conditorem-canonum', 'consultationi-tuae', 'si-condiciones', 'apostolicae-sedis-primatus', 'alexandre-iii-ex-litteris-tuis', 'alexandre-iii-ex-publico-instrumento', 'alexandre-iii-poncio-de-clermont', 'leao-ii-espanha-683', 'deus-qui-dixit', 'honorio-i-sergio', 'dominus-qui-dixit', 'quia-caritati-nihil', 'gregorio-magno-sereno', 'vas-electionis', 'dum-in-sanctae', 'vigilio-eutiquio-553', 'pelagio-ii-istria', 'ad-augustae-memoriae', 'bonum-atque-iucundum', 'quamvis-patrum', 'apostolici-verba', 'celestino-i-efeso-ep18', 'omnem-quidem', 'frequenter-quidem', 'accepi-litteras-vestras', 'julio-i-antioquenos', 'estevao-i-256', 'cornelio-fabio-251', 'liberio-357', 'niceia-carta-aos-egipcios', 'sardica-343', 'constantinopla-382-carta', 'arles-314', 'cartago-397', 'leao-iii-798', 'pavia-850', 'haec-sancta-frequens', 'basileia-36', 'gregorio-vii-dictatus-papae', 'gregorio-vii-ad-hermannum', 'bonifacio-viii-clericis-laicos', 'bonifacio-viii-ausculta-fili', 'inocencio-iii-venerabilem', 'gregorio-ix-parens-scientiarum', 'eugenio-iv-sicut-dudum', 'alexandre-vi-inter-caetera-1493', 'paulo-iv-cum-ex-apostolatus', 'sixto-v-effraenatam'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte', 'saepe-venerabiles-fratres', 'beneficia-dei', 'levate', 'maximae-quidem', 'nullis-certe-verbis', 'exortae-in-ista', 'qui-nuper', 'cum-sancta-mater-ecclesia', 'optime-noscitis-1855', 'probe-noscitis-venerabiles', 'ex-aliis-nostris', 'inter-ea', 'quas-vestro', 'quo-graviora-1833', 'cum-primum-1832', 'le-armi-valorose', 'quel-dio', 'charitate-christi', 'ad-plurimas', 'quod-hoc-ineunte', 'il-trionfo', 'in-gravissimis', 'charitas', 'salutis-nostrae', 'cum-summi-apostolatus', 'quam-graviter', 'quanta-auxilii', 'ubi-primum-accepimus', 'quanto-in-dolore', 'inscrutabili-divinae-sapientiae', 'decet-quam-maxime', 'accedamus-cum-fiducia', 'summa-quae', 'christianae-reipublicae', 'appetente-sacro', 'cum-primum-1759', 'pastoralis-officii-1759', 'venimus-in-altitudinem', 'quod-provinciale', 'cum-religiosi-aeque', 'a-quo-primum', 'magno-cum-animi', 'elapso-proxime-anno', 'quam-grave', 'ex-omnibus-christiani', 'ex-quo-primum', 'allatae-sunt', 'peregrinantes', 'prodiit-jamdudum', 'celebrationem-magni', 'inter-praeteritos', 'gravissimo-animi', 'apostolica-constitutio', 'annus-qui-hunc', 'magnae-nobis', 'inter-caetera', 'accepimus-praestantium', 'gravissimum-supremi', 'libentissime-quidem', 'cum-semper-oblatas', 'inter-omnigenas', 'nimiam-licentiam', 'quemadmodum-preces', 'cum-illud-semper', 'certiores-effecti', 'etsi-minime', 'satis-vobis-compertum', 'quamvis-paternae', 'ubi-primum-1740', 'quanta-cura-1741', 'pro-eximia-tua', 'etsi-longissimo-terrarum', 'vineam-quam-plantavit', 'comissao-biblica-1913-1914', 'comissao-biblica-1915', 'ne-temere', 'alexandre-viii-pecado-filosofico-1690', 'alexandre-vii-atricao-1667', 'comissao-biblica-1910', 'clemente-viii-confissao-ausente-1602', 'inocencio-xi-probabiliorismo-1680', 'inocencio-xi-ciencia-confessionario-1682', 'regis-pacifici', 'cum-inter-nonnullos', 'nequaquam-sine-dolore', 'ad-conditorem-canonum', 'consultationi-tuae', 'si-condiciones', 'apostolicae-sedis-primatus', 'alexandre-iii-ex-litteris-tuis', 'alexandre-iii-ex-publico-instrumento', 'alexandre-iii-poncio-de-clermont', 'leao-ii-espanha-683', 'deus-qui-dixit', 'honorio-i-sergio', 'dominus-qui-dixit', 'quia-caritati-nihil', 'gregorio-magno-sereno', 'vas-electionis', 'dum-in-sanctae', 'vigilio-eutiquio-553', 'pelagio-ii-istria', 'ad-augustae-memoriae', 'bonum-atque-iucundum', 'quamvis-patrum', 'apostolici-verba', 'celestino-i-efeso-ep18', 'omnem-quidem', 'frequenter-quidem', 'accepi-litteras-vestras', 'julio-i-antioquenos', 'estevao-i-256', 'cornelio-fabio-251', 'liberio-357', 'niceia-carta-aos-egipcios', 'sardica-343', 'constantinopla-382-carta', 'arles-314', 'cartago-397', 'leao-iii-798', 'pavia-850', 'haec-sancta-frequens', 'basileia-36', 'gregorio-vii-dictatus-papae', 'gregorio-vii-ad-hermannum', 'bonifacio-viii-clericis-laicos', 'bonifacio-viii-ausculta-fili', 'inocencio-iii-venerabilem', 'gregorio-ix-parens-scientiarum', 'eugenio-iv-sicut-dudum', 'alexandre-vi-inter-caetera-1493', 'paulo-iv-cum-ex-apostolatus', 'sixto-v-effraenatam', 'toledo-iii-589', 'toledo-xv-688', 'frankfurt-794'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -11348,6 +11422,19 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                                     'exórdio e o fim do § 6 com o começo do § 7) são difíceis e ficaram como estão, com '
                                     'nota.',
     'sixto-v-effraenatam': 'O impresso não tem erro evidente; nada foi corrigido.',
+    'toledo-iii-589': 'Corrigiram-se só marcas soltas da digitalização (restos das chamadas de nota e dos hifens), conferidas na imagem; o sentido do impresso não foi mudado. Os símbolos de Niceia, de '
+                       'Constantinopla e de Calcedônia saem na edição só pelas primeiras palavras, e assim ficaram. '
+                       'Duas frases obscuras do impresso (o anátema XXI e o cânon XXII) foram traduzidas como estão, e o «opus est agere» do cânon XIV foi lido como proibição; as '
+                       'notas do tradutor as discutem.',
+    'toledo-xv-688': 'Foram corrigidas, pelo sentido e por Migne, quinze lições de Mansi, entre elas: _est Deo esse_ no '
+                     'lugar de _ex Deo esse_ («para Deus, ser é o mesmo que querer»), _confractam_ no lugar de '
+                     '_contractam_ («soubemos quebrada a cadeia do juramento»), _tenendam_ no lugar de _tremendam_ (a '
+                     'fé «a ser mantida»), _cernua_ no lugar de _strenua_, _relevatio_ no lugar de _revelatio_, e a data '
+                     '«V Iduum Maiarum» no lugar do «agnita» que Mansi imprime, como diz a sua própria margem; as '
+                     'demais estão nas notas do tradutor. As listas de subscrições (bispos, abades, vigários e condes do '
+                     'palácio) ficaram de fora.',
+    'frankfurt-794': 'Não houve erro de impressão a corrigir: o texto é o de Boretius, com a grafia carolíngia dos '
+                      'manuscritos. Só se tiraram o aparato, o resumo e as remissões do editor.',
 }
 
 
@@ -11849,6 +11936,9 @@ FACSIMILE = {
     'alexandre-vi-inter-caetera-1493': 'https://archive.org/details/BR-Tomo-05',
     'paulo-iv-cum-ex-apostolatus': 'https://archive.org/details/bullarumdiplomat06cath',
     'sixto-v-effraenatam': 'https://archive.org/details/bullarumdiplomat09cath',
+    'toledo-iii-589': 'https://archive.org/details/A28009301',
+    'toledo-xv-688': 'https://archive.org/details/sacrorumconcilio0012vari',
+    'frankfurt-794': 'https://archive.org/details/capitulariaregum01bore',
 }
 
 

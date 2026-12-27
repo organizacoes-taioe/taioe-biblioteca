@@ -1209,6 +1209,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-ii
 | Concílio de Constança (Haec sancta e Frequens) | Concílio de Constança | 1415/1417 | latim | 2436 | publicada |
 | Concílio de Basileia (sessão XXXVI) | Concílio de Basileia | 1439 | latim | 635 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L66)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gregorio-vii-dictatus-papae`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L66/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Dictatus Papae | São Gregório VII | 1075 | latim | 368 | publicada |
+| Carta a Hermann de Metz | São Gregório VII | 1081 | latim | 4104 | publicada |
+| Clericis Laicos | Bonifácio VIII | 1296 | latim | 583 | publicada |
+| Ausculta Fili | Bonifácio VIII | 1301 | latim | 3321 | publicada |
+| Venerabilem | Inocêncio III | 1202 | latim | 1385 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

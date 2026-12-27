@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-bonifacio-viii-clericis-laicos",
+ "rotulo": "Clericis laicos (Bonifácio VIII, 1296)",
+ "url": "/biblioteca/igreja-catolica/bonifacio-viii-clericis-laicos/",
+ "escolhas": [
+  {
+   "id": "confessionis",
+   "titulo": "Como traduzir *confessionis* na cláusula que anula as promessas anteriores?",
+   "ref": "§ 1, segundo bloco",
+   "contexto": "*Praetextu cuiuscunque obligationis, promissionis et confessionis, factarum hactenus vel faciendarum in antea*: os prelados não devem pagar, ainda que já tenham prometido ou reconhecido a dívida. *Confessio* é aqui termo jurídico (o reconhecimento de uma obrigação, como em *confessus in iure*), não a confissão sacramental. Hoje no texto: «a pretexto de qualquer obrigação, promessa ou confissão, feitas até agora ou por fazer».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«confissão», como está",
+     "nota": "Segue a palavra e o uso jurídico português («confissão de dívida»), junto de «obrigação» e «promessa» fica claro que não é a sacramental.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«reconhecimento de dívida»",
+     "nota": "Desfaz qualquer dúvida, mas é glosa e fixa o objeto (dívida), que o latim não diz."
+    }
+   ]
+  },
+  {
+   "id": "aedes-sacras",
+   "titulo": "Onde estão os «depósitos» que os governantes não podem sequestrar: *apud aedes sacras*?",
+   "ref": "§ 1, primeiro bloco",
+   "contexto": "*Aut apud aedes sacras deposita ecclesiarum vel ecclesiasticarum personarum ubilibet arrestaverint*: os bens de igrejas ou de clérigos postos em guarda junto de templos (assim os reis ingleses e franceses os tomavam). *Apud* pode dizer «em» ou «junto a»; e *deposita* pode ser de quem quer que os deposite. Hoje no texto: «os depósitos de igrejas ou de pessoas eclesiásticas feitos em edifícios sagrados».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«depósitos de igrejas ou de pessoas eclesiásticas feitos em edifícios sagrados», como está",
+     "nota": "Lê *ecclesiarum vel ecclesiasticarum personarum* como o dono dos bens e *apud aedes sacras* como o lugar da guarda.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«depósitos que, nos edifícios sagrados, pertencem a igrejas ou a pessoas eclesiásticas»",
+     "nota": "Deixa mais clara a ligação do dono com o lugar, mas reordena o latim."
+    }
+   ]
+  }
+ ]
+}

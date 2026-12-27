@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-gregorio-vii-ad-hermannum",
+ "rotulo": "Carta a Hermann de Metz (Gregório VII, 1081)",
+ "url": "/biblioteca/igreja-catolica/gregorio-vii-ad-hermannum/",
+ "escolhas": [
+  {
+   "id": "juramento-bispos",
+   "titulo": "«…a vinculo iuramenti, quod factum est his episcopis»: juramento prestado aos bispos ou feito a respeito deles?",
+   "ref": "parágrafo «Talibus ergo institutis…»",
+   "contexto": "*Quod etiam ex frequenti auctoritate saepe agit sancta ecclesia, cum milites absolvit a vinculo iuramenti, quod factum est his episcopis, qui apostolica auctoritate a pontificali gradu deponuntur.* O dativo *his episcopis* pode ser o destinatário do juramento (os soldados juraram aos bispos, como a senhores) ou apenas «em relação a» eles; e o latim não diz quem jurou. A frase prova que a Igreja já absolve de juramento a quem foi deposto. Hoje no texto: «quando absolve os soldados do vínculo do juramento que foi prestado àqueles bispos que, por autoridade apostólica, são depostos do grau pontifical.»",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "juramento prestado àqueles bispos, como está",
+     "nota": "Lê o dativo como destinatário (o juramento de fidelidade ao bispo-senhor); é o sentido que o argumento pede, o de absolver de fidelidade ao deposto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "juramento feito a respeito daqueles bispos",
+     "nota": "Fica mais perto da letra, mas o argumento (absolver do vínculo) perde o ponto e o leitor não vê quem jurou a quem."
+    }
+   ]
+  },
+  {
+   "id": "si-iudicat",
+   "titulo": "«Nota ergo, carissime, si eum…»: pergunta indireta ou exclamação?",
+   "ref": "fim do bloco da carta de Clemente (parágrafo «Se o bem-aventurado Gregório…»)",
+   "contexto": "*Nota ergo, carissime, si eum, qui amicitia vel colloquio iis, quibus papa pro actibus suis aversus est, sociatur, tam graviter iudicat, quanta illum ipsum, cui pro actibus suis aversus est, animadversione dampnat.* O latim é elíptico: *si* pode ser «se» (pergunta indireta) ou «já que» (e a frase seria uma exclamação sobre a severidade do papa), e *tam… quanta* compara o julgamento do que se associa com o do próprio excomungado. Hoje no texto: «Considera, pois, caríssimo, se aquele que se associa, por amizade ou conversa, àqueles de quem o papa se afastou por causa dos seus atos é por ele julgado tão gravemente quanto é a severidade com que condena aquele mesmo de quem se afastou por causa dos seus atos.»",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "pergunta indireta, como está («Considera, pois, … se aquele que se associa… é julgado tão gravemente quanto…»)",
+     "nota": "Fica perto do latim, com o *si* como «se» e a comparação *tam… quanta* dita; pesada, mas não decide mais do que o texto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "exclamação: «Repara, caríssimo: se o papa julga com tal gravidade quem se associa… , com quanta severidade condena o próprio de quem se afastou!»",
+     "nota": "Mais fluente e de efeito retórico (o argumento de «quanto mais»); porém desfaz a comparação *tam… quanta* e faz o papa dizer mais do que o latim dá."
+    }
+   ]
+  }
+ ]
+}

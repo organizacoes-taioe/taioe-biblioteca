@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-pio-vii-ecclesia-christi-1801",
+ "rotulo": "Pio VII, Ecclesia Christi (1801)",
+ "url": "/biblioteca/igreja-catolica/pio-vii-ecclesia-christi-1801/",
+ "escolhas": [
+  {
+   "id": "policia",
+   "titulo": "§ 12: as «disposições relativas à polícia» ficam assim, ou vira «à ordem pública»?",
+   "ref": "§ 12: «habita tamen ratione ordinationum quoad politiam, quas regimen pro publica tranquillitate necessarias existimabit»",
+   "contexto": "O culto será público, mas sujeito às ordenações «quoad politiam» que o governo julgar necessárias à tranquilidade pública. *Politia* é aqui a «police» francesa (regulamentos de ordem e segurança públicas), não a corporação policial de hoje. Hoje no texto: «as disposições relativas à polícia».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«as disposições relativas à polícia», como está",
+     "nota": "Fiel ao latim e ao sentido antigo de «polícia» (regulamentação da ordem pública); a frase seguinte, «para a tranquilidade pública», o esclarece.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«as disposições relativas à ordem pública»",
+     "nota": "Evita o leitor de hoje pensar em corporação policial; mas troca o termo do original por uma explicação."
+    }
+   ]
+  },
+  {
+   "id": "gratas",
+   "titulo": "§ 21: os párocos escolhidos pelo bispo devem ser «gratos» ou «aprovados» pelo governo?",
+   "ref": "§ 21: «personas non seligent nisi iis dotibus instructas, quas Ecclesiae canones requirunt, atque (ut tranquillitas eo magis in tuto sit) gubernio acceptas»",
+   "contexto": "O bispo nomeia os párocos, mas só pessoas «acceptas» ao governo. O latim não diz que o governo aprova ou nomeia (o poder de nomear é do bispo, § 21 e § 15), só que a pessoa lhe seja aceitável, grata. Hoje no texto: «gratas ao governo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«gratas ao governo», como está",
+     "nota": "Mantém a ideia de pessoa aceitável, sem criar um ato de aprovação que o texto não menciona.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«aprovadas pelo governo»",
+     "nota": "Mais claro sobre o efeito prático (um veto), mas dá ao governo um ato formal que o latim não descreve."
+    }
+   ]
+  }
+ ]
+}

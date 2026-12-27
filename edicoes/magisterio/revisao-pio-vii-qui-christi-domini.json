@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-pio-vii-qui-christi-domini",
+ "rotulo": "Pio VII, Qui Christi Domini vices (1801)",
+ "url": "/biblioteca/igreja-catolica/pio-vii-qui-christi-domini/",
+ "escolhas": [
+  {
+   "id": "clauso",
+   "titulo": "§ 11: «capite etiam in corpore juris clauso»: «título, ainda que incluído no corpo do direito»?",
+   "ref": "§ 11: «ex alia qualibet etiam laesionis, vel alias juridica, et privilegiata, ac privilegiatissima causa, colore, praetextu, et capite etiam in corpore juris clauso»",
+   "contexto": "Fórmula de cláusula derrogatória: nenhuma causa, cor, pretexto ou *caput* poderá invalidar a bula, mesmo que esteja «fechado» (incluído) no *corpus iuris*. *Caput* pode ser o «título» ou fundamento jurídico, ou o «capítulo» de uma coleção de direito. Hoje no texto: «título, ainda que incluído no corpo do direito».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«título, ainda que incluído no corpo do direito», como está",
+     "nota": "Lê *caput* como fundamento jurídico, no paralelo de *causa, color, praetextus*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«capítulo, ainda que incluído no corpo do direito»",
+     "nota": "Lê *caput* como capítulo das coleções canônicas (Decreto, Decretais); o sentido é mais técnico, mas rompe a série de palavras de «motivo»."
+    }
+   ]
+  },
+  {
+   "id": "constituantur",
+   "titulo": "§ 9: o legado procede «por si», embora essas coisas sejam antes definidas pela Sé Apostólica. É o que o texto diz?",
+   "ref": "§ 9: «Ut vero in potestate facienda… procedendi per se ad omnia, quae ad constitutionem… necessaria erunt, quia prius ea definita, ut moris est a Sede apostolica constituantur, nihil aliud optamus, nisi ut… celeritate… conficiatur»",
+   "contexto": "A frase é truncada no impresso: «quia prius ea definita, ut moris est a Sede apostolica constituantur». Pode ser uma causal que explica que o legado recebe o poder porque, normalmente, é a Sé Apostólica que antes define e constitui («como é costume»); ou uma concessiva («embora…»). Hoje no texto: «pois, como é costume, tais coisas são antes definidas e constituídas pela Sé Apostólica».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Causal, como está: «pois, como é costume, tais coisas são antes definidas e constituídas pela Sé Apostólica»",
+     "nota": "Segue o *quia*: o poder dado ao legado é uma exceção ao costume, e o Papa só pede celeridade.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Concessiva: «embora, como é costume, tais coisas sejam antes definidas pela Sé Apostólica»",
+     "nota": "Dá o mesmo resultado prático, mas força o *quia* a significar «embora»."
+    }
+   ]
+  }
+ ]
+}

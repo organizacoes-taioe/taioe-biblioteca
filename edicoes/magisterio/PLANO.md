@@ -1324,6 +1324,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gregori
 | Si Semper Antea | Pio IX | 1850 | latim | 2887 | publicada |
 | Cum Catholica Ecclesia | Pio IX | 1860 | latim | 2705 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L73)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-ix-maxima-quidem-laetitia`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L73/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Reversurus | Pio IX | 1867 | latim | 3291 | publicada |
+| Maxima Quidem Laetitia | Pio IX | 1862 | latim | 2955 | publicada |
+| Quibus Luctuosissimis | Pio IX | 1851 | latim | 2427 | publicada |
+| Multiplices Inter | Pio IX | 1865 | latim | 1323 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

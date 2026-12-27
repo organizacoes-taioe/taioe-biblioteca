@@ -1868,6 +1868,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-paris-6
 | Concílio de Mérida | Concílio de Mérida | 666 | latim | 5769 | publicada |
 | Concílio de Braga III | Concílio de Braga | 675 | latim | 2821 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L125)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-autun-670`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L125/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Autun | Concílio de Autun | c. 670 | latim | 663 | publicada |
+| Concílio de Hertford | Concílio de Hertford | 673 | latim | 900 | publicada |
+| Concílio de Toledo XIII | Concílio de Toledo | 683 | latim | 8499 | publicada |
+| Concílio de Toledo XIV | Concílio de Toledo | 684 | latim | 2032 | publicada |
+| Concílio Quinissexto (Trulo) | Concílio in Trullo | 692 | grego | 12705 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

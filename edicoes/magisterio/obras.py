@@ -2111,6 +2111,22 @@ DOCS = {
                         'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 3 (Florença, 1759), col. 880-892',
                         None,
                         'https://archive.org/details/sacrorumconcilio0003phil'),
+    'leao-iii-798': ('Sínodo romano contra Félix de Urgel', 'O que sobrevive das atas', 'Atas sinodais', 'Leão III',
+        '23 de outubro de 798', 798, 'latim', 'la',
+        'Mansi, t. 13 (Veneza, 1769), col. 1031-1032', None,
+        'https://archive.org/details/bub_gb_2R_lqw91wXYC'),
+    'pavia-850': ('Concílio de Pavia', 'Os vinte e quatro capítulos de 850, sobre os bispos, a penitência e a disciplina', 'Cânones',
+        'Concílio de Pavia', 'fim de 850', 850, 'latim', 'la',
+        'Boretius e Krause, Capitularia regum Francorum II (MGH, 1897), n. 228, p. 116-122', None,
+        'https://archive.org/details/capitulariaregum02bore'),
+    'haec-sancta-frequens': ('Concílio de Constança', 'Haec sancta e Frequens: a autoridade dos concílios gerais',
+        'Decretos', 'Concílio de Constança', '6 de abril de 1415 e 9 de outubro de 1417', 1415, 'latim', 'la',
+        'Mansi, t. 27 (Veneza, 1784), col. 590-591 e 1159-1161', None,
+        'https://archive.org/details/sacrorumconcilio0027joan'),
+    'basileia-36': ('Concílio de Basileia', 'Sessão XXXVI: a Imaculada Conceição',
+        'Decreto', 'Concílio de Basileia', '17 de setembro de 1439', 1439, 'latim', 'la',
+        'Mansi, t. 29 (Veneza, 1788), col. 182-183', None,
+        'https://archive.org/details/sacrorumconcilio0029vari'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -2228,6 +2244,10 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'constantinopla-382-carta': 'Ἐπιστολὴ τῶν ἐν Κωνσταντινουπόλει συνελθόντων ἐπισκόπων',
     'arles-314': 'Epistola Synodi Arelatensis ad Silvestrum papam',
     'cartago-397': 'Concilium Carthaginense nomine tertium',
+    'leao-iii-798': 'Synodus Romana Leonis Papae III adversus Felicem Urgellitanum',
+    'pavia-850': 'Synodus Papiensis',
+    'haec-sancta-frequens': 'Concilium Constantiense, sessiones V et XXXIX: decreta Haec sancta et Frequens',
+    'basileia-36': 'Concilium Basileense, sessio XXXVI: decretum de Conceptione gloriosissimae Virginis Mariae',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
@@ -2293,6 +2313,10 @@ DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolo
     'constantinopla-382-carta': 'Sínodo de Constantinopla, 382',
     'arles-314': 'Sínodo de Arles, 314',
     'cartago-397': 'Concílio de Cartago, 397',
+    'leao-iii-798': 'Leão III, 798',
+    'pavia-850': 'Concílio de Pavia, fim de 850',
+    'haec-sancta-frequens': 'Concílio de Constança, sessões V (6 de abril de 1415) e XXXIX (9 de outubro de 1417)',
+    'basileia-36': 'Concílio de Basileia, sessão XXXVI (17 de setembro de 1439)',
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego', 'fr': 'francês'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -5332,6 +5356,37 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
                                   '1759), col. 880-892',
                           'url': 'https://archive.org/details/sacrorumconcilio0003phil',
                           'nota': 'o texto de base, em fac-símile'}]),
+    'leao-iii-798': (
+        'O texto de base é o latim da coleção de Mansi (_Sacrorum conciliorum nova et amplissima collectio_, t. 13, '
+        'Veneza, 1769, col. 1031-1032), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e '
+        'conferido com a edição crítica de Werminghoff (_Monumenta Germaniae Historica_, Concilia II,1, 1906, n. 23). ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 13 (Veneza, 1769), col. 1031-1032',
+          'url': 'https://archive.org/details/bub_gb_2R_lqw91wXYC', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Werminghoff, MGH, Concilia II,1 (Hannover e Leipzig, 1906), p. 203-204',
+          'url': 'https://archive.org/details/conciliaaevikaro2pt1werm', 'nota': 'usado na conferência'}]),
+    'pavia-850': (
+        'O texto de base é o latim da edição crítica de Boretius e Krause (_Capitularia regum Francorum_, t. 2, '
+        'Monumenta Germaniae Historica, Hannover, 1897, n. 228, p. 116-122), transcrito das imagens do volume (o '
+        'site da Santa Sé não tem o texto) e conferido com a edição de Pertz (_Monumenta Germaniae Historica_, '
+        '_Leges_, t. 1, 1835, p. 396-399); a edição moderna das atas dos concílios carolíngios não foi usada. ',
+        [{'nome': 'Boretius e Krause, Capitularia regum Francorum, t. 2 (MGH, Hannover, 1897), n. 228, p. 116-122',
+          'url': 'https://archive.org/details/capitulariaregum02bore', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Pertz, MGH, Leges, t. 1 (Hannover, 1835), p. 396-399',
+          'url': 'https://archive.org/details/monumentagermani0000unse_a4t4', 'nota': 'usado na conferência'}]),
+    'haec-sancta-frequens': (
+        'O texto de base é o latim da coleção de Mansi (t. 27, Veneza, 1784, col. 590-591 e 1159-1161), transcrito '
+        'das imagens do volume e conferido com Labbe e Cossart (t. 12, Paris, 1671); o site da Santa Sé não tem o texto. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 27 (Veneza, 1784), col. 590-591 e 1159-1161',
+          'url': 'https://archive.org/details/sacrorumconcilio0027joan', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Labbe e Cossart, Sacrosancta concilia, t. 12 (Paris, 1671)',
+          'url': 'https://archive.org/details/gri_33125010890453', 'nota': 'usado na conferência'}]),
+    'basileia-36': (
+        'O texto de base é o latim da coleção de Mansi (t. 29, Veneza, 1788, col. 182-183), transcrito das imagens '
+        'do volume e conferido com Labbe e Cossart (t. 12, Paris, 1671); o site da Santa Sé não tem o texto. ',
+        [{'nome': 'Mansi, Sacrorum conciliorum nova et amplissima collectio, t. 29 (Veneza, 1788), col. 182-183',
+          'url': 'https://archive.org/details/sacrorumconcilio0029vari', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Labbe e Cossart, Sacrosancta concilia, t. 12 (Paris, 1671)',
+          'url': 'https://archive.org/details/gri_33125010890453', 'nota': 'usado na conferência'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -6176,6 +6231,12 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'cartago-397': 'Os capítulos (I a L) têm a numeração de Mansi, a que se cita (o cânon dos livros '
                             'bíblicos, o XLVII de Mansi, é o 36 do Breviarium e o 47 da numeração mais usada, DH '
                             '186); por isso não há marca à margem.',
+    'leao-iii-798': 'As atas não têm numeração de parágrafos, e por isso não há marca à margem; os blocos são os três '
+                    'excertos (ações I, II e III) de Mansi.',
+    'pavia-850': 'Os capítulos levam o número da edição (1 a 24), e por isso não há marca à margem.',
+    'haec-sancta-frequens': 'Os decretos não têm parágrafos numerados, e por isso não há marca à margem. Os parágrafos longos '
+                            'do _Frequens_ estão repartidos em blocos; os cortes são nossos.',
+    'basileia-36': 'O decreto não tem parágrafos numerados, e por isso não há marca à margem.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -9134,6 +9195,30 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                            'lista os livros do Antigo e do Novo Testamento que se leem na Igreja sob o nome de '
                            'Escrituras divinas, e as falas de Aurélio e de outros bispos sobre as dioceses e os '
                            'clérigos alheios. Entra o concílio inteiro.',
+    'leao-iii-798': 'Fragmentos das atas do sínodo reunido em Roma pelo papa Leão III, em 23 de outubro de 798 (a data '
+                    'é discutida: Mansi o põe em 799), contra Félix, bispo de Urgel, que, depois de abjurar o adocionismo '
+                    'em Ratisbona e em Roma, voltara a ele. Só se conservam três excertos, um de cada sessão: o papa '
+                    'lembra as abjurações e os perjúrios de Félix, a heresia que o faz chamar o Filho de Deus «de nome» '
+                    'e não verdadeiro, e a sentença: Félix é anátema se não se afastar do seu dogma, e os que se '
+                    'converterem são recebidos na comunhão.',
+    'pavia-850': 'Capítulos do sínodo que os bispos da Itália reuniram em Pavia no fim de 850, sob a presidência de '
+                 'Angilberto de Milão e de Teodemaro de Aquileia, e que enviaram ao imperador Ludovico II. São vinte e '
+                 'quatro capítulos: a conduta e a pregação dos bispos (1 a 5), a penitência pública e a reconciliação '
+                 '(6, 7), a unção dos enfermos (8), o casamento e o rapto (9, 10), a excomunhão e os penitentes (11, '
+                 '12), os arciprestes (13), os mosteiros e os xenodóquios (14 a 16), o dízimo (17), os clérigos '
+                 'errantes (18, 21), a usura (19), a tutela das viúvas e dos órfãos (20), o casamento dos menores '
+                 '(22), a magia (23) e os judeus (24).',
+    'haec-sancta-frequens': 'Dois decretos do Concílio de Constança: o _Haec sancta_, da sessão V (6 de abril de 1415), e o '
+                            '_Frequens_, da sessão XXXIX (9 de outubro de 1417); o valor e a autoridade desses decretos são '
+                            'discutidos. O primeiro declara que o concílio geral legitimamente reunido tem o poder imediatamente '
+                            'de Cristo e que todos, ainda que papas, lhe devem obediência no que toca à fé, à extirpação do cisma e '
+                            'à reforma da Igreja, e traz ainda três artigos sobre o papa João XXIII (que não mude a Cúria de Constança, que se anulem os atos contra os adeptos do concílio e que o concílio estava em plena liberdade); o segundo manda celebrar concílios gerais de dez em dez anos (o primeiro, '
+                            'cinco anos depois de Constança, e o segundo, sete) e prevê como se acabará com os cismas futuros.',
+    'basileia-36': 'Decreto da sessão XXXVI do Concílio de Basileia, de 17 de setembro de 1439, que define como '
+                    'doutrina piedosa, a ser mantida por todos os católicos, a de que a Virgem Maria jamais esteve '
+                    'sujeita ao pecado original, proíbe ensinar o contrário e renova a festa da Conceição, a 8 de '
+                    'dezembro, com indulgências. A sessão é posterior à ruptura com Eugênio IV e, por isso, o decreto '
+                    'não tem valor conciliar, mas pesou na história da doutrina.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -9141,7 +9226,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte', 'saepe-venerabiles-fratres', 'beneficia-dei', 'levate', 'maximae-quidem', 'nullis-certe-verbis', 'exortae-in-ista', 'qui-nuper', 'cum-sancta-mater-ecclesia', 'optime-noscitis-1855', 'probe-noscitis-venerabiles', 'ex-aliis-nostris', 'inter-ea', 'quas-vestro', 'quo-graviora-1833', 'cum-primum-1832', 'le-armi-valorose', 'quel-dio', 'charitate-christi', 'ad-plurimas', 'quod-hoc-ineunte', 'il-trionfo', 'in-gravissimis', 'charitas', 'salutis-nostrae', 'cum-summi-apostolatus', 'quam-graviter', 'quanta-auxilii', 'ubi-primum-accepimus', 'quanto-in-dolore', 'inscrutabili-divinae-sapientiae', 'decet-quam-maxime', 'accedamus-cum-fiducia', 'summa-quae', 'christianae-reipublicae', 'appetente-sacro', 'cum-primum-1759', 'pastoralis-officii-1759', 'venimus-in-altitudinem', 'quod-provinciale', 'cum-religiosi-aeque', 'a-quo-primum', 'magno-cum-animi', 'elapso-proxime-anno', 'quam-grave', 'ex-omnibus-christiani', 'ex-quo-primum', 'allatae-sunt', 'peregrinantes', 'prodiit-jamdudum', 'celebrationem-magni', 'inter-praeteritos', 'gravissimo-animi', 'apostolica-constitutio', 'annus-qui-hunc', 'magnae-nobis', 'inter-caetera', 'accepimus-praestantium', 'gravissimum-supremi', 'libentissime-quidem', 'cum-semper-oblatas', 'inter-omnigenas', 'nimiam-licentiam', 'quemadmodum-preces', 'cum-illud-semper', 'certiores-effecti', 'etsi-minime', 'satis-vobis-compertum', 'quamvis-paternae', 'ubi-primum-1740', 'quanta-cura-1741', 'pro-eximia-tua', 'etsi-longissimo-terrarum', 'vineam-quam-plantavit', 'comissao-biblica-1913-1914', 'comissao-biblica-1915', 'ne-temere', 'alexandre-viii-pecado-filosofico-1690', 'alexandre-vii-atricao-1667', 'comissao-biblica-1910', 'clemente-viii-confissao-ausente-1602', 'inocencio-xi-probabiliorismo-1680', 'inocencio-xi-ciencia-confessionario-1682', 'regis-pacifici', 'cum-inter-nonnullos', 'nequaquam-sine-dolore', 'ad-conditorem-canonum', 'consultationi-tuae', 'si-condiciones', 'apostolicae-sedis-primatus', 'alexandre-iii-ex-litteris-tuis', 'alexandre-iii-ex-publico-instrumento', 'alexandre-iii-poncio-de-clermont', 'leao-ii-espanha-683', 'deus-qui-dixit', 'honorio-i-sergio', 'dominus-qui-dixit', 'quia-caritati-nihil', 'gregorio-magno-sereno', 'vas-electionis', 'dum-in-sanctae', 'vigilio-eutiquio-553', 'pelagio-ii-istria', 'ad-augustae-memoriae', 'bonum-atque-iucundum', 'quamvis-patrum', 'apostolici-verba', 'celestino-i-efeso-ep18', 'omnem-quidem', 'frequenter-quidem', 'accepi-litteras-vestras', 'julio-i-antioquenos', 'estevao-i-256', 'cornelio-fabio-251', 'liberio-357', 'niceia-carta-aos-egipcios', 'sardica-343', 'constantinopla-382-carta', 'arles-314', 'cartago-397'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte', 'saepe-venerabiles-fratres', 'beneficia-dei', 'levate', 'maximae-quidem', 'nullis-certe-verbis', 'exortae-in-ista', 'qui-nuper', 'cum-sancta-mater-ecclesia', 'optime-noscitis-1855', 'probe-noscitis-venerabiles', 'ex-aliis-nostris', 'inter-ea', 'quas-vestro', 'quo-graviora-1833', 'cum-primum-1832', 'le-armi-valorose', 'quel-dio', 'charitate-christi', 'ad-plurimas', 'quod-hoc-ineunte', 'il-trionfo', 'in-gravissimis', 'charitas', 'salutis-nostrae', 'cum-summi-apostolatus', 'quam-graviter', 'quanta-auxilii', 'ubi-primum-accepimus', 'quanto-in-dolore', 'inscrutabili-divinae-sapientiae', 'decet-quam-maxime', 'accedamus-cum-fiducia', 'summa-quae', 'christianae-reipublicae', 'appetente-sacro', 'cum-primum-1759', 'pastoralis-officii-1759', 'venimus-in-altitudinem', 'quod-provinciale', 'cum-religiosi-aeque', 'a-quo-primum', 'magno-cum-animi', 'elapso-proxime-anno', 'quam-grave', 'ex-omnibus-christiani', 'ex-quo-primum', 'allatae-sunt', 'peregrinantes', 'prodiit-jamdudum', 'celebrationem-magni', 'inter-praeteritos', 'gravissimo-animi', 'apostolica-constitutio', 'annus-qui-hunc', 'magnae-nobis', 'inter-caetera', 'accepimus-praestantium', 'gravissimum-supremi', 'libentissime-quidem', 'cum-semper-oblatas', 'inter-omnigenas', 'nimiam-licentiam', 'quemadmodum-preces', 'cum-illud-semper', 'certiores-effecti', 'etsi-minime', 'satis-vobis-compertum', 'quamvis-paternae', 'ubi-primum-1740', 'quanta-cura-1741', 'pro-eximia-tua', 'etsi-longissimo-terrarum', 'vineam-quam-plantavit', 'comissao-biblica-1913-1914', 'comissao-biblica-1915', 'ne-temere', 'alexandre-viii-pecado-filosofico-1690', 'alexandre-vii-atricao-1667', 'comissao-biblica-1910', 'clemente-viii-confissao-ausente-1602', 'inocencio-xi-probabiliorismo-1680', 'inocencio-xi-ciencia-confessionario-1682', 'regis-pacifici', 'cum-inter-nonnullos', 'nequaquam-sine-dolore', 'ad-conditorem-canonum', 'consultationi-tuae', 'si-condiciones', 'apostolicae-sedis-primatus', 'alexandre-iii-ex-litteris-tuis', 'alexandre-iii-ex-publico-instrumento', 'alexandre-iii-poncio-de-clermont', 'leao-ii-espanha-683', 'deus-qui-dixit', 'honorio-i-sergio', 'dominus-qui-dixit', 'quia-caritati-nihil', 'gregorio-magno-sereno', 'vas-electionis', 'dum-in-sanctae', 'vigilio-eutiquio-553', 'pelagio-ii-istria', 'ad-augustae-memoriae', 'bonum-atque-iucundum', 'quamvis-patrum', 'apostolici-verba', 'celestino-i-efeso-ep18', 'omnem-quidem', 'frequenter-quidem', 'accepi-litteras-vestras', 'julio-i-antioquenos', 'estevao-i-256', 'cornelio-fabio-251', 'liberio-357', 'niceia-carta-aos-egipcios', 'sardica-343', 'constantinopla-382-carta', 'arles-314', 'cartago-397', 'leao-iii-798', 'pavia-850', 'haec-sancta-frequens', 'basileia-36'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -11045,6 +11130,16 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'cartago-397': 'No capítulo XVI (a usura), Mansi imprime «si pecuniam accipiat, speciem eamdem», sem '
                             'sentido; ficou a forma que ele mesmo dá em nota, «si pecuniam, pecuniam accipiat: si '
                             'speciem, eamdem speciem». O aparato de variantes de Mansi ficou de fora.',
+    'leao-iii-798': 'Não houve erro evidente a corrigir. Onde a edição de Werminghoff diverge de Mansi (por exemplo, '
+                    '_debemus_ por _deberemus_, na ação I), ficou Mansi, sem mudança de sentido. A frase da ação II '
+                    'sobre o concílio que condenou Félix diante de Carlos é irregular nas duas edições, e a palavra _olitanam_ (ação II, '
+                    'no fim) é corrompida em ambas: ficou como está, com «…» na tradução.',
+    'pavia-850': 'Não houve erro evidente a corrigir. A ortografia é a dos manuscritos, como Boretius a dá (_eclesia_, '
+                 '_penitentia_ e _paenitentia_ lado a lado). Onde Pertz diverge (por exemplo, _maioribus_ por _maior his_, '
+                 'no cap. 9), ficou Boretius, sem mudança de sentido.',
+    'haec-sancta-frequens': 'Só uma correção, de letra: _Costantiensis_ por _Constantiensis_ no preâmbulo do _Haec sancta_ (o decreto entra inteiro, col. 590-591; ficam de fora as adições do códice de Surius). '
+                            'Onde Labbe diverge (o início do _Frequens_, citado nas atas de Basileia), ficou Mansi.',
+    'basileia-36': 'Um erro evidente de impressão foi corrigido (_celebratui_ por _celebratur_, «se celebra»).',
 }
 
 
@@ -11532,6 +11627,10 @@ FACSIMILE = {
     'constantinopla-382-carta': 'https://archive.org/details/sacrorumconcilio0003phil',
     'arles-314': 'https://archive.org/details/sacrorumconcilio0002phil',
     'cartago-397': 'https://archive.org/details/sacrorumconcilio0003phil',
+    'leao-iii-798': 'https://archive.org/details/bub_gb_2R_lqw91wXYC',
+    'pavia-850': 'https://archive.org/details/capitulariaregum02bore',
+    'haec-sancta-frequens': 'https://archive.org/details/sacrorumconcilio0027joan',
+    'basileia-36': 'https://archive.org/details/sacrorumconcilio0029vari',
 }
 
 

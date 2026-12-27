@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-basileia-36",
+ "rotulo": "Concílio de Basileia, sessão XXXVI: a Imaculada Conceição (1439)",
+ "url": "/biblioteca/igreja-catolica/basileia-36/",
+ "escolhas": [
+  {
+   "id": "actualiter",
+   "titulo": "«Numquam actualiter subjacuisse originali peccato»: «de fato» ou «em ato»?",
+   "ref": "«jamais esteve de fato sujeita ao pecado original, mas foi sempre imune de toda culpa original e atual»",
+   "contexto": "O advérbio «actualiter» é o ponto técnico do decreto: a questão discutida era se a alma de Maria esteve sujeita à culpa original por algum tempo ou instante «em ato» (isto é, realmente, e não só em potência ou por dívida). Hoje no texto: «de fato», que evita a leitura errada de «pecado atual», já tratado à parte em «culpa original e atual».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de fato», como está",
+     "nota": "Diz que a sujeição seria real, e não mera possibilidade; evita confundir com o «pecado atual».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«em ato»",
+     "nota": "Mais literal e escolástico, mas deixa a frase pesada e ambígua para o leitor não familiarizado."
+    }
+   ]
+  },
+  {
+   "id": "elucidare",
+   "titulo": "«Qui elucidant me» e «elucidatio veritatis»: «esclarecer» ou «dar a conhecer»?",
+   "ref": "«Os que me esclarecem terão a vida eterna»; «o esclarecimento da verdade»",
+   "contexto": "O verbo «elucidare» (Eclo 24,31 na Vulgata) é a chave do proêmio: o decreto o repete em «elucidant», «elucidatio» e «elucidant gloriosum nomen Filii». Hoje no texto: «esclarecer» e «esclarecimento», que sugerem estudo e discussão, o que combina com a questão que o decreto vai resolver.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«esclarecer», como está",
+     "nota": "Mantém o mesmo verbo nas três ocorrências e a ideia de elucidar a doutrina; é a leitura corrente da Vulgata em português.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«dar a conhecer» ou «tornar claro»",
+     "nota": "Mais próximo do sentido de «trazer à luz» (cf. «educitur in lucem»), mas perde a repetição do mesmo termo."
+    }
+   ]
+  }
+ ]
+}

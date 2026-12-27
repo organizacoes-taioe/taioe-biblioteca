@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-haec-sancta-frequens",
+ "rotulo": "Concílio de Constança: Haec sancta (1415) e Frequens (1417)",
+ "url": "/biblioteca/igreja-catolica/haec-sancta-frequens/",
+ "escolhas": [
+  {
+   "id": "faciens",
+   "titulo": "«Generale Concilium faciens»: o Sínodo «constitui» concílio geral, ou «faz» (celebra) concílio geral?",
+   "ref": "«Este santo Sínodo de Constança, que constitui concílio geral…»; «legitimamente reunido no Espírito Santo, constituindo concílio geral e representando a Igreja católica»",
+   "contexto": "No _Haec sancta_ o Sínodo se diz «Concilium generale faciens», no preâmbulo e no primeiro artigo. O verbo carrega a discussão sobre o decreto: se o Sínodo é ele mesmo o concílio geral (constitui-o), ou se apenas o celebra, o que apoia a leitura de que o poder imediato de Cristo é do concílio como tal. Hoje no texto: «que constitui concílio geral».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«que constitui concílio geral», como está",
+     "nota": "Lê «faciens» como «formando»: o Sínodo é o concílio; é o sentido que o artigo pede, ao dizer que ele «representa a Igreja católica».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«que faz concílio geral»",
+     "nota": "Literal, mas em português soa a celebrar ou a convocar."
+    },
+    {
+     "id": "c",
+     "texto": "«que celebra o concílio geral»",
+     "nota": "Pende para o ato de realizar a reunião; diminui o peso da frase."
+    }
+   ]
+  },
+  {
+   "id": "urbem",
+   "titulo": "«Praeter dictam urbem… sit dignitate privatus»: quem fica privado, e de que exceção se fala?",
+   "ref": "«E, não obstante, exceto a dita Urbe, fique privado da dignidade pontifical (como acima), não obstante quaisquer privilégios»",
+   "contexto": "Na última cláusula penal do _Frequens_, o impresso diz «praeter dictam urbem Pontificali (ut supra) sit dignitate privatus». Não diz quem fica privado («privatus», masculino) nem se a «dita Urbe» é exceção ou, ao contrário, se Roma também perde a dignidade pontifical (a sede). Hoje no texto: tradução literal, que guarda a ambiguidade do latim.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Literal, sem dizer quem, como está",
+     "nota": "Não inventa o sujeito; o leitor vê a dificuldade, e a nota a explica.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Entender que é o culpado que fica privado, salvo a Urbe, que só sofre o interdito",
+     "nota": "Lê «privatus» como a pessoa; dá um sentido coerente, mas acrescenta o sujeito."
+    },
+    {
+     "id": "c",
+     "texto": "Entender que a própria Urbe, se for Roma, perde a dignidade pontifical",
+     "nota": "Lê «praeter» como «além de»; força o masculino «privatus» e a frase."
+    }
+   ]
+  }
+ ]
+}

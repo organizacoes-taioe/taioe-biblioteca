@@ -1439,6 +1439,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-latrao-
 | Sacramentum Poenitentiae | Bento XIV | 1741–1745 | latim | 4202 | publicada |
 | Esquema «Supremi pastoris» | Concílio Vaticano I | 1870 | latim | 8116 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L87)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-ix-probe-memineritis`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L87/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Probe Memineritis | Pio IX | 1855 | latim | 969 | publicada |
+| Cum Saepe | Pio IX | 1855 | latim | 1194 | publicada |
+| Nemo Vestrum | Pio IX | 1855 | latim | 1481 | publicada |
+| Dolore Haud Mediocri | Pio IX | 1860 | latim | 733 | publicada |
+| Quum Non Sine | Pio IX | 1864 | latim | 1677 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

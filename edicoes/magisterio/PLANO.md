@@ -1389,6 +1389,15 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-xi-
 | Libellus Responsionum | São Gregório Magno | 601 | latim | 4690 | publicada |
 | Exiit Qui Seminat | Nicolau III | 1279 | latim | 8452 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L78)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-bento-xiv-sollicita-ac-provida`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L78/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Conditae a Christo | Leão XIII | 1900 | latim | 2651 | publicada |
+| Romanos Pontifices | Leão XIII | 1881 | latim | 8095 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

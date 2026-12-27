@@ -1304,6 +1304,14 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-xi
 |---|---|---|---|---|---|
 | Quod Divina Sapientia | Leão XII | 1824 | latim | 14335 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L81)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-bento-xiv-postremo-mense`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L81/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Postremo Mense | Bento XIV | 1747 | latim | 17623 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

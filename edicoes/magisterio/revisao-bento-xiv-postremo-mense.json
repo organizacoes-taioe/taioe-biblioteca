@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-bento-xiv-postremo-mense",
+ "rotulo": "Postremo mense (Bento XIV, 1747)",
+ "url": "/biblioteca/igreja-catolica/bento-xiv-postremo-mense/",
+ "escolhas": [
+  {
+   "id": "compellavit",
+   "titulo": "§ 38, o Concílio de Toledo e Sisebuto: o Concílio «repreendeu» ou apenas «chamou» o rei de religiosíssimo?",
+   "ref": "§ 38: «quem Concilium IV. Toletanum, cap. Majores, de Baptismo, Principem Religiosissimum compellavit, propterea quod vi, ac minis Hebraeos ad Baptismum impulerit»",
+   "contexto": "*Compellare* pode ser «interpelar, repreender» ou «dirigir-se a, chamar». O Papa quer mostrar que o exemplo de Sisebuto, que forçou os judeus ao Batismo, não vale: o Concílio o chama religiosíssimo (pela piedade), mas o censura por ter agido sem ciência (§ 39, 4.º ponto). Hoje no texto: «repreendeu como Príncipe Religiosíssimo, por ter impelido os Hebreus ao Batismo pela força e por ameaças».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«repreendeu como Príncipe Religiosíssimo», como está",
+     "nota": "Dá o que o contexto pede: o Concílio reconhece a piedade de Sisebuto e censura o ato.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«chamou de Príncipe Religiosíssimo… por ter impelido»",
+     "nota": "Mais próximo da palavra, mas deixa a frase sem sentido (louvor por ter forçado) e contradiz o argumento do Papa."
+    }
+   ]
+  }
+ ]
+}

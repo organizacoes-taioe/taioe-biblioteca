@@ -1856,6 +1856,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-clermon
 | Concílio de Reims (625) | Concílio de Reims | 625 | latim | 1536 | publicada |
 | Concílio de Toledo V | Concílio de Toledo | 636 | latim | 1798 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L124)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-paris-614`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L124/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Paris (614) | Concílio de Paris | 614 | latim | 2564 | publicada |
+| Concílio de Toledo VII | Concílio de Toledo | 646 | latim | 3056 | publicada |
+| Concílio de Toledo IX | Concílio de Toledo | 655 | latim | 2917 | publicada |
+| Concílio de Mérida | Concílio de Mérida | 666 | latim | 5769 | publicada |
+| Concílio de Braga III | Concílio de Braga | 675 | latim | 2821 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

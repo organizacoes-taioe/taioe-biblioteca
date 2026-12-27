@@ -1,0 +1,31 @@
+{
+ "id": "magisterio-leao-magno-remeantibus",
+ "rotulo": "Remeantibus ad nos fratribus (São Leão Magno, 453)",
+ "url": "/biblioteca/igreja-catolica/leao-magno-remeantibus/",
+ "escolhas": [
+  {
+   "id": "a-se-prodiisse",
+   "titulo": "§ 1, *ut vere a se prodiisse ostenderet*: de quem «procedia» o que a Sé Apostólica definira?",
+   "ref": "§ 1",
+   "contexto": "Leão diz que Deus «deu firmeza, com o assentimento irretratável de toda a fraternidade, ao que antes definira por meio do nosso ministério, para mostrar que… *a se prodiisse*… o que, formulado primeiro pela primeira de todas as sés, recebera o juízo de todo o orbe cristão». O *se* pode ser Deus (a definição romana vinha dele) ou o próprio juízo da Sé Apostólica («procedera de si», não do concílio). A frase é a mais citada da carta (a confirmação do concílio e a primazia de Roma), e os Ballerini discutem o alcance dela na nota (l). Hoje no texto: «vinha verdadeiramente de si», com o sujeito Deus.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«para mostrar que vinha verdadeiramente de si o que… recebera o juízo de todo o orbe cristão», como está (o *se* é Deus)",
+     "nota": "Segue o sujeito da frase (*ostenderet*, Deus) e deixa a ambiguidade do latim em português; nenhuma leitura fica fechada.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«para mostrar que procedia verdadeiramente dele, Deus, o que…»",
+     "nota": "Explicita o sujeito; é a leitura mais natural, mas acrescenta uma palavra que o latim não tem."
+    },
+    {
+     "id": "c",
+     "texto": "«para mostrar que o que… procedera verdadeiramente do juízo da Sé Apostólica»",
+     "nota": "Lê o *se* como o próprio juízo de Roma; dá ao texto um peso a mais a favor do primado, que o contexto (a ação de Deus) não pede."
+    }
+   ]
+  }
+ ]
+}

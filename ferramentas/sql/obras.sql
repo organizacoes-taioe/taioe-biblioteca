@@ -1571,6 +1571,7 @@ insert into biblioteca.obras (obra, titulo) values
   ('igreja-catolica/pio-ix-si-semper-antea', 'Si Semper Antea'),
   ('igreja-catolica/pio-v-consueverunt', 'Consueverunt Romani Pontifices'),
   ('igreja-catolica/pio-vi-quare-lacrymae', 'Quare Lacrymae'),
+  ('igreja-catolica/pio-vii-concordata-1801', 'Concordata de 1801'),
   ('igreja-catolica/pio-vii-ecclesia-christi-1801', 'Ecclesia Christi'),
   ('igreja-catolica/pio-vii-ecclesiam-a-jesu-christo', 'Ecclesiam a Jesu Christo'),
   ('igreja-catolica/pio-vii-qui-christi-domini', 'Qui Christi Domini Vices'),

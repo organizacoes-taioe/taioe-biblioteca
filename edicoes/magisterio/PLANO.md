@@ -1370,6 +1370,14 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-x-v
 | Vinea Electa | São Pio X | 1909 | latim | 2030 | publicada |
 | Bonum Sane | Bento XV | 1920 | latim | 1475 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L84)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-vii-concordata-1801`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L84/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concordata de 1801 | Pio VII | 1801 | latim | 974 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

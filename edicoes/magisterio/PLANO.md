@@ -1335,6 +1335,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-ix-
 | Quibus Luctuosissimis | Pio IX | 1851 | latim | 2427 | publicada |
 | Multiplices Inter | Pio IX | 1865 | latim | 1323 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L75)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-xiii-augustissimae-virginis`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L75/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Etsi Cunctas | Leão XIII | 1888 | latim | 440 | publicada |
+| Scripturae Sanctae | São Pio X | 1904 | latim | 802 | publicada |
+| Arduum Sane Munus | São Pio X | 1904 | latim | 1038 | publicada |
+| Augustissimae Virginis Mariae | Leão XIII | 1897 | latim | 2774 | publicada |
+| Diuturni Temporis | Leão XIII | 1898 | latim | 1007 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

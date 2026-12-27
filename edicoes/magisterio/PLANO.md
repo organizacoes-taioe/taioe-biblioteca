@@ -1665,6 +1665,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-x-
 | De Salute Gregis Dominici | São Pio V | 1567 | latim | 780 | publicada |
 | Quod a Nobis | São Pio V | 1568 | latim | 1825 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L108)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-paulo-iii-regimini-militantis-ecclesiae`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L108/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Regimini Militantis Ecclesiae | Paulo III | 1540 | latim | 2031 | publicada |
+| Inter Gravissimas | Gregório XIII | 1582 | latim | 2302 | publicada |
+| Immensa Aeterni Dei | Sisto V | 1588 | latim | 7587 | publicada |
+| Zelo Domus Dei | Inocêncio X | 1648 | latim | 1832 | publicada |
+| Encíclica sobre os abusos do magnetismo | Santo Ofício | 1856 | latim | 679 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

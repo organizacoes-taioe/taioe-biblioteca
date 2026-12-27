@@ -1378,6 +1378,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-vii
 |---|---|---|---|---|---|
 | Concordata de 1801 | Pio VII | 1801 | latim | 974 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L77)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-xi-umbratilem`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L77/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Umbratilem | Pio XI | 1924 | latim | 2278 | publicada |
+| Vigilanti Cura | Pio XI | 1936 | latim | 4857 | publicada |
+| Libellus Responsionum | São Gregório Magno | 601 | latim | 4690 | publicada |
+| Exiit Qui Seminat | Nicolau III | 1279 | latim | 8452 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

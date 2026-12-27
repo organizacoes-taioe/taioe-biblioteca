@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-nicolau-iii-exiit-qui-seminat",
+ "rotulo": "Exiit qui seminat (Nicolau III, 1279)",
+ "url": "/biblioteca/igreja-catolica/nicolau-iii-exiit-qui-seminat/",
+ "escolhas": [
+  {
+   "id": "non-tam",
+   "titulo": "*Omnium rerum non tam in speciali, quam etiam in communi*: com ou sem o «non» de Friedberg?",
+   "ref": "6º parágrafo: «a abdicação da propriedade de todas as coisas, não tanto em particular quanto também em comum»",
+   "contexto": "No 6º parágrafo Friedberg imprime «abdicatio proprietatis… non tam in speciali, quam etiam in communi propter Deum meritoria est»; Sbaralea, segundo o aparato, omite o *non* («tam in speciali quam etiam in communi»), o que dá «tanto em particular como também em comum», e combina com a frase anterior. Hoje no texto: «não tanto em particular quanto também em comum» (o impresso), com a variante nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«não tanto em particular quanto também em comum», como está",
+     "nota": "Segue o impresso; o sentido é que a abdicação em comum também é meritória e santa, e até se destaca.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«tanto em particular como também em comum» (sem o *non*)",
+     "nota": "Segue Sbaralea e a frase anterior (*tam in speciali quam etiam in communi*); é o que o contexto parece pedir, mas é emenda do texto de Friedberg."
+    }
+   ]
+  }
+ ]
+}

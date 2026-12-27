@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-leao-iii-798",
+ "rotulo": "Sínodo romano de Leão III contra Félix de Urgel (798)",
+ "url": "/biblioteca/igreja-catolica/leao-iii-798/",
+ "escolhas": [
+  {
+   "id": "concilium",
+   "titulo": "«Sed nec illud metuit… concilium… continere»: como ler a frase irregular da ação II?",
+   "ref": "«Mas nem sequer temeu aquele venerando e ortodoxo concílio, que… contém o bastante da fé reta, e cujos padres… o condenaram»",
+   "contexto": "A frase das duas edições tem o verbo «continere» (infinitivo) e «jaculantes» (plural) sem construção regular; a MGH nota que o sentido parece ter lacuna. Hoje no texto: «concílio» é o objeto de «temeu» (o de Frankfurt, 794), «continere» vale por «contendo» e «jaculantes… condemnaverunt» são os padres.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Como está: Félix não temeu o concílio, que contém a fé reta e cujos padres o condenaram",
+     "nota": "Segue a gramática possível e guarda todas as palavras.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Nem sequer temeu o concílio, de modo a conter o bastante da fé reta…»",
+     "nota": "Lê «continere» como finalidade de Félix; força o latim."
+    }
+   ]
+  }
+ ]
+}

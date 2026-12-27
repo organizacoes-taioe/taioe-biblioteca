@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-pavia-850",
+ "rotulo": "Concílio de Pavia (850)",
+ "url": "/biblioteca/igreja-catolica/pavia-850/",
+ "escolhas": [
+  {
+   "id": "parciatur",
+   "titulo": "Cap. 13, «ut parciatur onera sua»: o bispo «reparta» os encargos ou «poupe-se» deles?",
+   "ref": "«convém, contudo, que reparta os seus encargos e que, assim como ele preside à matriz, assim os arciprestes presidam às plebes»",
+   "contexto": "O impresso (Boretius) traz «parciatur», que não é forma clássica: pode ser «partiatur» (repartir, dividir com os arciprestes) ou vir de «parcere» (poupar-se). A frase seguinte, em que os arciprestes presidem às plebes como o bispo à matriz, favorece a divisão do trabalho. Hoje no texto: «reparta os seus encargos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«reparta os seus encargos», como está",
+     "nota": "Lê «partiatur»; casa com o resto da frase e com o fim do capítulo (os arciprestes remetem tudo ao bispo).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«poupe-se de parte dos seus encargos»",
+     "nota": "Lê «parcere»; dá o mesmo resultado prático, mas o latim fica forçado, pois «parcere» pede o dativo."
+    },
+    {
+     "id": "c",
+     "texto": "«alivie os seus encargos», sem escolher",
+     "nota": "Cobre as duas leituras; perde a precisão de uma delas."
+    }
+   ]
+  },
+  {
+   "id": "invitet",
+   "titulo": "Cap. 8, «vicinos quoque presbiteros invitet»: quem convida os presbíteros vizinhos, o doente ou o presbítero do lugar?",
+   "ref": "«deve o presbítero do lugar adverti-lo oportunamente a que convide também, na medida das suas possibilidades, os presbíteros vizinhos para este cuidado espiritual»",
+   "contexto": "A frase é «debet eum loci presbiter congruenter admonere, quatinus… vicinos quoque presbiteros invitet». Pela gramática, quem convida é o doente (o que se adverte), segundo as «forças da sua própria possibilidade»; mas o presbítero do lugar também poderia ser o sujeito de «invitet». Hoje no texto: o doente convida.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "O doente convida, como está",
+     "nota": "Segue a construção («admonere… quatinus invitet») e o texto de Tg 5,14 («faça vir os presbíteros»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "O presbítero do lugar convida",
+     "nota": "Explica o plural «presbíteros vizinhos» como ajuda ao pároco, mas torna «admonere» sem objeto prático."
+    }
+   ]
+  }
+ ]
+}

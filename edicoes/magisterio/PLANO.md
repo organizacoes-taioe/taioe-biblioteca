@@ -1198,6 +1198,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-niceia-
 | Sínodo de Arles | Sínodo de Arles | 314 | latim | 1377 | publicada |
 | Concílio de Cartago III | Concílio de Cartago | 397 | latim | 4204 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L62)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-iii-798`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L62/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Sínodo romano contra Félix de Urgel | Leão III | 798 | latim | 713 | publicada |
+| Concílio de Pavia | Concílio de Pavia | 850 | latim | 3505 | publicada |
+| Concílio de Constança (Haec sancta e Frequens) | Concílio de Constança | 1415/1417 | latim | 2436 | publicada |
+| Concílio de Basileia (sessão XXXVI) | Concílio de Basileia | 1439 | latim | 635 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1498,6 +1498,7 @@ insert into biblioteca.obras (obra, titulo) values
   ('igreja-catolica/niceia-carta-aos-egipcios', 'Carta sinodal aos egípcios'),
   ('igreja-catolica/niceia-i', 'Concílio de Niceia I'),
   ('igreja-catolica/niceia-ii', 'Concílio de Niceia II'),
+  ('igreja-catolica/nicolau-i-ad-consulta-vestra', 'Ad Consulta Vestra'),
   ('igreja-catolica/nimiam-licentiam', 'Nimiam Licentiam'),
   ('igreja-catolica/nobilissima-gallorum-gens', 'Nobilissima Gallorum Gens'),
   ('igreja-catolica/non-abbiamo-bisogno', 'Non Abbiamo Bisogno'),

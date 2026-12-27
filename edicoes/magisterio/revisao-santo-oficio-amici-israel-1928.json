@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-santo-oficio-amici-israel-1928",
+ "rotulo": "Decreto sobre os «Amigos de Israel» (Santo Ofício, 1928)",
+ "url": "/biblioteca/igreja-catolica/santo-oficio-amici-israel-1928/",
+ "escolhas": [
+  {
+   "id": "immo",
+   "titulo": "Como entender o «immo» em «immo huius ipsius obcaecationis causa»?",
+   "ref": "§ 1",
+   "contexto": "O decreto diz que a Igreja sempre rezou pelo povo judeu «non obstante subsequente eius obcaecatione, immo huius ipsius obcaecationis causa». Hoje no texto: «não obstante a sua cegueira posterior, antes, por causa dessa mesma cegueira».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«antes, por causa dessa mesma cegueira»",
+     "nota": "O «immo» corrige o «não obstante»: a oração é motivada justamente pela cegueira.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«e até por causa dessa mesma cegueira»",
+     "nota": "Mais próximo do uso corrente, mas atenua a correção."
+    }
+   ]
+  }
+ ]
+}

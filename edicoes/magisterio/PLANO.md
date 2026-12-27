@@ -1962,6 +1962,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-oxford-
 | Movemur Ratione | Hilário | c. 464 | latim | 458 | publicada |
 | Sínodo romano de 465 | Hilário | 465 | latim | 1623 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L133)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gregorio-vii-aos-alemaes-henrique-e-rodolfo-1080`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L133/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta aos arcebispos e príncipes teutônicos (1080) | Gregório VII | c. 1080 | latim | 336 | publicada |
+| Carta a Anselmo, arcebispo de Milão | Urbano II | 1088–1099 | latim | 74 | publicada |
+| Carta a Hugo, arcebispo de Lyon | Urbano II | 1088–1099 | latim | 150 | publicada |
+| Carta a Hugo, abade de Cluny | Urbano II | c. 1088 | latim | 271 | publicada |
+| Concílio romano de 1089 | Urbano II | 1089 | latim | 550 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

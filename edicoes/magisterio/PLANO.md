@@ -1275,6 +1275,16 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-clement
 | Ecclesia Christi | Pio VII | 1801 | latim | 3324 | publicada |
 | Qui Christi Domini Vices | Pio VII | 1801 | latim | 2984 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L71)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-vii-quum-memoranda`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L71/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Sollicitudo Omnium Ecclesiarum (1814) | Pio VII | 1814 | latim | 1934 | publicada |
+| Ecclesiam a Jesu Christo | Pio VII | 1821 | latim | 1792 | publicada |
+| Litteris Altero Abhinc Anno | Pio VIII | 1830 | latim | 1635 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-bento-xiii-demissas-preces",
+ "rotulo": "Bento XIII, Demissas preces (1724)",
+ "url": "/biblioteca/igreja-catolica/bento-xiii-demissas-preces/",
+ "escolhas": [
+  {
+   "id": "graca-per-se-ab-intrinseco",
+   "titulo": "§ 3: *per se et ab intrinseco efficax*, «por si e intrinsecamente eficaz»?",
+   "ref": "§ 3: «sententiis vestris de Gratia praesertim per se et ab intrinseco efficaci»",
+   "contexto": "É a fórmula técnica da escola tomista sobre a graça (*gratia per se et ab intrinseco efficax*, em oposição à eficaz *ab extrinseco*, pelo consentimento previsto). O breve não a explica. Hoje no texto: «Graça por si e intrinsecamente eficaz», com os dois termos latinos tomados ao pé da letra.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«por si e intrinsecamente eficaz», como está",
+     "nota": "Literal e conforme o uso da teologia em português; deixa à escola, e não à tradução, o sentido técnico.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«eficaz por si mesma e por sua natureza interna»",
+     "nota": "Mais explicativa, mas perde a fórmula consagrada («intrínseca») que o leitor reconhece."
+    }
+   ]
+  },
+  {
+   "id": "professoribus",
+   "titulo": "Endereço: *Fratribus Ordinis Praedicatorum professoribus* são «frades professores» (mestres) ou «frades professos»?",
+   "ref": "«Dilectis filiis universis Fratribus Ordinis Praedicatorum Professoribus»",
+   "contexto": "*Professor* em latim eclesiástico é tanto o que ensina quanto o que professou a regra de uma Ordem. O breve responde a uma queixa do mestre geral sobre a doutrina da escola dominicana e fala da «schola vestra», o que favorece os mestres; mas o endereço a «todos os frades» e a imagem final do papa que «professou» na Ordem (§ 4) favorecem os professos. Hoje no texto: «todos os freis professos da Ordem dos Pregadores».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«todos os freis professos da Ordem dos Pregadores», como está",
+     "nota": "Fórmula corrente dos endereços papais às Ordens («Ordinis… professoribus»): todos os religiosos professos; combina com «universis» e com o papa que «professou» na Ordem (§ 4).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«todos os freis professores da Ordem dos Pregadores»",
+     "nota": "Lê o endereço como os mestres que ensinam, pelo assunto (a doutrina da «schola vestra»)."
+    }
+   ]
+  }
+ ]
+}

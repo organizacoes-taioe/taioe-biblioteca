@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-estevao-i-256",
+ "rotulo": "Fragmentos das cartas de Estêvão I (256)",
+ "url": "/biblioteca/igreja-catolica/estevao-i-256/",
+ "escolhas": [
+  {
+   "id": "uenient-ad-uos",
+   "titulo": "Cipriano 74, 1: «se alguns vierem a vós» ou «se alguém vier a nós»?",
+   "ref": "Epist. 74, 1",
+   "contexto": "É a frase central de Estêvão: «nada se inove senão o que foi transmitido». Hartel imprime «si qui ergo a quacumque haeresi uenient ad uos» (plural, «a vós», isto é, aos africanos); parte dos manuscritos e as edições antigas, que Mansi repete, têm «si quis… uenerit ad nos» («se alguém vier a nós»). Hoje no texto: «Se, pois, alguns vierem a vós de qualquer heresia, nada se inove…».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«se alguns vierem a vós», como está",
+     "nota": "A leitura de Hartel, que segue os melhores manuscritos, e a que o DH imprime; o papa responde ao sínodo africano e fala do que os africanos devem fazer.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«se alguém vier a nós»",
+     "nota": "A leitura das edições antigas; o papa falaria do costume de Roma, e a regra valeria como a da sua própria Igreja."
+    }
+   ]
+  },
+  {
+   "id": "communicent",
+   "titulo": "Cipriano 74, 1, *sed communicent tantum*: «apenas dão a comunhão» ou «apenas entram em comunhão»?",
+   "ref": "fragmento 1",
+   "contexto": "Estêvão diz que os hereges, quando um vai ao outro, «não batizam, mas apenas *communicent*». O verbo pode ser ativo, de admitir à comunhão (o herege que recebe o outro dá-lhe a comunhão, sem rebatizá-lo), ou ter o sentido de comungar, entrar em comunhão com ele. Cipriano, ao replicar, entende que Estêvão «comunga com o batismo de todos» (*omnium baptismo communicans*). O DH e o *Magistério temático* traduzem «dão a comunhão». Hoje no texto: «não batizam, mas apenas dão a comunhão».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«apenas dão a comunhão», como está",
+     "nota": "O sentido de admitir à comunhão, que é o que a frase pede ao opor *baptizent* a *communicent*; é também a leitura do *Magistério temático*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«apenas entram em comunhão»",
+     "nota": "Mais literal quanto à voz do verbo; o sujeito passa a ser o herege que vem, e a oposição a «batizar» fica menos nítida."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-accepi-litteras-vestras",
+ "rotulo": "Accepi litteras vestras (São Sirício, c. 392)",
+ "url": "/biblioteca/igreja-catolica/accepi-litteras-vestras/",
+ "escolhas": [
+  {
+   "id": "verbo-faltante",
+   "titulo": "§ 2: como traduzir a consulta de Bonoso a Ambrósio, a que falta o verbo?",
+   "ref": "§ 2",
+   "contexto": "O impresso diz: *misisset ad fratrem nostrum Ambrosium, qui ejus sententiam consuleret, interdictam sibi ecclesiam irrumpere atque ingredi*. Falta o verbo da pergunta; Coustant manda subentender *an deberet* («se devia»). Quem lê o latim entende que Bonoso quer saber se pode irromper na igreja interditada. Hoje no texto, sem acrescentar o verbo: «para consultar a sua sentença sobre irromper na igreja que lhe fora interditada e entrar nela».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«…consultar a sua sentença sobre irromper… e entrar nela», como está",
+     "nota": "Fiel ao impresso e sem acrescentar nada; o sentido fica claro no português pela preposição «sobre».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«…consultar a sua sentença: se devia irromper na igreja… e entrar nela»",
+     "nota": "Completa o que Coustant manda subentender e lê melhor; mas põe no texto de Sirício palavras que o impresso não tem."
+    }
+   ]
+  },
+  {
+   "id": "sujeito",
+   "titulo": "§ 3: o sujeito de «foi repreendido»: dizer «Bonoso» ou deixá-lo subentendido?",
+   "ref": "§ 3",
+   "contexto": "*Non possumus negare de Mariæ filiis jure reprehensum*: o latim não diz quem foi repreendido; é Bonoso, o assunto da carta toda. O *Magistério temático* o põe entre colchetes. As convenções das traduções não usam colchetes (podem confundir-se com as chamadas de nota), e o português precisa de sujeito. Hoje no texto: «Certamente não podemos negar que Bonoso foi com razão repreendido a respeito dos filhos de Maria».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Nomear Bonoso no texto, como está",
+     "nota": "Naturalidade; é o sujeito evidente, e a nota do tradutor registra que o nome é subentendido no latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Construção impessoal: «não podemos negar que, a respeito dos filhos de Maria, se tenha repreendido com razão…»",
+     "nota": "Não acrescenta nome, mas a frase fica vaga e perde a ligação com o acusado."
+    }
+   ]
+  }
+ ]
+}

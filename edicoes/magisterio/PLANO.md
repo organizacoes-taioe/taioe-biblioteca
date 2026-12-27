@@ -1165,6 +1165,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-ad-augu
 | Apostolici Verba e Aliquantis Diebus | São Celestino I | 430–431 | latim | 3636 | publicada |
 | Carta 18 ao Concílio de Éfeso | São Celestino I | 431 | latim | 1149 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L59)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-omnem-quidem`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L59/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Omnem Quidem | São Leão Magno | 453 | latim | 478 | publicada |
+| Frequenter Quidem | São Leão Magno | 458 | latim | 647 | publicada |
+| Accepi Litteras Vestras | São Sirício | c. 392 | latim | 683 | publicada |
+| Carta aos de Antioquia | São Júlio I | 341 | grego | 5453 | publicada |
+| Cartas sobre o batismo dos hereges | Santo Estêvão I | 256 | latim | 104 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-frequenter-quidem",
+ "rotulo": "Frequenter quidem (São Leão Magno, 458)",
+ "url": "/biblioteca/igreja-catolica/frequenter-quidem/",
+ "escolhas": [
+  {
+   "id": "sacramentum",
+   "titulo": "*Mysterium* e *sacramentum* na carta: «mistério» e «sacramento», ou «mistério» para os dois?",
+   "ref": "§ 1 e § 2",
+   "contexto": "A tabela das convenções do Magistério fixa *sacramentum* (em Leão Magno) = «mistério». Esta carta, porém, põe as duas palavras lado a lado: «*mysterium baptismatis ac sacramenta*», «*Dominici sacramenta mysterii*», «*sacramentum regenerationis*», «*unum in baptismate sacramentum*». Aqui «sacramento» tem o sentido técnico do rito do batismo, e o *Magistério temático* já o traduz assim. Hoje no texto: *mysterium* = «mistério» e *sacramentum* = «sacramento».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«mistério» para *mysterium* e «sacramento» para *sacramentum*, como está",
+     "nota": "Mantém a distinção que o latim faz na mesma frase; abre uma exceção à tabela, que vale para as cartas cristológicas de Leão (onde *sacramentum* é o mistério da encarnação).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«mistério» para as duas palavras, seguindo a tabela",
+     "nota": "Uniforme com o *Tomus*; mas «o mistério do mistério do Senhor» e «um só mistério no batismo» soam mal, e a regra do batismo duvidoso fala de «sacramento» em toda a tradição."
+    }
+   ]
+  },
+  {
+   "id": "nesciat",
+   "titulo": "§ 1, *nec alter attestari de eo possit, qui nesciat consecratum*: «qui nesciat» (ignora) ou «qui sciat» (sabe)?",
+   "ref": "§ 1",
+   "contexto": "Quem deseja o batismo não se lembra de tê-lo recebido, e «ninguém mais pode dar testemunho dele». As edições se dividem: *qui nesciat consecratum* (os Ballerini, com o Vindobonense e três códices do Vaticano) e *qui sciat consecratum* (Quesnel e um códice). Com *nesciat*, o testemunho falha porque ninguém sabe se ele foi batizado, e daí vem a conclusão de que não há pecado em batizá-lo; com *sciat*, a frase diria que alguém sabe, o que contradiz o caso (a hipótese é que ninguém sabe). Hoje no texto: «nem outro pode dar testemunho dele, por não saber que foi consagrado».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "*nesciat*: «por não saber que foi consagrado», como está",
+     "nota": "Lição dos Ballerini, a única coerente com o argumento (testemunha inexistente); o *Magistério temático* já lê assim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "*sciat*: «que sabe que foi consagrado»",
+     "nota": "Lição de Quesnel; contradiz a hipótese da carta, e só se salvaria lendo «nem outro, que o saiba, pode dar testemunho»."
+    }
+   ]
+  }
+ ]
+}

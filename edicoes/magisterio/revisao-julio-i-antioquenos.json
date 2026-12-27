@@ -1,0 +1,27 @@
+{
+ "id": "magisterio-julio-i-antioquenos",
+ "rotulo": "Carta aos de Antioquia (São Júlio I, 341)",
+ "url": "/biblioteca/igreja-catolica/julio-i-antioquenos/",
+ "escolhas": [
+  {
+   "id": "metade-oficial",
+   "titulo": "§ 29, *ἀπὸ τριάκοντα καὶ ἕξ μονῶν*: «a trinta e seis etapas» ou «só trinta e seis»?",
+   "ref": "§ 29",
+   "contexto": "Júlio pergunta quem agiu contra os cânones: «nós, que depois de tantas provas recebemos o homem, ou os que ... em Antioquia designaram como bispo um estrangeiro e o enviaram a Alexandria com poder militar?». O grego tem *μονῶν*, que a edição de Migne, com a nota do editor, entende como «etapas» (as 36 mansões entre Antioquia e Alexandria no *Itinerário de Antonino*); Nannius, na versão latina antiga, lera *μόνων* («só», *solum ad triginta sex suffragia*: só pelo voto de trinta e seis). Hoje no texto: «os que, a trinta e seis etapas de distância, em Antioquia, designaram…».",
+   "opcoes": [
+    {"id": "a", "texto": "«a trinta e seis etapas de distância», como está", "nota": "Segue o grego de Migne (*μονῶν*, com a circunflexa) e a nota do editor; o sentido é que gente tão longe ordenou o bispo de uma cidade que não conhecia.", "recomendada": true},
+    {"id": "b", "texto": "«só com os votos de trinta e seis (bispos)»", "nota": "É a leitura da versão antiga de Nannius (*μόνων*), corrigida nas edições posteriores; faria de Júlio um crítico do número pequeno de votantes, o que o resto do argumento não pede."}
+   ]
+  },
+  {
+   "id": "ouk-eulogos",
+   "titulo": "§ 26, *πιθανὴ μὲν καὶ οὐκ εὔλογος ἡ πρόφασις*: «não razoável» ou «não irrazoável»?",
+   "ref": "§ 26",
+   "contexto": "Júlio comenta a queixa dos orientais de que escreveu só a alguns: «também neste ponto o pretexto é plausível e *οὐκ εὔλογος*, caríssimos; no entanto é-me necessário informar-vos de que este parecer não é só meu». O editor de Migne (nota 72) pensa que *εὐ-* está por *ἀ-* (troca de copista) e que o sentido é *οὐκ ἄλογος*, «não sem razão». Hoje no texto: «plausível, mas não razoável».",
+   "opcoes": [
+    {"id": "a", "texto": "«plausível, mas não razoável», como está", "nota": "Segue o grego impresso; a oposição com «no entanto» e com o resto da carta, que chama os pretextos deles «injustos e suspeitos», pede o tom de censura.", "recomendada": true},
+    {"id": "b", "texto": "«plausível e não irrazoável»", "nota": "Segue a conjectura do editor; Júlio concederia, com cortesia, que a queixa tem razão, antes de responder «no entanto»."}
+   ]
+  }
+ ]
+}

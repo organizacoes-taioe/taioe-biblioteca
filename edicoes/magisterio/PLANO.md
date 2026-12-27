@@ -1821,6 +1821,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-xi-
 | Providentissimus Deus (1931) | Pio XI | 1931 | latim | 2346 | publicada |
 | In Thesauris Sapientiae | Pio XI | 1931 | latim | 5238 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L121)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-girona-517`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L121/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Tarragona | Concílio de Tarragona | 516 | latim | 1132 | publicada |
+| Concílio de Girona | Concílio de Girona | 517 | latim | 540 | publicada |
+| Concílio de Valência (Espanha) | Concílio de Valência | 546 | latim | 1092 | publicada |
+| Concílio de Carpentras | Concílio de Carpentras | 527 | latim | 715 | publicada |
+| Concílio de Vaison II | Concílio de Vaison | 529 | latim | 712 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1347,6 +1347,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-xi
 | Augustissimae Virginis Mariae | Leão XIII | 1897 | latim | 2774 | publicada |
 | Diuturni Temporis | Leão XIII | 1898 | latim | 1007 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L74)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-xiii-superiore-anno`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L74/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Superiore Anno | Leão XIII | 1884 | latim | 1222 | publicada |
+| Fidentem Piumque Animum | Leão XIII | 1896 | latim | 2537 | publicada |
+| Amantissimae Voluntatis | Leão XIII | 1895 | latim | 4692 | publicada |
+| Notre Consolation | Leão XIII | 1892 | francês | 2161 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1986,6 +1986,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-melfi-1
 | Carta a Anselmo, arcebispo de Cantuária | Pascoal II | 1100–1103 | latim | 358 | publicada |
 | Carta a Henrique I, rei dos ingleses | Pascoal II | 1101–1105 | latim | 1214 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L135)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pascoal-ii-a-henrique-i-da-inglaterra-xcvii`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L135/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Segunda carta a Henrique I, rei dos ingleses | Pascoal II | 1101–1105 | latim | 354 | publicada |
+| Concílio de Troyes (1128) e a Regra do Templo | Honório II | 1128 | latim | 7174 | publicada |
+| Carta a Guilherme de Sens, sobre Pedro Lombardo | Alexandre III | 1170–1176 | latim | 343 | publicada |
+| Concílio de Sens (1198) | Inocêncio III | 1198 | latim | 1934 | publicada |
+| Concílio de Paris (1210) | Concílio de Paris | 1210 | latim | 2041 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

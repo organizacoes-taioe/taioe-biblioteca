@@ -1,0 +1,36 @@
+"""Resposta ao Bispo de Poitiers sobre o médico e o confessor num duelo — dados para ferramentas/traducoes.py. Gerado por edicoes/magisterio/obras.py;
+não edite à mão."""
+
+META = {'id': 'santo-oficio-medico-em-duelo-1884',
+ 'autor': 'igreja-catolica',
+ 'titulo': 'Resposta ao Bispo de Poitiers sobre o médico e o confessor num duelo',
+ 'subtitulo': 'Assistência ao duelo e excomunhão',
+ 'ano': 1884,
+ 'datas': 'Leão XIII, 1884',
+ 'genero': 'Magistério',
+ 'grupo': 'Leão XIII',
+ 'documento': True,
+ 'traducao': {'lingua': 'latim',
+              'codigo': 'la',
+              'titulo': 'Dubia quoad Confessarium et Medicum qui duellantibus assisterent'},
+ 'original_ao_lado': True,
+ 'edicao': {'titulo': 'Sobre esta tradução',
+            'apresentacao': '**O documento.** Resposta do Santo Ofício de Leão XIII, de 31 de maio de 1884. '
+                            'O texto de base é o latim das _Acta Sanctae Sedis_ (vol. 17, 1884, p. 601), '
+                            'transcrito da imagem da página e conferido com o _Enchiridion_ de Denzinger '
+                            '(1911); o site da Santa Sé não tem o texto. O impresso é limpo; só se '
+                            'corrigiram leituras de máquina, sem mudança de sentido.\n'
+                            '\n'
+                            '**A tradução.** Nossa, feita do latim, em português do Brasil. As citações da '
+                            'Escritura e de outros documentos foram traduzidas como o documento as dá. O '
+                            'documento não numera os parágrafos, e o site do Vaticano não o tem; as três '
+                            'dúvidas levam os números do próprio impresso (1º a 3º), e não há marca à '
+                            'margem.\n'
+                            '\n'
+                            '**O original ao lado.** O botão «Latim», no alto da página de leitura, mostra o '
+                            'texto latino junto da tradução.',
+            'fontes': [{'nome': 'Acta Sanctae Sedis 17 (1884), fac-símile',
+                        'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1884_17',
+                        'nota': 'o texto de base, em fac-símile'}]}}
+
+PARTES = [('', '', ['santo-oficio-medico-em-duelo-1884.txt'])]

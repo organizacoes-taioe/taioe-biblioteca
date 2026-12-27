@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-dum-in-sanctae",
+ "rotulo": "Dum in sanctae (Vigílio, 552)",
+ "url": "/biblioteca/igreja-catolica/dum-in-sanctae/",
+ "escolhas": [
+  {
+   "id": "tenuimus",
+   "titulo": "«Tenuimus» sem complemento: «resistimos» ou «nos agarramos» ao altar?",
+   "ref": "cum in eadem ecclesia a comitatu praetoris cum multitudine armatorum militum veniente, tamquam ad bellum instructa acie, a sancto eius altari tracti pedibus traheremur, tenuimus; et super nos etiam ipsa altaris mensa ceciderat",
+   "contexto": "Vigílio conta que, arrastado pelos pés do altar de São Pedro, *tenuimus*. O verbo vem sem complemento no impresso de Mansi e de Migne; pode ser «resistimos, firmes» ou «nos seguramos (ao altar)», o que explica a mesa que quase cai sobre ele. Hoje no texto: «resistimos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«resistimos», como está",
+     "nota": "Sentido geral (aguentamos, não cedemos), sem acrescentar o que o latim não diz.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«agarramo-nos (ao altar)»",
+     "nota": "Liga o verbo à queda da mesa do altar, mas supõe um complemento que o impresso não traz."
+    }
+   ]
+  },
+  {
+   "id": "subsistentialiter",
+   "titulo": "«Subsistentialiter»: «subsistencialmente» ou «segundo a subsistência (hipostaticamente)»?",
+   "ref": "Inconfuse autem, et indivise, atque inconvertibiliter et subsistentialiter uniens sibi carnem Deus Verbum",
+   "contexto": "Entre os advérbios da união das naturezas em Cristo (sem confusão, sem divisão, sem mudança), *subsistentialiter* é o termo técnico mais raro: a união se dá na subsistência (hipóstase) do Verbo. Hoje no texto: «subsistencialmente».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«subsistencialmente», como está",
+     "nota": "Decalque do latim; mantém o termo técnico da cristologia, como no resto do documento.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«hipostaticamente»",
+     "nota": "Mais conhecido do leitor, mas é o grego, e o latim de Vigílio escolheu outra palavra."
+    }
+   ]
+  }
+ ]
+}

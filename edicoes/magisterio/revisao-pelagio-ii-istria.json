@@ -1,0 +1,88 @@
+{
+ "id": "magisterio-pelagio-ii-istria",
+ "rotulo": "Cartas aos bispos da Ístria (Pelágio II, 585-586)",
+ "url": "/biblioteca/igreja-catolica/pelagio-ii-istria/",
+ "escolhas": [
+  {
+   "id": "augmentari",
+   "titulo": "1ª carta: «fingere praesumpserit augmentari»: «forjar que algo se acrescenta» ou «inventar e imaginar»?",
+   "ref": "ne forte quisquam maligno studio aliqua de fidei nostrae integritate diaboli instigatione fingere praesumpserit augmentari",
+   "contexto": "Pelágio teme que alguém, por malícia, invente algo sobre a «integridade da nossa fé» e perturbe os bispos. Hartmann segue o códice (*augmentari*); as edições antigas têm *argumentari* e Mommsen conjecturou *ac commentari*. Com *augmentari* a ideia é: que ousem forjar que se acrescentou algo à fé (o que a carta desmente adiante: «nihil novi»); com *commentari*, apenas «inventar e imaginar». Hoje no texto: «ouse forjar que algo se acrescenta à integridade da nossa fé».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ouse forjar que algo se acrescenta à integridade da nossa fé» (*augmentari*), como está",
+     "nota": "Segue o códice e combina com o que vem depois: «quando não reconheceis que se pregue nada de novo».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ouse inventar e imaginar algo sobre a integridade da nossa fé» (conjectura *ac commentari*)",
+     "nota": "Dá um sentido mais geral, mas corrige o códice sem necessidade."
+    }
+   ]
+  },
+  {
+   "id": "lacuna-kyrillus",
+   "titulo": "3ª carta: suprir a falta do códice na frase sobre Cirilo e os atos de Calcedônia?",
+   "ref": "in gestis namque eiusdem synodi et scriptis Leonis Kyrillus [praedicatur: in epistola vero illa Theodoreti Cyrillus] in Apollenaris dogma corruens reprobatur",
+   "contexto": "No códice, o olho do copista pulou de «Kyrillus» a «Cyrillus», e a frase fica sem sentido (nos atos, Cirilo é reprovado por cair no dogma de Apolinário). Hartmann traz entre colchetes o que as edições antigas supriram («é proclamado; naquela carta, porém, de Teodoreto, Cirilo»), e o paralelo das frases seguintes («Nos atos do sínodo… ; nas palavras da carta…») confirma o sentido. Hoje no texto e na tradução: o acréscimo vai entre colchetes.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "suprir entre colchetes: «nos atos… Cirilo [é proclamado; naquela carta, porém, de Teodoreto, Cirilo] é reprovado…», como está",
+     "nota": "Mostra que a lacuna é do códice e dá uma frase que se lê; a ordem dos contrastes que vem depois exige esse sentido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "traduzir o texto sem o suprimento: «nos atos e nos escritos de Leão, Cirilo é reprovado como caído no dogma de Apolinário»",
+     "nota": "Segue o códice, mas diz o contrário do que os atos de Calcedônia dizem de Cirilo e quebra o paralelismo dos contrastes."
+    }
+   ]
+  },
+  {
+   "id": "specialis",
+   "titulo": "3ª carta: «specialis» das causas dos concílios: «próprias» ou «particulares»?",
+   "ref": "praeter speciales causas synodalium conciliorum … specialis quippe synodalium conciliorum causa est fides",
+   "contexto": "Nas citações de Leão a Máximo, *specialis* não opõe as causas «particulares» dos bispos às gerais (como no resto do documento): diz a causa própria dos concílios, que é a fé. Hoje no texto: «causas próprias dos concílios sinodais».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«causas próprias dos concílios sinodais», como está",
+     "nota": "Segue o sentido do argumento: a fé é o assunto próprio dos concílios.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "manter «particulares», como no resto do documento",
+     "nota": "Uniforme, mas obscurece a frase de Leão."
+    }
+   ]
+  },
+  {
+   "id": "defunctum",
+   "titulo": "3ª carta: «Kyprianum martyrem … defunctum perhibuit»: ler «defunctum» como está?",
+   "ref": "Kyprianum martyrem, qui de iterando baptismate scripserat, defunctum perhibuit, quia … numquam se a totius ecclesiae communione suspendit",
+   "contexto": "«Defunctum» é a leitura do impresso, mas o sentido pede algo como «morreu em paz com a Igreja»; uma emenda para *defensum* não tem apoio no aparato. Hoje no texto: «atestou que o mártir Cipriano … morreu, porque…».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«atestou que o mártir Cipriano … morreu, porque…», literal, como está",
+     "nota": "Segue o impresso sem emendar.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«atestou que morreu sem culpa»",
+     "nota": "Dá o sentido pretendido, mas acrescenta ao texto."
+    },
+    {
+     "id": "c",
+     "texto": "emendar para *defensum* («defendeu»)",
+     "nota": "Sem apoio no aparato de Hartmann."
+    }
+   ]
+  }
+ ]
+}

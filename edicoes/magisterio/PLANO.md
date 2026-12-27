@@ -1142,6 +1142,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-deus-qu
 | *Quia caritati nihil* (os nestorianos que voltam) | São Gregório Magno | 601 | latim | ~1,1 mil | pronto (MGH, Epistolae II) |
 | Cartas a Sereno de Marselha (as imagens) | São Gregório Magno | 599-600 | latim | ~1,1 mil | pronto (MGH, Epistolae II) |
 
+## Pedidos de 2026-12-26 (contínuo, L57)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-admonemus-ut`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L57/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Vas electionis* (a profissão de fé de Pelágio I) | Pelágio I | c. 557 | latim | ~0,8 mil | pronto (PL 69) |
+| *Dum in sanctae* (à Igreja universal, depois da fuga para Calcedônia) | Vigílio | 552 | latim | ~2,7 mil | pronto (Mansi IX; PL 69) |
+| Carta a Eutíquio (os Três Capítulos) | Vigílio | 553 | latim | ~0,4 mil | pronto (PL 69; Mansi IX) |
+| Cartas aos bispos da Ístria (1ª e 3ª) | Pelágio II | 585-586 | latim | ~10,2 mil | pronto (MGH, Epistolae II, apêndice III) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

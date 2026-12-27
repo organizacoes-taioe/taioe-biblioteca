@@ -1,0 +1,727 @@
+{
+ "obra": "pelagio-ii-istria",
+ "palavras": [
+  {
+   "lema": "dileção",
+   "formas": [
+    "dileção"
+   ],
+   "classe": "substantivo feminino",
+   "def": "amor, afeição; tratamento de respeito dado aos irmãos no episcopado",
+   "exemplo": "vossa dileção o nosso escrito",
+   "capitulo": 1
+  },
+  {
+   "lema": "exarca",
+   "formas": [
+    "exarca"
+   ],
+   "classe": "substantivo masculino",
+   "def": "governador bizantino da Itália, que representava o imperador",
+   "exemplo": "exarca e chartulário do sacro palácio",
+   "capitulo": 1
+  },
+  {
+   "lema": "chartulário",
+   "formas": [
+    "chartulário"
+   ],
+   "classe": "substantivo masculino",
+   "def": "oficial encarregado dos arquivos e documentos",
+   "exemplo": "exarca e chartulário",
+   "capitulo": 1
+  },
+  {
+   "lema": "príncipe",
+   "formas": [
+    "príncipe",
+    "príncipes"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, o imperador; em «príncipe dos apóstolos», o primeiro, o chefe",
+   "exemplo": "pela felicidade dos príncipes cristãos",
+   "capitulo": 1
+  },
+  {
+   "lema": "peneirar",
+   "formas": [
+    "peneirar"
+   ],
+   "classe": "verbo",
+   "def": "passar pela peneira; aqui, pôr à prova, sacudir como se faz com o trigo",
+   "exemplo": "pediu para vos peneirar como trigo",
+   "capitulo": 1
+  },
+  {
+   "lema": "joio",
+   "formas": [
+    "joio"
+   ],
+   "classe": "substantivo masculino",
+   "def": "erva daninha que cresce no meio do trigo",
+   "exemplo": "semear joio sobre o bom grão",
+   "capitulo": 1
+  },
+  {
+   "lema": "sínodo",
+   "formas": [
+    "sínodo",
+    "sínodos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "reunião de bispos para decidir assuntos da Igreja; concílio",
+   "exemplo": "o venerável sínodo de Niceia",
+   "capitulo": 1
+  },
+  {
+   "lema": "símbolo",
+   "formas": [
+    "símbolo"
+   ],
+   "classe": "substantivo masculino",
+   "def": "o Credo, a fórmula que resume os artigos da fé",
+   "exemplo": "reduziu a símbolo",
+   "capitulo": 1
+  },
+  {
+   "lema": "legado",
+   "formas": [
+    "legados"
+   ],
+   "classe": "substantivo masculino",
+   "def": "representante do papa junto a um governo ou a uma Igreja",
+   "exemplo": "por seus legados e vigários",
+   "capitulo": 1
+  },
+  {
+   "lema": "vigário",
+   "formas": [
+    "vigários"
+   ],
+   "classe": "substantivo masculino",
+   "def": "quem faz as vezes de outro",
+   "exemplo": "por seus legados e vigários",
+   "capitulo": 1
+  },
+  {
+   "lema": "tomo",
+   "formas": [
+    "tomo"
+   ],
+   "classe": "substantivo masculino",
+   "def": "carta ou escrito doutrinal de grande importância",
+   "exemplo": "que se chama também Tomo",
+   "capitulo": 1
+  },
+  {
+   "lema": "anatematizar",
+   "formas": [
+    "anatematizado",
+    "anatematizaríamos",
+    "anatematiza",
+    "anatematizar"
+   ],
+   "classe": "verbo",
+   "def": "condenar com um anátema, declarar réprobo",
+   "exemplo": "está condenado e anatematizado",
+   "capitulo": 1
+  },
+  {
+   "lema": "anátema",
+   "formas": [
+    "anátema"
+   ],
+   "classe": "substantivo masculino",
+   "def": "condenação solene que exclui da comunhão da Igreja",
+   "exemplo": "cercavam de anátema o leitor",
+   "capitulo": 1
+  },
+  {
+   "lema": "escandalizado",
+   "formas": [
+    "escandalizado",
+    "escandalizados"
+   ],
+   "classe": "adjetivo",
+   "def": "aqui, levado a tropeçar na fé ou a ofender-se com algo",
+   "exemplo": "Quem é escandalizado, e eu não me abraso",
+   "capitulo": 1
+  },
+  {
+   "lema": "cisma",
+   "formas": [
+    "cismas"
+   ],
+   "classe": "substantivo masculino",
+   "def": "separação entre cristãos que quebra a unidade da Igreja",
+   "exemplo": "e não haja entre nós cismas",
+   "capitulo": 1
+  },
+  {
+   "lema": "ciladas",
+   "formas": [
+    "ciladas"
+   ],
+   "classe": "substantivo feminino",
+   "def": "emboscada, armadilha para enganar ou prejudicar alguém",
+   "exemplo": "todas as ciladas do inimigo externo",
+   "capitulo": 1
+  },
+  {
+   "lema": "redil",
+   "formas": [
+    "redil"
+   ],
+   "classe": "substantivo masculino",
+   "def": "curral onde se recolhe o rebanho",
+   "exemplo": "fora do redil das ovelhas",
+   "capitulo": 1
+  },
+  {
+   "lema": "escória",
+   "formas": [
+    "escórias"
+   ],
+   "classe": "substantivo feminino",
+   "def": "resíduo impuro que sobra na fundição dos metais",
+   "exemplo": "as suas escórias não foram consumidas",
+   "capitulo": 1
+  },
+  {
+   "lema": "invectiva",
+   "formas": [
+    "invectiva"
+   ],
+   "classe": "substantivo feminino",
+   "def": "censura violenta, discurso de ataque",
+   "exemplo": "por uma invectiva que não admite escusa",
+   "capitulo": 1
+  },
+  {
+   "lema": "escusa",
+   "formas": [
+    "escusa"
+   ],
+   "classe": "substantivo feminino",
+   "def": "desculpa",
+   "exemplo": "não admite escusa",
+   "capitulo": 1
+  },
+  {
+   "lema": "escusar",
+   "formas": [
+    "escusou"
+   ],
+   "classe": "verbo",
+   "def": "livrar de culpa, desculpar",
+   "exemplo": "o favor do testemunho alheio o escusou",
+   "capitulo": 1
+  },
+  {
+   "lema": "insidiador",
+   "formas": [
+    "insidiador",
+    "insidiosos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "o que arma ciladas; traiçoeiro",
+   "exemplo": "ele é o nosso insidiador",
+   "capitulo": 1
+  },
+  {
+   "lema": "subscrição",
+   "formas": [
+    "subscrição",
+    "subscrições"
+   ],
+   "classe": "substantivo feminino",
+   "def": "assinatura posta num documento",
+   "exemplo": "subscrições de muitíssimos clérigos",
+   "capitulo": 1
+  },
+  {
+   "lema": "subscrever",
+   "formas": [
+    "subscrevendo",
+    "subscreveram"
+   ],
+   "classe": "verbo",
+   "def": "assinar embaixo de um documento, aprovando-o",
+   "exemplo": "à qual também a tua dileção deu consentimento subscrevendo",
+   "capitulo": 1
+  },
+  {
+   "lema": "encíclica",
+   "formas": [
+    "encíclicas"
+   ],
+   "classe": "substantivo feminino",
+   "def": "carta circular enviada a vários bispos ou igrejas",
+   "exemplo": "cartas e encíclicas do nosso santo predecessor",
+   "capitulo": 1
+  },
+  {
+   "lema": "prelado",
+   "formas": [
+    "prelado"
+   ],
+   "classe": "substantivo masculino",
+   "def": "bispo ou outra alta autoridade da Igreja",
+   "exemplo": "prelado da cidade de Roma",
+   "capitulo": 1
+  },
+  {
+   "lema": "retratar",
+   "formas": [
+    "retratar",
+    "retratassem",
+    "retrate"
+   ],
+   "classe": "verbo",
+   "def": "aqui, revogar, desdizer o que foi decidido",
+   "exemplo": "para que se retrate o que ali",
+   "capitulo": 1
+  },
+  {
+   "lema": "retratação",
+   "formas": [
+    "retratação"
+   ],
+   "classe": "substantivo feminino",
+   "def": "aqui, revogação do que foi decidido",
+   "exemplo": "que se faça retratação da fé",
+   "capitulo": 1
+  },
+  {
+   "lema": "corroborar",
+   "formas": [
+    "corroborados"
+   ],
+   "classe": "verbo",
+   "def": "dar mais força, confirmar",
+   "exemplo": "foram nele corroborados e firmados",
+   "capitulo": 1
+  },
+  {
+   "lema": "inculpavelmente",
+   "formas": [
+    "inculpavelmente"
+   ],
+   "classe": "advérbio",
+   "def": "sem culpa, de modo irrepreensível",
+   "exemplo": "reta e inculpavelmente definido",
+   "capitulo": 1
+  },
+  {
+   "lema": "inopinado",
+   "formas": [
+    "inopinado"
+   ],
+   "classe": "adjetivo",
+   "def": "imprevisto, que não se esperava",
+   "exemplo": "um acontecimento inopinado",
+   "capitulo": 1
+  },
+  {
+   "lema": "ditador",
+   "formas": [
+    "ditador"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, o que dita um texto a quem o escreve",
+   "exemplo": "se errou o ditador ou o escriba",
+   "capitulo": 1
+  },
+  {
+   "lema": "perfídia",
+   "formas": [
+    "perfídia",
+    "perfídias"
+   ],
+   "classe": "substantivo feminino",
+   "def": "traição, má-fé; aqui, doutrina enganosa e infiel",
+   "exemplo": "testemunhas da sua perfídia",
+   "capitulo": 1
+  },
+  {
+   "lema": "pérfido",
+   "formas": [
+    "pérfido"
+   ],
+   "classe": "adjetivo",
+   "def": "traiçoeiro, desleal",
+   "exemplo": "o pai do pérfido Nestório",
+   "capitulo": 1
+  },
+  {
+   "lema": "heresiarca",
+   "formas": [
+    "heresiarcas"
+   ],
+   "classe": "substantivo masculino",
+   "def": "fundador ou chefe de uma heresia",
+   "exemplo": "dos demais heresiarcas",
+   "capitulo": 1
+  },
+  {
+   "lema": "áspide",
+   "formas": [
+    "áspide"
+   ],
+   "classe": "substantivo masculino",
+   "def": "cobra venenosa",
+   "exemplo": "sob a língua do áspide",
+   "capitulo": 1
+  },
+  {
+   "lema": "libelo",
+   "formas": [
+    "libelos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "escrito de acusação",
+   "exemplo": "libelos contra Teodoro",
+   "capitulo": 1
+  },
+  {
+   "lema": "orbe",
+   "formas": [
+    "orbe"
+   ],
+   "classe": "substantivo masculino",
+   "def": "o globo, o mundo",
+   "exemplo": "lugar ignóbil do orbe da terra",
+   "capitulo": 1
+  },
+  {
+   "lema": "ignóbil",
+   "formas": [
+    "ignóbil"
+   ],
+   "classe": "adjetivo",
+   "def": "baixo, desprezível",
+   "exemplo": "num canto e num lugar ignóbil",
+   "capitulo": 1
+  },
+  {
+   "lema": "subsistência",
+   "formas": [
+    "subsistência"
+   ],
+   "classe": "substantivo feminino",
+   "def": "na teologia, o modo de existir próprio de uma pessoa",
+   "exemplo": "unidade segundo a subsistência",
+   "capitulo": 1
+  },
+  {
+   "lema": "viático",
+   "formas": [
+    "viático"
+   ],
+   "classe": "substantivo masculino",
+   "def": "provisão para a viagem; aqui, amparo que se guarda para o fim",
+   "exemplo": "como viático de impiedade judaica",
+   "capitulo": 1
+  },
+  {
+   "lema": "fisco",
+   "formas": [
+    "fisco"
+   ],
+   "classe": "substantivo masculino",
+   "def": "o tesouro do Estado",
+   "exemplo": "adjudicado ao fisco",
+   "capitulo": 1
+  },
+  {
+   "lema": "adjudicar",
+   "formas": [
+    "adjudicado"
+   ],
+   "classe": "verbo",
+   "def": "atribuir bens a alguém por decisão da autoridade",
+   "exemplo": "seja todo o seu patrimônio adjudicado ao fisco",
+   "capitulo": 1
+  },
+  {
+   "lema": "pestífero",
+   "formas": [
+    "pestíferos"
+   ],
+   "classe": "adjetivo",
+   "def": "que traz peste ou corrupção; pernicioso",
+   "exemplo": "ímpios e pestíferos",
+   "capitulo": 1
+  },
+  {
+   "lema": "venal",
+   "formas": [
+    "venal"
+   ],
+   "classe": "adjetivo",
+   "def": "que se deixa comprar por dinheiro",
+   "exemplo": "acusado como que venal",
+   "capitulo": 1
+  },
+  {
+   "lema": "exórdio",
+   "formas": [
+    "exórdio"
+   ],
+   "classe": "substantivo masculino",
+   "def": "começo de um discurso ou documento",
+   "exemplo": "sem o exórdio usual",
+   "capitulo": 1
+  },
+  {
+   "lema": "insânia",
+   "formas": [
+    "insânia"
+   ],
+   "classe": "substantivo feminino",
+   "def": "loucura, desatino",
+   "exemplo": "revelou a sua insânia",
+   "capitulo": 1
+  },
+  {
+   "lema": "theotókos",
+   "formas": [
+    "theotókos"
+   ],
+   "classe": "substantivo feminino",
+   "def": "palavra grega para «Mãe de Deus», título de Maria",
+   "exemplo": "chamamos Theotókos",
+   "capitulo": 1
+  },
+  {
+   "lema": "coeterno",
+   "formas": [
+    "coeterno"
+   ],
+   "classe": "adjetivo",
+   "def": "que existe desde sempre junto com outro",
+   "exemplo": "e coeterno com o Pai",
+   "capitulo": 1
+  },
+  {
+   "lema": "consubstancial",
+   "formas": [
+    "consubstancial"
+   ],
+   "classe": "adjetivo",
+   "def": "da mesma substância; aqui, da mesma natureza divina",
+   "exemplo": "consubstancial ao Pai",
+   "capitulo": 1
+  },
+  {
+   "lema": "genitor",
+   "formas": [
+    "genitor"
+   ],
+   "classe": "substantivo masculino",
+   "def": "o que gera; aqui, o Pai",
+   "exemplo": "consubstancial ao Genitor",
+   "capitulo": 1
+  },
+  {
+   "lema": "plasmar",
+   "formas": [
+    "plasmado"
+   ],
+   "classe": "verbo",
+   "def": "formar, dar forma como o oleiro ao barro",
+   "exemplo": "foi plasmado pelo Espírito Santo",
+   "capitulo": 1
+  },
+  {
+   "lema": "tíbio",
+   "formas": [
+    "tíbia"
+   ],
+   "classe": "adjetivo",
+   "def": "morno; sem ardor, fraco",
+   "exemplo": "nem tímida nem tíbia",
+   "capitulo": 1
+  },
+  {
+   "lema": "destra",
+   "formas": [
+    "destra"
+   ],
+   "classe": "substantivo feminino",
+   "def": "a mão direita",
+   "exemplo": "os triunfos da destra de Deus",
+   "capitulo": 1
+  },
+  {
+   "lema": "contender",
+   "formas": [
+    "contender"
+   ],
+   "classe": "verbo",
+   "def": "discutir com ardor, disputar",
+   "exemplo": "não deve contender",
+   "capitulo": 1
+  },
+  {
+   "lema": "contencioso",
+   "formas": [
+    "contencioso"
+   ],
+   "classe": "adjetivo",
+   "def": "que gosta de brigar e discutir",
+   "exemplo": "parece ser contencioso entre vós",
+   "capitulo": 1
+  },
+  {
+   "lema": "vanglória",
+   "formas": [
+    "vanglória"
+   ],
+   "classe": "substantivo feminino",
+   "def": "vaidade, desejo de ser admirado",
+   "exemplo": "cobiçosos de vanglória",
+   "capitulo": 1
+  },
+  {
+   "lema": "arguir",
+   "formas": [
+    "argui"
+   ],
+   "classe": "verbo",
+   "def": "censurar, acusar de falta",
+   "exemplo": "argui estas palavras do divino Teodoro",
+   "capitulo": 1
+  },
+  {
+   "lema": "coetâneo",
+   "formas": [
+    "coetâneos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "pessoa da mesma idade ou da mesma época",
+   "exemplo": "acima de todos os coetâneos do meu povo",
+   "capitulo": 1
+  },
+  {
+   "lema": "sobremaneira",
+   "formas": [
+    "sobremaneira"
+   ],
+   "classe": "advérbio",
+   "def": "de modo extremo, muitíssimo",
+   "exemplo": "perseguia sobremaneira a Igreja",
+   "capitulo": 1
+  },
+  {
+   "lema": "viger",
+   "formas": [
+    "viger"
+   ],
+   "classe": "verbo",
+   "def": "estar em vigor, valer",
+   "exemplo": "a fé viger em todas as partes",
+   "capitulo": 1
+  },
+  {
+   "lema": "fender",
+   "formas": [
+    "fenderam"
+   ],
+   "classe": "verbo",
+   "def": "rachar, abrir-se em fendas",
+   "exemplo": "as pedras se fenderam",
+   "capitulo": 1
+  },
+  {
+   "lema": "augusto",
+   "formas": [
+    "augusto"
+   ],
+   "classe": "substantivo masculino",
+   "def": "título dos imperadores romanos",
+   "exemplo": "ao Augusto Marciano",
+   "capitulo": 1
+  },
+  {
+   "lema": "verbo",
+   "formas": [
+    "verbo"
+   ],
+   "classe": "substantivo masculino",
+   "def": "o Verbo: a Palavra de Deus, o Filho, a segunda pessoa da Trindade",
+   "exemplo": "Deus Verbo",
+   "capitulo": 1
+  },
+  {
+   "lema": "unigênito",
+   "formas": [
+    "unigênito"
+   ],
+   "classe": "adjetivo e substantivo masculino",
+   "def": "único filho gerado",
+   "exemplo": "o Unigênito",
+   "capitulo": 1
+  },
+  {
+   "lema": "dispensação",
+   "formas": [
+    "dispensação"
+   ],
+   "classe": "substantivo feminino",
+   "def": "o plano de Deus para salvar os homens, realizado na encarnação do Filho",
+   "exemplo": "exposição sobre a dispensação",
+   "capitulo": 1
+  },
+  {
+   "lema": "vaso de eleição",
+   "formas": [
+    "eleição"
+   ],
+   "classe": "substantivo feminino",
+   "def": "vaso de eleição: instrumento escolhido por Deus, título dado a são Paulo",
+   "exemplo": "como diz o vaso de eleição",
+   "capitulo": 1
+  },
+  {
+   "lema": "conjurar",
+   "formas": [
+    "conjuramos"
+   ],
+   "classe": "verbo",
+   "def": "pedir com insistência, rogar",
+   "exemplo": "pelo tremendo juízo divino, vos conjuramos",
+   "capitulo": 1
+  },
+  {
+   "lema": "apascentar",
+   "formas": [
+    "apascentar"
+   ],
+   "classe": "verbo",
+   "def": "levar o rebanho ao pasto; aqui, conduzir e alimentar os fiéis",
+   "exemplo": "a solicitude de apascentar as ovelhas",
+   "capitulo": 1
+  },
+  {
+   "lema": "solicitude",
+   "formas": [
+    "solicitude"
+   ],
+   "classe": "substantivo feminino",
+   "def": "cuidado atencioso, zelo",
+   "exemplo": "a solicitude de apascentar",
+   "capitulo": 1
+  },
+  {
+   "lema": "cânone",
+   "formas": [
+    "cânones"
+   ],
+   "classe": "substantivo masculino plural",
+   "def": "leis da Igreja",
+   "exemplo": "a regra dos cânones",
+   "capitulo": 1
+  }
+ ]
+}

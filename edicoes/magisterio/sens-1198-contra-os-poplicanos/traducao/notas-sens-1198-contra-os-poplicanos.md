@@ -1,0 +1,19 @@
+# Notas do tradutor: Concílio de Sens contra a heresia dos poplicanos (Mansi t. XXII, col. 689-692)
+
+## Fonte e recorte
+- O site da Santa Sé não tem o texto. Base: Mansi, *Sacrorum conciliorum nova et amplissima collectio*, t. XXII (Veneza, 1778; exemplar do Internet Archive, reprodução em fac-símile), https://archive.org/details/sacrorumconcilio0000joan_u1u8, transcrito das imagens n362 e n363 (col. 689-692). O índice do tomo põe o verbete na col. 639 (erro de impressão). O OCR só serviu para achar a página. Nenhuma outra edição foi conferida.
+- O Mansi não traz atas do concílio (não se conservaram): o texto é a notícia do cronista (Roberto de Santo Mariano de Auxerre) e as duas cartas de Inocêncio III sobre o decano e o abade de Nevers (a primeira, de 7 de maio de 1198, ao arcebispo Miguel de Sens, é o cap. *Inter sollicitudines* das Decretais; a segunda, de 19 de junho, ao cardeal legado Pedro e ao bispo de Paris). O documento fica sem autor pontifício único: o grupo é «Concílio de Sens (1198)».
+- Ficaram fora do texto as *Notae* de Gabriel Cossart, S.J., que fecham o verbete (col. 692-694, até «ut mox leges»). Resumo: (1) os «poplicanos» do monge Pedro são os «popelicanos» de Guilherme, o Bretão (*Philippis* I), que reprovam o matrimônio e o uso de carne; (2) são os «publicanos» que Alexandre III condena em Latrão III (cap. 27), junto com cátaros e patarenos: a mesma heresia sob vários nomes, a albigense; (3) o concílio não foi presidido pelo cardeal legado Pedro de Cápua, como queria Spondano, continuador de Baronio: segundo Rigordo ele só chegou à Gália em dezembro, e as cartas de Inocêncio mostram que presidiu o arcebispo de Sens, com os bispos de Troyes, Auxerre e Nevers como únicos juízes; (4) o que Spondano diz da apelação do rei contra o legado, por causa do casamento ilícito, vem dos *Gesta* de Inocêncio III e se refere ao concílio de Dijon de 1199, não ao de Sens. Na nota de Cossart o impresso traz «Baionii» por «Baronii».
+- 21 blocos (título, subtítulo, data, a notícia do cronista, as duas cartas em parágrafos). A divisão em parágrafos é nossa. Sem notas.
+- Grafia: «poplicanos» em todo o texto, forma do título de Mansi (*Populicana*); é a mesma heresia dos cátaros, com o nome corrompido do grego *paulikianoi* (paulicianos).
+
+## Correções no original
+- «Cumque postmodum **se non ad concessum** ei diem, tuo se conspectui praesentasset»: o «non» do impresso (imagem n362, col. 690) contradiz o sentido (ele compareceu no dia marcado) e o texto das Decretais (*se ad concessum*); retirado e traduzido sem ele.
+- Mantidos o «&» como «et», a grafia de Mansi (ae, j, *Autissiodorum*, *solicitudines*) e a pontuação. *Et prior ecclesiae S. Martini… eum intenderet* (carta ao legado) está assim no impresso, com «prior» nominativo numa construção que se lê como absoluto: traduzido «e o prior… o acusando».
+
+## Termos
+- *purgatio canonica* → «purgação canônica»; *purgatio quartaedecimae manus sui ordinis* → «purgação de catorze mãos da sua ordem» (o acusado jura com catorze compurgadores do mesmo estado).
+- *villa quae Caritas dicitur* → «a vila chamada La Charité» (La Charité-sur-Loire, diocese de Auxerre). *Autissiodorensis, Nivernensis, Meldensis, Trecensis* → «de Auxerre, de Nevers, de Meaux, de Troyes». *Raynaldus* → «Reinaldo»; *Michael* → «Miguel»; *Odo* → «Odão»; *Spondanus* → «Spondano»; *Rigordus* → «Rigordo»; *Binius*, *Baronius* na forma portuguesa corrente.
+- *quod corpus Domini mittitur in secessum* → «que o corpo do Senhor é lançado na latrina» (um dos dois erros provados contra o abade; o outro, segundo Orígenes, a salvação final de todos).
+- *ecclesiastica districtionis mucrone percellas* → «fere-o com a espada da severidade eclesiástica». *appellatio frustratoria* → «apelação protelatória». *officium, beneficium* → «ofício, benefício». *coepiscopi* → «coepíscopos».
+- Plural do Papa com maiúscula nos pronomes («Nós», «Nosso»), como nas cartas de Pascoal II. Sem mesóclise.

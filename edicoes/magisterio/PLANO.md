@@ -1062,6 +1062,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-cum-ill
 | *Satis vobis compertum* (os matrimônios secretos) | Bento XIV | 1741 | latim | ~1,9 mil | pronto (Bullarium de Bento XIV, I) |
 | *Quamvis paternae* (os juízes das causas delegadas) | Bento XIV | 1741 | latim | ~1,0 mil | pronto (Bullarium de Bento XIV, I) |
 
+## Pedidos de 2026-12-26 (contínuo, L49)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pro-eximia-tua`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L49/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Ubi primum* (a primeira encíclica: recomendações aos bispos) | Bento XIV | 1740 | latim | ~1,9 mil | pronto (Bullarium de Bento XIV, I) |
+| *Quanta cura* (o comércio de esmolas de missas) | Bento XIV | 1741 | latim | ~0,8 mil | pronto (Bullarium de Bento XIV, I) |
+| *Pro eximia tua* (ao arcebispo de Turim, as esmolas de missas) | Bento XIV | 1741 | latim | ~0,3 mil | pronto (Bullarium de Bento XIV, I) |
+| *Etsi longissimo terrarum* (aos bispos da América espanhola) | Pio VII | 1816 | latim | ~0,4 mil | pronto (pastoral do arcebispo de Lima, 1817) |
+| *Vineam quam plantavit* (as dioceses da França) | Pio VII | 1817 | latim | ~0,4 mil | pronto (Bullarii Romani Continuatio, XIV) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

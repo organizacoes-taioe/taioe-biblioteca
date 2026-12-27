@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-pro-eximia-tua",
+ "rotulo": "Pro Eximia Tua (Bento XIV, 1741)",
+ "url": "/biblioteca/igreja-catolica/pro-eximia-tua/",
+ "escolhas": [
+  {
+   "id": "ut-satageremus",
+   "titulo": "Abertura, *ut… remedium adhibere satageremus*: «de modo que Nos esforçamos» ou «para que Nos esforçássemos»?",
+   "ref": "abertura",
+   "contexto": "Depois de dizer que soube, por notícias recentes, da cobiça com que o comércio das missas se pratica no Piemonte, o Papa acrescenta *ut salutare… remedium adhibere satageremus*. A oração com *ut* pode ser consecutiva (por isso Nos empenhamos) ou final (a fim de Nos empenharmos). Hoje no texto: «de modo que Nos esforçamos por aplicar remédio salutar».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "consecutiva: «de modo que Nos esforçamos», como está",
+     "nota": "Liga o empenho do Papa à notícia recebida, e faz do breve a consequência dela.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "final: «para que Nos esforçássemos»",
+     "nota": "Lê a oração como propósito da informação; o sentido é próximo, mas o tempo do verbo fica pesado."
+    }
+   ]
+  },
+  {
+   "id": "providentiae-ratio",
+   "titulo": "§ 1, *pro nostrae providentiae ratione*: «o plano da Nossa providência» ou «a Nossa previdência»?",
+   "ref": "§ 1",
+   "contexto": "O arcebispo deve empenhar toda a diligência *tam pro negotii gravitate, quam pro nostrae providentiae ratione*. *Ratio* pode ser «plano», «razão» ou «medida»; *providentia* é o cuidado antecipado do Papa pelas dioceses. Hoje no texto: «a gravidade do assunto e o plano da Nossa providência exigem».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o plano da Nossa providência», como está",
+     "nota": "Dá a *ratio* o sentido de plano e dispositivo, que combina com o cuidado do Papa pelo Piemonte.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a medida do Nosso cuidado»",
+     "nota": "Mais clara, mas afasta *providentia* do termo que o texto usa para a solicitude pastoral."
+    },
+    {
+     "id": "c",
+     "texto": "«as razões da Nossa previdência»",
+     "nota": "Literal, mas pesado e menos nítido."
+    }
+   ]
+  }
+ ]
+}

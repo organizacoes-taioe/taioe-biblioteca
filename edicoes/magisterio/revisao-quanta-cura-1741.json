@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-quanta-cura-1741",
+ "rotulo": "Quanta Cura (Bento XIV, 1741)",
+ "url": "/biblioteca/igreja-catolica/quanta-cura-1741/",
+ "escolhas": [
+  {
+   "id": "nuntium-miserunt",
+   "titulo": "§ 4, *terrenis rebus nuntium miserunt*: «disseram adeus às coisas terrenas» ou «renunciaram a elas»?",
+   "ref": "§ 4",
+   "contexto": "Ao falar dos eclesiásticos, o Papa usa a locução *nuntium mittere* (dar o adeus, romper com algo): *qui terrenis rebus nuntium miserunt*. É a imagem de quem se despediu do mundo ao entrar no estado clerical. Hoje no texto: «que disseram adeus às coisas terrenas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«disseram adeus às coisas terrenas», como está",
+     "nota": "Guarda a imagem da despedida, que a locução latina tem, num registro ainda solene.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«renunciaram às coisas terrenas»",
+     "nota": "Mais sóbrio e usual na linguagem da Igreja, mas perde a imagem de despedida."
+    },
+    {
+     "id": "c",
+     "texto": "«deram de mão às coisas terrenas»",
+     "nota": "Mais próximo do português antigo, porém menos claro hoje."
+    }
+   ]
+  },
+  {
+   "id": "laicum-saecularem",
+   "titulo": "§ 5, *Laicum quidem, seu Saecularem*: «leigo, isto é, secular» ou «leigo ou secular»?",
+   "ref": "§ 5",
+   "contexto": "O edito deve declarar que o *Laicus seu Saecularis* incorre em excomunhão e o *Clericus sive quemcumque Sacerdos* em suspensão. O *seu* pode ser explicativo (leigo, quer dizer, secular) ou alternativo (leigo ou secular, como duas categorias de pessoas). Em português, «secular» também designa o clero diocesano, o que torna a leitura delicada. Hoje no texto: «se for leigo, isto é, secular».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«leigo, isto é, secular», como está",
+     "nota": "Lê *seu* como sinônimo (secular = não clérigo), o que combina com a oposição ao clérigo ou sacerdote logo depois.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«leigo ou secular»",
+     "nota": "Mantém a conjunção neutra do latim, mas o leitor pode entender «secular» como clero diocesano."
+    },
+    {
+     "id": "c",
+     "texto": "«leigo (isto é, não clérigo)»",
+     "nota": "Evita a confusão, mas explica em vez de traduzir."
+    }
+   ]
+  }
+ ]
+}

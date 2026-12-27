@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-vineam-quam-plantavit",
+ "rotulo": "Vineam quam plantavit (Pio VII, 1817)",
+ "url": "/biblioteca/igreja-catolica/vineam-quam-plantavit/",
+ "escolhas": [
+  {
+   "id": "vacantes",
+   "titulo": "*ecclesiarum vacantium*: «igrejas vacantes» ou «igrejas sem bispo»?",
+   "ref": "«capitulis, et canonicis ecclesiarum vacantium regni Galliarum»",
+   "contexto": "Os destinatários são os cabidos e cônegos das igrejas (catedrais) então sem bispo, depois da supressão de muitas sedes em 1801 pela Concordata. *Ecclesiae vacantes* pode ser dito «igrejas vacantes» (letra do latim) ou, mais explícito, «igrejas sem bispo». Hoje no texto: «igrejas vacantes do reino da França».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«igrejas vacantes», como está",
+     "nota": "Letra do latim e termo canônico corrente.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«igrejas sem bispo»",
+     "nota": "Mais claro para o leitor, mas explica o que o latim não diz."
+    }
+   ]
+  },
+  {
+   "id": "cleri-responso",
+   "titulo": "*cleri responso obsecundare*: o «responso» é a resposta que o clero deve dar (consentindo) ou o parecer do clero já dado?",
+   "ref": "«Haud ergo pigeat Nostris hisce curis, optimisque christianissimi regis consiliis cleri responso obsecundare»",
+   "contexto": "O breve pede aos bispos e cabidos que respondam à proposta da nova divisão; *obsecundare* é «ceder, seguir, secundar». *Cleri responso* pode ser (a) o que o clero responderá (consentimento pedido a cada um: «Hoc a vobis singulis… requirimus»), ou (b) a resposta que o clero já tinha dado e que o Papa pede que respeitem. O contexto (o pedido está no presente) favorece (a). Hoje no texto: «secundar com a resposta do clero estes Nossos cuidados e os ótimos conselhos do rei cristianíssimo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "A resposta que o clero dará, consentindo: «secundar com a resposta do clero», como está",
+     "nota": "Acompanha o «Hoc a vobis singulis… requirimus» da frase anterior: o Papa pede o assentimento.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "A resposta do clero já dada: «seguir a resposta do clero»",
+     "nota": "Possível pela gramática, mas o breve não fala de resposta anterior."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-ubi-primum-1740",
+ "rotulo": "Ubi Primum (Bento XIV, 1740)",
+ "url": "/biblioteca/igreja-catolica/ubi-primum-1740/",
+ "escolhas": [
+  {
+   "id": "beneficia",
+   "titulo": "§ 2, *Beneficia*: «benefícios» ou «benefícios eclesiásticos»?",
+   "ref": "§ 2",
+   "contexto": "Entre os modos de estimular os seminaristas, o Papa manda conferir *aliqua Beneficia* aos que mais se distinguirem em virtude e louvor. A palavra, com maiúscula no impresso, pode ser o termo técnico (cargo eclesiástico com renda, como canonicato ou capelania) ou apenas «favores». Hoje no texto: «conferindo, enfim, alguns benefícios aos que tiverem dado mais claro exemplo das suas virtudes».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«benefícios», como está",
+     "nota": "Guarda a palavra do latim e deixa o leitor ler o sentido técnico, que o contexto (seminários, bispos que dão cargos) sugere.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«benefícios eclesiásticos»",
+     "nota": "Explicita o sentido técnico provável, mas acrescenta ao texto uma palavra que o Papa não escreveu."
+    },
+    {
+     "id": "c",
+     "texto": "«prêmios» ou «favores»",
+     "nota": "Lê a palavra em sentido comum; perde a referência ao direito beneficial."
+    }
+   ]
+  },
+  {
+   "id": "principes-religiosos",
+   "titulo": "§ 9 (impresso), *religiosorum Principum auxilium*: «Príncipes religiosos» ou «governantes piedosos»?",
+   "ref": "§ 9",
+   "contexto": "O Papa promete aos bispos, além do auxílio de Deus e da Santa Sé, o dos *religiosi Principes*. A expressão pode designar os soberanos piedosos (católicos) em geral, que ajudam os bispos com o seu poder, e não uma ordem religiosa. Hoje no texto: «o auxílio dos Príncipes religiosos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Príncipes religiosos», como está",
+     "nota": "Segue o latim e a tabela das convenções («príncipes», quando o texto fala de soberanos); «religioso» aqui é «piedoso», e o contexto afasta a ideia de ordem religiosa.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«governantes piedosos»",
+     "nota": "Mais claro hoje, mas troca «príncipes» por «governantes», que as convenções reservam a outro uso."
+    },
+    {
+     "id": "c",
+     "texto": "«Príncipes católicos»",
+     "nota": "Dá o sentido provável, mas o latim não diz «católicos»."
+    }
+   ]
+  }
+ ]
+}

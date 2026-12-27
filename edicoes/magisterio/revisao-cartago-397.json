@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-cartago-397",
+ "rotulo": "Concílio de Cartago III (397)",
+ "url": "/biblioteca/igreja-catolica/cartago-397/",
+ "escolhas": [
+  {
+   "id": "cap-xliv-usurpar",
+   "titulo": "Cap. XLIV (Epigônio contra Juliano): como entender «quem dicit, quasi proprium civem sui loci Uzaritani, me inconsulto, usurpare»?",
+   "ref": "Cap. XLIV: «Juliano o arrebatou; e diz usurpá-lo, como a seu próprio concidadão do seu lugar de Uzara, sem me consultar»",
+   "contexto": "O trecho é difícil e Mansi o anota: na margem, «for. ausus eum quasi» (talvez «ousou usurpá-lo como…»), e há variantes do nome do lugar (Uffaritani, Nazaritani). O sentido de fundo é claro: Juliano tomou e ordenou diácono um clérigo de Epigônio. A dúvida é de quem é a alegação: se Juliano alega que o rapaz é seu concidadão (e por isso não o toma de ninguém), ou se é Epigônio quem diz que Juliano o usurpa sob esse pretexto. Hoje no texto: «e diz usurpá-lo, como a seu próprio concidadão do seu lugar de Uzara».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "o texto impresso: «e diz usurpá-lo, como a seu próprio concidadão…», com a leitura difícil dita nas notas",
+     "nota": "Fiel à letra de Mansi, que não emenda; deixa a dificuldade à vista.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "a variante da margem: «ousou, sem me consultar, usurpá-lo como se fosse concidadão do seu lugar de Uzara»",
+     "nota": "Dá frase corrente e a acusação de Epigônio contra Juliano; mas segue uma conjetura («for.») de Mansi contra o texto que ele imprime."
+    }
+   ]
+  },
+  {
+   "id": "cap-xlv-bonitas",
+   "titulo": "Cap. XLV (Epigônio a Aurélio): como entender «Bonitas sequestrat possibilitatem. Minus enim praesumis»?",
+   "ref": "Cap. XLV: «A bondade põe de lado a possibilidade. Pois pretendes menos, irmão»",
+   "contexto": "Epigônio responde a Numídio, que dissera que a sé de Cartago sempre pôde ordenar bispo de onde quisesse. A frase é obscura no latim. Lida como está, Epigônio diz que a bondade de Aurélio (que consulta antes) abre mão do que podia fazer, e que ele, por isso, pretende menos do que lhe cabe. Outra leitura toma «sequestrat» como «separa, distingue»: a bondade se distingue do poder de fato, e «praesumis» seria «tomas para ti» (pressupões menos do que podes). Hoje no texto: a primeira leitura, literal.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "literal: «A bondade põe de lado a possibilidade. Pois pretendes menos, irmão»",
+     "nota": "Deixa a obscuridade do latim à vista, sem decidir quem renuncia a quê.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "explicada: «A bondade deixa de lado o que se poderia fazer; pois reivindicas menos do que podes, irmão»",
+     "nota": "Mais clara e coerente com o que segue («basta que se dê satisfação a cada bispo na primeira convocação»), mas escolhe um sentido que o latim não diz com certeza."
+    }
+   ]
+  }
+ ]
+}

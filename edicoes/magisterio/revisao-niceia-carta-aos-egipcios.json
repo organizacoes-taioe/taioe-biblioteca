@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-niceia-carta-aos-egipcios",
+ "rotulo": "Carta sinodal do Concílio de Niceia aos egípcios (325)",
+ "url": "/biblioteca/igreja-catolica/niceia-carta-aos-egipcios/",
+ "escolhas": [
+  {
+   "id": "chirizein",
+   "titulo": "A Melécio é vedado «conduzir os negócios»: administrar os assuntos da Igreja, ou apenas manejar o que é sagrado?",
+   "ref": "«não tenha poder algum, nem de ordenar, nem de conduzir os negócios, nem de impor as mãos»",
+   "contexto": "O grego diz «μήτε χειροτονεῖν, μήτε χειρίζειν, μήτε χειροθετεῖν». Os dois extremos são claros (ordenar, impor as mãos); o do meio, «χειρίζειν», é o termo mais difícil: pode ser tratar dos assuntos, administrar, ou exercer funções com as mãos, e a versão latina de Mansi o dá como «administrandi». Hoje no texto: «conduzir os negócios», isto é, administrar.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«conduzir os negócios» (administrar), como está",
+     "nota": "Segue a versão latina de Mansi («imponendi vel administrandi») e o uso comum de χειρίζειν.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«exercer funções» (sacerdotais), em sentido geral",
+     "nota": "Lê o verbo como mais uma ação com as mãos; é menos apoiado no uso do verbo."
+    }
+   ]
+  },
+  {
+   "id": "mistico",
+   "titulo": "Os ordenados por Melécio: «confirmados por uma ordenação mais misteriosa» ou «mais sagrada»?",
+   "ref": "«os que foram por ele estabelecidos, confirmados por uma ordenação mais misteriosa, sejam admitidos à comunhão»",
+   "contexto": "O grego diz «μυστικωτέρᾳ χειροτονίᾳ βεβαιωθέντας». A expressão é a chave do trato com os clérigos de Melécio: a questão é se o Concílio os reordena ou apenas os confirma por um rito mais solene, e a tradição discute o ponto. Hoje no texto: «ordenação mais misteriosa», que guarda a palavra «mistério» (as CONVENCOES traduzem o latim *sacramentum* por «mistério») sem decidir se se trata de reordenação.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ordenação mais misteriosa», como está",
+     "nota": "A letra do grego, sem tomar partido na discussão.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ordenação mais sagrada»",
+     "nota": "Mais corrente em português, mas apaga a raiz de «mistério»."
+    }
+   ]
+  }
+ ]
+}

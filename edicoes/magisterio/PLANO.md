@@ -1186,6 +1186,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-corneli
 | Carta a Fábio de Antioquia | São Cornélio | 251 | grego | 1043 | publicada |
 | Cartas do exílio | Libério | 357 | latim | 1079 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L61)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-niceia-carta-aos-egipcios`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L61/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta sinodal aos egípcios | Concílio de Niceia | 325 | grego | 935 | publicada |
+| Concílio de Sárdica | Concílio de Sárdica | 343 | latim | 3791 | publicada |
+| Carta sinodal aos bispos do Ocidente | Sínodo de Constantinopla | 382 | grego | 1373 | publicada |
+| Sínodo de Arles | Sínodo de Arles | 314 | latim | 1377 | publicada |
+| Concílio de Cartago III | Concílio de Cartago | 397 | latim | 4204 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-arles-314",
+ "rotulo": "Sínodo de Arles (314)",
+ "url": "/biblioteca/igreja-catolica/arles-314/",
+ "escolhas": [
+  {
+   "id": "canon-13-obsit",
+   "titulo": "Cânon XIII: a ordenação feita por quem entregou as Escrituras fica válida para os ordenados, ou só não prejudica quem ordenou?",
+   "ref": "Cân. XIII: «se os mesmos forem surpreendidos tendo ordenado alguns, e quanto aos que ordenaram a razão se mantém, não cause dano aos ordenados a ordenação»",
+   "contexto": "O latim é «Nam si iidem aliquos ordinasse fuerint deprehensi, et de his quos ordinaverint ratio subsistit, non illis obsit ordinatio». O pronome «illis» pode ser os ordenados (a ordenação recebida não lhes faz mal: é válida) ou os próprios traditores (a ordenação que fizeram não lhes pesa na sentença). A discussão contra os donatistas pede o primeiro sentido: a validade da ordenação não depende do ministro. Hoje no texto: «não cause dano aos ordenados a ordenação».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«não cause dano aos ordenados a ordenação», como está",
+     "nota": "Lê «illis» como os ordenados e dá o sentido do argumento antidonatista.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«não lhes prejudique a ordenação», sem dizer a quem se refere",
+     "nota": "Fica fiel à ambiguidade do latim, mas o leitor não vê o ponto do cânon."
+    }
+   ]
+  },
+  {
+   "id": "canon-15-offerre",
+   "titulo": "Cânones XV e XIX: «oferecer» é oferecer o sacrifício eucarístico, ou apenas fazer a oblação?",
+   "ref": "Cân. XV: «Quanto aos diáconos que sabemos oferecer em muitos lugares, aprouve que de modo algum isso deva fazer-se»",
+   "contexto": "O latim diz só «offerre» (cân. XV e XIX: «ut offerant»). No uso da Igreja antiga, «offerre» é presidir à oblação eucarística, tarefa do bispo e do presbítero; por isso se proíbe aos diáconos e se concede ao bispo forasteiro. A palavra pode, porém, designar também apresentar as oferendas dos fiéis. Hoje no texto: «oferecer», sem objeto.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«oferecer», sem objeto, como está",
+     "nota": "Guarda a palavra do latim sem decidir; as notas dizem que é o sacrifício.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«oferecer o sacrifício»",
+     "nota": "Diz o que a tradição entende, mas acrescenta um objeto que o texto não traz."
+    }
+   ]
+  }
+ ]
+}

@@ -1095,6 +1095,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-peniten
 | Resposta da Comissão Bíblica de 1910 (os Salmos) | Pontifícia Comissão Bíblica | 1910 | latim | ~0,6 mil | pronto (AAS 2) |
 | Instrução da Propaganda Fide sobre o lucro do mútuo (resoluções de 1780 a 1872) | Propaganda Fide | 1873 | latim e italiano | ~5,7 mil | pronto (Collectanea S. C. de Propaganda Fide, II) |
 
+## Pedidos de 2026-12-26 (contínuo, L53)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-clemente-viii-confissao-ausente-1602`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L53/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Decreto sobre a confissão e a absolvição de ausente | Santo Ofício (Clemente VIII) | 1602 | latim | ~0,2 mil | pronto (Bullarium Romanum, Turim, X) |
+| Decreto sobre a opinião mais provável | Santo Ofício (Inocêncio XI) | 1680 | latim | ~0,2 mil | pronto (Lehmkuhl, Probabilismus vindicatus) |
+| Decreto sobre o uso da ciência adquirida em confissão | Santo Ofício (Inocêncio XI) | 1682 | latim | ~0,2 mil | pronto (Du Plessis d'Argentré, Collectio judiciorum, III) |
+| *Regis pacifici* (a Imaculada Conceição), com os decretos de 1617 e 1622 | Paulo V; Gregório XV | 1616-1622 | latim | ~3,1 mil | pronto (Bullarium Romanum, Turim, XII) |
+| *Cum inter nonnullos* (a pobreza de Cristo) | João XXII | 1323 | latim | ~0,3 mil | pronto (Friedberg, Corpus Iuris Canonici, II) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-inocencio-xi-probabiliorismo-1680",
+ "rotulo": "Decreto do Santo Ofício de 1680 sobre a opinião mais provável (Inocêncio XI, Tirso González)",
+ "url": "/biblioteca/igreja-catolica/inocencio-xi-probabiliorismo-1680/",
+ "escolhas": [
+  {
+   "id": "concurso",
+   "titulo": "«Concursus»: «concurso» ou «conflito» de opiniões?",
+   "ref": "«…no concurso de uma opinião menos provável com outra mais provável, assim conhecida e julgada…»",
+   "contexto": "É o termo-chave da controvérsia: *concursus* é o encontro das duas opiniões diante do mesmo caso. Hoje no texto: «concurso», como o *Magistério temático*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«concurso», como está",
+     "nota": "Termo técnico da moral e o do temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«conflito»",
+     "nota": "Mais claro ao leitor de hoje, mas põe no texto uma ideia de oposição que o latim não diz."
+    }
+   ]
+  },
+  {
+   "id": "scribat-ou-notum-faciat",
+   "titulo": "Ordem ao Geral: «escreva» (*scribat*) ou «dê a conhecer» (*notum faciat*) às Universidades?",
+   "ref": "«…mas também escreva a todas as Universidades da Companhia que é intenção de Sua Santidade…»",
+   "contexto": "O texto «autêntico» de Lehmkuhl e o Denzinger dizem *scribat omnibus Universitatibus*; o pedido de Tirso González a Clemente XI, em 1702, cita a ordem com *notum faciat omnibus Universitatibus* (Lehmkuhl o lembra em nota). A diferença é leve (escrever ou dar a conhecer), mas é o texto que o Santo Ofício declarou o único verdadeiro. Hoje no texto: «escreva».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«escreva» (*scribat*), como está",
+     "nota": "É a lição do texto declarado autêntico e do Denzinger.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«dê a conhecer» (*notum faciat*)",
+     "nota": "Segue a citação de Tirso González em 1702, que não é a do exemplar do Santo Ofício."
+    }
+   ]
+  }
+ ]
+}

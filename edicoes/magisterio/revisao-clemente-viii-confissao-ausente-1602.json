@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-clemente-viii-confissao-ausente-1602",
+ "rotulo": "Decreto do Santo Ofício sobre a confissão e a absolvição de ausente (Clemente VIII, 1602)",
+ "url": "/biblioteca/igreja-catolica/clemente-viii-confissao-ausente-1602/",
+ "escolhas": [
+  {
+   "id": "ad-minus",
+   "titulo": "«Ad minus»: a censura é «pelo menos» falsa, temerária e escandalosa?",
+   "ref": "«…condenou-a e proibiu-a, pelo menos como falsa, temerária e escandalosa.»",
+   "contexto": "*Ad minus* deixa aberta a possibilidade de uma censura mais grave, sem dizê-la: o decreto qualifica a proposição com um mínimo. Hoje no texto: «pelo menos como falsa, temerária e escandalosa».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«pelo menos como falsa, temerária e escandalosa», como está",
+     "nota": "Guarda o valor de mínimo do latim e a forma do temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«como falsa, temerária e escandalosa, no mínimo»",
+     "nota": "Mesmo sentido, com a ressalva no fim, mas fora da ordem corrente da frase."
+    }
+   ]
+  },
+  {
+   "id": "congressibus",
+   "titulo": "«Congressibus»: «reuniões» ou outra palavra?",
+   "ref": "«…em lições públicas ou particulares, em pregações e em reuniões…»",
+   "contexto": "*Congressus* nomeia os encontros em que se discute ou se ensina fora da cátedra e do púlpito (conferências, colóquios, assembleias). O alcance da proibição depende do termo. Hoje no texto: «reuniões».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«reuniões», como está",
+     "nota": "Termo amplo, que cobre conferências e assembleias sem as nomear.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«conferências»",
+     "nota": "Mais precisa para o uso escolar, mas restringe o alcance."
+    }
+   ]
+  }
+ ]
+}

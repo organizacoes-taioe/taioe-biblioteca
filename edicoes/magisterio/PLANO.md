@@ -1107,6 +1107,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-clement
 | *Regis pacifici* (a Imaculada Conceição), com os decretos de 1617 e 1622 | Paulo V; Gregório XV | 1616-1622 | latim | ~3,1 mil | pronto (Bullarium Romanum, Turim, XII) |
 | *Cum inter nonnullos* (a pobreza de Cristo) | João XXII | 1323 | latim | ~0,3 mil | pronto (Friedberg, Corpus Iuris Canonici, II) |
 
+## Pedidos de 2026-12-26 (contínuo, L54)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-nequaquam-sine-dolore`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L54/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Nequaquam sine dolore* (aos armênios, em trechos) | João XXII | 1321 | latim | ~0,8 mil | pronto (Raynaldi, Annales, ed. Mansi, XXIV) |
+| *Ad conditorem canonum* (a posse dos bens dos Frades Menores) | João XXII | 1322 | latim | ~3,0 mil | pronto (Friedberg, Corpus Iuris Canonici, II) |
+| *Consultationi tuae* e *Presbyter et diaconus* (as ordens sagradas) | Gregório IX | 1231-1232 | latim | ~0,1 mil | pronto (Friedberg, II) |
+| *Si conditiones* (condições contra a substância do matrimônio) | Gregório IX | 1227-1234 | latim | ~0,1 mil | pronto (Friedberg, II) |
+| *Apostolicae Sedis primatus* (o primado e a união com os gregos) | Inocêncio III | 1199 | latim | ~2,6 mil | pronto (PL 214) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

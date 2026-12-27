@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-consultationi-tuae",
+ "rotulo": "Consultationi tuae e Presbyter et diaconus (Gregório IX, 1231-1232)",
+ "url": "/biblioteca/igreja-catolica/consultationi-tuae/",
+ "escolhas": [
+  {
+   "id": "omissum",
+   "titulo": "*Presbyter et diaconus*: «Quod si omissum fuerit, non est… iterandum»: o que não se repete é a ordenação ou só a imposição?",
+   "ref": "2.ª decretal",
+   "contexto": "«Quod si omissum fuerit, non est aliquatenus iterandum, sed statuto tempore ad huiusmodi ordines conferendos caute supplendum quod per errorem exstitit praetermissum». *Quod* é neutro: pode retomar a «manus impositio» ou o ato todo da ordenação. Hoje no texto: «Se ela tiver sido omitida, não se deve de modo algum repetir a ordenação, mas… suprir com cautela o que por erro se deixou de fazer».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«não se deve… repetir a ordenação, mas suprir… o que se deixou de fazer»",
+     "nota": "A leitura usual dos canonistas: a ordenação vale e não se refaz; só se supre o gesto omitido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«não se deve… repetir [o gesto], mas supri-lo»",
+     "nota": "Fica mais perto do neutro *quod*, sem dizer «ordenação»; mas deixa o objeto do verbo menos claro."
+    }
+   ]
+  }
+ ]
+}

@@ -1934,6 +1934,26 @@ DOCS = {
         'João XXII', '12 de novembro de 1323', 1323, 'latim', 'la',
         'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Extravagantes Ioannis XXII, tít. XIV, cap. 4, col. 1229-1230',
         None, 'https://archive.org/details/BD1141952'),
+    'nequaquam-sine-dolore': ('Nequaquam sine Dolore', 'Aos Armênios: a doutrina da Igreja Romana, em trechos',
+        'Carta', 'João XXII', '22 de novembro de 1321', 1321, 'latim', 'la',
+        'Raynaldi, Annales ecclesiastici, ano 1321, n. 11-12 (ed. Mansi, t. XXIV, Lucca, 1750, p. 155-156), trechos',
+        None, 'https://archive.org/details/bub_gb_Zb-jkahPiJAC'),
+    'ad-conditorem-canonum': ('Ad Conditorem Canonum', 'Sobre a posse dos bens dos Frades Menores',
+        'Constituição apostólica', 'João XXII', '8 de dezembro de 1322', 1322, 'latim', 'la',
+        'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Extravagantes Ioannis XXII, tít. 14, cap. 3, col. 1225-1230',
+        None, 'https://archive.org/details/BD1141952'),
+    'consultationi-tuae': ('Consultationi Tuae e Presbyter et Diaconus', 'Sobre as ordens recebidas fora do tempo e a imposição das mãos',
+        'Decretais', 'Gregório IX', '12 de novembro de 1231 e 9 de dezembro de 1232', 1231, 'latim', 'la',
+        'Liber Extra I,11,16 e I,16,3, em Friedberg, Corpus iuris canonici, t. II (Leipzig, 1879), col. 124 e 135-136', None,
+        'https://archive.org/details/BD1141952'),
+    'si-condiciones': ('Si Conditiones', 'Sobre as condições contrárias à substância do matrimônio',
+        'Decretal', 'Gregório IX', 'entre 1227 e 1234', 1234, 'latim', 'la',
+        'Liber Extra IV,5,7, em Friedberg, Corpus iuris canonici, t. II (Leipzig, 1879), col. 684', None,
+        'https://archive.org/details/BD1141952'),
+    'apostolicae-sedis-primatus': ('Apostolicae Sedis Primatus', 'Sobre o primado da Sé Apostólica e a união com os gregos',
+        'Carta', 'Inocêncio III', '12 de novembro de 1199', 1199, 'latim', 'la',
+        'Migne, Patrologia Latina 214, col. 758-765 (Regestorum lib. II, ep. 209)', None,
+        'https://archive.org/details/patrologiaecur214mign'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -2069,6 +2089,8 @@ DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolo
     'respostas-mutuo-1830-1873': 'Propaganda Fide, 1873 (resoluções de 1780 a 1872)',
     'regis-pacifici': 'Paulo V, 1616 e 1617; Gregório XV, 1622',
     'cum-inter-nonnullos': 'João XXII, 1323',
+    'consultationi-tuae': 'Gregório IX, 1231 e 1232',
+    'si-condiciones': 'Gregório IX, 1227-1234',
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego', 'fr': 'francês'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -4797,6 +4819,43 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
           'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'},
          {'nome': 'Bullarium Franciscanum, t. V, ed. Eubel (Roma, 1898), n. 518, p. 256-257',
           'url': 'https://archive.org/details/bwb_W9-CWU-973_5', 'nota': 'a edição usada na conferência, que segue o registro do Arquivo Vaticano'}]),
+    'nequaquam-sine-dolore': (
+        'A carta não se conservou inteira numa edição acessível: o texto de base é o latim que Odorico Raynaldi transcreve em '
+        'seus _Annales ecclesiastici_ (ano 1321, n. 11-12), na edição de Mansi (t. XXIV, Lucca, 1750, p. 155-156), lido nas '
+        'imagens do volume. Raynaldi dá o endereço e dois trechos, ligados por resumos seus, que ficaram de fora. ',
+        [{'nome': 'O. Raynaldi, Annales ecclesiastici ab anno 1198, ed. Mansi, t. XXIV (Lucca, 1750), ano 1321, n. 11-12, '
+                  'p. 155-156',
+          'url': 'https://archive.org/details/bub_gb_Zb-jkahPiJAC', 'nota': 'o texto de base, em fac-símile'}]),
+    'ad-conditorem-canonum': (
+        'O texto de base é o latim do _Corpus iuris canonici_ na edição de Emil Friedberg (parte II, Leipzig, 1881, '
+        '_Extravagantes Ioannis XXII_, tít. 14, cap. 3, col. 1225-1230), transcrito das imagens do volume (o site da Santa '
+        'Sé não tem o texto). ',
+        [{'nome': 'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881; reimpressão de Graz, 1955), '
+                  'Extravagantes Ioannis XXII, tít. 14, cap. 3, col. 1225-1230',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'}]),
+    'consultationi-tuae': (
+        'O texto de base é o latim da edição crítica de Emil Friedberg, _Corpus iuris canonici_ (2.ª ed., Leipzig, 1879), '
+        't. II, _Decretalium collectiones_: as _Decretales_ de Gregório IX (o _Liber Extra_, 1234), livro I, título XI, '
+        'capítulo 16 (col. 124), e título XVI, capítulo 3 (col. 135-136), transcrito das imagens da reimpressão fotográfica de '
+        'Graz (1955); o site da Santa Sé não tem o texto. ',
+        [{'nome': 'E. Friedberg, Corpus iuris canonici, t. II (Leipzig, 1879), col. 124 e 135-136',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile (reimpressão de 1955)'}]),
+    'si-condiciones': (
+        'O texto de base é o latim da edição crítica de Emil Friedberg, _Corpus iuris canonici_ (2.ª ed., Leipzig, 1879), '
+        't. II, _Decretalium collectiones_: as _Decretales_ de Gregório IX (o _Liber Extra_, 1234), livro IV, título V, '
+        'capítulo 7 (col. 684), transcrito da imagem da reimpressão fotográfica de Graz (1955); o site da Santa Sé não '
+        'tem o texto. ',
+        [{'nome': 'E. Friedberg, Corpus iuris canonici, t. II (Leipzig, 1879), col. 684',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile (reimpressão de 1955)'}]),
+    'apostolicae-sedis-primatus': (
+        'O texto de base é o latim da _Patrologia Latina_ de Migne (t. 214, Paris, 1855: _Regestorum_ do livro II de '
+        'Inocêncio III, carta 209, col. 758-765), transcrito das imagens do volume (o site da Santa Sé não tem o '
+        'texto) e conferido com outro exemplar da mesma edição. ',
+        [{'nome': 'Patrologia Latina, t. 214 (Paris, 1855), col. 758-765', 'url': 'https://archive.org/details/patrologiaecur214mign',
+          'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Patrologia Latina, t. 214 (outro exemplar)',
+          'url': 'https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1855_214',
+          'nota': 'a edição usada na conferência'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -5566,6 +5625,18 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                       '(CCLXXXI, CCXCIV, LIX) são os das três peças na edição.',
     'cum-inter-nonnullos': 'A constituição não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca à '
                            'margem. Nas edições o texto corre seguido: os parágrafos são nossos.',
+    'nequaquam-sine-dolore': 'O texto não tem numeração, e o site do Vaticano não o tem; por isso não há marca à margem. Os '
+                              'parágrafos são os trechos que Raynaldi transcreve, divididos por nós.',
+    'ad-conditorem-canonum': 'A constituição não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca à '
+                              'margem. Nas edições o texto corre num parágrafo só: os parágrafos são nossos.',
+    'consultationi-tuae': 'As duas decretais não são numeradas, e o site do Vaticano não tem o texto; por isso não há marca à '
+                           'margem. O resumo que Friedberg imprime sob cada capítulo e o aparato crítico são do editor e '
+                           'ficaram de fora; os colchetes são dele.',
+    'si-condiciones': 'O texto é de um só parágrafo, sem numeração, e o site do Vaticano não o tem; por isso não há marca à '
+                       'margem. O resumo de Friedberg sob o capítulo e o aparato são do editor e ficaram de fora.',
+    'apostolicae-sedis-primatus': 'A carta não é numerada, e o site do Vaticano não tem o texto; por isso não há marca à '
+                                   'margem. As chamadas e notas de Migne (95 a 99) e a rubrica «Respondet superiori '
+                                   'epistolae» são do editor e ficaram de fora.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -8297,6 +8368,36 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                            'diante, a afirmação pertinaz de que Cristo e os Apóstolos nada tiveram, em particular ou em '
                            'comum, por contradizer a Escritura; e a de que não tiveram o direito de usar o que a Escritura '
                            'diz que tiveram, nem o de vendê-lo, doá-lo ou adquirir outras coisas com ele.',
+    'nequaquam-sine-dolore': 'Carta de João XXII, de 22 de novembro de 1321, aos bispos, ao clero e ao povo dos Armênios que '
+                              'viviam no império dos Tártaros: o Papa lamenta a separação da Igreja armênia do Oriente e '
+                              'expõe a doutrina da Igreja Romana sobre o batismo, que não se repete, o purgatório e os '
+                              'sufrágios, o destino das almas e das crianças que morrem sem batismo, os sete sacramentos e '
+                              'a celebração das festas segundo o rito romano. Só o endereço e dois trechos da carta '
+                              'chegaram a nós, no texto de Raynaldi.',
+    'ad-conditorem-canonum': 'Constituição de João XXII, dada em Avinhão a 8 de dezembro de 1322: o Papa revoga a '
+                              'disposição de Nicolau IV (_Exiit qui seminat_), pela qual a Igreja Romana retinha o '
+                              'domínio dos bens oferecidos aos Frades Menores e lhes deixava o simples uso de fato. '
+                              'Argumenta que tal reserva não ajuda a perfeição dos frades, que o uso de fato separado do '
+                              'domínio e do direito de usar não existe, sobretudo nas coisas que se consomem com o uso, e '
+                              'que ela custa à Igreja litígios e descrédito. Estabelece que a Igreja Romana não adquirirá '
+                              'domínio algum dos bens futuros da Ordem, salvo igrejas, oratórios e o que serve ao culto, e '
+                              'proíbe que se nomeiem procuradores em seu nome.',
+    'consultationi-tuae': 'Duas decretais de Gregório IX, recolhidas no _Liber Extra_ (1234): _Consultationi tuae_, ao '
+                           'arcebispo de Bari, de 12 de novembro de 1231 (X 1,11,16; DH 825), sobre o caráter recebido '
+                           'por quem foi ordenado fora dos tempos estabelecidos; e _Presbyter et diaconus_, ao arcebispo '
+                           'de Lund, de 9 de dezembro de 1232 (X 1,16,3; DH 826), sobre a imposição das mãos na ordenação '
+                           'do presbítero e do diácono e o modo de suprir a sua omissão.',
+    'si-condiciones': 'Decretal de Gregório IX, sem destinatário nem data (entre 1227 e 1234), recolhida no _Liber Extra_ '
+                       '(X 4,5,7; DH 827): as condições postas ao consentimento matrimonial que são contrárias à '
+                       'substância do matrimônio, como excluir os filhos, a duração ou a fidelidade, tornam o contrato '
+                       'sem efeito; as outras condições torpes ou impossíveis têm-se por não postas.',
+    'apostolicae-sedis-primatus': 'Carta de Inocêncio III ao patriarca de Constantinopla, João Camatero, de 12 de novembro de '
+                                   '1199, conhecida pelas palavras iniciais. O Papa responde a duas cartas do patriarca e '
+                                   'do imperador Aleixo III, sobre a união das Igrejas: expõe, pela Escritura, o primado '
+                                   'de Pedro e dos seus sucessores, explica em que sentido a Igreja Romana é «universal» '
+                                   'e «mãe de todas as Igrejas», e convida o patriarca ao concílio geral que pretende '
+                                   'convocar, para prestar à Sé Apostólica a obediência devida. Os trechos de maior '
+                                   'peso doutrinal estão em DH 774-775.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -8304,7 +8405,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte', 'saepe-venerabiles-fratres', 'beneficia-dei', 'levate', 'maximae-quidem', 'nullis-certe-verbis', 'exortae-in-ista', 'qui-nuper', 'cum-sancta-mater-ecclesia', 'optime-noscitis-1855', 'probe-noscitis-venerabiles', 'ex-aliis-nostris', 'inter-ea', 'quas-vestro', 'quo-graviora-1833', 'cum-primum-1832', 'le-armi-valorose', 'quel-dio', 'charitate-christi', 'ad-plurimas', 'quod-hoc-ineunte', 'il-trionfo', 'in-gravissimis', 'charitas', 'salutis-nostrae', 'cum-summi-apostolatus', 'quam-graviter', 'quanta-auxilii', 'ubi-primum-accepimus', 'quanto-in-dolore', 'inscrutabili-divinae-sapientiae', 'decet-quam-maxime', 'accedamus-cum-fiducia', 'summa-quae', 'christianae-reipublicae', 'appetente-sacro', 'cum-primum-1759', 'pastoralis-officii-1759', 'venimus-in-altitudinem', 'quod-provinciale', 'cum-religiosi-aeque', 'a-quo-primum', 'magno-cum-animi', 'elapso-proxime-anno', 'quam-grave', 'ex-omnibus-christiani', 'ex-quo-primum', 'allatae-sunt', 'peregrinantes', 'prodiit-jamdudum', 'celebrationem-magni', 'inter-praeteritos', 'gravissimo-animi', 'apostolica-constitutio', 'annus-qui-hunc', 'magnae-nobis', 'inter-caetera', 'accepimus-praestantium', 'gravissimum-supremi', 'libentissime-quidem', 'cum-semper-oblatas', 'inter-omnigenas', 'nimiam-licentiam', 'quemadmodum-preces', 'cum-illud-semper', 'certiores-effecti', 'etsi-minime', 'satis-vobis-compertum', 'quamvis-paternae', 'ubi-primum-1740', 'quanta-cura-1741', 'pro-eximia-tua', 'etsi-longissimo-terrarum', 'vineam-quam-plantavit', 'comissao-biblica-1913-1914', 'comissao-biblica-1915', 'ne-temere', 'alexandre-viii-pecado-filosofico-1690', 'alexandre-vii-atricao-1667', 'comissao-biblica-1910', 'clemente-viii-confissao-ausente-1602', 'inocencio-xi-probabiliorismo-1680', 'inocencio-xi-ciencia-confessionario-1682', 'regis-pacifici', 'cum-inter-nonnullos'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte', 'saepe-venerabiles-fratres', 'beneficia-dei', 'levate', 'maximae-quidem', 'nullis-certe-verbis', 'exortae-in-ista', 'qui-nuper', 'cum-sancta-mater-ecclesia', 'optime-noscitis-1855', 'probe-noscitis-venerabiles', 'ex-aliis-nostris', 'inter-ea', 'quas-vestro', 'quo-graviora-1833', 'cum-primum-1832', 'le-armi-valorose', 'quel-dio', 'charitate-christi', 'ad-plurimas', 'quod-hoc-ineunte', 'il-trionfo', 'in-gravissimis', 'charitas', 'salutis-nostrae', 'cum-summi-apostolatus', 'quam-graviter', 'quanta-auxilii', 'ubi-primum-accepimus', 'quanto-in-dolore', 'inscrutabili-divinae-sapientiae', 'decet-quam-maxime', 'accedamus-cum-fiducia', 'summa-quae', 'christianae-reipublicae', 'appetente-sacro', 'cum-primum-1759', 'pastoralis-officii-1759', 'venimus-in-altitudinem', 'quod-provinciale', 'cum-religiosi-aeque', 'a-quo-primum', 'magno-cum-animi', 'elapso-proxime-anno', 'quam-grave', 'ex-omnibus-christiani', 'ex-quo-primum', 'allatae-sunt', 'peregrinantes', 'prodiit-jamdudum', 'celebrationem-magni', 'inter-praeteritos', 'gravissimo-animi', 'apostolica-constitutio', 'annus-qui-hunc', 'magnae-nobis', 'inter-caetera', 'accepimus-praestantium', 'gravissimum-supremi', 'libentissime-quidem', 'cum-semper-oblatas', 'inter-omnigenas', 'nimiam-licentiam', 'quemadmodum-preces', 'cum-illud-semper', 'certiores-effecti', 'etsi-minime', 'satis-vobis-compertum', 'quamvis-paternae', 'ubi-primum-1740', 'quanta-cura-1741', 'pro-eximia-tua', 'etsi-longissimo-terrarum', 'vineam-quam-plantavit', 'comissao-biblica-1913-1914', 'comissao-biblica-1915', 'ne-temere', 'alexandre-viii-pecado-filosofico-1690', 'alexandre-vii-atricao-1667', 'comissao-biblica-1910', 'clemente-viii-confissao-ausente-1602', 'inocencio-xi-probabiliorismo-1680', 'inocencio-xi-ciencia-confessionario-1682', 'regis-pacifici', 'cum-inter-nonnullos', 'nequaquam-sine-dolore', 'ad-conditorem-canonum', 'consultationi-tuae', 'si-condiciones', 'apostolicae-sedis-primatus'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -10094,6 +10195,21 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'cum-inter-nonnullos': 'Não houve correção de sentido no texto de Friedberg. Ficam as cinco lições que ele preferiu às do '
                            'registro original (as que o aparato dele traz); a data, que ele imprime «ano VII» e o registro '
                            'dá «VIII» (o certo para novembro de 1323), segue o impresso.',
+    'nequaquam-sine-dolore': 'Nenhuma correção que mude o sentido. O «&» do impresso virou «et», os ditongos «æ» e «œ» viraram '
+                              '«ae» e «oe», e o «s» longo foi normalizado; «obstiterit» (leitura digital) é «obsistat» no '
+                              'impresso. Os nomes de sedes e de bispos ficaram como Raynaldi os imprime.',
+    'ad-conditorem-canonum': 'Nenhuma correção que mude o sentido: a leitura digital do volume tinha erros de '
+                              'reconhecimento (por exemplo «Eotius» por _potius_, «onorum» por _bonorum_, «sea» por _sed_), '
+                              'corrigidos pelas imagens; nenhum está no impresso. Uma vírgula foi posta onde o impresso '
+                              'a omite («quod non est, nequaquam haberi potest»).',
+    'consultationi-tuae': 'Uma correção: a inscrição da segunda decretal traz «Londonensi» no texto de Friedberg, e o '
+                           'próprio editor, no aparato, diz que se deve ler «Lundensi» (arcebispo de Lund), como têm '
+                           'os manuscritos; lemos assim.',
+    'si-condiciones': 'Nenhuma correção no texto de Friedberg; só as aspas alemãs viraram as do português.',
+    'apostolicae-sedis-primatus': 'Seis correções, todas de erro evidente do impresso: «ego» onde Migne tem «ege», «Joan. '
+                                   'XIV, 12» onde tem «Joan. x, 12», «ministrator» onde tem «ministratar», «Quaesivisti» '
+                                   'onde tem «Quaesivit» (como o outro exemplar), «Licet» onde tem «Dicet», e um '
+                                   'parêntese fechado que faltava. Nenhuma outra emenda.',
 }
 
 
@@ -10546,6 +10662,11 @@ FACSIMILE = {
     'inocencio-xi-ciencia-confessionario-1682': 'https://archive.org/details/bub_gb_Q_jPckYjUnUC',
     'regis-pacifici': 'https://archive.org/details/bub_gb_6kMy73sNOlcC',
     'cum-inter-nonnullos': 'https://archive.org/details/BD1141952',
+    'nequaquam-sine-dolore': 'https://archive.org/details/bub_gb_Zb-jkahPiJAC',
+    'ad-conditorem-canonum': 'https://archive.org/details/BD1141952',
+    'consultationi-tuae': 'https://archive.org/details/BD1141952',
+    'si-condiciones': 'https://archive.org/details/BD1141952',
+    'apostolicae-sedis-primatus': 'https://archive.org/details/patrologiaecur214mign',
 }
 
 

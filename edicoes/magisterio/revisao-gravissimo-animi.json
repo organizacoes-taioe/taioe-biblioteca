@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-gravissimo-animi",
+ "rotulo": "Gravissimo animi (Bento XIV, 1749)",
+ "url": "/biblioteca/igreja-catolica/gravissimo-animi/",
+ "escolhas": [
+  {
+   "id": "diretiva",
+   "titulo": "§ 3 e § 5, *directiva interdicti auctoritas*: «autoridade diretiva da proibição» ou «do interdito»?",
+   "ref": "§ 3: «omnes demum subesse directivae interdicti auctoritati»; § 5: «hosce omnes directivae Episcoporum auctoritati… subjacere»",
+   "contexto": "O Papa distingue a autoridade *diretiva* dos bispos (a de mandar e proibir) da *coativa* (a de punir): os prelados do domínio pontifício estão sujeitos à primeira, mas, por não estarem sob a jurisdição ordinária dos bispos, não à segunda (§ 5). *Interdictum* aqui é a proibição de entrar nos mosteiros, e não a pena canônica do interdito. Hoje no texto, § 3: «estão sujeitos à autoridade diretiva da proibição»; § 5: «à autoridade diretiva dos Bispos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«autoridade diretiva da proibição», como está",
+     "nota": "Segue o sentido do contexto (a proibição de acesso) e evita confundir com a pena do interdito, que o § 5 diz não alcançá-los.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«autoridade diretiva do interdito»",
+     "nota": "Mais literal, mas o leitor de hoje entende «interdito» como a censura eclesiástica, que não é o assunto."
+    }
+   ]
+  },
+  {
+   "id": "delegato",
+   "titulo": "§ 3, *juri Ordinario Episcopi… delegato*: «ao direito delegado» ou «a um delegado»?",
+   "ref": "§ 3: «Monialium custodia juri Ordinario Episcopi, si Monasteria ejus potestati subjecta fuerint, delegato, si exempta, committitur»",
+   "contexto": "A guarda das monjas cabe ao Bispo por direito ordinário, se o mosteiro lhe é sujeito; se é isento (de regulares), por direito delegado da Sé Apostólica. O latim traz *delegato* concordando com *juri* («ao direito delegado»); a leitura «a um delegado» é possível pelo sentido, mas o impresso não tem *delegato* em pessoa. Hoje no texto: «é confiada ao direito ordinário do Bispo, se os mosteiros estiverem sujeitos ao seu poder, e ao direito delegado, se forem isentos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ao direito delegado», como está",
+     "nota": "Fiel à concordância do latim e à doutrina corrente (o Bispo guarda a clausura dos isentos como delegado da Sé Apostólica).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a um delegado (da Sé Apostólica)»",
+     "nota": "Mais fluente, mas acrescenta «da Sé Apostólica» e muda o sujeito: o Bispo deixa de ser o guarda também dos isentos."
+    }
+   ]
+  }
+ ]
+}

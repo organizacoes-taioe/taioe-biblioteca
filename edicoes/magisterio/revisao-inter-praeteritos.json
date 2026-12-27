@@ -1,0 +1,83 @@
+{
+ "id": "magisterio-inter-praeteritos",
+ "rotulo": "Inter praeteritos (Bento XIV, 1749)",
+ "url": "/biblioteca/igreja-catolica/inter-praeteritos/",
+ "escolhas": [
+  {
+   "id": "in-voto",
+   "titulo": "«Confissão *in voto*»: «em desejo» ou «em voto»?",
+   "ref": "§ 3: «num ad Indulgentiae consecutionem confessis in voto sufficiens sit, an vero confessio in re requiratur»",
+   "contexto": "Toda a primeira controvérsia opõe a confissão *in voto* (o propósito de confessar-se, com a contrição) à confissão *in re* (feita de fato ao sacerdote). *Votum* é «desejo, intenção» e também «voto»; aqui é o desejo. O *Magistério temático* não tem o termo. Hoje no texto: «confissão em desejo» e «confissão em ato».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«em desejo» e «em ato», como está",
+     "nota": "Diz o que o latim quer dizer sem confundir com o voto religioso, que aparece em outros lugares da carta (comutação de votos).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«em voto» e «na realidade»",
+     "nota": "Mais próximo do latim e do uso antigo dos moralistas, mas «voto» soa, ao leitor de hoje, como promessa solene."
+    }
+   ]
+  },
+  {
+   "id": "refectis",
+   "titulo": "*Sacra Communione refectis*: «fortalecidos» ou «alimentados» com a sagrada Comunhão?",
+   "ref": "§ 2 e § 14: «vere poenitentibus, et confessis, sacraque Communione refectis»",
+   "contexto": "*Refectus* (de *reficere*) é «refeito, restaurado» e, de alimento, «reconfortado, saciado». A fórmula, que Bento XIV foi o primeiro a pôr na bula do Jubileu, acrescenta a Comunhão à confissão, e na carta ele a entende como Comunhão sacramental e espiritual juntas. Hoje no texto: «fortalecidos com a sagrada Comunhão».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«fortalecidos com a sagrada Comunhão», como está",
+     "nota": "Dá o efeito (restauro das forças) sem prender a palavra ao alimento material; serve também à Comunhão só espiritual, que o Papa inclui.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«alimentados com a sagrada Comunhão»",
+     "nota": "Mais próximo da imagem do alimento (*refectus*, de refeição), mas soa mais à Comunhão sacramental só."
+    }
+   ]
+  },
+  {
+   "id": "externi",
+   "titulo": "*Peregrini, aut externi*: «estranhos» ou «estrangeiros»?",
+   "ref": "§ 8 e § 72: «Peregrini, aut alias externi fuerint»; «Verbo peregrini, aliud adjecimus externi»",
+   "contexto": "Bento XIV explica que *externi* vale, no latim correto e na Escritura (Ex 23, Nm 1 e 3), «adventício ou de outro povo». Hoje no texto: «estranhos», que liga a palavra aos «deuses estranhos» e ao «estranho que se aproximar» dos textos citados; *advenae* vai por «adventícios» e *forenses* por «forasteiros».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«estranhos», como está",
+     "nota": "Mantém a ligação com as passagens bíblicas que o Papa cita.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«estrangeiros»",
+     "nota": "Mais claro hoje, mas apaga a ligação com os textos bíblicos citados e se confunde com o sentido moderno de nacionalidade."
+    }
+   ]
+  },
+  {
+   "id": "advenae",
+   "titulo": "*Advenae*, *forenses*, *peregrini*: três palavras para quem vem de fora?",
+   "ref": "§ 15, § 16, § 68-72: «Peregrinis… et Advenis»; «Peregrini, aut Forenses»",
+   "contexto": "A carta usa *peregrini*, *advenae*, *forenses* e *externi* como palavras distintas e discute o alcance de cada uma. Hoje no texto: *peregrini* = «peregrinos», *advenae* = «adventícios», *forenses* = «forasteiros», *externi* = «estranhos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "*advenae* «adventícios», *forenses* «forasteiros», como está",
+     "nota": "Cada palavra latina tem a sua e nenhuma se repete.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "*advenae* «forasteiros» e *forenses* «estranhos»",
+     "nota": "Mais corrente em português, mas põe *forenses* e *externi* na mesma palavra."
+    }
+   ]
+  }
+ ]
+}

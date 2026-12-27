@@ -1,0 +1,79 @@
+{
+ "id": "magisterio-apostolica-constitutio",
+ "rotulo": "Apostolica Constitutio (Bento XIV, 1749)",
+ "url": "/biblioteca/igreja-catolica/apostolica-constitutio/",
+ "escolhas": [
+  {
+   "id": "esto",
+   "titulo": "§ 11, carta de São Carlos: como entender «esto sacra haec itinera… absolutionem impetrent», sem sujeito claro?",
+   "ref": "§ 11, primeira carta de São Carlos Borromeu",
+   "contexto": "São Carlos compara o zelo dos fiéis pelos negócios temporais (aceitam caminhos mais difíceis para quitar um encargo) com o descaso pelo bem da alma: «esto sacra haec itinera, tot tantorumque peccatorum, quae animam gravant, absolutionem impetrent». O *esto* com subjuntivo admite leituras diferentes. Hoje no texto: «e isso quando estes sagrados itinerários obtêm a absolvição de tantos e tão grandes pecados, que pesam sobre a alma!».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«e isso quando estes sagrados itinerários obtêm a absolvição…!», como está",
+     "nota": "Lê o *esto* como reprovação: o mesmo povo que enfrenta caminhos duros por dívidas hesita diante dos que alcançam a absolvição.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ainda que estes sagrados itinerários obtenham a absolvição…»",
+     "nota": "Leitura concessiva, mais literal ao subjuntivo; porém o sentido fica menos claro em português."
+    },
+    {
+     "id": "c",
+     "texto": "«seja assim: que estes sagrados itinerários obtenham a absolvição…» (o texto anterior)",
+     "nota": "Mantém a forma exortativa do *esto*, mas soa truncada."
+    }
+   ]
+  },
+  {
+   "id": "pressiorem",
+   "titulo": "§ 21, «nolumus… pressiorem sermonem instituere»: o Papa recusa tratar o assunto «de modo mais cerrado» ou «mais extenso»?",
+   "ref": "§ 21, depois da citação de Alexandre VII",
+   "contexto": "Depois de citar o decreto de Alexandre VII contra as opiniões relaxadas, Bento XIV diz «Nolumus hac in re pressiorem sermonem instituere; nolumus vexatissimas quaestiones… attingere». *Pressior* (comparativo de *pressus*) pode ser «mais apertado, rigoroso» ou «mais detido». Hoje no texto: «não queremos, neste ponto, tratar o assunto de modo mais cerrado».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de modo mais cerrado» (mais rigoroso, sem folga), como está",
+     "nota": "Segue o sentido de *pressus* (compacto, severo) e combina com a recusa de tocar nas questões debatidas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«de modo mais conciso»",
+     "nota": "Entende *pressior* como o oposto de prolixo; porém o Papa vai em seguida recusar entrar em questões, não encurtar."
+    },
+    {
+     "id": "c",
+     "texto": "«de modo mais detido»",
+     "nota": "Entende o discurso como mais minucioso; sentido possível, mas menos usual em *pressus*."
+    }
+   ]
+  },
+  {
+   "id": "praedecessorum",
+   "titulo": "§ 7, «plerosque Praedecessorum»: são os Predecessores dos bispos ou os dos Papas?",
+   "ref": "§ 7, sobre as visitas anuais a Roma",
+   "contexto": "O Papa exorta os Bispos a virem a Roma e lembra «plerosque Praedecessorum… quotannis in sanctam Civitatem se contulisse, ut conjunctim cum Romano Pontifice SS. Apostolorum Petri et Pauli Festa celebrarent». O contexto são os Bispos (e as suas sés); «Praedecessorum» sem *Nostrorum* pode ser deles. Hoje no texto: «muitos dos seus Predecessores».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«dos seus Predecessores» (nas sés dos Bispos), como está",
+     "nota": "O que segue («o Romano Pontífice», as cartas de São Paulino a bispos) e a exortação aos Bispos pedem os antecessores nas suas sés.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«dos Predecessores» sem possessivo",
+     "nota": "Fiel à ambiguidade do latim, mas o leitor tende a entender os Papas."
+    },
+    {
+     "id": "c",
+     "texto": "«dos Nossos Predecessores»",
+     "nota": "Entende os Papas; mas o Papa celebra «com o Romano Pontífice», o que torna isso improvável."
+    }
+   ]
+  }
+ ]
+}

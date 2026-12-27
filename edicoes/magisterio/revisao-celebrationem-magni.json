@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-celebrationem-magni",
+ "rotulo": "Bento XIV, Celebrationem magni (1751)",
+ "url": "/biblioteca/igreja-catolica/celebrationem-magni/",
+ "escolhas": [
+  {
+   "id": "supra-memorati",
+   "titulo": "§ 3: «também acima mencionado», se Gregório XIII ainda não aparecera?",
+   "ref": "«De outro Pontífice também acima mencionado, Gregório XIII, existem Letras Apostólicas» (*Alterius quoque supra memorati Pontificis Gregorii XIII.*)",
+   "contexto": "Nas duas edições do *Bullarium* (Prato 1846 e Roma 1753) lê-se *supra memorati*, mas Gregório XIII não foi nomeado antes nesta carta: os Papas citados antes são Clemente VI, Bonifácio IX, Sisto IV e Júlio III. Pode ser lapso de Bento XIV (ou uma remissão a outro escrito seu) ou o «acima» valer para «outro dos Pontífices acima mencionados». Hoje no texto: traduzido à letra, com a observação nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "À letra, como está («também acima mencionado»)",
+     "nota": "Fiel às duas edições; nada se corrige sem prova de erro de impressão.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Tirar o «acima»: «De outro Pontífice também, Gregório XIII, …»",
+     "nota": "Fica coerente com o texto, mas apaga uma palavra que o impresso traz nas duas edições."
+    }
+   ]
+  },
+  {
+   "id": "dignis",
+   "titulo": "§ 9: «mesmo dignos de menção e expressão específica» quer dizer o quê?",
+   "ref": "«Regulares de quaisquer Ordens, mesmo dignos de menção e expressão específica» (*etiam specifica mentione et expressione dignis*); mais adiante, «mesmo que devam ser nomeados especificamente» (*etiam specialiter nominandi*)",
+   "contexto": "É a linguagem das cláusulas da Cúria: o indulto vale também para os Regulares de Ordens que, em direito, só entrariam numa concessão se fossem nomeados um a um. O latim usa *dignus* no sentido técnico de «que exige». Hoje no texto: «dignos de menção e expressão específica», à letra, e no segundo lugar a forma «devam ser nomeados».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "À letra, como está",
+     "nota": "Guarda a fórmula da Cúria, que o leitor do Magistério reconhece; a segunda ocorrência já a esclarece.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Explicar: «mesmo daqueles que, em direito, exigiriam ser nomeados expressamente»",
+     "nota": "Mais claro, mas é interpretação e alarga o texto."
+    }
+   ]
+  }
+ ]
+}

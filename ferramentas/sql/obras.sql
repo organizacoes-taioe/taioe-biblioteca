@@ -1466,6 +1466,7 @@ insert into biblioteca.obras (obra, titulo) values
   ('igreja-catolica/le-armi-valorose', 'Le Armi Valorose'),
   ('igreja-catolica/leao-ii-espanha-683', 'Cartas à Espanha'),
   ('igreja-catolica/leao-iii-798', 'Sínodo romano contra Félix de Urgel'),
+  ('igreja-catolica/leao-xii-quod-divina-sapientia', 'Quod Divina Sapientia'),
   ('igreja-catolica/levate', 'Levate'),
   ('igreja-catolica/libentissime-quidem', 'Libentissime Quidem'),
   ('igreja-catolica/liberio-357', 'Cartas do exílio'),

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-bonifacio-viii-salvator-mundi",
+ "rotulo": "Salvator mundi (Bonifácio VIII, 1301)",
+ "url": "/biblioteca/igreja-catolica/bonifacio-viii-salvator-mundi/",
+ "escolhas": [
+  {
+   "id": "postquam-durum",
+   "titulo": "Em «naturae postquam durum Mosaicae, ac tandem Evangelicae gratiae suave ac leve iugum imposuit», quais são os jugos e em que ordem?",
+   "ref": "bula, primeiro período («Salvator mundi…»)",
+   "contexto": "O impresso (Dupuy) traz *postquam* sem verbo próprio, e só há o *imposuit* final; *naturae*, *durum Mosaicae* e *Evangelicae gratiae* ficam em série. Pode-se ler *naturae* como genitivo, com *iugum* subentendido («o jugo da natureza, depois do qual o duro da lei mosaica, e por fim o suave da graça»: as três idades), ou como dativo («impôs à natureza…»), o que dá um sentido estranho (a lei mosaica imposta à natureza). Hoje no texto: «impôs o jugo da natureza e, depois deste, o duro da lei mosaica e, por fim, o jugo suave e leve da graça evangélica».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«impôs o jugo da natureza e, depois deste, o duro da lei mosaica e, por fim, o jugo suave e leve da graça evangélica», como está",
+     "nota": "Lê *naturae* como genitivo e *postquam* como «depois do qual»; dá as três idades (lei natural, lei mosaica, graça), como pede o «ac tandem».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«impôs à natureza, depois do jugo duro da lei mosaica, por fim o jugo suave e leve da graça evangélica»",
+     "nota": "Lê *naturae* como dativo; mantém o impresso à letra, mas o sentido fica forçado."
+    }
+   ]
+  },
+  {
+   "id": "credente-ipsa",
+   "titulo": "Em «credente ipsa coniectura prodesse», quem «crê»: a conjetura ou a Sé?",
+   "ref": "bula, primeiro período",
+   "contexto": "O impresso não tem vírgulas: «credente ipsa coniectura prodesse». *Ipsa coniectura* pode ser o sujeito do ablativo absoluto («crendo a própria conjetura que aproveitam»), ou *ipsa* pode ser a Sé (feminino, como *coniectura*) com *coniectura* em ablativo de causa («crendo ela mesma, por conjetura, que aproveitam»). Hoje no texto: «crendo a própria conjetura que aproveitam».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«crendo a própria conjetura que aproveitam», como está",
+     "nota": "Paralelo a «necessitate urgente… utilitate publica suadente», cada um com um substantivo próprio no ablativo absoluto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«crendo ela mesma, por conjetura, que aproveitam» (ela = a Sé)",
+     "nota": "Mais natural em português, mas põe vírgulas que o impresso não tem."
+    }
+   ]
+  }
+ ]
+}

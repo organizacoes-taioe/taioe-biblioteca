@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-bonifacio-viii-rem-non-novam",
+ "rotulo": "Rem non novam (Bonifácio VIII, 1303)",
+ "url": "/biblioteca/igreja-catolica/bonifacio-viii-rem-non-novam/",
+ "escolhas": [
+  {
+   "id": "post-tantum-lapsum",
+   "titulo": "Em «post tantum lapsum, quem… volumus citationibus competentem apponi», seguir Dupuy («tantum») ou Raynaldus («terminum»)?",
+   "ref": "segundo bloco, perto do fim («et arcent citatos…»)",
+   "contexto": "Dupuy imprime «arcent citatos post tantum lapsum, quem considerata locorum distantia volumus citationibus competentem apponi»; o Registro, em Raynaldus, tem «post terminum lapsum, quem…». O *quem* pede um nome masculino: *terminum* o dá com clareza; com *tantum lapsum* («tanto tempo decorrido»), o *quem* não tem antecedente, e o sentido de «prazo» é suprido. Hoje no texto: «depois de decorrido o prazo que, considerada a distância dos lugares, queremos que se ponha, como competente, às citações».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Dupuy («tantum lapsum»), lido como «o prazo que… se ponha», como está",
+     "nota": "Segue o texto de base; o sentido final é o mesmo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Raynaldus («terminum lapsum»): «depois de decorrido o prazo que…»",
+     "nota": "Leitura do Registro Vaticano; mais clara, mas troca a palavra do texto de base."
+    }
+   ]
+  }
+ ]
+}

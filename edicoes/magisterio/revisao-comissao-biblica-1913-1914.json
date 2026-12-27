@@ -1,0 +1,64 @@
+{
+ "id": "magisterio-comissao-biblica-1913-1914",
+ "rotulo": "Comissão Bíblica, os Atos, as Epístolas pastorais e a Epístola aos Hebreus (São Pio X, 1913 e 1914)",
+ "url": "/biblioteca/igreja-catolica/comissao-biblica-1913-1914/",
+ "escolhas": [
+  {
+   "id": "sincerioribus",
+   "titulo": "Atos, dúvida V: «cum sincerioribus historiae monumentis»: «mais sinceros» ou «mais autênticos»?",
+   "ref": "dúvida V dos Atos dos Apóstolos",
+   "contexto": "A Comissão alega o acordo do livro dos Atos com as epístolas de Paulo e com os _sincerioribus historiae monumentis_. _Sincerus_ é, em latim, puro, genuíno, não adulterado; aqui qualifica os documentos da história, e o comparativo põe-nos acima dos demais. Hoje no texto: «os mais sinceros monumentos da história».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«os mais sinceros monumentos da história», como está",
+     "nota": "Guarda o adjetivo latino; «sincero» ainda se diz, em português culto, de fonte sem falsificação.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os monumentos mais autênticos (ou fidedignos) da história»",
+     "nota": "Mais claro hoje, mas escolhe entre «autêntico» e «fidedigno», que o latim não distingue."
+    }
+   ]
+  },
+  {
+   "id": "serpentes",
+   "titulo": "Pastorais, dúvida III: «qui uti iam tunc serpentes describuntur»: «serpeando» ou «que se insinuavam»?",
+   "ref": "dúvida III das Epístolas pastorais",
+   "contexto": "Os erros gnósticos «são descritos como _serpentes_», alusão a 2Tm 2,17 («o seu discurso corrói como a gangrena», _serpit_ na Vulgata). _Serpere_ é rastejar, espalhar-se insensivelmente. Hoje no texto: «que já então são descritos como serpeando».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«como serpeando», como está",
+     "nota": "Guarda a imagem do verbo latino e o sentido de avanço sorrateiro.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«como se insinuando» ou «como se espalhando»",
+     "nota": "Mais comum em português, mas diz o efeito e perde a imagem da serpente."
+    }
+   ]
+  },
+  {
+   "id": "forma-qua-prostat",
+   "titulo": "Hebreus, pergunta III: «ea forma donasse qua prostat»: «a forma com que se apresenta» ou «a forma literária em que a temos»?",
+   "ref": "pergunta III da Epístola aos Hebreus",
+   "contexto": "A Comissão distingue o conceber e exprimir sob inspiração (que se pode afirmar de Paulo) do dar à carta a forma em que ela _prostat_ («está diante de nós», «se apresenta»), o que não se afirma «necessariamente» (a resposta é negativa, salvo juízo ulterior da Igreja). Hoje no texto: «lhe deu a forma com que se apresenta».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a forma com que se apresenta», como está",
+     "nota": "Literal e neutro: não diz se «forma» é só a redação, a língua ou a composição.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a forma literária em que a temos»",
+     "nota": "Mais claro, mas acrescenta «literária», que o latim não diz e que já inclina a interpretação."
+    }
+   ]
+  }
+ ]
+}

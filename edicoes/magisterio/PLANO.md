@@ -1074,6 +1074,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pro-exi
 | *Etsi longissimo terrarum* (aos bispos da América espanhola) | Pio VII | 1816 | latim | ~0,4 mil | pronto (pastoral do arcebispo de Lima, 1817) |
 | *Vineam quam plantavit* (as dioceses da França) | Pio VII | 1817 | latim | ~0,4 mil | pronto (Bullarii Romani Continuatio, XIV) |
 
+## Pedidos de 2026-12-26 (contínuo, L52)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-comissao-biblica-1913-1914`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L52/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Respostas da Comissão Bíblica de 1913 e 1914 (Atos, Epístolas pastorais, Hebreus) | Pontifícia Comissão Bíblica | 1913-1914 | latim | ~1,1 mil | pronto (AAS 5 e 6) |
+| Resposta da Comissão Bíblica de 1915 (a Parúsia em São Paulo) | Pontifícia Comissão Bíblica | 1915 | latim | ~0,4 mil | pronto (AAS 7) |
+| *Ne temere* (os esponsais e o matrimônio) | Congregação do Concílio | 1907 | latim | ~1,6 mil | pronto (ASS 40) |
+| Proposições sobre o pecado filosófico | Santo Ofício (Alexandre VIII) | 1690 | latim | ~0,4 mil | pronto (Bullarium Romanum, Turim, XX) |
+| Decreto sobre a atrição | Santo Ofício (Alexandre VII) | 1667 | latim | ~0,3 mil | pronto (Du Plessis d'Argentré, Collectio judiciorum, III) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ne-temere",
+ "rotulo": "Ne temere (Sagrada Congregação do Concílio, São Pio X, 1907)",
+ "url": "/biblioteca/igreja-catolica/ne-temere/",
+ "escolhas": [
+  {
+   "id": "adsistere",
+   "titulo": "«Adsistere matrimonio»: manter «assistir» ou dizer «presidir» à celebração?",
+   "ref": "arts. IV-VI, IX-X",
+   "contexto": "O decreto diz que o pároco e o Ordinário «assistem» (_adsistunt_) ao matrimônio, válida ou licitamente, e que devem pedir e receber o consentimento dos contraentes (art. IV § 3°). Hoje no texto: «assistir».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«assistir», como está",
+     "nota": "É o termo canônico, de uso constante (o próprio decreto e o direito posterior); o ministro do sacramento são os noivos, e o sacerdote é a testemunha qualificada que recebe o consentimento.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«presidir»",
+     "nota": "Mais corrente na liturgia de hoje, mas sugere que o sacerdote é o ministro e apaga a distinção que o latim mantém."
+    }
+   ]
+  },
+  {
+   "id": "formali-consensu",
+   "titulo": "«Formali consensu» (art. VIII): «consentimento formal» ou «consentimento expresso, na forma devida»?",
+   "ref": "art. VIII",
+   "contexto": "Na falta de pároco, Ordinário ou delegado por um mês, o matrimônio pode ser contraído «emisso a sponsis formali consensu coram duobus testibus». Hoje no texto: «emitido pelos noivos o consentimento formal diante de duas testemunhas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«consentimento formal», como está",
+     "nota": "Literal; «formal» é a palavra do decreto, que trata justamente da forma de celebrar.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«consentimento expresso, na forma devida»",
+     "nota": "Explica o que «formal» quer dizer, mas é glosa: o decreto não diz «expresso» nem «devida»."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-gregorio-magno-sereno",
+ "rotulo": "Cartas a Sereno de Marselha (São Gregório Magno, 599 e 600)",
+ "url": "/biblioteca/igreja-catolica/gregorio-magno-sereno/",
+ "escolhas": [
+  {
+   "id": "frangatur",
+   "titulo": "*Non ergo ex mea correptione frangatur a zelo rectitudinis*: quem ou o que «se quebra»?",
+   "ref": "2ª carta, 3º parágrafo",
+   "contexto": "O verbo *frangatur* (do mesmo *frangere* das imagens) não tem sujeito expresso. Pode ser Sereno («não seja ele arrancado do zelo da retidão») ou o próprio zelo. Hoje no texto: «Que a tua fraternidade, portanto, não seja abatida por esta minha repreensão, desviando-se do zelo da retidão».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Sujeito Sereno («a tua fraternidade»), como está",
+     "nota": "Segue a frase anterior (*fraternitatis tuae*) e o paralelo *adiuvetur in studio*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Sujeito o zelo: «que o zelo da retidão não se quebre por esta minha repreensão»",
+     "nota": "Dá a *a* o sentido de causa; mas *a zelo* parece ablativo de afastamento, e *adiuvetur* pede pessoa."
+    }
+   ]
+  },
+  {
+   "id": "devita",
+   "titulo": "*Adorare vero imagines omnimodis devita*: «evita» ou «proíbe»?",
+   "ref": "2ª carta, 2º parágrafo",
+   "contexto": "Gregório manda que, se alguém quiser fazer imagens, Sereno não o proíba, mas «adorare vero imagines omnimodis devita». O imperativo é do próprio Sereno (evitar); o sentido pode ser «proíbe a adoração». Hoje no texto: «evita, porém, por todos os meios, adorar as imagens».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«evita… adorar as imagens», como está",
+     "nota": "Calca o latim; no resto da carta é o povo que não deve adorar, e é a ele que Sereno ensina.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«afasta de todos os modos a adoração das imagens»",
+     "nota": "Lê o verbo como «afasta» (proíbe aos outros), mais coerente com o resto, mas é interpretação."
+    }
+   ]
+  }
+ ]
+}

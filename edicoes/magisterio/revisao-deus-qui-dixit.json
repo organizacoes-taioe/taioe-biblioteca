@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-deus-qui-dixit",
+ "rotulo": "Deus qui dixit (Adriano I, 785)",
+ "url": "/biblioteca/igreja-catolica/deus-qui-dixit/",
+ "escolhas": [
+  {
+   "id": "olitana",
+   "titulo": "*Olitana traditio*, forma obscura do impresso: lê-se «tradição olitana» ou emenda-se?",
+   "ref": "bloco «Porro et hoc vestrum»: «consecrationes archiepiscoporum, seu episcoporum, sicut olitana constat traditio, nostrae dioecesis existentes»",
+   "contexto": "Mansi imprime *olitana*, que não é palavra latina corrente nem nome de lugar certo; pode ser corrupção de *antiqua* ou de um adjetivo de lugar, e nem o grego (que omite esta parte) nem a nota de Anastásio ajudam. O pedido é que as consagrações de arcebispos e bispos da jurisdição romana voltem a Roma. Hoje no texto: «tradição olitana», à letra, sem emenda.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«tradição olitana», à letra, como está",
+     "nota": "Não se corrige o que não se pode conferir em outra edição; a forma fica registrada nas notas como obscura.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«antiga tradição» (emendando *olitana* em *antiqua*)",
+     "nota": "Dá sentido corrente e se ajusta ao contexto, mas é conjectura nossa, sem apoio em segunda edição."
+    }
+   ]
+  },
+  {
+   "id": "adorar-citacoes",
+   "titulo": "Nas citações dos Padres, *adorare* de Cristo e da cruz, e do que «é feito por mãos»: «adorar» ou «venerar»?",
+   "ref": "Ambrósio: «quando em Cristo adoramos a imagem de Deus e a cruz»; o judeu de Estêvão de Bostra: «Deus proíbe adorar o que é feito por mãos»; Jerônimo: «Deus permitiu a todas as nações adorar o que é feito por mãos»",
+   "contexto": "Como em Niceia II (*proskýnēsis* = «veneração», *latreía* = «adoração»), o *adorare* que a carta diz das imagens, dos santos e das pessoas vai por «venerar/veneração». Nestas três passagens o verbo se diz do próprio Cristo, ou do culto idolátrico que o adversário imputa aos cristãos, e o sentido é o de culto a Deus. Hoje no texto: «adorar» nelas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«adorar» nestas três passagens, como está",
+     "nota": "Guarda a distinção de Niceia II: culto devido só a Deus (e a Cristo, na cruz e nas duas naturezas), e o que se faz diante dos ídolos.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«venerar» em todo o documento, sem exceção",
+     "nota": "Uniforme, mas apaga o contraste de Jerônimo entre adorar o que é feito por mãos (os gentios) e venerar as imagens (os cristãos)."
+    }
+   ]
+  }
+ ]
+}

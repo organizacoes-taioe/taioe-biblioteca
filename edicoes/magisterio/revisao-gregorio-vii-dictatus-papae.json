@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-gregorio-vii-dictatus-papae",
+ "rotulo": "Dictatus papae (Gregório VII, 1075)",
+ "url": "/biblioteca/igreja-catolica/gregorio-vii-dictatus-papae/",
+ "escolhas": [
+  {
+   "id": "plebes",
+   "titulo": "Proposição 7: «reunir novos povos» ou «reunir novas comunidades»?",
+   "ref": "proposição 7",
+   "contexto": "*Quod illi soli licet pro temporis necessitate novas leges condere, novas plebes congregare, de canonica abbatiam facere, et e contra divitem episcopatum dividere et inopes unire.* *Plebes* é «povos», mas na linguagem da Igreja daquele tempo é também a igreja batismal com o seu povo (a paróquia, a «plebe»), e a série (leis, plebes, abadia, bispado) fala de organização eclesiástica. Hoje no texto: «Que só a ele é lícito, conforme a necessidade do tempo, fazer novas leis, reunir novos povos, fazer abadia de uma canônica e, ao contrário, dividir um bispado rico e unir os pobres.»",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«reunir novos povos», como está",
+     "nota": "Literal; deixa ao leitor a leitura, e é a que muitas traduções dão. A palavra *plebes* fica sem nota.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«reunir novas comunidades» (ou «novas paróquias»)",
+     "nota": "Segue a leitura eclesiástica de *plebs*, mais clara na série; é interpretação, e o texto não diz «paróquia»."
+    }
+   ]
+  },
+  {
+   "id": "militare",
+   "titulo": "Proposição 15: «não servir» ou «não militar»?",
+   "ref": "proposição 15",
+   "contexto": "*Quod ab illo ordinatus alii ecclesiae praeesse potest, sed non militare; et quod ab aliquo episcopo non debet superiorem gradum accipere.* *Praeesse* é «presidir» (estar à frente) e *militare*, «servir» como subordinado, ocupar um posto sob outro. «Militar» soa a soldado em português, mas é o que o verbo diz. Hoje no texto: «Que quem foi ordenado por ele pode presidir a outra igreja, mas não servir; e que de nenhum bispo deve receber um grau superior.»",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«presidir a outra igreja, mas não servir», como está",
+     "nota": "Entende *militare* como servir sob outro; sem acrescentar «sob outro bispo», que o latim não diz.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«presidir a outra igreja, mas não militar»",
+     "nota": "Literal; em português corrente «militar» é servir como soldado ou atuar em causa, e o leitor pode não entender."
+    }
+   ]
+  }
+ ]
+}

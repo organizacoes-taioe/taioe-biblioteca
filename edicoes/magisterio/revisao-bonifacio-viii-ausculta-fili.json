@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-bonifacio-viii-ausculta-fili",
+ "rotulo": "Ausculta fili (Bonifácio VIII, 1301)",
+ "url": "/biblioteca/igreja-catolica/bonifacio-viii-ausculta-fili/",
+ "escolhas": [
+  {
+   "id": "quibus-non-parentes",
+   "titulo": "Em «quibus non parentes iustitia damnabuntur», os que não obedecem, obedecem a quê?",
+   "ref": "penúltimo bloco («Tremenda sunt itaque Dei iudicia…»)",
+   "contexto": "*Tremenda sunt itaque Dei iudicia et timenda, quibus non parentes iustitia damnabuntur*. *Parere* rege dativo; *quibus* seria então os juízos de Deus, e *iustitia* (ablativo) a causa da condenação. Mas é possível ler *iustitia* como dativo mal impresso («os que não obedecem à justiça») e *quibus* como «pelos quais». Hoje no texto: «aos quais os que não obedecem serão condenados pela justiça».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«juízos de Deus, aos quais os que não obedecem serão condenados pela justiça», como está",
+     "nota": "Segue o impresso e a gramática (*parere* + dativo; *iustitia* ablativo).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«juízos de Deus, pelos quais serão condenados os que não obedecem à justiça»",
+     "nota": "Lê *iustitia* como dativo e *quibus* como instrumento; mais fluente e paralelo ao «justo» da frase seguinte, mas supõe erro do impresso."
+    }
+   ]
+  },
+  {
+   "id": "metuimus",
+   "titulo": "Na frase «dum filialiter metu…us, haec tibi praesignificare decrevimus», como ler a palavra que a mancha apagou?",
+   "ref": "bloco «Verum licet ex praemissis…»",
+   "contexto": "No exemplar do Google a mancha apaga duas ou três letras: «met· ·us». Em outro exemplar, o OCR dá «menus». Lemos «metuimus» («tememos»): «enquanto filialmente tememos, decidimos predizer-te estas coisas». A palavra *filialiter* surpreende na boca do Papa, que fala como pai do rei; a conjetura é nossa. Hoje no texto: «enquanto por ti tememos como por um filho, decidimos predizer-te estas coisas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«metuimus»: «enquanto por ti tememos como por um filho», como está",
+     "nota": "Segue as letras visíveis (met…us) e dá bom sentido; o adverbo *filialiter* fica um pouco estranho.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«monemus»: «enquanto filialmente te admoestamos»",
+     "nota": "Dá melhor sentido a *filialiter* e ao verbo seguinte, mas não combina com as letras visíveis («met»), e a conjetura seria maior."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-inocencio-iii-venerabilem",
+ "rotulo": "Venerabilem (Inocêncio III, 1202)",
+ "url": "/biblioteca/igreja-catolica/inocencio-iii-venerabilem/",
+ "escolhas": [
+  {
+   "id": "advocato",
+   "titulo": "Como traduzir *advocato et defensore* na pergunta sobre a Sé Apostólica sem protetor?",
+   "ref": "2º parágrafo, perto do fim («Acaso, se os príncipes, admoestados…»)",
+   "contexto": "*Nunquid enim si principes admoniti et exspectati vel non poterint vel noluerint convenire, apostolica sedes advocato et defensore carebit?* *Advocatus* é termo técnico medieval: o protetor leigo da Igreja (o *Vogt*), ofício que cabe ao rei e imperador; não é o advogado de tribunal. Hoje no texto: «a Sé Apostólica ficará sem advogado e defensor».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«advogado e defensor», como está",
+     "nota": "Segue a palavra e o uso da historiografia portuguesa («advogado da Igreja»); o par com «defensor» mostra que é protetor.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«protetor e defensor»",
+     "nota": "Evita o sentido forense de «advogado», mas perde o termo técnico que se liga ao título do imperador."
+    }
+   ]
+  },
+  {
+   "id": "quamvis",
+   "titulo": "Como entender *quamvis plures… consensisse perhibeantur* na defesa da eleição de Otão?",
+   "ref": "2º parágrafo, depois de «os méritos dos eleitos»",
+   "contexto": "*Quamvis plures ex illis qui eligendi regem… de jure ac consuetudine obtinent potestatem consensisse perhibeantur in ipsum regem Ottonem, et ex eo quod fautores Philippi, absentibus aliis et contemptis, ipsum eligere praesumpserunt, pateat eos perperam processisse.* O período é difícil: *quamvis* pode ser concessivo («ainda que») ou, aqui, quase causal («pois, como se diz, muitos…»). Hoje no texto: «e, ainda que se diga que muitos dos que têm… consentiram no próprio rei Otão, e do fato de que os partidários de Filipe… presumiram elegê-lo, fique evidente que procederam erradamente».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ainda que se diga que muitos… consentiram em Otão, e… fique evidente que procederam errado», como está",
+     "nota": "Fiel à palavra *quamvis* e à ordem do latim; a concessiva liga-se ao argumento de que, mesmo havendo adesões a Otão, o que prova a falta de Filipe é o modo da eleição dele.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«e, como se diz que muitos… consentiram em Otão, e pelo fato de que… fica evidente que procederam errado»",
+     "nota": "Lê *quamvis* como acréscimo de um segundo argumento a favor de Otão e fica mais fluente em português, mas troca a conjunção do texto."
+    }
+   ]
+  }
+ ]
+}

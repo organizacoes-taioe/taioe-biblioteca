@@ -1,0 +1,64 @@
+{
+ "id": "magisterio-pio-v-consueverunt",
+ "rotulo": "Consueverunt Romani Pontifices (São Pio V, 1569)",
+ "url": "/biblioteca/igreja-catolica/pio-v-consueverunt/",
+ "escolhas": [
+  {
+   "id": "minoribus",
+   "titulo": "«Cum in minoribus essemus»: «quando ainda estávamos em condição menor» ou «quando éramos jovens»?",
+   "ref": "proêmio: «cuius institutum et regulam, cum in minoribus essemus, expresse professi sumus»",
+   "contexto": "O Papa fala da sua profissão na Ordem dos Pregadores, de que saíra para os cargos da Igreja. A expressão latina é vaga: pode ser «quando ainda éramos de condição inferior» (antes de qualquer dignidade) ou «quando éramos pequenos» (de idade). Pio V entrou menino no convento dos Dominicanos. Hoje no texto: «quando ainda estávamos em condição menor».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«quando ainda estávamos em condição menor», como está",
+     "nota": "Conserva a vagueza do latim, que cabe aos dois sentidos.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«quando éramos jovens»",
+     "nota": "Fixa o sentido pela biografia de Pio V, que o texto não dá."
+    }
+   ]
+  },
+  {
+   "id": "lacuna",
+   "titulo": "Nas demais festas do Senhor e de Nossa Senhora, quanto se relaxa aos confrades que recitam uma cinquentena: deixar sem número, como o impresso?",
+   "ref": "§ 5: «eisdem autem confratribus, qui in reliquis… festis diebus… unam saltem Rosarii quinquagenam recitaverint; necnon aliis omnibus… septem annos et totidem quadragenas… relaxamus»",
+   "contexto": "O Bullarium traz um só verbo, «relaxamus», no fim da frase, e dois números: dez anos (Páscoa, Anunciação, Assunção) e sete anos (procissão mensal). O grupo do meio, que recita uma cinquentena nas outras festas, fica sem número: pode ser lacuna do impresso (o número teria caído) ou o texto pode querer que valha o do primeiro grupo. Hoje no texto: a tradução segue a letra, sem suprir número algum, e o grupo do meio fica sem objeto próprio.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Seguir a letra do impresso, sem número para o grupo do meio, como está",
+     "nota": "Nada se acrescenta ao texto (CONVENCOES § 1); a dúvida fica dita nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Suprir «dez anos e outras tantas quarentenas» ao grupo do meio",
+     "nota": "Dá sentido completo à frase, mas é leitura nossa, que o impresso não traz."
+    }
+   ]
+  },
+  {
+   "id": "ligno",
+   "titulo": "*Ligno percussus*: «ferida pelo madeiro» ou «ferida pela vara»?",
+   "ref": "proêmio: «lapis ille, qui, ligno percussus, gratiarum aquas affluentes produxit»",
+   "contexto": "A pedra de que brotam as águas é a da rocha de Moisés (Ex 17,6; Nm 20,11), aplicada a Cristo e a Maria; *lignum* é «madeira» e, na linguagem cristã, também «a cruz» («o lenho»). Hoje no texto: «ferida pelo madeiro», que cabe aos dois sentidos.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ferida pelo madeiro», como está",
+     "nota": "Conserva a vagueza de *lignum*: a vara de Moisés e a cruz.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ferida pela vara»",
+     "nota": "Fixa a referência a Ex 17, que o latim não nomeia."
+    }
+   ]
+  }
+ ]
+}

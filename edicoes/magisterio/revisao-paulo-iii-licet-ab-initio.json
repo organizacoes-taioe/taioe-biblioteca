@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-paulo-iii-licet-ab-initio",
+ "rotulo": "Licet ab initio (Paulo III, 1542)",
+ "url": "/biblioteca/igreja-catolica/paulo-iii-licet-ab-initio/",
+ "escolhas": [
+  {
+   "id": "sabor",
+   "titulo": "*Delictis… quam haeresis crimen sapientibus*: «que não tenham sabor de heresia» ou «que não envolvam suspeita de heresia»?",
+   "ref": "cláusula das faculdades: «aliis, quam haeresis crimen sapientibus, delictis et excessibus se intromittere nequeant»",
+   "contexto": "Os cardeais e seus delegados não podem tratar das absolvições dos réus arrependidos (reservadas ao Papa) nem de delitos que não *sapiant* heresia. *Sapere haeresim* é expressão técnica do direito canônico («cheirar a heresia», estar sob suspeita de heresia, e não só ser heresia formal). Hoje no texto: «que não tenham sabor do crime de heresia».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«que não tenham sabor do crime de heresia», como está",
+     "nota": "Conserva a imagem do latim e o alcance largo do termo: o que se liga à heresia, mesmo sem ser heresia formal.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«que não envolvam suspeita de heresia»",
+     "nota": "Mais claro hoje, mas fixa o sentido em «suspeita» e perde o que é heresia declarada."
+    }
+   ]
+  },
+  {
+   "id": "dimissio",
+   "titulo": "*Traditionem seu dimissionem* à Cúria secular: «entrega ou remessa» ou «entrega ou abandono»?",
+   "ref": "degradação de clérigos: «eorumque Curiae saeculari traditionem seu dimissionem»",
+   "contexto": "Depois de degradado, o clérigo é entregue ao foro civil, que executa a pena. *Dimissio* é, em si, o ato de enviar ou soltar; na linguagem inquisitorial se diz também «abandonar» ao braço secular (*relaxatio*). «Remissão» em português soaria a perdão. Hoje no texto: «entrega ou remessa».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«entrega ou remessa», como está",
+     "nota": "Neutra: o clérigo passa à Cúria secular, sem juízo sobre a pena.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«entrega ou abandono»",
+     "nota": "Mais perto do uso inquisitorial («abandonar ao braço secular»), mas carrega um sentido que o texto não diz."
+    }
+   ]
+  }
+ ]
+}

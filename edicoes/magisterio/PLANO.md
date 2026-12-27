@@ -1243,6 +1243,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-toledo-
 | Concílio de Toledo XV | Concílio de Toledo XV | 688 | latim | 7817 | publicada |
 | Sínodo de Frankfurt | Sínodo de Frankfurt | 794 | latim | 2498 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L68)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-v-consueverunt`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L68/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Consueverunt Romani Pontifices | São Pio V | 1569 | latim | 1452 | publicada |
+| Commissum Nobis | Urbano VIII | 1639 | latim | 867 | publicada |
+| Ex Illa Die | Clemente XI | 1715 | latim | 3446 | publicada |
+| Demissas Preces | Bento XIII | 1724 | latim | 876 | publicada |
+| Licet ab Initio | Paulo III | 1542 | latim | 1530 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

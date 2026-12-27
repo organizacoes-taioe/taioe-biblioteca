@@ -1,0 +1,46 @@
+{
+ "id": "magisterio-clemente-xi-ex-illa-die",
+ "rotulo": "Clemente XI, Ex illa die (1715)",
+ "url": "/biblioteca/igreja-catolica/clemente-xi-ex-illa-die/",
+ "escolhas": [
+  {
+   "id": "cessante-periculo",
+   "titulo": "Resposta sobre a presença «meramente material»: «cessante periculo subversionis» é condição («desde que não haja perigo de subversão») ou só «cessando o perigo»?",
+   "ref": "§ 2: «facta tamen prius, si commode fieri poterit, fidei protestatione, ac cessante periculo subversionis»",
+   "contexto": "A presença material dos cristãos nos atos supersticiosos dos gentios só não é condenada se houver protestação de fé e se o perigo de «subversão» (de a fé dos presentes ser abalada, ou de eles passarem por aprovar o rito) estiver ausente. O ablativo absoluto latino pode ser lido como condição («desde que cesse/não haja perigo») ou como simples circunstância. A *Ex quo singulari* já publicada traz «cessando o perigo de subversão». Hoje no texto: «e cessando o perigo de subversão», como lá.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«cessando o perigo de subversão», literal e igual à *Ex quo singulari*",
+     "nota": "Mantém o termo e deixa à leitura do texto o valor de condição.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«desde que não haja perigo de subversão»",
+     "nota": "Explicita a condição, mas é leitura nossa, e destoa da tradução já publicada."
+    }
+   ]
+  },
+  {
+   "id": "servitutis-munus",
+   "titulo": "§ 5: *apostolicae servitutis munus* é «encargo da servidão apostólica» ou «ofício do serviço apostólico»?",
+   "ref": "§ 5: «ex commissae nobis divinitus apostolicae servitutis munere»",
+   "contexto": "*Servitus* aqui é o ofício do «servo dos servos de Deus», o ministério apostólico como serviço; em português, «servidão» soa a cativeiro. A mesma palavra não aparece em outro lugar do documento. Hoje no texto: «encargo da servidão apostólica», que segue o latim palavra por palavra.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«encargo da servidão apostólica», como está",
+     "nota": "Literal e do estilo eclesiástico antigo (a «servidão» do servo dos servos); o leitor entende pelo contexto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«encargo do serviço apostólico»",
+     "nota": "Diz o sentido (o ofício de servir), sem o peso de «servidão».",
+     "recomendada": false
+    }
+   ]
+  }
+ ]
+}

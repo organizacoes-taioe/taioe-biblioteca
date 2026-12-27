@@ -1845,6 +1845,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-arles-i
 | Concílio de Epaone | Concílio de Epaone | 517 | latim | 2503 | publicada |
 | Concílio de Orléans II | Concílio de Orléans | 533 | latim | 1079 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L123)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-clermont-535`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L123/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Clermont (535) | Concílio de Clermont | 535 | latim | 1872 | publicada |
+| Concílio de Sevilha I | Concílio de Sevilha | 590 | latim | 748 | publicada |
+| Concílio de Reims (625) | Concílio de Reims | 625 | latim | 1536 | publicada |
+| Concílio de Toledo V | Concílio de Toledo | 636 | latim | 1798 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-bento-xiv-beatus-andreas",
+ "rotulo": "Beatus Andreas (Bento XIV, 1755)",
+ "url": "/biblioteca/igreja-catolica/bento-xiv-beatus-andreas/",
+ "escolhas": [
+  {
+   "id": "solo-opere",
+   "titulo": "Como dizer *solo opere* e *voluntate et opere*: «só por obra» ou «só pelo fato»?",
+   "ref": "§ 15, § 16 e § 23: «Martyres sola voluntate … solo opere … voluntate et opere» (São Bernardo, citado pelo Papa)",
+   "contexto": "São Bernardo distingue três espécies de mártires: os de vontade e obra (Santo Estêvão), os só de vontade (São João Evangelista) e os só de obra (os Inocentes). O Papa usa a distinção para dizer que os meninos mortos antes do uso da razão são mártires apenas *solo opere*, sem ato de vontade, e é nisso que apoia as dúvidas sobre a Canonização. Hoje no texto: «só por obra», «por vontade e obra».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«só por obra» e «por vontade e obra», como está",
+     "nota": "Fica junto da letra do latim e do sermão de São Bernardo; o leitor entende pelo contexto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«só pelo fato» e «por vontade e pelo fato»",
+     "nota": "Mais claro hoje, mas afasta-se do termo de São Bernardo e do uso do Papa."
+    }
+   ]
+  }
+ ]
+}

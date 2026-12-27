@@ -1,0 +1,31 @@
+{
+ "id": "magisterio-bento-xiv-matrimonia-quae-in-locis",
+ "rotulo": "Matrimonia quae in locis (Bento XIV, 1741)",
+ "url": "/biblioteca/igreja-catolica/bento-xiv-matrimonia-quae-in-locis/",
+ "escolhas": [
+  {
+   "id": "declarou-estabeleceu",
+   "titulo": "*Declaravit, statuitque… pro validis habenda esse*: o Papa reconhece a validade ou a concede?",
+   "ref": "§ 2-3 e fecho do § 5",
+   "contexto": "A questão era se os matrimônios sem a forma de Trento eram válidos desde sempre; o Papa «declara e estabelece» que «devem ter-se por válidos». *Declarare* indica reconhecer o que já é; *statuere*, fixar uma regra. O texto não diz se Trento obrigava ali os hereges, nem que sane o que era nulo. Hoje no texto: «declarou e estabeleceu que… devem ter-se por válidos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«declarou e estabeleceu que… devem ter-se por válidos», como está",
+     "nota": "Mantém os dois verbos e o «habenda» (dever de ter por), sem escolher entre reconhecimento e concessão: é a ambiguidade do latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«declarou e estabeleceu que… são válidos»",
+     "nota": "Mais direto, mas apaga o «habenda» e inclina para o reconhecimento de uma validade já existente."
+    },
+    {
+     "id": "c",
+     "texto": "«declarou e decretou que… ficam validados»",
+     "nota": "Dá o sentido de concessão (sanação), que o texto não afirma."
+    }
+   ]
+  }
+ ]
+}

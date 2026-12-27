@@ -1285,6 +1285,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-vii
 | Ecclesiam a Jesu Christo | Pio VII | 1821 | latim | 1792 | publicada |
 | Litteris Altero Abhinc Anno | Pio VIII | 1830 | latim | 1635 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L69)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-bento-xiv-matrimonia-quae-in-locis`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L69/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Matrimonia Quae in Locis | Bento XIV | 1741 | latim | 1314 | publicada |
+| Omnium Sollicitudinum | Bento XIV | 1744 | latim | 18309 | publicada |
+| Probe Te Meminisse | Bento XIV | 1751 | latim | 8593 | publicada |
+| Beatus Andreas | Bento XIV | 1755 | latim | 9585 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-alexandre-viii-pecado-filosofico-1690",
+ "rotulo": "Alexandre VIII, decreto de 24 de agosto de 1690 (o pecado filosófico)",
+ "url": "/biblioteca/igreja-catolica/alexandre-viii-pecado-filosofico-1690/",
+ "escolhas": [
+  {
+   "id": "hunc-hinc",
+   "titulo": "Proposição I: «*este* [o fim último], o homem não é obrigado a amá-lo» (*hunc*) ou «*daí* o homem não é obrigado a amar» (*hinc*)?",
+   "ref": "Proposição I: «Para esta basta que o ato moral tenda ao fim último de modo interpretativo: este, o homem não é obrigado a amá-lo, nem no princípio nem no decurso da sua vida moral»",
+   "contexto": "O *Bullarium Romanum* de Turim, nosso texto de base, imprime *hunc homo non tenetur amare*, e o *Magistério temático* traduz do mesmo modo. O Denzinger-Bannwart (11ª ed.) traz *hinc homo non tenetur amare*, que faria da frase uma consequência. Muda o sentido: com *hunc*, a tese diz que o homem não tem de amar o fim último; com *hinc*, que, por bastar a tendência interpretativa, ele não tem de amá-lo. Hoje no texto: *hunc*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«este, o homem não é obrigado a amá-lo» (*hunc*), como está",
+     "nota": "A lição do *Bullarium* e do temático; a diferença com o Denzinger fica dita na página «Sobre».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«daí o homem não é obrigado a amar» (*hinc*), como o Denzinger",
+     "nota": "Segue o Denzinger, mas se afasta do *Bullarium* de Turim, que é a edição de base."
+    }
+   ]
+  },
+  {
+   "id": "actu-non-cogitat",
+   "titulo": "Proposição II: o pecador «não pensa atualmente em Deus» (*actu non cogitat*) ou «não pensa em Deus em ato, de fato»?",
+   "ref": "Proposição II: «naquele que ignora a Deus ou não pensa atualmente em Deus»",
+   "contexto": "O latim diz *qui Deum vel ignorat, vel de Deo actu non cogitat*. *Actu* é o «em ato» da escola, contraposto ao hábito: quem não tem Deus presente ao pensamento naquele momento. «Atualmente» em português corrente pode soar como «hoje, nesta época», e não como «no momento do ato». Hoje no texto: «não pensa atualmente em Deus» (como o *Magistério temático*).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«não pensa atualmente em Deus», como está",
+     "nota": "Igual ao temático; breve e com o sentido escolástico de «no ato».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«não pensa em Deus em ato» (ou «no momento de agir»)",
+     "nota": "Mais explícito, mas afasta-se do temático e fica mais pesado."
+    }
+   ]
+  }
+ ]
+}

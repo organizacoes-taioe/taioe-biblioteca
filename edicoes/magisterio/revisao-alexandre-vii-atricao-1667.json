@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-alexandre-vii-atricao-1667",
+ "rotulo": "Alexandre VII, decreto de 5 de maio de 1667 (a atrição)",
+ "url": "/biblioteca/igreja-catolica/alexandre-vii-atricao-1667/",
+ "escolhas": [
+  {
+   "id": "sub-aliis-poenis",
+   "titulo": "As penas do decreto: «sob outras penas de excomunhão *latae sententiae*» (leitura literal) ou «sob pena de excomunhão *latae sententiae*»?",
+   "ref": "«manda a todos e a cada um dos fiéis […] sob outras penas de excomunhão *latae sententiae* reservada a esta Santa Sé, e ainda sob outras penas a taxar ao arbítrio da mesma Santa Sé»",
+   "contexto": "O latim de Argentré diz *in virtute sanctae Obedientiae, et sub aliis poenis excommunicationis latae sententiae huic Sanctae Sedi reservatae, aliisque poenis ejusdem Sanctae Sedis arbitrio taxandis*. O *aliis* depois de *sub* não tem antecedente (talvez uma fórmula abreviada do Santo Ofício), e o Denzinger omite essa parte. O sentido de fundo não muda: o desobediente incorre em excomunhão reservada e em outras penas. Hoje no texto: a leitura literal, com «outras» nas duas vezes.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Literal: «sob outras penas de excomunhão […], e ainda sob outras penas a taxar», como está",
+     "nota": "Fiel ao impresso; a estranheza do *aliis* fica à vista do leitor.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sob pena de excomunhão *latae sententiae* reservada a esta Santa Sé, e de outras penas a taxar», omitindo o primeiro «outras»",
+     "nota": "Lê melhor, mas apaga uma palavra do impresso."
+    }
+   ]
+  }
+ ]
+}

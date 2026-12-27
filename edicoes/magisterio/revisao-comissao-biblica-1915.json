@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-comissao-biblica-1915",
+ "rotulo": "Comissão Bíblica, a Parúsia nas epístolas de Paulo (Bento XV, 1915)",
+ "url": "/biblioteca/igreja-catolica/comissao-biblica-1915/",
+ "escolhas": [
+  {
+   "id": "sensus",
+   "titulo": "Dúvida I: «proprios humanos sensus»: «sentimentos humanos» ou «pontos de vista humanos»?",
+   "ref": "dúvida I",
+   "contexto": "A Comissão nega que o exegeta possa dizer que os Apóstolos, embora inspirados, exprimem _proprios humanos sensus_ em que haja erro. _Sensus_ pode ser sentimento, ideia ou opinião, e a escolha decide se se nega o erro nas convicções do Apóstolo ou só nas suas impressões. Hoje no texto: «sentimentos humanos seus».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sentimentos humanos seus», como está",
+     "nota": "Literal e aberto: cobre ideias, impressões e convicções, como o latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«pontos de vista (ou opiniões) humanos seus»",
+     "nota": "Mais claro quanto ao ensino, mas restringe _sensus_ ao campo das ideias e deixa de fora o sentimento."
+    }
+   ]
+  },
+  {
+   "id": "longius-petitam",
+   "titulo": "Dúvida III: «longius petitam»: «forçada» ou «rebuscada»?",
+   "ref": "dúvida III",
+   "contexto": "A interpretação tradicional não se pode rejeitar «tanquam longius petitam et solido fundamento destitutam». _Longius petita_ é, literalmente, «buscada de mais longe», isto é, tirada de fora do texto, que não decorre naturalmente dele. Hoje no texto: «por forçada e destituída de sólido fundamento».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«forçada», como está",
+     "nota": "Diz o efeito (uma leitura imposta ao texto) e casa com «destituída de fundamento».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«rebuscada» ou «buscada de longe»",
+     "nota": "Guarda a imagem latina, mas «rebuscada» em português diz também afetação, e o sentido pode escorregar."
+    }
+   ]
+  }
+ ]
+}

@@ -1014,6 +1014,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quam-gr
 | *Allatae sunt* (os ritos orientais) | Bento XIV | 1755 | latim | ~14,7 mil | pronto (Bullarium de Bento XIV, Prato) |
 | *Peregrinantes* (o Jubileu de 1750) | Bento XIV | 1749 | latim | ~2,7 mil | pronto (Bullarium de Bento XIV, Prato) |
 
+## Pedidos de 2026-12-26 (contínuo, L45)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-prodiit-jamdudum`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L45/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Prodiit jamdudum* (o jejum de São Matias no fim do carnaval) | Bento XIV | 1751 | latim | ~2,3 mil | pronto (Bullarium de Bento XIV, III) |
+| *Celebrationem magni* (a extensão do Jubileu a todo o mundo) | Bento XIV | 1751 | latim | ~4,7 mil | pronto (Bullarium de Bento XIV, III) |
+| *Inter praeteritos* (as controvérsias do Jubileu e as faculdades dos confessores) | Bento XIV | 1749 | latim | ~20 mil | pronto (Bullarium de Bento XIV, III) |
+| *Gravissimo animi* (o acesso aos mosteiros de monjas) | Bento XIV | 1749 | latim | ~1,0 mil | pronto (Bullarium de Bento XIV, III) |
+| *Apostolica constitutio* (a preparação para o Ano Santo de 1750) | Bento XIV | 1749 | latim | ~9,1 mil | pronto (Bullarium de Bento XIV, III) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

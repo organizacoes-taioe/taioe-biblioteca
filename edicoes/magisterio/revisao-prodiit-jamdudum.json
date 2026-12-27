@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-prodiit-jamdudum",
+ "rotulo": "Bento XIV, Prodiit jamdudum (1751)",
+ "url": "/biblioteca/igreja-catolica/prodiit-jamdudum/",
+ "escolhas": [
+  {
+   "id": "alexandre-iii-in-qua",
+   "titulo": "Decretal de Alexandre III: o jejum cai «no dia da Vigília», e a exceção do domingo, como se lê?",
+   "ref": "«que nem por causa do bissexto nem de qualquer outro modo admita ela outro dia entre si e a Solenidade; dia em que, sem dúvida, a menos que a Vigília caia num domingo, se celebre o jejum» (*in qua utique, nisi Vigilia venerit in Dominica die, jejunium celebretur*)",
+   "contexto": "O Papa cita a Decretal para provar que o Bispo não pode mudar a Vigília de São Matias. O relativo *in qua* retoma o dia da Vigília, imediatamente anterior à festa, e a citação diz que o jejum se celebra nesse dia «a menos que a Vigília venha num domingo». O latim não diz, na própria citação, o que se faz então; o Papa, no resumo que a precede, só diz «exceto no caso em que esse dia caísse num domingo», e no § 6 supõe que o jejum passa ao sábado. Hoje no texto: tradução rente, sem dizer para onde vai o jejum.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Rente ao latim, como está",
+     "nota": "Não acrescenta o que a Decretal não diz; o § 6 do próprio Papa dá o sábado anterior para o caso paralelo da segunda-feira.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Completar: «… a menos que a Vigília caia num domingo (e então o jejum passe ao sábado)»",
+     "nota": "Mais claro para o leitor, mas põe na citação uma regra que não está nas palavras de Alexandre III."
+    }
+   ]
+  },
+  {
+   "id": "hos-admonere",
+   "titulo": "§ 3: quem adverte quem, «com o que é próprio da prudência da carne»?",
+   "ref": "«eles não deixarão de advertir aqueles, com o que é próprio da prudência da carne, de que não convém por tais causas entrar em contenda com os Grandes do século» (*hos admonere non praetermittent*)",
+   "contexto": "O Papa explica por que os poderosos escapariam à pena: ou a notícia do delito não chega aos que governam, ou, se chega, *ea, quae prudentia carnis est, hos admonere non praetermittent, minime conveniens esse … cum Magnatibus saeculi in contentionem venire*. O latim não diz quem faz a advertência nem quem a recebe (*hos* pode ser os governantes, que outros aconselham, ou os que levam o caso a eles). Hoje no texto: a tradução deixa o pronome indeterminado («advertir aqueles»), como o latim.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Deixar indeterminado («advertir aqueles»), como está",
+     "nota": "Não decide por conta própria uma leitura que o latim não decide; o sentido geral (a prudência humana desaconselha o conflito com os grandes) fica inteiro.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Decidir: «não deixarão de aconselhar os que governam, com a prudência da carne, que não convém…»",
+     "nota": "Dá uma leitura corrida, mas escolhe quem adverte e quem é advertido, e isso o impresso não diz."
+    }
+   ]
+  }
+ ]
+}

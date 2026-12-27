@@ -1763,6 +1763,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-toledo-
 | Concílio de Toledo X | Concílio de Toledo | 656 | latim | 5103 | publicada |
 | Concílio de Toledo XII | Concílio de Toledo | 681 | latim | 6961 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L117)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-clermont-1095`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L117/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Clermont (1095) | Urbano II | 1095 | latim | 1173 | publicada |
+| Sínodo de Latrão de 1102 | Pascoal II | 1102 | latim | 481 | publicada |
+| Concílio de Guastalla (1106) | Pascoal II | 1106 | latim | 549 | publicada |
+| Concílio de Reims (1119) | Calisto II | 1119 | latim | 1066 | publicada |
+| Concílio de Tours (1163) | Alexandre III | 1163 | latim | 3009 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

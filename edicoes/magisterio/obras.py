@@ -1912,6 +1912,16 @@ DOCS = {
         '5 de maio de 1667', 1667, 'latim', 'la',
         "Du Plessis d'Argentré, Collectio judiciorum de novis erroribus, t. III, pars II (Paris, 1736), p. 324-325", None,
         'https://archive.org/details/bub_gb_Q_jPckYjUnUC'),
+    'comissao-biblica-1910': ('Os Salmos', 'Sobre os autores e o tempo da composição dos Salmos',
+        'Resposta da Pontifícia Comissão Bíblica', 'São Pio X',
+        '1.º de maio de 1910', 1910, 'latim', 'la', 'AAS 2 (1910), p. 354-355', None,
+        'https://www.vatican.va/archive/aas/documents/AAS-02-1910-ocr.pdf'),
+    'respostas-mutuo-1830-1873': ('Instrução da Propaganda Fide sobre o lucro do mútuo',
+        'As resoluções romanas de 1780 a 1872 sobre o lucro do mútuo e a usura',
+        'Instrução', 'Sagrada Congregação da Propaganda Fide',
+        '1873', 1873, 'latim', 'la',
+        'Collectanea S. C. de Propaganda Fide, vol. II, n. 1393, p. 60-70', None,
+        'https://archive.org/details/collectaneascong0002vari'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -2000,6 +2010,8 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'comissao-biblica-1915': 'De Parousia seu de secundo adventu Domini Nostri Iesu Christi in epistolis sancti Pauli apostoli',
     'alexandre-viii-pecado-filosofico-1690': 'Duae propositiones damnatae',
     'alexandre-vii-atricao-1667': 'Decretum de attritione',
+    'comissao-biblica-1910': 'De auctoribus et de tempore compositionis Psalmorum',
+    'respostas-mutuo-1830-1873': 'Instr. S. C. de Prop. Fide 1873: de lucro ex mutuo et de usuris',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
@@ -2038,6 +2050,8 @@ DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolo
     'optarem-semper': 'São Sirício, c. 390',
     'de-duabus-naturis': 'São Gelásio I, c. 495',
     'comissao-biblica-1913-1914': 'São Pio X, 1913 e 1914',
+    'comissao-biblica-1910': 'São Pio X, 1910',
+    'respostas-mutuo-1830-1873': 'Propaganda Fide, 1873 (resoluções de 1780 a 1872)',
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego', 'fr': 'francês'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -3093,6 +3107,12 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
         'com o _Enchiridion Biblicum_ (Roma, 1927). ',
         [{'nome': 'Acta Sanctae Sedis 41 (1908), p. 613-614',
           'url': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1908_41',
+          'nota': 'o texto oficial, em fac-símile'}]),
+    'comissao-biblica-1910': (
+        'O texto de base é o latim oficial publicado nas _Acta Apostolicae Sedis_ (2, 1910, p. 354-355), transcrito '
+        'das imagens do fac-símile do Internet Archive e conferido com a transcrição por máquina. ',
+        [{'nome': 'Acta Apostolicae Sedis 2 (1910), n. 8, p. 354-355',
+          'url': 'https://archive.org/details/sim_acta-apostolicae-sedis_1910-05-15_2_8',
           'nota': 'o texto oficial, em fac-símile'}]),
     'comissao-biblica-1912': (
         'O texto de base é o latim oficial publicado nas _Acta Apostolicae Sedis_ (4, 1912, p. 463-465), lido da '
@@ -4725,6 +4745,14 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
           'url': 'https://archive.org/details/bub_gb_Q_jPckYjUnUC', 'nota': 'o texto de base, em fac-símile'},
          {'nome': 'Enchiridion symbolorum, de H. Denzinger (11ª ed., 1911), n. 1146',
           'url': 'https://archive.org/details/enchiridionsymbo00denz', 'nota': 'a edição usada na conferência do trecho central'}]),
+    'respostas-mutuo-1830-1873': (
+        'O texto de base é o latim da _Collectanea S. Congregationis de Propaganda Fide_, vol. II (Roma, 1907), n. 1393, p. 60-70, '
+        'transcrito da imagem das páginas no fac-símile do Internet Archive e conferido com a leitura por máquina do mesmo fac-símile. '
+        'Entra a Instrução inteira (proêmio, resoluções I a XI e conclusão); só fica de fora o texto da encíclica _Vix pervenit_, que o impresso '
+        'reproduz ao pé das páginas e a Biblioteca já tem. A pergunta das resoluções VI e XI é em italiano no impresso, e assim fica. ',
+        [{'nome': 'Collectanea S. C. de Propaganda Fide, vol. II (1907), n. 1393, p. 60-70',
+          'url': 'https://archive.org/details/collectaneascong0002vari',
+          'nota': 'o texto de base, em fac-símile'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -5484,6 +5512,8 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'alexandre-viii-pecado-filosofico-1690': 'Os números das duas proposições (I e II) são os do próprio '
                                                       'decreto; o resto do texto não é numerado, e por isso não há marca à margem.',
     'alexandre-vii-atricao-1667': 'O decreto não tem numeração própria, e por isso não há marca à margem.',
+    'comissao-biblica-1910': 'As oito dúvidas (I a VIII) são numeradas no próprio documento; não há marca à margem.',
+    'respostas-mutuo-1830-1873': 'As resoluções têm numeração romana própria, a do impresso (I a XI); não há marca à margem.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -8195,6 +8225,10 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
     'sacramento da Penitência, algum ato de dileção de Deus. O decreto não decide a questão: proíbe, sob pena de excomunhão, '
     'que se censure qualquer das duas sentenças, até que a Santa Sé defina alguma coisa, e nota que a que dispensa essa dileção '
     '«hoje parece a mais comum entre os escolásticos».',
+    'comissao-biblica-1910': 'Resposta da Pontifícia Comissão Bíblica, de 1.º de maio de 1910, ratificada no mesmo dia por '
+    'São Pio X, que mandou publicá-la, sobre os autores e o tempo da composição dos Salmos: oito dúvidas, cada uma '
+    'com a sua resposta.',
+    'respostas-mutuo-1830-1873': 'Instrução da Sagrada Congregação da Propaganda Fide, de 1873, aos Bispos, Vigários e Prefeitos Apostólicos, que reúne as resoluções romanas sobre o lucro do mútuo e a usura, de 1780 a 1872: onze resoluções do Santo Ofício, da Sagrada Penitenciaria e de Pio VIII e Gregório XVI (aprovando as do Santo Ofício), e a conclusão que delas se tira.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -8202,7 +8236,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte', 'saepe-venerabiles-fratres', 'beneficia-dei', 'levate', 'maximae-quidem', 'nullis-certe-verbis', 'exortae-in-ista', 'qui-nuper', 'cum-sancta-mater-ecclesia', 'optime-noscitis-1855', 'probe-noscitis-venerabiles', 'ex-aliis-nostris', 'inter-ea', 'quas-vestro', 'quo-graviora-1833', 'cum-primum-1832', 'le-armi-valorose', 'quel-dio', 'charitate-christi', 'ad-plurimas', 'quod-hoc-ineunte', 'il-trionfo', 'in-gravissimis', 'charitas', 'salutis-nostrae', 'cum-summi-apostolatus', 'quam-graviter', 'quanta-auxilii', 'ubi-primum-accepimus', 'quanto-in-dolore', 'inscrutabili-divinae-sapientiae', 'decet-quam-maxime', 'accedamus-cum-fiducia', 'summa-quae', 'christianae-reipublicae', 'appetente-sacro', 'cum-primum-1759', 'pastoralis-officii-1759', 'venimus-in-altitudinem', 'quod-provinciale', 'cum-religiosi-aeque', 'a-quo-primum', 'magno-cum-animi', 'elapso-proxime-anno', 'quam-grave', 'ex-omnibus-christiani', 'ex-quo-primum', 'allatae-sunt', 'peregrinantes', 'prodiit-jamdudum', 'celebrationem-magni', 'inter-praeteritos', 'gravissimo-animi', 'apostolica-constitutio', 'annus-qui-hunc', 'magnae-nobis', 'inter-caetera', 'accepimus-praestantium', 'gravissimum-supremi', 'libentissime-quidem', 'cum-semper-oblatas', 'inter-omnigenas', 'nimiam-licentiam', 'quemadmodum-preces', 'cum-illud-semper', 'certiores-effecti', 'etsi-minime', 'satis-vobis-compertum', 'quamvis-paternae', 'ubi-primum-1740', 'quanta-cura-1741', 'pro-eximia-tua', 'etsi-longissimo-terrarum', 'vineam-quam-plantavit', 'comissao-biblica-1913-1914', 'comissao-biblica-1915', 'ne-temere', 'alexandre-viii-pecado-filosofico-1690', 'alexandre-vii-atricao-1667'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte', 'saepe-venerabiles-fratres', 'beneficia-dei', 'levate', 'maximae-quidem', 'nullis-certe-verbis', 'exortae-in-ista', 'qui-nuper', 'cum-sancta-mater-ecclesia', 'optime-noscitis-1855', 'probe-noscitis-venerabiles', 'ex-aliis-nostris', 'inter-ea', 'quas-vestro', 'quo-graviora-1833', 'cum-primum-1832', 'le-armi-valorose', 'quel-dio', 'charitate-christi', 'ad-plurimas', 'quod-hoc-ineunte', 'il-trionfo', 'in-gravissimis', 'charitas', 'salutis-nostrae', 'cum-summi-apostolatus', 'quam-graviter', 'quanta-auxilii', 'ubi-primum-accepimus', 'quanto-in-dolore', 'inscrutabili-divinae-sapientiae', 'decet-quam-maxime', 'accedamus-cum-fiducia', 'summa-quae', 'christianae-reipublicae', 'appetente-sacro', 'cum-primum-1759', 'pastoralis-officii-1759', 'venimus-in-altitudinem', 'quod-provinciale', 'cum-religiosi-aeque', 'a-quo-primum', 'magno-cum-animi', 'elapso-proxime-anno', 'quam-grave', 'ex-omnibus-christiani', 'ex-quo-primum', 'allatae-sunt', 'peregrinantes', 'prodiit-jamdudum', 'celebrationem-magni', 'inter-praeteritos', 'gravissimo-animi', 'apostolica-constitutio', 'annus-qui-hunc', 'magnae-nobis', 'inter-caetera', 'accepimus-praestantium', 'gravissimum-supremi', 'libentissime-quidem', 'cum-semper-oblatas', 'inter-omnigenas', 'nimiam-licentiam', 'quemadmodum-preces', 'cum-illud-semper', 'certiores-effecti', 'etsi-minime', 'satis-vobis-compertum', 'quamvis-paternae', 'ubi-primum-1740', 'quanta-cura-1741', 'pro-eximia-tua', 'etsi-longissimo-terrarum', 'vineam-quam-plantavit', 'comissao-biblica-1913-1914', 'comissao-biblica-1915', 'ne-temere', 'alexandre-viii-pecado-filosofico-1690', 'alexandre-vii-atricao-1667', 'comissao-biblica-1910'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -9980,6 +10014,9 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'alexandre-viii-pecado-filosofico-1690': 'Nenhuma lição foi corrigida em seu sentido. Uma lição difere do Denzinger: '
     'na proposição I, _hunc homo_ no _Bullarium_ (Denzinger, _hinc homo_); seguimos o _Bullarium_, e é decisão aberta para revisão.',
     'alexandre-vii-atricao-1667': 'Nenhuma lição foi corrigida. O trecho que o Denzinger traz é igual ao de Argentré.',
+    'comissao-biblica-1910': 'O texto foi transcrito da imagem das páginas impressas das _Acta_ e conferido com a '
+    'transcrição por máquina do fac-símile; as divergências eram só erros da leitura por máquina, e não houve erro do impresso a corrigir.',
+    'respostas-mutuo-1830-1873': 'O texto foi conferido com a imagem das páginas impressas; os erros da leitura por máquina («1973», «Conelfisio», «1640») foram desprezados, e não houve erro do impresso a corrigir.',
 }
 
 
@@ -10425,6 +10462,8 @@ FACSIMILE = {
     'ne-temere': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1907_40',
     'alexandre-viii-pecado-filosofico-1690': 'https://archive.org/details/bullarumdiplomat20cath',
     'alexandre-vii-atricao-1667': 'https://archive.org/details/bub_gb_Q_jPckYjUnUC',
+    'comissao-biblica-1910': 'https://archive.org/details/sim_acta-apostolicae-sedis_1910-05-15_2_8',
+    'respostas-mutuo-1830-1873': 'https://archive.org/details/collectaneascong0002vari',
 }
 
 

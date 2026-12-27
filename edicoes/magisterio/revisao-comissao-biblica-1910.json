@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-comissao-biblica-1910",
+ "rotulo": "Comissão Bíblica, os Salmos (São Pio X, 1910)",
+ "url": "/biblioteca/igreja-catolica/comissao-biblica-1910/",
+ "escolhas": [
+  {
+   "id": "auctor-praecipuus",
+   "titulo": "«Praecipuum Psalterii carminum Davidem esse auctorem»: «autor principal» ou «autor da maior parte»?",
+   "ref": "dúvida IV",
+   "contexto": "A dúvida IV pergunta se se pode negar que Davi seja «praecipuum Psalterii carminum auctorem». O latim diz «o principal» (o autor de primeira importância, o maior), não «de grande parte» nem «o único»; a dúvida I já negou que fosse o único. Hoje no texto: «autor principal dos cantos do Saltério».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«autor principal», como está",
+     "nota": "Fiel ao adjetivo latino, que fala de primazia e não de número.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«autor da maior parte»",
+     "nota": "Mais claro, mas reduz a primazia a uma contagem, o que o latim não diz."
+    }
+   ]
+  },
+  {
+   "id": "genuinitas",
+   "titulo": "«Genuinitas» dos títulos dos salmos: «genuinidade» ou «autenticidade»?",
+   "ref": "dúvida III",
+   "contexto": "A dúvida III pergunta se os títulos dos salmos, «testemunhas da tradição judaica», podem ser postos em dúvida quando nada grave se opõe à sua _genuinitas_. A palavra pede que os títulos sejam genuínos (de fato procedentes da tradição que dizem representar), o que não é o mesmo que atribuição certa a um autor. Hoje no texto: «genuinidade»; «autenticidade» é o termo usual nos outros documentos da Comissão.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«genuinidade», como está",
+     "nota": "Fiel a _genuinitas_ e ao «genuíno» da resposta de 1912; não carrega o sentido jurídico de «autêntico».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«autenticidade»",
+     "nota": "Mais corrente em português, mas sugere que os títulos nomeiam o autor com certeza, o que a dúvida II não afirma («se não diretamente dos próprios autores»)."
+    }
+   ]
+  }
+ ]
+}

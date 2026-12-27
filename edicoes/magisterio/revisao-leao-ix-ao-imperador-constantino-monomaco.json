@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-leao-ix-ao-imperador-constantino-monomaco",
+ "rotulo": "Carta de Leão IX a Constantino IX Monômaco (1054)",
+ "url": "/biblioteca/igreja-catolica/leao-ix-ao-imperador-constantino-monomaco/",
+ "escolhas": [
+  {
+   "id": "urbem-famosam-regis",
+   "titulo": "«Cujusque de nomine dictam urbem famosam regis temporaliter edidit»: como ler a frase sobre Roma e Constantino?",
+   "ref": "«…aquele primeiro, nobilíssimo e religiosíssimo Constantino, de cuja genealogia te glorias… e de cujo nome se chama a famosa cidade do rei; e não cessou de beneficiá-lo…»",
+   "contexto": "Migne (de Mansi) e Will leem igual, mas o acusativo *urbem* fica sem verbo, e *regis* é genitivo solto. Duas leituras possíveis: (a) a cidade «do rei» (Constantinopla), famosa, que tem o nome de Constantino, é complemento de «de cujo nome se chama»; (b) Roma «gerou temporalmente, como rei, a famosa cidade» (isto é, Constantino fundou a cidade; frase truncada). Hoje no texto: a primeira (a), que mantém todas as palavras sem inventar verbo.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de cujo nome se chama a famosa cidade do rei», como está",
+     "nota": "Mantém as palavras do latim, sem acrescentar verbo; a nota explica que a construção é dura.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«… e que, como rei, deu nome à famosa cidade»",
+     "nota": "Lê a frase como se dissesse que Constantino fundou a cidade, mais fluente, mas à custa de mexer na sintaxe."
+    }
+   ]
+  }
+ ]
+}

@@ -1496,6 +1496,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-bonifac
 | Rem Non Novam | Bonifácio VIII | 1303 | latim | 569 | publicada |
 | Molesta Nobis | Clemente VI | 1349 | latim | 1168 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L91)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-ix-ao-imperador-constantino-monomaco`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L91/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Vergentis in Senium | Inocêncio III | 1199 | latim | 1033 | publicada |
+| Detestandae Feritatis | Bonifácio VIII | 1300 | latim | 497 | publicada |
+| Post Miserabile | Inocêncio III | 1198 | latim | 2417 | publicada |
+| Licet Perfidia Judaeorum | Inocêncio III | 1199 | latim | 468 | publicada |
+| Carta ao imperador Constantino IX Monômaco | São Leão IX | 1054 | latim | 2010 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-omnem-quidem",
+ "rotulo": "Omnem quidem (São Leão Magno, 453)",
+ "url": "/biblioteca/igreja-catolica/omnem-quidem/",
+ "escolhas": [
+  {
+   "id": "sola-causa-fidei",
+   "titulo": "§ 1, *in sola videlicet causa fidei*: a aprovação de Leão vale só na fé, ou o «somente» apenas reforça que o concílio foi convocado para a fé?",
+   "ref": "§ 1",
+   "contexto": "Leão diz que uniu a sua sentença à do concílio «*in sola videlicet causa fidei*, *quod sæpe dicendum est*, *propter quam generale concilium… placuit congregari*». O *sola* pode limitar o que ele aprova (só a definição de fé, e não o cânon 28, que dava a Constantinopla o segundo lugar; é a leitura dos que citam a carta contra esse cânon) ou apenas lembrar que o concílio só se reunira por causa da fé. O latim comporta as duas leituras. Hoje no texto: «somente, a saber, na causa da fé, coisa que se deve dizer muitas vezes, causa pela qual aprouve que se reunisse o concílio geral».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«somente, a saber, na causa da fé», como está",
+     "nota": "Mantém o *sola* ligado a «uni a minha sentença»: a aprovação se limita à fé, sem dizer que exclui o cânon 28; a leitura fica aberta, como no latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«na causa da fé, e só nela, o que se deve dizer muitas vezes»",
+     "nota": "Deixa claro que a aprovação é restrita à fé; fecha a leitura que o latim deixa aberta."
+    }
+   ]
+  },
+  {
+   "id": "unisse",
+   "titulo": "§ 1, *propriam vobiscum unisse sententiam*: «unir a minha sentença à vossa» ou «entrar na vossa sentença»?",
+   "ref": "§ 1",
+   "contexto": "Os códices e as edições dividem-se: *unisse* (os Ballerini, a versão grega, Quesnel), *iniisse* (Pelágio II, ao citar a carta, e a edição romana) e *munisse/communisse* (um códice de Fabri e o Vat. 1322, que os Ballerini explicam como corrupção de *vobiscum unisse*). O sentido muda pouco, mas muda o gesto: com *unisse*, Leão une a sua sentença à do concílio; com *iniisse*, entra no mesmo parecer. Hoje no texto: «eu uni a minha sentença à vossa».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "*unisse*: «eu uni a minha sentença à vossa», como está",
+     "nota": "Lição dos Ballerini, confirmada pela versão grega; é a que explica as outras duas por corrupção.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "*iniisse*: «eu entrei, convosco, na mesma sentença»",
+     "nota": "Lição de Pelágio II e da edição romana; o sentido é próximo, mas o texto de Pelágio é uma citação posterior, não o original da carta."
+    }
+   ]
+  }
+ ]
+}

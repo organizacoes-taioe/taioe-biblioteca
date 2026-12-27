@@ -2253,6 +2253,25 @@ DOCS = {
         'Carta', 'Bento XIV', '28 de fevereiro de 1747', 1747, 'latim', 'la',
         'Bullarium, t. II (Veneza, 1754), const. XXVIII, p. 113-145', None,
         'https://archive.org/details/bub_gb_kbqYDBbhZtYC'),
+    'gregorio-xvi-sollicitudo-ecclesiarum': ('Sollicitudo Ecclesiarum', 'Sobre o reconhecimento dos governos de fato',
+        'Bula', 'Gregório XVI', '5 de agosto de 1831', 1831, 'latim', 'la',
+        'Acta Gregorii Papae XVI, vol. I (1901), n. LI, p. 38-40', None,
+        'https://archive.org/details/actagregoriipapa0001vinc'),
+    'pio-ix-jamdudum-cernimus': ('Jamdudum Cernimus', 'A Igreja e a civilização moderna', 'Alocução', 'Pio IX',
+        '18 de março de 1861', 1861, 'latim', 'la', 'Acta SS. D. N. Pii PP. IX (Roma, 1865), p. 196-203', None,
+        'https://archive.org/details/actassdnpiippixe00romeuoft'),
+    'pio-ix-meminit-unusquisque': ('Meminit Unusquisque', 'Sobre a perseguição à Igreja na Itália e na América',
+        'Alocução', 'Pio IX', '30 de setembro de 1861', 1861, 'latim', 'la',
+        'Acta SS. D. N. Pii PP. IX (Roma, 1865), p. 204-209', None,
+        'https://archive.org/details/actassdnpiippixe00romeuoft'),
+    'pio-ix-si-semper-antea': ('Si Semper Antea', 'Sobre o regresso a Roma, as nações benfeitoras e as leis do Reino Subalpino',
+        'Alocução', 'Pio IX', '20 de maio de 1850', 1850, 'latim', 'la',
+        'Acta SS. D. N. Pii PP. IX (Roma, 1865), p. 70-78', None,
+        'https://archive.org/details/actassdnpiippixe00romeuoft'),
+    'pio-ix-cum-catholica-ecclesia': ('Cum Catholica Ecclesia', 'Excomunhão dos invasores dos Estados Pontifícios',
+        'Carta apostólica', 'Pio IX', '26 de março de 1860', 1860, 'latim', 'la',
+        'Acta SS. D. N. Pii PP. IX (Roma, 1865), p. 169-177', None,
+        'https://archive.org/details/actassdnpiippixe00romeuoft'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -5759,6 +5778,37 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
         'fac-símile à mão para conferir. ',
         [{'nome': 'Bullarium de Bento XIV, t. II (Veneza, 1754), const. XXVIII, p. 113-145',
           'url': 'https://archive.org/details/bub_gb_kbqYDBbhZtYC', 'nota': 'o texto de base, em fac-símile'}]),
+    'gregorio-xvi-sollicitudo-ecclesiarum': (
+        'O texto de base é o latim das _Acta Gregorii Papae XVI_ (vol. I, Roma, 1901, n. LI, p. 38-40), transcrito das '
+        'imagens do volume (o site da Santa Sé não tem o texto). ',
+        [{'nome': 'Acta Gregorii Papae XVI, vol. I (Roma, 1901), n. LI, p. 38-40',
+          'url': 'https://archive.org/details/actagregoriipapa0001vinc', 'nota': 'o texto de base, em fac-símile'}]),
+    'pio-ix-jamdudum-cernimus': (
+        'O texto de base é o latim das _Acta SS. D. N. Pii PP. IX, ex quibus excerptus est Syllabus_ (Roma, 1865, '
+        'p. 196-203), transcrito das imagens do volume (o site da Santa Sé não tem o texto). ',
+        [{'nome': 'Acta SS. D. N. Pii PP. IX (Roma, 1865), p. 196-203',
+          'url': 'https://archive.org/details/actassdnpiippixe00romeuoft', 'nota': 'o texto de base, em fac-símile'}]),
+    'pio-ix-meminit-unusquisque': (
+        'O texto de base é o latim das _Acta SS. D. N. Pii PP. IX, ex quibus excerptus est Syllabus_ (Roma, 1865, '
+        'p. 204-209), transcrito das imagens do volume (o site da Santa Sé não tem o texto). ',
+        [{'nome': 'Acta SS. D. N. Pii PP. IX (Roma, 1865), p. 204-209',
+          'url': 'https://archive.org/details/actassdnpiippixe00romeuoft', 'nota': 'o texto de base, em fac-símile'}]),
+    'pio-ix-si-semper-antea': (
+        'O texto de base é o latim das _Acta SS. D. N. Pii PP. IX ex quibus excerptus est Syllabus_ (Roma, 1865, '
+        'p. 70-78), lido nas imagens do volume; o site da Santa Sé não tem a alocução em latim. Foi conferido com o '
+        '_Recueil des allocutions consistoriales, encycliques et autres lettres apostoliques_ (Paris, 1865). ',
+        [{'nome': 'Acta SS. D. N. Pii PP. IX ex quibus excerptus est Syllabus (Roma, 1865), p. 70-78',
+          'url': 'https://archive.org/details/actassdnpiippixe00romeuoft', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Recueil des allocutions consistoriales, encycliques et autres lettres apostoliques (Paris, 1865), p. 264-275',
+          'url': 'https://archive.org/details/recueildesallocu00pariuoft', 'nota': 'a conferência (latim e francês)'}]),
+    'pio-ix-cum-catholica-ecclesia': (
+        'O texto de base é o latim das _Acta SS. D. N. Pii PP. IX ex quibus excerptus est Syllabus_ (Roma, 1865, '
+        'p. 169-177), lido nas imagens do volume; o site da Santa Sé não tem a carta em latim. Foi conferido com o '
+        '_Recueil des allocutions consistoriales, encycliques et autres lettres apostoliques_ (Paris, 1865). ',
+        [{'nome': 'Acta SS. D. N. Pii PP. IX ex quibus excerptus est Syllabus (Roma, 1865), p. 169-177',
+          'url': 'https://archive.org/details/actassdnpiippixe00romeuoft', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Recueil des allocutions consistoriales, encycliques et autres lettres apostoliques (Paris, 1865), p. 400-408',
+          'url': 'https://archive.org/details/recueildesallocu00pariuoft', 'nota': 'a conferência (latim e francês)'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -6674,6 +6724,18 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
         'um título ao outro); por isso não há marca à margem.',
     'bento-xiv-postremo-mense': 'Os números à margem (2 a 71) são os dos parágrafos no _Bullarium_ de Bento XIV; '
                                  'o primeiro parágrafo não tem número.',
+    'gregorio-xvi-sollicitudo-ecclesiarum': 'A bula não numera os parágrafos, e o site do Vaticano não a tem em outra língua; '
+        'por isso não há marca à margem. As cinco notas são as de rodapé das _Acta_, só de referências.',
+    'pio-ix-jamdudum-cernimus': 'A alocução não numera os parágrafos, e o site do Vaticano não a tem em outra língua; '
+        'por isso não há marca à margem. As três notas são as de rodapé do impresso, de referência bíblica ou patrística.',
+    'pio-ix-meminit-unusquisque': 'A alocução não numera os parágrafos, e o site do Vaticano não a tem em outra língua; '
+        'por isso não há marca à margem. A única nota é a de rodapé do impresso (Os IV, 2).',
+    'pio-ix-si-semper-antea': 'A alocução não numera os parágrafos, e o site da Santa Sé não a tem; por isso não há '
+                              'marca à margem. Os parágrafos são os da edição de 1865. A nota de rodapé dessa edição, '
+                              'que remete à proposição 76 do _Syllabus_, não é da alocução e ficou de fora.',
+    'pio-ix-cum-catholica-ecclesia': 'A carta não numera os parágrafos, e o site da Santa Sé não a tem; por isso não há '
+                                     'marca à margem. Os parágrafos são os da edição de 1865. As duas notas são do '
+                                     'impresso; a nota do editor, que remete às proposições do _Syllabus_, ficou de fora.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -9856,6 +9918,34 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
         'o que se deve fazer quanto ao batismo dos judeus: que os filhos não se batizem contra a vontade dos pais, salvo em perigo de morte ou '
         'em outros casos que enumera; que o batismo dado assim é válido; como proceder com infantes e com adultos; '
         'e como tratar noivas e esposas de hebreus que se convertem.',
+    'gregorio-xvi-sollicitudo-ecclesiarum': 'Bula de Gregório XVI, de 5 de agosto de 1831, no primeiro ano do seu '
+        'pontificado, sobre o reconhecimento dos governos de fato: o Papa renova a constituição de Clemente V '
+        '(Concílio de Viena), confirmada por João XXII, Pio II, Sisto IV e Clemente XI, segundo a qual nomear, honrar ou '
+        'tratar alguém por título de dignidade, ainda régia, ou negociar com quem governa de fato, não é aprovar o seu '
+        'direito nem prejudicar o de terceiros.',
+    'pio-ix-jamdudum-cernimus': 'Alocução de Pio IX no consistório secreto de 18 de março de 1861. Diante dos que '
+        'pedem ao Romano Pontífice que se reconcilie com o progresso, o liberalismo e a civilização moderna, o Papa '
+        'responde que a Santa Sé foi sempre a mãe da verdadeira civilização, mas não pode compor-se com um sistema '
+        'feito para enfraquecer a Igreja; lembra a perseguição na Itália, o despojamento do principado civil e '
+        'o apoio dos fiéis, e declara que perdoa, mas não pode reconciliar-se. É a fonte da proposição 80 do _Syllabus_.',
+    'pio-ix-meminit-unusquisque': 'Alocução de Pio IX no consistório secreto de 30 de setembro de 1861. O Papa lamenta a '
+        'prisão do Arcebispo de Nápoles e as perseguições ao clero e aos religiosos sob o Governo Subalpino, e '
+        'lembra leis e decretos hostis à Igreja no México e na Nova Granada; agradece o socorro dos bispos, dos '
+        'fiéis e do povo romano, e confia na promessa de Cristo à sua Igreja. É a fonte da proposição 20 do _Syllabus_.',
+    'pio-ix-si-semper-antea': 'Alocução de Pio IX aos cardeais, proferida em consistório secreto em 20 de maio de 1850, '
+                              'depois do regresso do Papa a Roma. O Papa agradece aos príncipes e às nações que o '
+                              'ajudaram a voltar, louva o Imperador da Áustria pelos decretos em favor da liberdade da '
+                              'Igreja, exorta os Bispos e o clero a defender a Religião e queixa-se do Governo '
+                              'Subalpino (o Piemonte), que promulgou uma lei contrária aos direitos da Igreja e às '
+                              'convenções com a Santa Sé e mandou prender o Arcebispo de Turim. O _Syllabus_ (1864) '
+                              'cita-a a propósito do Principado civil do Papa (proposição 76).',
+    'pio-ix-cum-catholica-ecclesia': 'Carta apostólica de Pio IX, de 26 de março de 1860, que inflige a excomunhão maior '
+                                     'aos invasores e usurpadores das províncias pontifícias tomadas pelo Piemonte. A '
+                                     'carta expõe por que o Romano Pontífice tem o Principado civil (para exercer em '
+                                     'liberdade o poder espiritual), conta como o Governo Subalpino preparou e consumou a '
+                                     'usurpação, e declara incursos nas censuras da Igreja os autores, mandantes e '
+                                     'fautores, reservando a absolvição à Sé Apostólica. O _Syllabus_ (1864) cita-a em '
+                                     'várias proposições (63 a 76).',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -11863,6 +11953,14 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
         '_umani_ por _humani_ no § 9, _invici_ por _inviti_ no § 26, _incost._ por _inconst._ no § 40, _perducare_ por _perdurare_ no § 46 e '
         '_quaest. 58_ por _68_ no § 48), cinco leituras da transcrição refeitas pela imagem '
         '(§ 5, 9, 12 e 17) e a numeração do § 52, impressa «25.»; nenhum muda o sentido.',
+    'pio-ix-meminit-unusquisque': 'Um erro de impressão foi corrigido (_ed_ por _et_, «e», na última frase); '
+        'não muda o sentido.',
+    'pio-ix-si-semper-antea': 'O texto foi lido na imagem das páginas e comparado com o OCR e com o _Recueil_ de 1865. '
+                              'Um erro evidente do impresso foi corrigido: _ex-spugnare_ (quebra de linha) por '
+                              '_expugnare_; ele não muda o sentido.',
+    'pio-ix-cum-catholica-ecclesia': 'O texto foi lido na imagem das páginas e comparado com o OCR e com o _Recueil_ de 1865, '
+                                     'que omite duas expressões do impresso («et iustificatae» e «cassatione»); vale o '
+                                     'impresso. Nenhuma correção foi necessária.',
 }
 
 
@@ -12387,6 +12485,11 @@ FACSIMILE = {
     'bento-xiv-beatus-andreas': 'https://archive.org/details/bub_gb_yNDWiDYJBm4C',
     'leao-xii-quod-divina-sapientia': 'https://archive.org/details/bub_gb_U-7ZB-3F9LwC',
     'bento-xiv-postremo-mense': 'https://archive.org/details/bub_gb_kbqYDBbhZtYC',
+    'gregorio-xvi-sollicitudo-ecclesiarum': 'https://archive.org/details/actagregoriipapa0001vinc',
+    'pio-ix-jamdudum-cernimus': 'https://archive.org/details/actassdnpiippixe00romeuoft',
+    'pio-ix-meminit-unusquisque': 'https://archive.org/details/actassdnpiippixe00romeuoft',
+    'pio-ix-si-semper-antea': 'https://archive.org/details/actassdnpiippixe00romeuoft',
+    'pio-ix-cum-catholica-ecclesia': 'https://archive.org/details/actassdnpiippixe00romeuoft',
 }
 
 

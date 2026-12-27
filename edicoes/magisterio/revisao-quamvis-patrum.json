@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quamvis-patrum",
+ "rotulo": "São Zósimo, «Quamvis patrum traditio» (418)",
+ "url": "/biblioteca/igreja-catolica/quamvis-patrum/",
+ "escolhas": [
+  {
+   "id": "per-super",
+   "titulo": "No § 1, a antiguidade canônica quis dar a Pedro tanto poder «pela sentença de todos» ou «acima das sentenças de todos»?",
+   "ref": "§ 1: «tantam enim huic Apostolo canonica antiquitas per sententias omnium voluit esse potentiam»",
+   "contexto": "Migne imprime *per sententias omnium*; o editor nota que Garnier de seu punho põe *super sententias*, e a frase seguinte, sobre a promessa de Cristo, ficaria «e também a própria promessa». O sentido muda: *per* faz do consenso de todos a fonte do poder, *super* o põe acima do que todos decidiram. Hoje no texto: *per*, «pela sentença de todos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«pela sentença de todos», a lição de Migne, como está",
+     "nota": "É a do impresso de base; a troca por *super* é de Garnier, que a põe de seu punho.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«acima das sentenças de todos», como Garnier",
+     "nota": "Faz a frase mais forte, mas o impresso de base não a traz, e o editor a atribui à pena do outro editor."
+    }
+   ]
+  },
+  {
+   "id": "ipsius",
+   "titulo": "No § 1, «obtendo também o poder do nome dele mesmo» (*ipsiusque potestatem nominis*, do códice do Vaticano) ou «e o poder» (as edições antigas)?",
+   "ref": "§ 1: «cujus locum nos regere, ipsiusque potestatem nominis obtinere non latet vos»",
+   "contexto": "Migne restaura *ipsiusque* do manuscrito do Vaticano e explica que as edições velhas, com *et potestatem*, perdem a ênfase: Zósimo diria ter «o poder do próprio nome» de Pedro, cuja sé é chamada apostólica. Hoje no texto: «obtendo também o poder do nome dele mesmo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o poder do nome dele mesmo», a lição do manuscrito, como está",
+     "nota": "Tem o apoio do manuscrito e do editor de base, e dá ao nome de Pedro o peso que a frase seguinte pede.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«e o poder do nome», pelas edições antigas",
+     "nota": "Mais simples, mas é a lição que o editor de base dá por inferior."
+    }
+   ]
+  }
+ ]
+}

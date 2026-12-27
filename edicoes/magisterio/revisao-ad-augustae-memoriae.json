@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-ad-augustae-memoriae",
+ "rotulo": "São Símaco, «Ad augustae memoriae» (c. 512)",
+ "url": "/biblioteca/igreja-catolica/ad-augustae-memoriae/",
+ "escolhas": [
+  {
+   "id": "vestris",
+   "titulo": "No § 14, «os vossos escritos, diante de vós» (o manuscrito de Grimani) ou «os teus escritos, diante de ti» (as edições antigas)?",
+   "ref": "§ 14: «quod chartis quoque vestris apud vos etiam possimus adstruere, nisi vos aemulos et reos et inimicos vitaremus et judices»",
+   "contexto": "As edições antigas trazem *tuis apud te … te aemulum et reum et inimicum … et judicem*, com o imperador sozinho. Thiel restitui o plural do manuscrito de Grimani, que fala do imperador e da corte, e diz que a lição das edições «soa menos dura», mas que o Papa não diz «evito a comunhão de Anastásio», e sim que não quer estar sob o juízo de quem é réu, rival e inimigo. Hoje no texto: o plural de Thiel.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "O plural de Thiel (Grimani), como está",
+     "nota": "É a lição do manuscrito e a do editor de base; a página «Sobre» diz onde difere das edições antigas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "O singular das edições antigas",
+     "nota": "Lê-se com o resto do parágrafo, que trata o imperador por «tu», mas vai contra o manuscrito que Thiel prefere."
+    }
+   ]
+  },
+  {
+   "id": "profiteris",
+   "titulo": "No fim do § 14, «por isso que professas errar» (a lição de Thiel, com o lugar assinalado como estragado) ou «por que és convencido» (Barônio)?",
+   "ref": "§ 14, fim: «tibi verum deesse cognosce, qui persequeris, quo profiteris errare»",
+   "contexto": "Thiel imprime *quo profiteris errare* e anota que o lugar está estragado («eo quod profiteris errorem»); Barônio põe *convinceris*, e as outras edições deixam *quo profiteris* com um asterisco. Hoje no texto: a lição de Thiel, «por isso que professas errar», dita nas notas como duvidosa.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«por isso que professas errar», a lição impressa, como está",
+     "nota": "É o que Thiel imprime; o sentido, que perseguir é confessar-se no erro, convém à frase anterior.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«por que és convencido de errar», pela emenda de Barônio",
+     "nota": "Resolve a dificuldade com uma conjectura de editor antigo, sem manuscrito que a abone."
+    }
+   ]
+  }
+ ]
+}

@@ -2008,6 +2008,26 @@ DOCS = {
         'Cartas', 'Pelágio II', '585 ou 586', 585, 'latim', 'la',
         'Hartmann, Gregorii I Registrum epistolarum, t. II, pars II (MGH, Berlim, 1895), apêndice III, ep. 1 e 3, p. 442-445 e 449-467', None,
         'https://archive.org/details/gregoriiipapaer00greggoog'),
+    'ad-augustae-memoriae': ('Ad Augustae Memoriae', 'Resposta ao imperador Anastásio I: os dois poderes', 'Carta',
+        'São Símaco', 'c. 512', 512, 'latim', 'la',
+        'Thiel, Epistolae Romanorum pontificum genuinae, t. I (Braunsberg, 1868), Símaco, ep. 10, p. 700-708', None,
+        'https://archive.org/details/epistolaeromanor01cath'),
+    'bonum-atque-iucundum': ('Bonum atque Iucundum', 'Sobre a origem das almas e o pecado original', 'Carta', 'Anastásio II',
+        '23 de agosto de 498', 498, 'latim', 'la',
+        'Thiel, Epistolae Romanorum pontificum genuinae, t. I (Braunsberg, 1868), Anastásio II, ep. 6, p. 634-637', None,
+        'https://archive.org/details/epistolaeromanor01cath'),
+    'quamvis-patrum': ('Quamvis Patrum Traditio', 'Sobre a autoridade da Sé Apostólica e o caso de Celéstio', 'Carta',
+        'São Zósimo', '21 de março de 418', 418, 'latim', 'la',
+        'Patrologia Latina, vol. 20 (Paris, 1845), São Zósimo, ep. 12, col. 676-678', None,
+        'https://archive.org/details/patrologiaecursu20mign'),
+    'apostolici-verba': ('Apostolici Verba e Aliquantis Diebus', 'Sobre os presbíteros da Provença e sobre Nestório',
+        'Cartas', 'São Celestino I', '431 e 430', 430, 'latim', 'la',
+        'Migne, Patrologia Latina, t. 50 (Paris, 1846), cartas 21 (col. 528-530) e 13 (col. 469-485)', None,
+        'https://archive.org/details/patrologiae_cursus_completus_lat_vol_050'),
+    'celestino-i-efeso-ep18': ('Carta 18 ao Concílio de Éfeso', 'Sobre a solicitude de todos os bispos pela fé',
+        'Carta', 'São Celestino I', '8 de maio de 431', 431, 'latim', 'la',
+        'Migne, Patrologia Latina, t. 50 (Paris, 1846), carta 18, col. 505-511', None,
+        'https://archive.org/details/patrologiae_cursus_completus_lat_vol_050'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -2112,6 +2132,7 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'dum-in-sanctae': 'Epistola Vigilii papae encyclica ad universam Ecclesiam',
     'vigilio-eutiquio-553': 'Epistola Vigilii papae ad Eutychium',
     'pelagio-ii-istria': 'Epistolae Pelagii II papae ad episcopos Histriae (Quod ad dilectionem; Virtutum mater caritas)',
+    'apostolici-verba': 'Apostolici verba; Aliquantis diebus',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
@@ -2168,6 +2189,8 @@ DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolo
     'dum-in-sanctae': 'Vigílio, 552',
     'vigilio-eutiquio-553': 'Vigílio, 553',
     'pelagio-ii-istria': 'Pelágio II, 585-586',
+    'ad-augustae-memoriae': 'São Símaco, c. 512 (entre 506 e 512)',
+    'apostolici-verba': 'São Celestino I, 431 e 430',
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego', 'fr': 'francês'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -5051,6 +5074,47 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
         [{'nome': 'L. M. Hartmann, Gregorii I papae Registrum epistolarum, t. II, pars II (Berlim, 1895), apêndice III, ep. 1 e 3, '
                   'p. 442-445 e 449-467',
           'url': 'https://archive.org/details/gregoriiipapaer00greggoog', 'nota': 'o texto de base, em fac-símile'}]),
+    'ad-augustae-memoriae': (
+        'O texto de base é o latim da edição crítica de Andreas Thiel, _Epistolae Romanorum pontificum genuinae_ '
+        '(t. I, Braunsberg, 1868, ep. 10 de Símaco, p. 700-708), transcrito das imagens do volume (o site da Santa '
+        'Sé não tem o texto) e conferido, página por página, com a imagem do impresso. Thiel segue o manuscrito de '
+        'Grimani e dá as variantes das edições antigas. ',
+        [{'nome': 'A. Thiel, Epistolae Romanorum pontificum genuinae, t. I (Braunsberg, 1868), ep. 10 de Símaco, p. 700-708',
+          'url': 'https://archive.org/details/epistolaeromanor01cath', 'nota': 'o texto de base, em fac-símile'}]),
+    'bonum-atque-iucundum': (
+        'O texto de base é o latim da edição crítica de Andreas Thiel, _Epistolae Romanorum pontificum genuinae_ '
+        '(t. I, Braunsberg, 1868, ep. 6 de Anastásio II, p. 634-637), transcrito das imagens do volume (o site da Santa '
+        'Sé não tem o texto) e conferido, página por página, com a imagem do impresso. A carta não está na _Patrologia '
+        'Latina_: veio à luz em 1866, do códice de Darmstadt 2326 (séc. VII). ',
+        [{'nome': 'A. Thiel, Epistolae Romanorum pontificum genuinae, t. I (Braunsberg, 1868), ep. 6 de Anastásio II, p. 634-637',
+          'url': 'https://archive.org/details/epistolaeromanor01cath', 'nota': 'o texto de base, em fac-símile'}]),
+    'quamvis-patrum': (
+        'O texto de base é o latim da _Patrologia Latina_ de Migne (vol. 20, Paris, 1845, S. Zósimo, ep. 12, col. 676-678), '
+        'lido nas imagens do volume (o site da Santa Sé não tem o texto), com as notas do editor, que o conferiu com dois '
+        'códices do Vaticano e com Barônio. ',
+        [{'nome': 'Patrologia Latina, vol. 20 (Paris, 1845), S. Zósimo, ep. 12, col. 676-678',
+          'url': 'https://archive.org/details/patrologiaecursu20mign', 'nota': 'o texto de base, em fac-símile'}]),
+    'apostolici-verba': (
+        'O texto de base é o latim da _Patrologia Latina_ de Migne (t. 50, Paris, 1846: a carta 21, _Apostolici verba_, '
+        'col. 528-530, e a carta 13, _Aliquantis diebus_, col. 469-485), transcrito das imagens do volume (o site da '
+        'Santa Sé não tem os textos) e conferido com Mansi, _Sacrorum conciliorum nova et amplissima collectio_ (t. IV). '
+        'Tudo foi conferido com o fac-símile do volume. ',
+        [{'nome': 'Patrologia Latina, t. 50 (Paris, 1846), carta 21, col. 528-530, e carta 13, col. 469-485',
+          'url': 'https://archive.org/details/patrologiae_cursus_completus_lat_vol_050', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Patrologia Latina, t. 50 (Paris, 1846), outro exemplar',
+          'url': 'https://archive.org/details/patrologiaecursu50hammuoft', 'nota': 'a conferência da leitura'},
+         {'nome': 'Mansi, Sacrorum conciliorum collectio, t. IV (Florença, 1760), col. 455-456 e 1026-1035',
+          'url': 'https://archive.org/details/sacrorumconcilio0004phil', 'nota': 'a edição usada na conferência'}]),
+    'celestino-i-efeso-ep18': (
+        'O texto de base é o latim da _Patrologia Latina_ de Migne (t. 50, Paris, 1846, carta 18 de Celestino I, col. '
+        '505-511), transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido com Mansi, '
+        '_Sacrorum conciliorum nova et amplissima collectio_ (t. IV). Tudo foi conferido com o fac-símile do volume. ',
+        [{'nome': 'Patrologia Latina, t. 50 (Paris, 1846), carta 18, col. 505-511',
+          'url': 'https://archive.org/details/patrologiae_cursus_completus_lat_vol_050', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Patrologia Latina, t. 50 (Paris, 1846), outro exemplar',
+          'url': 'https://archive.org/details/patrologiaecursu50hammuoft', 'nota': 'a conferência da leitura'},
+         {'nome': 'Mansi, Sacrorum conciliorum collectio, t. IV (Florença, 1760), col. 1283-1287',
+          'url': 'https://archive.org/details/sacrorumconcilio0004phil', 'nota': 'a edição usada na conferência'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -5857,6 +5921,18 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                             'não há marca à margem. Os parágrafos são os de Migne, salvo o segundo, que aqui vai dividido em três.',
     'pelagio-ii-istria': 'As cartas não têm numeração própria, e o site do Vaticano não as tem em outra língua; por isso não há '
                          'marca à margem. Os parágrafos são os da edição de Hartmann, salvo os mais longos, que aqui vão divididos.',
+    'ad-augustae-memoriae': 'Os números à margem (1 a 14) são os dos parágrafos na edição de Thiel. O título é o que '
+                             'Thiel dá à carta, que não tem saudação nem data.',
+    'bonum-atque-iucundum': 'Os números à margem (1 a 9) são os dos parágrafos na edição de Thiel, que também '
+                             'divide a carta em cinco partes («Cap. I» a «Cap. V»). A carta não tem saudação além '
+                             'da dedicatória e traz a data no fim.',
+    'quamvis-patrum': 'Os números à margem (1 e 2) são os dos dois parágrafos numerados da edição de Migne. A saudação '
+                       'é a que a carta traz; a data está no fim.',
+    'apostolici-verba': 'Os números à margem são os dos parágrafos de Migne: 1 a 3 na _Apostolici verba_; na _Aliquantis '
+                         'diebus_, os 1 a 11 de Migne aparecem como 4 a 14, para a numeração correr sem buraco no '
+                         'documento todo. Os sumários e as notas dos editores ficaram de fora.',
+    'celestino-i-efeso-ep18': 'Os números à margem (1 a 5) são os dos parágrafos na edição de Migne. O sumário e as '
+                               'notas dos editores ficaram de fora.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -8704,6 +8780,39 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                          'Leão Magno que os bispos citavam e defende que se pode condenar Teodoro, já morto, e os escritos de '
                          'Teodoreto e de Ibas contra Cirilo, sem tocar no concílio de Calcedônia (a segunda, _Dilectionis vestrae_, '
                          'é outro documento desta Biblioteca). ',
+    'ad-augustae-memoriae': 'Carta de São Símaco ao imperador Anastásio I, escrita entre 506 e 512 (a data é incerta), '
+                             'conhecida pelas palavras «Ad augustae memoriae»; Thiel a intitula «Apologético». O imperador, '
+                             'que favorecia os eutiquianos, acusara o Papa de maniqueísmo e de consagração irregular, em '
+                             'libelo difamatório. O Papa responde às acusações, compara a honra do pontífice com a do '
+                             'imperador («ut non dicam superior, certe aequalis honor est»), nega que o imperador possa ser '
+                             'ao mesmo tempo acusador e juiz, e diz que ele mesmo se excomunga ao comungar com Acácio, '
+                             'a quem a Sé Apostólica excomungou, e que persegue os católicos. É um dos textos antigos '
+                             'mais citados sobre os dois poderes.',
+    'bonum-atque-iucundum': 'Carta do papa Anastásio II a todos os bispos das Gálias, de 23 de agosto de 498, conhecida pelas '
+                             'palavras «Bonum atque iocundum», «bom e agradável». O bispo de Arles tinha avisado o Papa de '
+                             'uma heresia surgida nas Gálias, segundo a qual os pais transmitem aos filhos a alma como '
+                             'transmitem o corpo. O Papa responde que é Deus quem infunde cada alma, que pelas Escrituras '
+                             'ele ainda hoje opera, e que dos pais não se transmite senão a culpa e a pena do pecado: por '
+                             'isso o homem precisa renascer no batismo. A carta não tinha sido publicada antes de 1866.',
+    'quamvis-patrum': 'Carta de São Zósimo a Aurélio de Cartago e aos bispos africanos reunidos em concílio, de 21 de março '
+                       'de 418 (a edição data «XII kal. April.»), conhecida pelas palavras «Quamvis Patrum traditio», '
+                       '«embora a tradição dos Padres». Zósimo tinha examinado a causa de Celéstio, acusado na África, '
+                       'e os bispos africanos o tomaram por quem lhe dera crédito em tudo. O Papa responde que a '
+                       'Sé Apostólica tem, por tradição dos Padres e pela promessa de Cristo a Pedro, tal autoridade que '
+                       'ninguém pode rever o seu juízo; que nada decidiu sem informá-los; e que deixou tudo no estado em '
+                       'que estava no tempo de Inocêncio I.',
+    'apostolici-verba': 'Duas cartas de São Celestino I. A _Aliquantis diebus_, de 11 de agosto de 430, é a carta em que '
+                         'o Papa, depois de um sínodo romano, intima Nestório, bispo de Constantinopla, a condenar por '
+                         'escrito, em dez dias, a sua doutrina sobre o nascimento de Cristo, sob pena de ficar fora da '
+                         'comunhão da Igreja; confia a Cirilo de Alexandria a execução da sentença. A _Apostolici verba_, '
+                         'de 431, escrita aos bispos da Gália a pedido de Próspero e de Hilário, manda calar os '
+                         'presbíteros que atacam a doutrina de Agostinho e declara que ele sempre esteve na comunhão '
+                         'romana, entre os melhores mestres. Vão na ordem do título.',
+    'celestino-i-efeso-ep18': 'Carta de São Celestino I ao Concílio de Éfeso, de 8 de maio de 431, levada pelos legados '
+                               'Arcádio, Projeto e Filipe e lida nos atos do Concílio. O Papa lembra que o mandato de pregar '
+                               'foi dado a todos os bispos em comum, exorta-os a guardar a fé recebida dos apóstolos contra '
+                               'a novidade de Nestório e anuncia os legados que assistirão ao Concílio e executarão o que '
+                               'Roma já decidira.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -8711,7 +8820,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte', 'saepe-venerabiles-fratres', 'beneficia-dei', 'levate', 'maximae-quidem', 'nullis-certe-verbis', 'exortae-in-ista', 'qui-nuper', 'cum-sancta-mater-ecclesia', 'optime-noscitis-1855', 'probe-noscitis-venerabiles', 'ex-aliis-nostris', 'inter-ea', 'quas-vestro', 'quo-graviora-1833', 'cum-primum-1832', 'le-armi-valorose', 'quel-dio', 'charitate-christi', 'ad-plurimas', 'quod-hoc-ineunte', 'il-trionfo', 'in-gravissimis', 'charitas', 'salutis-nostrae', 'cum-summi-apostolatus', 'quam-graviter', 'quanta-auxilii', 'ubi-primum-accepimus', 'quanto-in-dolore', 'inscrutabili-divinae-sapientiae', 'decet-quam-maxime', 'accedamus-cum-fiducia', 'summa-quae', 'christianae-reipublicae', 'appetente-sacro', 'cum-primum-1759', 'pastoralis-officii-1759', 'venimus-in-altitudinem', 'quod-provinciale', 'cum-religiosi-aeque', 'a-quo-primum', 'magno-cum-animi', 'elapso-proxime-anno', 'quam-grave', 'ex-omnibus-christiani', 'ex-quo-primum', 'allatae-sunt', 'peregrinantes', 'prodiit-jamdudum', 'celebrationem-magni', 'inter-praeteritos', 'gravissimo-animi', 'apostolica-constitutio', 'annus-qui-hunc', 'magnae-nobis', 'inter-caetera', 'accepimus-praestantium', 'gravissimum-supremi', 'libentissime-quidem', 'cum-semper-oblatas', 'inter-omnigenas', 'nimiam-licentiam', 'quemadmodum-preces', 'cum-illud-semper', 'certiores-effecti', 'etsi-minime', 'satis-vobis-compertum', 'quamvis-paternae', 'ubi-primum-1740', 'quanta-cura-1741', 'pro-eximia-tua', 'etsi-longissimo-terrarum', 'vineam-quam-plantavit', 'comissao-biblica-1913-1914', 'comissao-biblica-1915', 'ne-temere', 'alexandre-viii-pecado-filosofico-1690', 'alexandre-vii-atricao-1667', 'comissao-biblica-1910', 'clemente-viii-confissao-ausente-1602', 'inocencio-xi-probabiliorismo-1680', 'inocencio-xi-ciencia-confessionario-1682', 'regis-pacifici', 'cum-inter-nonnullos', 'nequaquam-sine-dolore', 'ad-conditorem-canonum', 'consultationi-tuae', 'si-condiciones', 'apostolicae-sedis-primatus', 'alexandre-iii-ex-litteris-tuis', 'alexandre-iii-ex-publico-instrumento', 'alexandre-iii-poncio-de-clermont', 'leao-ii-espanha-683', 'deus-qui-dixit', 'honorio-i-sergio', 'dominus-qui-dixit', 'quia-caritati-nihil', 'gregorio-magno-sereno', 'vas-electionis', 'dum-in-sanctae', 'vigilio-eutiquio-553', 'pelagio-ii-istria'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte', 'saepe-venerabiles-fratres', 'beneficia-dei', 'levate', 'maximae-quidem', 'nullis-certe-verbis', 'exortae-in-ista', 'qui-nuper', 'cum-sancta-mater-ecclesia', 'optime-noscitis-1855', 'probe-noscitis-venerabiles', 'ex-aliis-nostris', 'inter-ea', 'quas-vestro', 'quo-graviora-1833', 'cum-primum-1832', 'le-armi-valorose', 'quel-dio', 'charitate-christi', 'ad-plurimas', 'quod-hoc-ineunte', 'il-trionfo', 'in-gravissimis', 'charitas', 'salutis-nostrae', 'cum-summi-apostolatus', 'quam-graviter', 'quanta-auxilii', 'ubi-primum-accepimus', 'quanto-in-dolore', 'inscrutabili-divinae-sapientiae', 'decet-quam-maxime', 'accedamus-cum-fiducia', 'summa-quae', 'christianae-reipublicae', 'appetente-sacro', 'cum-primum-1759', 'pastoralis-officii-1759', 'venimus-in-altitudinem', 'quod-provinciale', 'cum-religiosi-aeque', 'a-quo-primum', 'magno-cum-animi', 'elapso-proxime-anno', 'quam-grave', 'ex-omnibus-christiani', 'ex-quo-primum', 'allatae-sunt', 'peregrinantes', 'prodiit-jamdudum', 'celebrationem-magni', 'inter-praeteritos', 'gravissimo-animi', 'apostolica-constitutio', 'annus-qui-hunc', 'magnae-nobis', 'inter-caetera', 'accepimus-praestantium', 'gravissimum-supremi', 'libentissime-quidem', 'cum-semper-oblatas', 'inter-omnigenas', 'nimiam-licentiam', 'quemadmodum-preces', 'cum-illud-semper', 'certiores-effecti', 'etsi-minime', 'satis-vobis-compertum', 'quamvis-paternae', 'ubi-primum-1740', 'quanta-cura-1741', 'pro-eximia-tua', 'etsi-longissimo-terrarum', 'vineam-quam-plantavit', 'comissao-biblica-1913-1914', 'comissao-biblica-1915', 'ne-temere', 'alexandre-viii-pecado-filosofico-1690', 'alexandre-vii-atricao-1667', 'comissao-biblica-1910', 'clemente-viii-confissao-ausente-1602', 'inocencio-xi-probabiliorismo-1680', 'inocencio-xi-ciencia-confessionario-1682', 'regis-pacifici', 'cum-inter-nonnullos', 'nequaquam-sine-dolore', 'ad-conditorem-canonum', 'consultationi-tuae', 'si-condiciones', 'apostolicae-sedis-primatus', 'alexandre-iii-ex-litteris-tuis', 'alexandre-iii-ex-publico-instrumento', 'alexandre-iii-poncio-de-clermont', 'leao-ii-espanha-683', 'deus-qui-dixit', 'honorio-i-sergio', 'dominus-qui-dixit', 'quia-caritati-nihil', 'gregorio-magno-sereno', 'vas-electionis', 'dum-in-sanctae', 'vigilio-eutiquio-553', 'pelagio-ii-istria', 'ad-augustae-memoriae', 'bonum-atque-iucundum', 'quamvis-patrum', 'apostolici-verba', 'celestino-i-efeso-ep18'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -10556,6 +10665,23 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
                          'a de uma frase do capítulo sobre Ibas, que ele completa entre colchetes com o que as edições antigas '
                          'supriram, e uma frase sobre a «definição do sínodo de Calcedônia» (3ª carta), em que o próprio '
                          'aparato supõe uma lacuna.',
+    'ad-augustae-memoriae': 'Uma única correção no texto de Thiel, um erro evidente do impresso («von» por _non_, no § 12). '
+                             'Onde Thiel segue o manuscrito de Grimani e não as edições antigas, ficou Thiel: '
+                             'no § 10, «te excomungou» (_excommunicaverit_), e no § 14, «vossos escritos, diante de vós» '
+                             '(_vestris … vos_), onde as edições têm a segunda pessoa do singular; a lacuna do § 7 vai '
+                             'com o suplemento que ele propõe à margem, entre colchetes.',
+    'bonum-atque-iucundum': 'Uma única correção no texto de Thiel, um erro evidente do impresso («quomado» por _quomodo_). '
+                             'Onde o manuscrito de Darmstadt, copiado por Maassen e editado por Tosi, é corrupto, Thiel '
+                             'põe a emenda de Tosi ou a sua; a lacuna do § 3 vai com o suplemento que ele propõe à margem, '
+                             'entre colchetes.',
+    'apostolici-verba': 'Uma referência bíblica do impresso foi corrigida: na carta 13, «Act. XX, 29» (os que o Senhor '
+                         'adquiriu com o seu sangue) é At 20,28. A _Patrologia_ tem «Sisinnius» e «Sisinius» '
+                         'para o mesmo bispo; ficaram como no impresso. Onde Migne e Mansi divergem, ficou Migne; '
+                         'a diferença que mais pesa: a data da carta 13, «terceiro dia antes dos idos» em Migne e «quarto» em '
+                         'Mansi (11 ou 10 de agosto).',
+    'celestino-i-efeso-ep18': 'No texto de Migne não houve correção. Onde Migne e Mansi divergem, ficou Migne; uma '
+                               'diferença pesa: «in nostri regis foedere perduremus» em Migne, «in nostri regis fide» '
+                               'em Mansi («na aliança» ou «na fé» do nosso Rei).',
 }
 
 
@@ -11026,6 +11152,11 @@ FACSIMILE = {
     'dum-in-sanctae': 'https://archive.org/details/sancrorumconcili0009joan',
     'vigilio-eutiquio-553': 'https://archive.org/details/patrologiaecursu69mign',
     'pelagio-ii-istria': 'https://archive.org/details/gregoriiipapaer00greggoog',
+    'ad-augustae-memoriae': 'https://archive.org/details/epistolaeromanor01cath',
+    'bonum-atque-iucundum': 'https://archive.org/details/epistolaeromanor01cath',
+    'quamvis-patrum': 'https://archive.org/details/patrologiaecursu20mign',
+    'apostolici-verba': 'https://archive.org/details/patrologiae_cursus_completus_lat_vol_050',
+    'celestino-i-efeso-ep18': 'https://archive.org/details/patrologiae_cursus_completus_lat_vol_050',
 }
 
 

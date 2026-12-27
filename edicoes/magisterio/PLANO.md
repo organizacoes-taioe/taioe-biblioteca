@@ -1026,6 +1026,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-prodiit
 | *Gravissimo animi* (o acesso aos mosteiros de monjas) | Bento XIV | 1749 | latim | ~1,0 mil | pronto (Bullarium de Bento XIV, III) |
 | *Apostolica constitutio* (a preparação para o Ano Santo de 1750) | Bento XIV | 1749 | latim | ~9,1 mil | pronto (Bullarium de Bento XIV, III) |
 
+## Pedidos de 2026-12-26 (contínuo, L46)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-annus-qui-hunc`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L46/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Annus qui hunc* (o asseio das igrejas e a música sacra) | Bento XIV | 1749 | latim | ~7,6 mil | pronto (Bullarium de Bento XIV, III) |
+| *Magnae nobis* (as dispensas e os matrimônios com hereges) | Bento XIV | 1748 | latim | ~2,4 mil | pronto (Bullarium de Bento XIV, II) |
+| *Inter caetera* (os abusos no carnaval) | Bento XIV | 1748 | latim | ~2,0 mil | pronto (Bullarium de Bento XIV, II) |
+| *Accepimus praestantium* (a cruz nos altares) | Bento XIV | 1746 | latim | ~2,6 mil | pronto (Bullarium de Bento XIV, II) |
+| *Gravissimum supremi* (as missões no Reino de Nápoles) | Bento XIV | 1745 | latim | ~3,9 mil | pronto (Bullarium de Bento XIV, I) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

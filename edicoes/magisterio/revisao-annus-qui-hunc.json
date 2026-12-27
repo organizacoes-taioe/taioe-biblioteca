@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-annus-qui-hunc",
+ "rotulo": "Annus qui hunc (Bento XIV, 1749)",
+ "url": "/biblioteca/igreja-catolica/annus-qui-hunc/",
+ "escolhas": [
+  {
+   "id": "instrumentos",
+   "titulo": "Os instrumentos permitidos e proibidos (§ 11): nomes latinos literais ou equivalentes modernos?",
+   "ref": "«nisi barbiton, tetracordon majus, tetracordon minus, monaulon pneumaticum, fidiculas, lyras tetracordes» e «tympana, cornua venatoria, tubas, tibias decumanas, fistulas, fistulas parvas, psalteria symphoniaca, cheles»",
+   "contexto": "O latim usa termos eruditos para instrumentos que o papa queria dizer em italiano (a coluna italiana do mesmo Bullarium traz «violoni, violoncelli, fagotti, viole, violini» para os permitidos e «timpani, corni da caccia, trombe, oboè, flauti, flautini, salterii moderni, mandolini» para os proibidos), e a correspondência termo a termo não é exata (seis termos latinos para cinco italianos). Hoje no texto: os nomes latinos em português («bárbito», «tetracórdio maior», «monauló pneumático», «fidículas», «liras de quatro cordas»; «tímpanos», «trompas de caça», «trombetas», «flautas grandes», «saltérios sinfônicos», «cheles»), e os nomes italianos só nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Os nomes latinos, literais, como está",
+     "nota": "Fiel ao latim da edição de base, que é o texto que o original ao lado mostra; o leitor que quiser os instrumentos modernos acha-os nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Os equivalentes modernos da coluna italiana (violone, violoncelo, fagote, viola, violino…)",
+     "nota": "Mais claro para o leitor de hoje, mas o latim não diz «violino» nem «oboé», e a correspondência é aproximada: seria escolha do tradutor, não do texto."
+    }
+   ]
+  },
+  {
+   "id": "sinfonia",
+   "titulo": "*Symphonia* (§ 10 e § 13), o som dos instrumentos sem canto: «sinfonia» ou «música instrumental»?",
+   "ref": "«de sono separatim a cantu, hoc est de instrumentorum symphonia» e «quod symphonias attinet, tolerari poterunt…»",
+   "contexto": "Bento XIV chama *symphonia* ao trecho tocado só pelos instrumentos, sem voz (Suárez: o órgão intercalado na Missa solene ou entre os salmos), e fala de «sinfonias suntuosas e ressoantes» nas Lamentações da Semana Santa. Hoje «sinfonia» pode sugerir a forma orquestral do século XVIII, que não é o que o papa descreve. Hoje no texto: «sinfonia».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Sinfonia», como está",
+     "nota": "Fiel ao termo do papa e de Suárez; o sentido (som instrumental sem canto) vem do contexto e de uma nota.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Música instrumental» (ou «interlúdio instrumental»)",
+     "nota": "Mais clara para o leitor de hoje, mas troca o termo do papa por uma paráfrase."
+    }
+   ]
+  }
+ ]
+}

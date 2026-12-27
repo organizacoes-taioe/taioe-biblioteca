@@ -1,0 +1,31 @@
+{
+ "id": "magisterio-magnae-nobis",
+ "rotulo": "Magnae Nobis (Bento XIV, 1748)",
+ "url": "/biblioteca/igreja-catolica/magnae-nobis/",
+ "escolhas": [
+  {
+   "id": "malitia",
+   "titulo": "A dispensa de idade, *malitia supplet aetatem*: «a malícia supre a idade» ou outra palavra?",
+   "ref": "Parágrafos «At dicet aliquis…» e «Verum, omissa etiam quaestione…»",
+   "contexto": "O Papa conta o caso de uma menina a quem faltavam seis meses para os doze anos, cuja dispensa dizia que *malitia ita supplebat aetatem, ut de jure Matrimonium contrahere posset*. É a velha máxima do direito canônico: o discernimento precoce do menor (que já entende o que é o contrato) supre a falta da idade legal. *Malitia* aqui não é «maldade», e o leitor de hoje pode estranhar. Hoje no texto: «a malícia supria de tal modo a idade que ela podia contrair matrimônio de direito», e «se a malícia supre a idade».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«malícia», como está",
+     "nota": "Fiel à máxima, que é conhecida em português do direito canônico («a malícia supre a idade»); o sentido se vê pelo contexto, que o Papa explica logo em seguida (uso da razão).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o discernimento supre a idade»",
+     "nota": "Claro ao leitor de hoje, mas troca a palavra do documento por uma interpretação."
+    },
+    {
+     "id": "c",
+     "texto": "«malícia (isto é, discernimento)» na primeira vez",
+     "nota": "Explica dentro do texto, mas acrescenta ao documento palavras que ele não tem."
+    }
+   ]
+  }
+ ]
+}

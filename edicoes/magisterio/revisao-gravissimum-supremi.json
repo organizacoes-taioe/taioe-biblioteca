@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-gravissimum-supremi",
+ "rotulo": "Gravissimum Supremi (Bento XIV, 1745)",
+ "url": "/biblioteca/igreja-catolica/gravissimum-supremi/",
+ "escolhas": [
+  {
+   "id": "adibitis",
+   "titulo": "§ 14, *Adhibitis* ou *Adibitis Dilectum Filium Nostrum*: emendar a frase de abertura?",
+   "ref": "§ 14",
+   "contexto": "O *Bullarium* de Roma (1746) traz *Adhibitis Dilectum Filium Nostrum Cardinalem Spinellium…*, particípio no ablativo com complemento no acusativo, que não fecha em latim. A reimpressão de Prato (1845, p. 570) traz *Adibitis*: futuro de *adire*, «recorrereis ao…», que dá verbo e sentido, e combina com o resto do parágrafo («Se algum de vós pede Missões, recorra ao próprio Cardeal»). Hoje no texto: *Adibitis* e «Haveis de recorrer ao Dileto Filho Nosso, o Cardeal Spinelli… por cujo conselho todo o negócio se há de conduzir».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "*Adibitis* (lição de Prato), «Haveis de recorrer ao…», como está",
+     "nota": "Corrige com lição impressa e dá frase correta; registrada nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Manter *Adhibitis* como em Roma e traduzir pelo sentido",
+     "nota": "Fiel ao impresso de base, mas fica um latim que não fecha."
+    },
+    {
+     "id": "c",
+     "texto": "Emendar para *Adhibito Dilecto Filio Nostro…* («tendo recorrido ao…»)",
+     "nota": "Conjectura nossa; deixa a frase sem verbo principal."
+    }
+   ]
+  },
+  {
+   "id": "ab-ipso",
+   "titulo": "§ 6, *quoties ab ipso Episcopi, aut ejus Praepositi id postularent*: quem pede?",
+   "ref": "§ 6",
+   "contexto": "Fala-se de São João Francisco Régis, que ia aos montes mais ásperos instruir o povo «quando o pediam…». O impresso (Roma e Prato) traz *ab ipso Episcopi*, que não concorda (*ipso* singular, *Episcopi* plural ou genitivo), e *ejus Praepositi* (os superiores «dele»). Hoje no texto: «todas as vezes que os bispos, ou os superiores deles, o pediam».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«os bispos, ou os superiores deles», como está",
+     "nota": "Lê *Episcopi* como sujeito de *postularent* e deixa o «deles» ambíguo, como o latim. Não corrige o impresso.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os bispos, ou os superiores do Santo»",
+     "nota": "Entende *ejus* como o próprio Régis (os superiores da sua Companhia); sentido plausível, mas acrescenta uma explicação que o texto não dá."
+    },
+    {
+     "id": "c",
+     "texto": "«o próprio bispo, ou o seu superior»",
+     "nota": "Lê *ab ipso Episcopi* como «pelo próprio bispo» (emenda a concordância); dá frase correta, mas muda o número de *postularent*."
+    }
+   ]
+  }
+ ]
+}

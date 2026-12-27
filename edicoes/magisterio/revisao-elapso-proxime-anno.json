@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-elapso-proxime-anno",
+ "rotulo": "Elapso proxime anno (Bento XIV, 1751)",
+ "url": "/biblioteca/igreja-catolica/elapso-proxime-anno/",
+ "escolhas": [
+  {
+   "id": "delito-excetuado",
+   "titulo": "*Crimen exceptum*, *casus excepti*: «delito excetuado» ou «delito reservado»?",
+   "ref": "Proêmio e § 1 a § 5: «criminis excepti reus», «exceptum crimen est», «casuum exceptorum Rei»",
+   "contexto": "É o termo-chave do documento: os delitos «excetuados» são os que a imunidade local não protege (a heresia é o primeiro); quem os comete pode ser retirado da igreja, nas condições da *Officii nostri*. Hoje no texto: «delito excetuado», «casos excetuados».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«delito excetuado» e «casos excetuados», como está",
+     "nota": "Segue a letra do latim (*excipere*, tirar da regra) e o uso do direito canônico português sobre a imunidade; o contexto mostra de que regra se trata.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«delito reservado»",
+     "nota": "Parece mais claro, mas «reservado» já tem sentido próprio no direito canônico (casos reservados à Santa Sé ou ao Bispo, quanto à absolvição) e confundiria."
+    }
+   ]
+  },
+  {
+   "id": "prova-semiplena",
+   "titulo": "*Semiplena probatio*, § 3: «prova semiplena» ou «meia prova»?",
+   "ref": "§ 3: «Sacrum Inquisitionis Tribunal ad capturam minimè procedere, nisi semiplena delicti probatio praecesserit»",
+   "contexto": "O Papa lembra que o Santo Ofício só manda prender quando já há uma prova ainda incompleta do delito (a «meia prova» da doutrina processual antiga, que não bastava para condenar, mas sim para prender e interrogar). Hoje no texto: «prova semiplena».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«prova semiplena», como está",
+     "nota": "É o termo técnico da doutrina processual, com a palavra do latim; o leitor entende «incompleta» pelo próprio radical.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«meia prova» (ou «prova incompleta»)",
+     "nota": "Mais comum em português e imediato, mas «meia» soa a medida exata, e a doutrina antiga falava em prova que pesa mais que um indício, sem fixar metade."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-a-quo-primum",
+ "rotulo": "A quo primum (Bento XIV, 1751)",
+ "url": "/biblioteca/igreja-catolica/a-quo-primum/",
+ "escolhas": [
+  {
+   "id": "praescripta",
+   "titulo": "Concílio de Piotrków: a liberdade de consciência foi «cerceada» (*praescripta*, 1753) ou «proscrita» (*proscripta*, Prato)?",
+   "ref": "§ 1: «no qual, com tanta glória de Deus, foi cerceada a liberdade de consciência, que buscava entrada e domicílio naquele Reino»",
+   "contexto": "O volume de 1753 (nosso texto de base) traz *libertas conscientiae… praescripta fuit*; a reimpressão de Prato (1846), *proscripta fuit*. As duas dão o mesmo sentido geral (o Concílio de 1577 barrou a «liberdade de consciência» dos protestantes), mas *proscribere* é «banir, condenar» e *praescribere* é «pôr limite, vedar» (e também «prescrever»). Hoje no texto: o de 1753, traduzido «foi cerceada», com a variante dita nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter *praescripta* (1753) e traduzir «foi cerceada», como está",
+     "nota": "É a edição de base e o sentido se sustenta; a variante de Prato fica nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Trocar por *proscripta* (Prato) e traduzir «foi proscrita»",
+     "nota": "Lê-se mais naturalmente, mas muda a letra da edição de base por uma lição que só a reimpressão tem."
+    }
+   ]
+  },
+  {
+   "id": "perfidia",
+   "titulo": "*Perfidia*, *perfidis Judaeis*: «perfídia» e «judeus pérfidos» (a letra) ou «infidelidade» e «judeus infiéis»?",
+   "ref": "§ 1: «contra a perfídia judaica»; § 4: «a oração universal da Igreja, que se oferece pelos judeus pérfidos»; § 5: «à sua superstição e perfídia»",
+   "contexto": "O latim eclesiástico usa *perfidus* no sentido de «sem fé» (a oração da Sexta-feira Santa, depois mudada pela Igreja em 1959 e 1970), mas em português «pérfido» soa a «traiçoeiro». Hoje no texto: a letra do latim, «perfídia» e «pérfidos», sem nota de leitura.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Perfídia» e «pérfidos», como está",
+     "nota": "Fiel à palavra e ao uso do tempo; o leitor entende o contexto da citação litúrgica.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Infidelidade» e «infiéis» (ou «sem fé»)",
+     "nota": "Mais próximo do sentido técnico de *perfidia* (falta de fé), mas perde a palavra e suaviza o texto de 1751."
+    }
+   ]
+  }
+ ]
+}

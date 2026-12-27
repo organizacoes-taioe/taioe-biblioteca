@@ -1756,6 +1756,23 @@ DOCS = {
         'Clemente XIII', '11 de setembro de 1758', 1758, 'latim', 'la',
         'Bullarii Romani continuatio, t. I (Roma, 1835), const. VIII, p. 25-27', None,
         'https://archive.org/details/BRC-Tomo-01'),
+    'quod-provinciale': ('Quod Provinciale', 'Sobre os cristãos da Albânia que usam nomes muçulmanos', 'Carta encíclica',
+        'Bento XIV', '1º de agosto de 1754', 1754, 'latim', 'la', 'Bullarium, t. III (Prato, 1846), const. XXXVII, p. 199-201',
+        None, 'https://archive.org/details/benedictixivdela0003unse'),
+    'cum-religiosi-aeque': ('Cum Religiosi Aeque', 'Sobre o ensino da doutrina cristã', 'Carta encíclica',
+        'Bento XIV', '26 de junho de 1754', 1754, 'latim', 'la', 'Bullarium, t. III (Prato, 1846), const. XXXV, p. 196-198',
+        None, 'https://archive.org/details/benedictixivdela0003unse'),
+    'a-quo-primum': ('A Quo Primum', 'Sobre os judeus que vivem nas mesmas cidades que os cristãos', 'Carta encíclica',
+        'Bento XIV', '14 de junho de 1751', 1751, 'latim', 'la', 'Bullarium, t. III (1753), const. XLIX, p. 390-393', None,
+        'https://archive.org/details/A210106'),
+    'magno-cum-animi': ('Magno Cum Animi', 'Sobre os oratórios privados em casas de leigos', 'Carta encíclica',
+        'Bento XIV', '2 de junho de 1751', 1751, 'latim', 'la',
+        'Bullarium, t. III (Roma, 1753), const. XLVIII, p. 377-390', None,
+        'https://archive.org/details/A210106'),
+    'elapso-proxime-anno': ('Elapso Proxime Anno', 'Sobre a retirada, da igreja, dos hereges e de outros foragidos',
+        'Carta encíclica', 'Bento XIV', '20 de fevereiro de 1751', 1751, 'latim', 'la',
+        'Bullarium, t. III (Roma, 1753), const. XL, p. 331-335', None,
+        'https://archive.org/details/A210106'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -4288,6 +4305,40 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
           'url': 'https://archive.org/details/BRC-Tomo-01', 'nota': 'o texto de base, em fac-símile'},
          {'nome': 'Bullarii Romani continuatio, t. I (Roma, 1835), outro exemplar',
           'url': 'https://archive.org/details/bub_gb_M0VlEOn-Tm0C', 'nota': 'conferência'}]),
+    'quod-provinciale': (
+        'O texto de base é o latim do _Bullarium_ de Bento XIV (t. III, Prato, 1846, const. XXXVII, p. 199-201), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o texto), e conferido no OCR de duas outras '
+        'edições (_Bullarium_, t. IV, 1762; _Magnum Bullarium Romanum_, parte XIII, 1758). ',
+        [{'nome': 'Bullarium de Bento XIV, t. III (Prato, 1846), const. XXXVII, p. 199-201',
+          'url': 'https://archive.org/details/benedictixivdela0003unse', 'nota': 'o texto de base, em fac-símile'}]),
+    'cum-religiosi-aeque': (
+        'O texto de base é o latim do _Bullarium_ de Bento XIV (t. III, Prato, 1846, const. XXXV, p. 196-198), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o texto). ',
+        [{'nome': 'Bullarium de Bento XIV, t. III (Prato, 1846), const. XXXV, p. 196-198',
+          'url': 'https://archive.org/details/benedictixivdela0003unse', 'nota': 'o texto de base, em fac-símile'}]),
+    'a-quo-primum': (
+        'O texto de base é o latim do _Bullarium_ de Bento XIV (t. III, 1753, const. XLIX, p. 390-393), transcrito '
+        'das imagens do volume (o site da Santa Sé não tem o texto). ',
+        [{'nome': 'Bullarium de Bento XIV, t. III (1753), const. XLIX, p. 390-393',
+          'url': 'https://archive.org/details/A210106', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Bullarium de Bento XIV, t. III (Prato, 1846), p. 297-300',
+          'url': 'https://archive.org/details/benedictixivdela0003unse', 'nota': 'a edição usada na conferência'}]),
+    'magno-cum-animi': (
+        'O texto de base é o latim do _Bullarium_ de Bento XIV (t. III, Roma, 1753, const. XLVIII, p. 377-390), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido com a reimpressão '
+        'de Prato (1846). ',
+        [{'nome': 'Bullarium de Bento XIV, t. III (Roma, 1753), const. XLVIII, p. 377-390',
+          'url': 'https://archive.org/details/A210106', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Benedicti XIV Bullarium, t. III (Prato, 1846), const. XLVIII',
+          'url': 'https://archive.org/details/benedictixivdela0003unse', 'nota': 'a reimpressão, com que se conferiu'}]),
+    'elapso-proxime-anno': (
+        'O texto de base é o latim do _Bullarium_ de Bento XIV (t. III, Roma, 1753, const. XL, p. 331-335), '
+        'transcrito das imagens do volume (o site da Santa Sé não tem o texto) e conferido com a reimpressão '
+        'de Prato (1846). ',
+        [{'nome': 'Bullarium de Bento XIV, t. III (Roma, 1753), const. XL, p. 331-335',
+          'url': 'https://archive.org/details/A210106', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Benedicti XIV Bullarium, t. III (Prato, 1846), const. XL',
+          'url': 'https://archive.org/details/benedictixivdela0003unse', 'nota': 'a reimpressão, com que se conferiu'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -4972,6 +5023,17 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                   'referências da Escritura, vêm do rodapé do _Bullarium_ e estão numeradas em sequência.',
     'venimus-in-altitudinem': 'Os números à margem (1 a 10) são os dos parágrafos no _Bullarium_; o documento não '
                               'tem notas nem títulos de seção.',
+    'quod-provinciale': 'Os números à margem (1 a 5) são os dos parágrafos no _Bullarium_ de Bento XIV; o primeiro '
+                         'parágrafo não tem número.',
+    'cum-religiosi-aeque': 'Os números à margem (1 a 4) são os dos parágrafos no _Bullarium_ de Bento XIV; o primeiro '
+                            'parágrafo não tem número.',
+    'a-quo-primum': 'Os números à margem (1 a 9) são os dos parágrafos no _Bullarium_ de Bento XIV; o primeiro '
+                     'parágrafo não tem número.',
+    'magno-cum-animi': 'Os números à margem (1 a 34) são os dos parágrafos no _Bullarium_ de Bento XIV; o primeiro '
+                        'parágrafo não tem número. O Decreto de Clemente XI, que o Papa manda anexar ao fim, não é '
+                        'numerado.',
+    'elapso-proxime-anno': 'Os números à margem (1 a 5) são os dos parágrafos no _Bullarium_ de Bento XIV; o '
+                            'primeiro parágrafo não tem número.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -7462,6 +7524,40 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                                'quarta, na sexta e no sábado, confessar-se, comungar e der esmola; regula os casos dos '
                                'viajantes e dos impedidos, dá aos confessores faculdades especiais e manda aos '
                                'bispos que publiquem o jubileu.',
+    'quod-provinciale': 'Carta encíclica de Bento XIV aos arcebispos, bispos, párocos e missionários da Província da '
+                         'Albânia, de 1º de agosto de 1754, sobre os cristãos que, sob o domínio turco, tomam nomes '
+                         'turcos ou maometanos para fugir aos tributos e aos castigos. O Papa renova o cânon do '
+                         'Concílio da Albânia (1703) e a carta _Inter omnigenas_ (1744): é uma simulação contrária à '
+                         'sinceridade cristã e uma negação virtual da fé; proíbe tais nomes, manda que os pastores '
+                         'repreendam e castiguem os culpados, e aconselha os convertidos do islã, se não forem '
+                         'constantes, a fugir para terras cristãs.',
+    'cum-religiosi-aeque': 'Carta encíclica de Bento XIV aos patriarcas, arcebispos e bispos da Itália, de 26 de junho '
+                            'de 1754, sobre o ensino da doutrina cristã. A ocasião é a ignorância dos mistérios da fé '
+                            'que se acha nos homens enviados às três basílicas patriarcais de Roma, em penitência, para '
+                            'obter dispensa de impedimento matrimonial. O Papa exorta os bispos, a exemplo de São '
+                            'Carlos Borromeu, a não desanimar: que os párocos, os mestres de escola, os confessores, '
+                            'os pais de família e os pregadores cumpram cada um o seu dever de ensinar, e que se use o '
+                            'método de Santo Agostinho, das perguntas depois da explicação.',
+    'a-quo-primum': 'Carta encíclica de Bento XIV aos bispos da Polônia, de 14 de junho de 1751, sobre os judeus que '
+                     'vivem nas mesmas cidades que os cristãos. O Papa se queixa de que, no Reino, os judeus se '
+                     'multiplicaram, administram as rendas públicas, arrendam tabernas e terras, mandam em camponeses '
+                     'cristãos, têm cristãos em casa como criados e esgotam os cristãos com as usuras; lembra que São '
+                     'Bernardo reprovou o massacre dos judeus, mas que os papas proibiram aos cristãos servi-los e '
+                     'dar-lhes poder sobre si; e manda aos bispos que renovem os sínodos da Polônia, que já dizem tudo '
+                     'isso, começando pelos eclesiásticos, e que punam com censuras os que desobedecerem.',
+    'magno-cum-animi': 'Carta encíclica de Bento XIV aos bispos da Polônia, de 2 de junho de 1751, sobre os oratórios '
+                        'privados em casas de leigos. Os bispos se queixavam de controvérsias e de abusos e pediam '
+                        'regras claras; o Papa lembra a história do uso, o direito dos próprios bispos às capelas dos '
+                        'seus palácios, o que o Concílio de Trento reservou à Santa Sé, as condições que se impõem '
+                        'nos Breves de concessão (a Missa única, os dias excetuados, as pessoas indultárias, os '
+                        'privilégios dos religiosos), e manda que os bispos façam cumprir essas normas, com o '
+                        'Decreto de Clemente XI (1703) anexo.',
+    'elapso-proxime-anno': 'Carta encíclica de Bento XIV aos inquisidores, de 20 de fevereiro de 1751. Depois da '
+                            'Constituição _Officii nostri_ (1750), sobre a imunidade local das igrejas, o Papa '
+                            'declara como se retira de uma igreja o réu de heresia: o Inquisidor o retira, mas deve '
+                            'avisar o Bispo, antes ou depois, e guardar a reverência devida ao lugar sagrado. Para os '
+                            'outros delitos excetuados e para os foragidos das galeras e dos cárceres, valem as regras '
+                            'da Constituição, com a autoridade do Bispo.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -7469,7 +7565,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte', 'saepe-venerabiles-fratres', 'beneficia-dei', 'levate', 'maximae-quidem', 'nullis-certe-verbis', 'exortae-in-ista', 'qui-nuper', 'cum-sancta-mater-ecclesia', 'optime-noscitis-1855', 'probe-noscitis-venerabiles', 'ex-aliis-nostris', 'inter-ea', 'quas-vestro', 'quo-graviora-1833', 'cum-primum-1832', 'le-armi-valorose', 'quel-dio', 'charitate-christi', 'ad-plurimas', 'quod-hoc-ineunte', 'il-trionfo', 'in-gravissimis', 'charitas', 'salutis-nostrae', 'cum-summi-apostolatus', 'quam-graviter', 'quanta-auxilii', 'ubi-primum-accepimus', 'quanto-in-dolore', 'inscrutabili-divinae-sapientiae', 'decet-quam-maxime', 'accedamus-cum-fiducia', 'summa-quae', 'christianae-reipublicae', 'appetente-sacro', 'cum-primum-1759', 'pastoralis-officii-1759', 'venimus-in-altitudinem'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte', 'saepe-venerabiles-fratres', 'beneficia-dei', 'levate', 'maximae-quidem', 'nullis-certe-verbis', 'exortae-in-ista', 'qui-nuper', 'cum-sancta-mater-ecclesia', 'optime-noscitis-1855', 'probe-noscitis-venerabiles', 'ex-aliis-nostris', 'inter-ea', 'quas-vestro', 'quo-graviora-1833', 'cum-primum-1832', 'le-armi-valorose', 'quel-dio', 'charitate-christi', 'ad-plurimas', 'quod-hoc-ineunte', 'il-trionfo', 'in-gravissimis', 'charitas', 'salutis-nostrae', 'cum-summi-apostolatus', 'quam-graviter', 'quanta-auxilii', 'ubi-primum-accepimus', 'quanto-in-dolore', 'inscrutabili-divinae-sapientiae', 'decet-quam-maxime', 'accedamus-cum-fiducia', 'summa-quae', 'christianae-reipublicae', 'appetente-sacro', 'cum-primum-1759', 'pastoralis-officii-1759', 'venimus-in-altitudinem', 'quod-provinciale', 'cum-religiosi-aeque', 'a-quo-primum', 'magno-cum-animi', 'elapso-proxime-anno'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -9155,6 +9251,21 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'venimus-in-altitudinem': 'O texto foi conferido, palavra por palavra, com o reconhecimento de texto do próprio '
                                'volume e de outro exemplar da mesma edição; não houve erro de impressão que pedisse '
                                'correção. O § 2 termina sem verbo, que só aparece no § 3, e vale para os dois.',
+    'quod-provinciale': 'Uma correção de impressão: no § 3, _memoratae Ecclesiae nostrae decreta_ («os decretos da '
+                         'dita Nossa Igreja») por _memoratae Epistolae nostrae decreta_, «os decretos da dita Nossa '
+                         'Carta», a _Inter omnigenas_; a leitura impressa não tem sentido (nenhuma Igreja foi '
+                         'mencionada antes), o § 4 diz _dictae Epistolae nostrae_ e o _Magnum Bullarium Romanum_ (1758) '
+                         'traz _Epistolae_.',
+    'cum-religiosi-aeque': 'Duas correções de impressão, que não mudam o sentido: _istructionibus_ por '
+                            '_instructionibus_ («instruções», § 1) e _Cathechizandis_ por _Catechizandis_ (o título da '
+                            'obra de Santo Agostinho, § 4).',
+    'a-quo-primum': 'O texto foi conferido com a reimpressão de Prato (1846). Dois erros de impressão foram '
+                     'corrigidos (_immitti_ por _immiti_, «cruel», no § 2, e _conturbernio_ por _contubernio_, '
+                     '«convívio», no § 3); nenhum muda o sentido.',
+    'magno-cum-animi': 'Um erro de impressão, igual nas duas edições, foi corrigido: _anno 1515_ por _anno 1615_ '
+                        '(a Carta Encíclica de Paulo V, no § 11); não muda o sentido.',
+    'elapso-proxime-anno': 'Nenhuma correção foi necessária: não se achou diferença de sentido entre o texto de Roma '
+                            'e o de Prato.',
 }
 
 
@@ -9560,6 +9671,11 @@ FACSIMILE = {
     'pastoralis-officii-1759': 'https://archive.org/details/BRC-Tomo-01',
     'a-quo-die': 'https://archive.org/details/BRC-Tomo-01',
     'venimus-in-altitudinem': 'https://archive.org/details/BRC-Tomo-01',
+    'quod-provinciale': 'https://archive.org/details/benedictixivdela0003unse',
+    'cum-religiosi-aeque': 'https://archive.org/details/benedictixivdela0003unse',
+    'a-quo-primum': 'https://archive.org/details/A210106',
+    'magno-cum-animi': 'https://archive.org/details/A210106',
+    'elapso-proxime-anno': 'https://archive.org/details/A210106',
 }
 
 

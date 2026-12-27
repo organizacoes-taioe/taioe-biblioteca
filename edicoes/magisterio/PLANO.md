@@ -1050,6 +1050,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-libenti
 | *Nimiam licentiam* (os matrimônios na Polônia) | Bento XIV | 1743 | latim | ~2,8 mil | pronto (Bullarium de Bento XIV, I) |
 | *Quemadmodum preces* (as preces pelos príncipes) | Bento XIV | 1743 | latim | ~0,9 mil | pronto (Bullarium de Bento XIV, I) |
 
+## Pedidos de 2026-12-26 (contínuo, L48)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-cum-illud-semper`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L48/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Cum illud semper* (os concursos para paróquias) | Bento XIV | 1742 | latim | ~3,9 mil | pronto (Bullarium de Bento XIV, I) |
+| *Certiores effecti* (a comunhão durante a Missa) | Bento XIV | 1742 | latim | ~0,6 mil | pronto (Bullarium de Bento XIV, I) |
+| *Etsi minime* (o ensino da doutrina cristã) | Bento XIV | 1742 | latim | ~3,4 mil | pronto (Bullarium de Bento XIV, I) |
+| *Satis vobis compertum* (os matrimônios secretos) | Bento XIV | 1741 | latim | ~1,9 mil | pronto (Bullarium de Bento XIV, I) |
+| *Quamvis paternae* (os juízes das causas delegadas) | Bento XIV | 1741 | latim | ~1,0 mil | pronto (Bullarium de Bento XIV, I) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

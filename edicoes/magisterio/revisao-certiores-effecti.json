@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-certiores-effecti",
+ "rotulo": "Certiores effecti (Bento XIV, 1742)",
+ "url": "/biblioteca/igreja-catolica/certiores-effecti/",
+ "escolhas": [
+  {
+   "id": "increparet",
+   "titulo": "§ 3, *increparet*: «repreenderia» (condicional) ou «repreende» (presente)?",
+   "ref": "§ 3",
+   "contexto": "O Papa diz que a Igreja não proíbe, mas aprova e deseja que o sacerdote atenda ao pedido dos fiéis de comungar na Missa: *immo probat atque cupit, ne id omittatur, eosque Sacerdotes increparet, quorum culpa, et negligentia fidelibus participatio illa denegaretur*. O impresso (Roma 1746 e Prato 1845) tem o imperfeito do subjuntivo *increparet*, entre presentes; *increpat* seria o esperado. Hoje no texto: «e repreenderia aqueles sacerdotes por cuja culpa e negligência essa participação fosse negada».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«e repreenderia aqueles sacerdotes…», como está",
+     "nota": "Segue o modo e o tempo do impresso (*increparet*, *denegaretur*): a repreensão fica condicionada ao caso de a participação ser negada por culpa do sacerdote.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«e repreende os sacerdotes por cuja culpa… a participação é negada»",
+     "nota": "Lê como se o impresso tivesse *increpat*; mais natural, mas corrige o impresso sem prova."
+    }
+   ]
+  },
+  {
+   "id": "quin-pastores",
+   "titulo": "§ 5, *quin a solis propriis Pastoribus… licite accipere valebant*: só dos próprios Pastores?",
+   "ref": "§ 5",
+   "contexto": "O Papa explica que antigamente se celebrava uma única Missa por igreja e os fiéis comungavam nela, *quin a solis propriis Pastoribus, quemadmodum reliqua Sacramenta, ita etiam Eucharistiam licite accipere valebant*. A frase pode ser lida como restrição (só recebiam licitamente das mãos dos próprios Pastores, como nos outros Sacramentos) ou como contraste com o costume atual (a comunhão ficou mais fácil porque hoje se recebe de qualquer sacerdote). Hoje no texto: «e podiam receber licitamente a Eucaristia, como os demais Sacramentos, só dos seus próprios Pastores».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«só dos seus próprios Pastores», como está",
+     "nota": "Lê *quin… valebant* como a ressalva da disciplina antiga, em contraste com «hisce vero temporibus» logo depois (multiplicidade de sacerdotes e altares).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sem poderem recebê-la licitamente senão dos próprios Pastores»",
+     "nota": "Mesmo sentido, com a negação do latim à vista; mais pesado."
+    }
+   ]
+  }
+ ]
+}

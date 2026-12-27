@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-quamvis-paternae",
+ "rotulo": "Quamvis Paternae (Bento XIV, 1741)",
+ "url": "/biblioteca/igreja-catolica/quamvis-paternae/",
+ "escolhas": [
+  {
+   "id": "eximio",
+   "titulo": "«Eximio Protonotariorum … numero»: «seleto», «grande» ou «notável» número?",
+   "ref": "Abertura: «eas potissimum referri perspeximus eximio Protonotariorum non Participantium numero»",
+   "contexto": "*Eximius* é, em latim clássico, «excelente, escolhido»; em latim de cúria e com *numero* pode ser só «grande, notável». O Papa fala de um abuso e atribui sua causa a esse grupo: o sentido elogioso destoa, o de «numeroso» combina com a queixa (juízes demais, sem exame). O impresso (p. 66, imagem conferida) traz *eximio* sem variante. Hoje no texto: «seleto número».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«grande número»",
+     "nota": "Combina com a queixa do trecho: causas delegadas a muitos, sem exame de mérito.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«seleto número», como está",
+     "nota": "Calca o sentido clássico de *eximius*, mas soa elogio num trecho de censura."
+    },
+    {
+     "id": "c",
+     "texto": "«notável número»",
+     "nota": "Meio-termo, sem dizer se é muito ou escolhido."
+    }
+   ]
+  },
+  {
+   "id": "significent",
+   "titulo": "§ 5: quem comunica ao Papa os nomes dos substitutos: o bispo ou os juízes novos?",
+   "ref": "§ 5: «novi Judices, eligendi ab Episcopo cum Consilio Capituli, qui Nomina subrogatorum in dicto munere … Nobis itidem significent»",
+   "contexto": "O *qui* está no plural (*significent*), mas o bispo (*Episcopo*) vem no singular, e *Judices* é o plural mais próximo. Pelo sentido do documento, quem comunica é o bispo (como no resto do § 5 e no § 6, onde os Ordinários comunicam os juízes); a gramática, porém, permite o plural dos juízes ou o dos bispos em geral (*Episcopi*, no começo do período). Hoje no texto: «o qual [o bispo] também Nos comunique os nomes».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "O bispo comunica, como está",
+     "nota": "Combina com o § 6 («denuncientur ab Ordinariis») e com o dever do bispo no resto do § 5.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Os bispos em geral comunicam (plural)",
+     "nota": "Respeita o plural de *significent*, mas o antecedente é o singular *Episcopo*."
+    },
+    {
+     "id": "c",
+     "texto": "Os próprios juízes novos comunicam",
+     "nota": "Segue o plural mais próximo, mas não combina com o resto do documento."
+    }
+   ]
+  }
+ ]
+}

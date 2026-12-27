@@ -1775,6 +1775,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-clermon
 | Concílio de Reims (1119) | Calisto II | 1119 | latim | 1066 | publicada |
 | Concílio de Tours (1163) | Alexandre III | 1163 | latim | 3009 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L116)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-antioquia-341`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L116/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Sentenças dos bispos (Cartago 256) | Concílio de Cartago | 256 | latim | 5055 | publicada |
+| Concílio de Antioquia | Concílio de Antioquia | 341 | grego | 2429 | publicada |
+| Concílio de Laodiceia | Concílio de Laodiceia | c. 363 | grego | 1733 | publicada |
+| Concílio de Roma de 1059 | Nicolau II | 1059 | latim | 2045 | publicada |
+| Concílio de Benevento | Urbano II | 1091 | latim | 312 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

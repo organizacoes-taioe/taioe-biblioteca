@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-gelasio-i-tractatus-anathematis-vinculo",
+ "rotulo": "Tractatus de Anathematis Vinculo (São Gelásio I, ~496)",
+ "url": "/biblioteca/igreja-catolica/gelasio-i-tractatus-anathematis-vinculo/",
+ "escolhas": [
+  {
+   "id": "non-posse",
+   "titulo": "§ 8, final, *quantum ad nos pertinet, omnino non posse*: o que «não pode»?",
+   "ref": "§ 8",
+   "contexto": "Thiel imprime «frustrari non potest, hoc intellectu … praedicandum est, quantum ad nos pertinet, omnino non posse», sem infinitivo depois de *posse*; as edições antigas trazem «omnino posse». Thiel (nota 51) entende que, quanto aos juízes, o pecado dos blasfemos «não pode» ser perdoado de todo, embora eles mesmos o obtenham arrependendo-se. Hoje no texto, pelo contexto imediato: «a reconciliação da Igreja não pode, de modo algum, ser vã».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«que, quanto de nós depende, a reconciliação da Igreja não pode, de modo algum, ser vã», como está",
+     "nota": "Segue o impresso (*non posse*) e o contexto imediato (a Igreja não pode ser frustrada); o infinitivo que falta é *frustrari*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«que, quanto de nós depende, o pecado não pode de modo algum ser perdoado» (glosa de Thiel)",
+     "nota": "Dá ao *non posse* outro objeto, tirado da nota de Thiel; mas o período anterior fala da Igreja que não pode ser frustrada, e o sentido ficaria distante dele."
+    }
+   ]
+  },
+  {
+   "id": "portio",
+   "titulo": "§ 10, *potiusque in toto orbe portio est*: como entender a frase?",
+   "ref": "§ 10",
+   "contexto": "Thiel imprime «et in populo ac gente simul depromptum, potiusque in toto orbe portio est»; as variantes dos manuscritos (*portionem*, *portione*, *portionem adepta*) mostram que o texto já era duvidoso, e Thiel (nota 58) diz que o sentido é: o que se disse de Acácio, lê-se fixado contra cada cidade, contra um povo e uma nação, e antes contra o mundo inteiro. Um manuscrito conjectura *positum* ou *pronuntiatum*. Hoje no texto, literal: «e é antes, em todo o orbe, uma porção».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«e é antes, em todo o orbe, uma porção», como está",
+     "nota": "Segue o impresso sem emenda; a obscuridade vem do latim e a nota de Thiel dá o sentido.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«e foi antes posto sobre o mundo inteiro» (lendo *positum est*)",
+     "nota": "Dá a frase um sentido claro e concorda com a glosa de Thiel; mas é conjectura de um só manuscrito e muda a palavra impressa."
+    }
+   ]
+  }
+ ]
+}

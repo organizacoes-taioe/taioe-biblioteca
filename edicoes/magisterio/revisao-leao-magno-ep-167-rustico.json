@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-leao-magno-ep-167-rustico",
+ "rotulo": "Carta a Rústico de Narbona (São Leão Magno, 458 ou 459)",
+ "url": "/biblioteca/igreja-catolica/leao-magno-ep-167-rustico/",
+ "escolhas": [
+  {
+   "id": "differretur",
+   "titulo": "Consulta VIII, *in cujus manu fuit ut talium obitus … differretur*: o remédio da comunhão foi adiado, ou não?",
+   "ref": "Consulta VIII",
+   "contexto": "O impresso diz que esteve na mão de Deus que a morte deles «fosse adiada» (*differretur*) até o remédio da comunhão (o que supõe que Deus não o quis). Dois manuscritos de Vercelli e a edição de Justel têm *non differretur* («não fosse adiada»), com o sentido inverso. Hoje no texto: «em cuja mão esteve que a morte de tais pessoas fosse adiada até o remédio da comunhão».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«fosse adiada», como está (*differretur*)",
+     "nota": "É o que imprimem os Ballerini, com a maioria dos códices; o sentido é que a morte sem comunhão revela que Deus não a adiou, e o Papa deixa a causa ao juízo dele.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«não fosse adiada» (*non differretur*)",
+     "nota": "Lição de dois manuscritos e de Justel; daria ao trecho o sentido de que Deus quis que a morte viesse antes da comunhão. Mais difícil de apoiar."
+    }
+   ]
+  }
+ ]
+}

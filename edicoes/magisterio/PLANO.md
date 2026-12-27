@@ -1153,6 +1153,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-admonem
 | Carta a Eutíquio (os Três Capítulos) | Vigílio | 553 | latim | ~0,4 mil | pronto (PL 69; Mansi IX) |
 | Cartas aos bispos da Ístria (1ª e 3ª) | Pelágio II | 585-586 | latim | ~10,2 mil | pronto (MGH, Epistolae II, apêndice III) |
 
+## Pedidos de 2026-12-27 (contínuo, L58)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-ad-augustae-memoriae`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L58/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Ad Augustae Memoriae | São Símaco | c. 512 | latim | 2489 | publicada |
+| Bonum atque Iucundum | Anastásio II | 498 | latim | 1488 | publicada |
+| Quamvis Patrum Traditio | São Zósimo | 418 | latim | 573 | publicada |
+| Apostolici Verba e Aliquantis Diebus | São Celestino I | 430–431 | latim | 3636 | publicada |
+| Carta 18 ao Concílio de Éfeso | São Celestino I | 431 | latim | 1149 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

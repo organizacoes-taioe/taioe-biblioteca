@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-bonum-atque-iucundum",
+ "rotulo": "Anastásio II, «Bonum atque iucundum» (498)",
+ "url": "/biblioteca/igreja-catolica/bonum-atque-iucundum/",
+ "escolhas": [
+  {
+   "id": "gemito",
+   "titulo": "No § 7, «com o gemido do terror da morte» (o manuscrito, como Thiel o imprime) ou «com o duplo terror da morte» (a correção de Tosi)?",
+   "ref": "§ 7: «qui ne in hanc necessitatem calamitatis inciderent, gemito mortis terrore prohibuit adque praedixit»",
+   "contexto": "Thiel imprime *gemito*, do manuscrito de Darmstadt, e anota que Tosi, o primeiro editor, corrige para *gemino*, «duplo» (a morte do corpo e da alma, ou o «morrerás de morte» de Gn 2,17). O *Magistério temático* deixa a palavra de fora («incutindo o terror da morte»). Hoje no texto: *gemito*, «com o gemido do terror da morte», dito como lição duvidosa nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«com o gemido do terror da morte», a lição de Thiel, como está",
+     "nota": "Fiel ao impresso de base, que é o que o original ao lado mostra; a dureza do sentido fica dita nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«com o duplo terror da morte», pela emenda de Tosi",
+     "nota": "Dá sentido mais corrente, mas o original ao lado deixaria de ser o de Thiel, e a emenda não é do editor de base."
+    }
+   ]
+  },
+  {
+   "id": "adao",
+   "titulo": "No § 8, deixar «o próprio Adão professa» como no texto, ou corrigir para «Eva», que é quem diz a frase em Gn 4,25?",
+   "ref": "§ 8: «Et ipse Adam profitetur dicens hominem fieri non a se sed a Deo, dum dicit: posuit mihi Deus semen, hoc est filium, nomine Seth pro Abel, quem occidit Chain»",
+   "contexto": "No Gênesis (4,25) é Eva quem diz «Deus pôs para mim outra semente, em lugar de Abel»; a carta o atribui a Adão, e o manuscrito e Thiel não trazem outro nome. A atribuição pode ser lapso do autor ou da tradição que ele seguia. Hoje no texto: «o próprio Adão professa», como no latim, com a observação nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o próprio Adão professa», como no latim, como está",
+     "nota": "Fiel à carta; a tradução não corrige o autor, e a observação fica nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a própria Eva professa», corrigindo na tradução",
+     "nota": "Acerta com o Gênesis, mas a tradução deixaria de acompanhar o original ao lado."
+    }
+   ]
+  }
+ ]
+}

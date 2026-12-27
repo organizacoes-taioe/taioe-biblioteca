@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-celestino-i-efeso-ep18",
+ "rotulo": "São Celestino I, Carta 18 ao Concílio de Éfeso (431)",
+ "url": "/biblioteca/igreja-catolica/celestino-i-efeso-ep18/",
+ "escolhas": [
+  {
+   "id": "praeteritis-praesentibus",
+   "titulo": "§ 4: «estai presentes aos que foram, aos que são e aos que hão de ser» (pessoas) ou «às coisas passadas, presentes e futuras»?",
+   "ref": "«adestote, quia sic dicendum est, et praeteritis et praesentibus et futuris»",
+   "contexto": "O latim não diz se «praeteritis… praesentibus… futuris» são pessoas (as gerações) ou coisas (o que se definiu, o que se decide, o que se decidirá). O «quia sic dicendum est» sugere que Celestino estranha a própria fórmula, como quem pede ajuda a quem já não vive nem ainda vive. Hoje no texto: pessoas, «aos que foram, aos que são e aos que hão de ser».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«aos que foram, aos que são e aos que hão de ser», como está",
+     "nota": "O estranhamento («pois assim se deve dizer») combina com pedir presença às gerações, e não às coisas; o neutro ficaria sem sujeito claro.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«às coisas passadas, presentes e futuras»",
+     "nota": "Lê o neutro, ligado à fé e à paz das Igrejas já definidas; é a leitura mais literal, mas deixa o «quia sic dicendum est» sem motivo."
+    }
+   ]
+  },
+  {
+   "id": "species-fides",
+   "titulo": "§ 2: «não é a visão, mas a nossa fé» ou «não é uma pessoa, mas a nossa fé»?",
+   "ref": "«Non enim nunc species, sed fides nostra vocatur ad causam»",
+   "contexto": "*Species* pode ser a «visão» (eco de 2Cor 5,7, «caminhamos pela fé, não pela visão», que o parágrafo parece citar logo antes: «per quod secundum Apostolum ambulemus») ou, como a versão grega e uma nota de Migne entendem, uma «pessoa» ou «aparência» (πρόσωπόν τι): não está em jogo a pessoa de ninguém, mas a fé. O *Magistério temático* traduziu «visão». Hoje no texto: «visão».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o que agora é chamado a juízo não é a visão, mas a nossa fé», como está",
+     "nota": "Segue o eco de 2Cor 5,7 e o *Magistério temático*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o que agora é chamado a juízo não é uma pessoa, mas a nossa fé»",
+     "nota": "Segue o grego («πρόσωπόν τι») e a nota de Migne; muda a ligação com a frase anterior."
+    }
+   ]
+  }
+ ]
+}

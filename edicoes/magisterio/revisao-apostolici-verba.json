@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-apostolici-verba",
+ "rotulo": "São Celestino I, Apostolici verba e Aliquantis diebus (431 e 430)",
+ "url": "/biblioteca/igreja-catolica/apostolici-verba/",
+ "escolhas": [
+  {
+   "id": "resistatur",
+   "titulo": "Carta aos bispos da Gália, § 3: «Por isso, resista-se a tais homens» (exortação) ou «Por que se resistiria a tais homens?» (pergunta)?",
+   "ref": "«Unde resistatur talibus, quos male crescere videmus?»",
+   "contexto": "Migne imprime a frase com ponto de interrogação, mas o contexto pede uma ordem: o que vem logo depois («Nefas est haec pati…») e a exortação do § 2 («vitentur hujusmodi») vão no mesmo sentido. «Unde» pode ser «por isso» ou «de onde». Hoje no texto: exortação, «Por isso, resista-se a tais homens, que vemos crescer para o mal», como no Magistério temático; o ponto de interrogação do impresso não aparece.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Por isso, resista-se a tais homens, que vemos crescer para o mal.», como está",
+     "nota": "Lê «unde» como «por isso» e deixa a pontuação de Migne de lado; é o sentido que o encadeamento exige.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Por que se resistiria a tais homens, que vemos crescer para o mal?», com a pergunta de Migne",
+     "nota": "Guarda a pontuação do impresso, mas deixa a pergunta sem resposta no texto e a frase seguinte sem ligação clara."
+    }
+   ]
+  },
+  {
+   "id": "contra-fas",
+   "titulo": "Carta a Nestório, § 9: «contra o que é lícito» ou «com mais paciência do que convém»?",
+   "ref": "«Nos contra fas etiam sacerdotes volumus esse correctos»",
+   "contexto": "O latim diz, à letra, que Roma quer ver corrigidos também os sacerdotes «contra fas», contra o que é lícito, de direito. O grego (e uma nota de Migne) lê «com mais paciência do que convém», isto é, Roma tolera mais do que devia antes de condenar. Hoje no texto: a letra do latim, «ainda que contra o que é lícito».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ainda que contra o que é lícito, queremos que também os sacerdotes sejam corrigidos», como está",
+     "nota": "Fiel à letra do latim; deixa ao leitor a leitura do «fas», que o contexto (a paciência com Nestório) esclarece.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«com mais paciência do que convém, queremos que também os sacerdotes sejam corrigidos»",
+     "nota": "Segue o sentido do grego, mais claro, mas não é o que diz o latim."
+    }
+   ]
+  }
+ ]
+}

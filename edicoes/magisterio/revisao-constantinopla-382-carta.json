@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-constantinopla-382-carta",
+ "rotulo": "Carta sinodal do sínodo de Constantinopla de 382 aos bispos do Ocidente",
+ "url": "/biblioteca/igreja-catolica/constantinopla-382-carta/",
+ "escolhas": [
+  {
+   "id": "hipostase",
+   "titulo": "«Hipóstases» e «pessoas»: guardar os dois termos como o grego, ou dizer só «pessoas»?",
+   "ref": "«em três hipóstases perfeitíssimas, ou seja, em três pessoas perfeitas»",
+   "contexto": "O grego diz «ἐν τρισὶ τελειοτάταις ὑποστάσεσιν, ἤτοι τρισὶ τελείοις προσώποις», e logo depois fala das «ὑποστάσεις» e das «ἰδιότητες» confundidas por Sabélio. Em 382 o Oriente ainda distinguia «ὑπόστασις» e «πρόσωπον», e a carta os junta como equivalentes. Hoje no texto: «hipóstases» e «pessoas», cada palavra no seu lugar, como a tabela do documento.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«hipóstases … pessoas», como está",
+     "nota": "Mostra a equivalência que a própria carta estabelece; o leitor vê a palavra grega e a corrente.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«pessoas» nos dois casos",
+     "nota": "Mais simples, mas apaga a palavra «hipóstase», de que depende o argumento contra Sabélio."
+    }
+   ]
+  },
+  {
+   "id": "dioikesis",
+   "titulo": "«τῆς ἀνατολικῆς διοικήσεως»: «diocese do Oriente» ou «circunscrição do Oriente»?",
+   "ref": "«que os bispos da província e da diocese do Oriente, reunidos, ordenaram canonicamente»",
+   "contexto": "Aqui «διοίκησις» não é a diocese do bispo (que as CONVENCOES traduzem por «diocese» para «παροικία»), mas a circunscrição civil do Império, o Oriente, com várias províncias. Os dois sentidos de «diocese» podem confundir o leitor numa mesma página. Hoje no texto: «diocese do Oriente», como se diz em português para a circunscrição civil do Império.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«diocese do Oriente», como está",
+     "nota": "É o termo usado em português para a divisão civil; as notas avisam da diferença em relação à «παροικία».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«circunscrição do Oriente»",
+     "nota": "Evita a confusão com a diocese eclesiástica, mas não é o termo corrente nas histórias da Igreja."
+    }
+   ]
+  }
+ ]
+}

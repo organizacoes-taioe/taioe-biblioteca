@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-sardica-343",
+ "rotulo": "Concílio de Sárdica (343): cânones e carta sinodal",
+ "url": "/biblioteca/igreja-catolica/sardica-343/",
+ "escolhas": [
+  {
+   "id": "credito",
+   "titulo": "Cân. VIII: «nos tantam habere gratiam»: acrescentar o «não» que o impresso omite?",
+   "ref": "«fizeram com que não tenhamos tanto crédito ou confiança», cân. VIII",
+   "contexto": "O latim de Dionísio, como está em Mansi, diz «fecerunt, nos tantam habere vel gratiam, vel fiduciam», sem negação, o que daria «fizeram com que tenhamos tanto crédito». O sentido do cânon (as importunações dos bispos que correm à corte desacreditam o concílio) pede «non tantam», que traz a outra versão latina da coleção. Hoje no texto: com o «não», dito nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«não tenhamos tanto crédito ou confiança», como está",
+     "nota": "Segue o sentido do cânon e a outra versão; a omissão do impresso fica dita nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«tenhamos tanto crédito ou confiança», literal",
+     "nota": "Fiel à letra do impresso, mas o período fica contraditório com o que se segue."
+    }
+   ]
+  },
+  {
+   "id": "canalis",
+   "titulo": "«In canali»: traduzir por «via de passagem (canalis)» ou deixar «canal»?",
+   "ref": "«os bispos que estão na via de passagem (_in canali_)», nos títulos e no cânon XI",
+   "contexto": "O latim de Dionísio diz «qui in canali sunt episcopi»: os bispos das cidades da estrada que leva à corte; a nota de Mansi explica «per quas iter est ad Comitatum», e o grego traz «ἐπὶ ταῖς παρόδοις ἤτοι καναλίῳ». É termo técnico sem tradução corrente em português. Hoje no texto: «via de passagem (_in canali_)», com a palavra latina entre parênteses.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«via de passagem (in canali)», como está",
+     "nota": "Diz o sentido e guarda o termo do cânon; as notas e a página explicam.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«canal», só a palavra",
+     "nota": "Mais literal, mas obscuro para o leitor, que não percebe que se trata de uma rota."
+    }
+   ]
+  }
+ ]
+}

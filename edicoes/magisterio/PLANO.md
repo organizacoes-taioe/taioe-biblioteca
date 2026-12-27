@@ -1407,6 +1407,15 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-ix-
 | Apostolicae Sedis Moderationi | Pio IX | 1869 | latim | 3252 | publicada |
 | Sollicita ac Provida | Bento XIV | 1753 | latim | 5505 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L79)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-x-sapienti-consilio`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L79/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Sapienti Consilio | São Pio X | 1908 | latim | 9691 | publicada |
+| Deus Scientiarum Dominus | Pio XI | 1931 | latim | 11954 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

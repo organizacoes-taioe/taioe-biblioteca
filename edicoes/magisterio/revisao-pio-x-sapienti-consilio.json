@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-pio-x-sapienti-consilio",
+ "rotulo": "Sapienti Consilio (São Pio X, 1908)",
+ "url": "/biblioteca/igreja-catolica/pio-x-sapienti-consilio/",
+ "escolhas": [
+  {
+   "id": "prior-sacerdos-alter-laicus",
+   "titulo": "Assinatura Apostólica, cân. 36 § 1: *prior sacerdos, alter laicus*: quem é o sacerdote, o notário ou o guarda das salas?",
+   "ref": "Lei própria, cân. 36 § 1",
+   "contexto": "O texto manda haver na Assinatura «ao menos um notário» e também «um guarda das salas», e fecha com *prior sacerdos, alter laicus*. *Prior* e *alter* podem designar o notário e o guarda (na ordem em que vêm) ou, por serem os dois ofícios citados, remeter ao Secretário e ao notário; o impresso não esclarece. Hoje no texto: «aquele (o notário), sacerdote; este (o guarda), leigo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«aquele (o notário), sacerdote; este (o guarda), leigo», como está",
+     "nota": "É a leitura mais natural, pela ordem das duas frases anteriores, e põe o clérigo no ofício que lida com os atos e o arquivo; a glosa entre parênteses é nossa.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o primeiro, sacerdote; o segundo, leigo», sem glosa",
+     "nota": "Fiel à letra e não decide por nós, mas deixa ao leitor a mesma dúvida do original."
+    }
+   ]
+  }
+ ]
+}

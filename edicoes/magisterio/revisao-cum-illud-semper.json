@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-cum-illud-semper",
+ "rotulo": "Cum illud semper (Bento XIV, 1742)",
+ "url": "/biblioteca/igreja-catolica/cum-illud-semper/",
+ "escolhas": [
+  {
+   "id": "sede-vacante",
+   "titulo": "§ 7 (carta de 1721), *Sede vacante*: «vagante a Sé» fica em aberto, ou se diz qual Sé?",
+   "ref": "§ 7, norma sobre a Dataria",
+   "contexto": "A carta enumera os casos em que o exame se faz: *cum, Sede vacante, vacat Ecclesia aliqua Parochialis, cujus collatio ad Sedem Apostolicam pertineat*. O latim não diz de que Sé se fala: da diocese (vacância da sé episcopal, em que a colação passa à Sé Apostólica) ou da Apostólica. Hoje no texto: «quando, vagante a Sé, vaga alguma igreja paroquial cuja colação pertença à Sé Apostólica».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«vagante a Sé», como está",
+     "nota": "Guarda a ambiguidade do latim; o contexto (colação reservada à Sé Apostólica) basta ao leitor.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«vagante a sé episcopal»",
+     "nota": "Clara, mas decide por conta própria uma leitura que o texto não explicita."
+    },
+    {
+     "id": "c",
+     "texto": "«vagante a Sé Apostólica»",
+     "nota": "Improvável: a Dataria funcionava em Sé vacante só em casos raros, e o texto trata de colações ordinárias."
+    }
+   ]
+  },
+  {
+   "id": "nota-preferencia",
+   "titulo": "§ 16, norma VII, *injustae praeelectionis notam*: «pecha» ou «nota»?",
+   "ref": "§ 16, norma VII",
+   "contexto": "O Bispo que preteriu um aprovado por causa que só ele conhece a comunica ao juiz da apelação *ad detergendam injustae fortasse praeelectionis notam*. *Nota* é aqui a mancha, o descrédito que recai sobre o Bispo (e sobre o preferido), não uma anotação. Hoje no texto: «para afastar a eventual pecha de preferência injusta».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«afastar a eventual pecha de preferência injusta», como está",
+     "nota": "Dá o sentido de estigma que *nota* tem em latim jurídico (a *nota* censória).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«apagar a eventual nota de preferência injusta»",
+     "nota": "Literal, mas «nota» em português soa como anotação ou conceito."
+    },
+    {
+     "id": "c",
+     "texto": "«afastar a eventual suspeita de preferência injusta»",
+     "nota": "Mais leve; perde a ideia de mancha já lançada."
+    }
+   ]
+  }
+ ]
+}

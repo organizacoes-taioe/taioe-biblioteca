@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-etsi-minime",
+ "rotulo": "Etsi Minime (Bento XIV, 1742)",
+ "url": "/biblioteca/igreja-catolica/etsi-minime/",
+ "escolhas": [
+  {
+   "id": "septima",
+   "titulo": "§ 7: «a sétima» Constituição, ou a sétima sessão do Concílio de Latrão?",
+   "ref": "§ 7: «Sacris Apostolicis Constitutionibus, et septima praesertim fel. rec. Leonis X. Praedecessoris Nostri edita in Concilio Lateranensi»",
+   "contexto": "O latim traz só o feminino *septima*, sem dizer o que é a sétima. Pode ser a sétima das constituições de Leão X ou a sétima sessão do V Concílio do Latrão (1512-1517), cujos decretos eram promulgados por sessão. O impresso (p. 111, imagem conferida) não completa. Hoje no texto: «as Constituições Apostólicas, e sobretudo a sétima, promulgada no Concílio de Latrão por Leão X», o que a leitura deixa em aberto.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«e sobretudo a sétima», sem completar, como está",
+     "nota": "Deixa em aberto o que o latim deixa; a nota do tradutor explica.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«e sobretudo a da sétima sessão»",
+     "nota": "Identifica com a sessão do Concílio; é interpretação nossa, que o latim não dá."
+    },
+    {
+     "id": "c",
+     "texto": "«e sobretudo a sétima Constituição»",
+     "nota": "Mais simples, mas fecha a leitura que o latim não fecha."
+    }
+   ]
+  },
+  {
+   "id": "rector",
+   "titulo": "*Rector* e *Rectores Animarum*: «Reitor» ou «Pároco»?",
+   "ref": "§ 6: «non Rectori tantum impositum esse docendi munus»; § 18: «Rectores Animarum»",
+   "contexto": "No § 6 o *Rector* é o pároco, de quem se fala desde o começo do parágrafo (*Parochus*); no § 18 os *Rectores Animarum* são os encarregados das paróquias da cidade e da diocese. O Papa varia entre *Parochus*, *Rector* e *Curatores animarum*. Hoje no texto: «Reitor» (§ 6) e «Reitores das almas» (§ 18); «Pároco» só onde o latim diz *Parochus*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Reitor» e «Reitores das almas», como está",
+     "nota": "Guarda a variação do latim e a forma tradicional de «reitor de uma igreja».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Pároco» e «Párocos» em todo lugar",
+     "nota": "Mais claro, mas apaga a variação de termos do Papa."
+    },
+    {
+     "id": "c",
+     "texto": "«Reitor» no § 6 e «Párocos» no § 18",
+     "nota": "Dá o sentido de cada lugar, mas muda a palavra dentro do mesmo documento."
+    }
+   ]
+  }
+ ]
+}

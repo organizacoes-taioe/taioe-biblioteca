@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-satis-vobis-compertum",
+ "rotulo": "Satis Vobis Compertum (Bento XIV, 1741)",
+ "url": "/biblioteca/igreja-catolica/satis-vobis-compertum/",
+ "escolhas": [
+  {
+   "id": "ne-secundo",
+   "titulo": "§ 6, o segundo *ne* («ne ulla celebrationis notitia, vel rumor oriantur»): finalidade das testemunhas de confiança, ou resultado?",
+   "ref": "§ 6: «ne, post remissas Denunciationes, celebretur Matrimonium coram Parocho … praesentibus duobus, vel tribus Testibus confidentibus, ne ulla celebrationis notitia, vel rumor oriantur»",
+   "contexto": "Dois *ne* seguidos. O primeiro diz o que o bispo deve evitar: que, dispensadas as proclamas, se celebre o matrimônio em segredo sem causa. O segundo pode ser a finalidade das testemunhas «de confiança» (elas estão ali para que não haja rumor), o resultado do rito secreto, ou ainda um segundo objeto da vigilância. O sentido geral não muda, mas a frase fica mais ou menos clara. Hoje no texto: «a fim de que não surja nenhuma notícia ou rumor».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a fim de que não surja nenhuma notícia ou rumor» (finalidade das testemunhas), como está",
+     "nota": "É a leitura mais natural: as testemunhas de confiança servem ao sigilo do rito que o Papa só permite com causa grave.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«de modo que não surja nenhuma notícia ou rumor» (resultado)",
+     "nota": "Também cabe na gramática, mas apresenta o sigilo como efeito e não como o fim buscado."
+    },
+    {
+     "id": "c",
+     "texto": "«… e para que não surja nenhuma notícia ou rumor» (segundo objeto da vigilância, no mesmo plano do primeiro *ne*)",
+     "nota": "Segue o paralelismo dos dois *ne*, mas faria o Papa temer o rumor, o contrário do que o rito secreto busca."
+    }
+   ]
+  },
+  {
+   "id": "remedia-validiora",
+   "titulo": "§ 15, *ea validiora remedia*: «os remédios mais fortes», «mais eficazes» ou «mais severos»?",
+   "ref": "§ 15: «nostris hisce literis sublata nolumus ea validiora remedia, quae huic malo in diem ingruenti consona dignoscet prudentia vestra»",
+   "contexto": "No fecho, o Papa diz que a carta não suprime outros remédios *validiora* que a prudência dos bispos julgue adequados ao mal. *Validus* é «forte, robusto» e daí «eficaz»; a palavra deixa em aberto se são medidas mais duras (proibir de vez os matrimônios secretos, por exemplo) ou apenas mais eficazes. Hoje no texto: «os remédios mais fortes».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«remédios mais fortes», como está",
+     "nota": "Guarda a ambiguidade do latim (duros ou eficazes) sem decidir pelo leitor.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«remédios mais eficazes»",
+     "nota": "Claro, mas exclui a ideia de medida mais rigorosa, que o contexto (males crescentes) permite."
+    },
+    {
+     "id": "c",
+     "texto": "«remédios mais severos»",
+     "nota": "Decide pelo sentido de rigor, que o latim não impõe."
+    }
+   ]
+  }
+ ]
+}

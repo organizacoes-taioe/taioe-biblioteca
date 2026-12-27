@@ -1903,6 +1903,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-braga-i
 | Concílio de Mantaille | Concílio de Mantaille | 879 | latim | 1697 | publicada |
 | Concílio Romano de 898 | João IX | 898 | latim | 2338 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L128)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-bari-1098`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L128/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Bari (1098) | Urbano II | 1098 | latim | 824 | publicada |
+| Concílio de Troyes (1107) | Pascoal II | 1107 | latim | 902 | publicada |
+| Sínodo de Latrão de 1112 | Pascoal II | 1112 | latim | 1256 | publicada |
+| Concílio de Toulouse (1119) | Calisto II | 1119 | latim | 828 | publicada |
+| Concílio de Soissons (1121) | Concílio de Soissons | 1121 | latim | 1704 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

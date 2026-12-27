@@ -1677,6 +1677,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-paulo-i
 | Zelo Domus Dei | Inocêncio X | 1648 | latim | 1832 | publicada |
 | Encíclica sobre os abusos do magnetismo | Santo Ofício | 1856 | latim | 679 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L107)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-sisto-v-coeli-et-terrae`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L107/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Coeli et Terrae Creator | Sisto V | 1586 | latim | 2788 | publicada |
+| Caeca et Obdurata | Clemente VIII | 1593 | latim | 1769 | publicada |
+| Cum Hebraeorum Malitia | Clemente VIII | 1593 | latim | 1625 | publicada |
+| Universa per Orbem | Urbano VIII | 1642 | latim | 1369 | publicada |
+| Romanum Decet Pontificem | Inocêncio XII | 1692 | latim | 2872 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

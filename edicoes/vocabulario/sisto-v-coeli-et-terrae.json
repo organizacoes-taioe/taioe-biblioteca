@@ -1,0 +1,316 @@
+{
+ "obra": "sisto-v-coeli-et-terrae",
+ "palavras": [
+  {
+   "lema": "fortuito",
+   "formas": [
+    "fortuitos"
+   ],
+   "classe": "adjetivo",
+   "def": "que acontece por acaso, sem causa que se possa prever",
+   "exemplo": "os casos fortuitos",
+   "capitulo": 1
+  },
+  {
+   "lema": "contingente",
+   "formas": [
+    "contingentes"
+   ],
+   "classe": "adjetivo",
+   "def": "que pode acontecer ou não, que não é necessário",
+   "exemplo": "sucessos futuros contingentes",
+   "capitulo": 1
+  },
+  {
+   "lema": "dimanar",
+   "formas": [
+    "dimana"
+   ],
+   "classe": "verbo",
+   "def": "vir, proceder de uma origem",
+   "exemplo": "de cuja operação, conselho ou auxílio dimana toda adivinhação",
+   "capitulo": 1
+  },
+  {
+   "lema": "ingerir-se",
+   "formas": [
+    "ingerem"
+   ],
+   "classe": "verbo",
+   "def": "meter-se onde não foi chamado, intrometer-se",
+   "exemplo": "se ingerem e se introduzem ocultamente",
+   "capitulo": 1
+  },
+  {
+   "lema": "imiscuir-se",
+   "formas": [
+    "imiscui"
+   ],
+   "classe": "verbo",
+   "def": "misturar-se, intrometer-se",
+   "exemplo": "o demônio se imiscui enganosamente",
+   "capitulo": 1
+  },
+  {
+   "lema": "genetlíaco",
+   "formas": [
+    "genetlíacos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "astrólogo que tirava o horóscopo pelo dia do nascimento",
+   "exemplo": "outrora chamados matemáticos, genetlíacos e planetários",
+   "capitulo": 1
+  },
+  {
+   "lema": "genitura",
+   "formas": [
+    "genituras"
+   ],
+   "classe": "substantivo feminino",
+   "def": "horóscopo do nascimento, posição dos astros na hora em que alguém nasce",
+   "exemplo": "medem os nascimentos ou genituras",
+   "capitulo": 1
+  },
+  {
+   "lema": "fado",
+   "formas": [
+    "fado"
+   ],
+   "classe": "substantivo masculino",
+   "def": "destino fixado de antemão, a que ninguém escapa",
+   "exemplo": "dizer que haja algum fado",
+   "capitulo": 1
+  },
+  {
+   "lema": "geomancia",
+   "formas": [
+    "geomancia"
+   ],
+   "classe": "substantivo feminino",
+   "def": "adivinhação por figuras traçadas na terra ou por pontos riscados ao acaso",
+   "exemplo": "à geomancia, à hidromancia",
+   "capitulo": 1
+  },
+  {
+   "lema": "hidromancia",
+   "formas": [
+    "hidromancia"
+   ],
+   "classe": "substantivo feminino",
+   "def": "adivinhação pela água",
+   "exemplo": "à hidromancia, à aeromancia",
+   "capitulo": 1
+  },
+  {
+   "lema": "aeromancia",
+   "formas": [
+    "aeromancia"
+   ],
+   "classe": "substantivo feminino",
+   "def": "adivinhação pelos sinais do ar",
+   "exemplo": "à aeromancia, à piromancia",
+   "capitulo": 1
+  },
+  {
+   "lema": "piromancia",
+   "formas": [
+    "piromancia"
+   ],
+   "classe": "substantivo feminino",
+   "def": "adivinhação pelo fogo",
+   "exemplo": "à piromancia, à onomancia",
+   "capitulo": 1
+  },
+  {
+   "lema": "onomancia",
+   "formas": [
+    "onomancia"
+   ],
+   "classe": "substantivo feminino",
+   "def": "adivinhação pelas letras do nome de uma pessoa",
+   "exemplo": "à onomancia, à quiromancia",
+   "capitulo": 1
+  },
+  {
+   "lema": "quiromancia",
+   "formas": [
+    "quiromancia"
+   ],
+   "classe": "substantivo feminino",
+   "def": "adivinhação pelas linhas da palma da mão",
+   "exemplo": "à quiromancia, à negromancia",
+   "capitulo": 1
+  },
+  {
+   "lema": "negromancia",
+   "formas": [
+    "negromancia"
+   ],
+   "classe": "substantivo feminino",
+   "def": "adivinhação pela invocação dos mortos; magia negra",
+   "exemplo": "à negromancia e a outros sortilégios",
+   "capitulo": 1
+  },
+  {
+   "lema": "sortilégio",
+   "formas": [
+    "sortilégios"
+   ],
+   "classe": "substantivo masculino",
+   "def": "feitiço, magia para adivinhar ou fazer mal",
+   "exemplo": "a outros sortilégios e superstições",
+   "capitulo": 1
+  },
+  {
+   "lema": "augúrio",
+   "formas": [
+    "augúrios",
+    "augúrio"
+   ],
+   "classe": "substantivo masculino",
+   "def": "sinal do que vai acontecer, sobretudo tirado do voo das aves; presságio",
+   "exemplo": "por certos augúrios, auspícios e sinais",
+   "capitulo": 1
+  },
+  {
+   "lema": "auspício",
+   "formas": [
+    "auspícios"
+   ],
+   "classe": "substantivo masculino",
+   "def": "sinal do que há de vir, tirado de observar as aves; presságio",
+   "exemplo": "augúrios, auspícios e sinais semelhantes",
+   "capitulo": 1
+  },
+  {
+   "lema": "prestígio",
+   "formas": [
+    "prestígios"
+   ],
+   "classe": "substantivo masculino",
+   "def": "ilusão, truque de mágico que engana os sentidos",
+   "exemplo": "pelos prestígios e ardis do demônio",
+   "capitulo": 1
+  },
+  {
+   "lema": "prestidigitador",
+   "formas": [
+    "prestidigitadores"
+   ],
+   "classe": "substantivo masculino",
+   "def": "mágico que engana a vista com a habilidade das mãos",
+   "exemplo": "Outros ainda, prestidigitadores",
+   "capitulo": 1
+  },
+  {
+   "lema": "fumigação",
+   "formas": [
+    "fumigações"
+   ],
+   "classe": "substantivo feminino",
+   "def": "queima de substâncias para produzir fumaça perfumada",
+   "exemplo": "perfumes e fumigações de incenso",
+   "capitulo": 1
+  },
+  {
+   "lema": "obséquio",
+   "formas": [
+    "obséquios"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, ato de homenagem e de serviço",
+   "exemplo": "quaisquer outros obséquios de impiedade",
+   "capitulo": 1
+  },
+  {
+   "lema": "remir",
+   "formas": [
+    "remidas"
+   ],
+   "classe": "verbo",
+   "def": "resgatar, salvar mediante um preço; redimir",
+   "exemplo": "almas remidas pelo precioso Sangue de Cristo",
+   "capitulo": 1
+  },
+  {
+   "lema": "execrando",
+   "formas": [
+    "execrandos"
+   ],
+   "classe": "adjetivo",
+   "def": "digno de horror e de maldição",
+   "exemplo": "aos execrandos crimes",
+   "capitulo": 1
+  },
+  {
+   "lema": "execrável",
+   "formas": [
+    "execráveis"
+   ],
+   "classe": "adjetivo",
+   "def": "que merece horror e maldição, detestável",
+   "exemplo": "execráveis encantamentos e superstições",
+   "capitulo": 1
+  },
+  {
+   "lema": "ordinário",
+   "formas": [
+    "ordinários"
+   ],
+   "classe": "substantivo masculino",
+   "def": "bispo ou autoridade da Igreja com jurisdição própria em seu território",
+   "exemplo": "bispos e ordinários dos lugares",
+   "capitulo": 1
+  },
+  {
+   "lema": "prelado",
+   "formas": [
+    "prelados"
+   ],
+   "classe": "substantivo masculino",
+   "def": "alto dignitário da Igreja, como bispo ou abade",
+   "exemplo": "bispos e prelados, superiores",
+   "capitulo": 1
+  },
+  {
+   "lema": "primaz",
+   "formas": [
+    "primazes"
+   ],
+   "classe": "substantivo masculino",
+   "def": "arcebispo ou bispo que tem precedência sobre os demais de uma região",
+   "exemplo": "patriarcas, primazes, arcebispos",
+   "capitulo": 1
+  },
+  {
+   "lema": "condigno",
+   "formas": [
+    "condignas"
+   ],
+   "classe": "adjetivo",
+   "def": "proporcional ao que se merece, adequado",
+   "exemplo": "punir e coagir com penas condignas",
+   "capitulo": 1
+  },
+  {
+   "lema": "vulgar",
+   "formas": [
+    "vulgar"
+   ],
+   "classe": "adjetivo",
+   "def": "aqui, a língua do povo, em oposição ao latim",
+   "exemplo": "em língua vulgar as mesmas presentes letras",
+   "capitulo": 1
+  },
+  {
+   "lema": "nonas",
+   "formas": [
+    "nonas"
+   ],
+   "classe": "substantivo feminino plural",
+   "def": "no calendário romano, o sétimo dia de março, maio, julho e outubro e o quinto dos outros meses",
+   "exemplo": "nas nonas de janeiro",
+   "capitulo": 1
+  }
+ ]
+}

@@ -1787,6 +1787,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-antioqu
 | Concílio de Roma de 1059 | Nicolau II | 1059 | latim | 2045 | publicada |
 | Concílio de Benevento | Urbano II | 1091 | latim | 312 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L118)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-trento-sessao-3`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L118/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Trento, Sessão III | Concílio de Trento | 1546 | latim | 647 | publicada |
+| Concílio de Trento, Sessão XVIII | Concílio de Trento | 1562 | latim | 1859 | publicada |
+| Cum apud Sedem Apostolicam | Inocêncio III | 1198 | latim | 166 | publicada |
+| Non ut Apponeres | Inocêncio III | 1206 | latim | 195 | publicada |
+| Ex Parte Tua | Inocêncio III | 1206 | latim | 471 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

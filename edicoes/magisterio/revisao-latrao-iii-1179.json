@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-latrao-iii-1179",
+ "rotulo": "Concílio de Latrão III (1179)",
+ "url": "/biblioteca/igreja-catolica/latrao-iii-1179/",
+ "escolhas": [
+  {
+   "id": "peccato-pacto",
+   "titulo": "Cân. XXVII, *aliquo peccato tenentur annexi*: «por algum pecado» (texto de Mansi) ou «por algum pacto» (variante da margem)?",
+   "ref": "Cân. XXVII: «Saibam também que ficam desligados do dever de fidelidade e de homenagem e de toda obediência, enquanto persistirem em tamanha iniquidade, todos os que estão ligados a eles por algum pecado.»",
+   "contexto": "O texto impresso de Mansi diz *aliquo peccato*; à margem, Mansi dá a variante *pacto*. Com *pacto* a frase é a esperada («os que lhes estão ligados por algum pacto», isto é, os vassalos e aliados dos hereges e mercenários, desligados do juramento); com *peccato*, o sentido é mais fraco («ligados por alguma cumplicidade»). Hoje no texto: *peccato*, «por algum pecado», com a variante nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Ficar com o texto de Mansi, *peccato*, «por algum pecado», como está",
+     "nota": "É o que o impresso traz no corpo; a variante fica registrada nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Adotar a variante da margem, *pacto*, «por algum pacto»",
+     "nota": "Dá o sentido mais natural (quebra de fidelidade e de homenagem), mas deixa o texto de base."
+    }
+   ]
+  }
+ ]
+}

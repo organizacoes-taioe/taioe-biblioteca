@@ -1607,6 +1607,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-xi
 | Quale Debba Essere Il Contegno | Leão XIII | 1895 | italiano | 307 | publicada |
 | Unitatis Christianae | Leão XIII | 1895 | latim | 2041 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L100)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-ix-quemadmodum-deus`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L100/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Quemadmodum Deus | Pio IX | 1870 | latim | 482 | publicada |
+| Aeterni Patris Unigenitus Filius | Pio IX | 1868 | latim | 2622 | publicada |
+| Luctuosis Exagitati | Pio IX | 1877 | latim | 4527 | publicada |
+| Multiplices Inter (1869) | Pio IX | 1869 | latim | 3584 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

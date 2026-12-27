@@ -1715,6 +1715,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-santo-o
 | Decreto sobre a forma breve da Extrema-Unção | Santo Ofício | 1906 | latim | 153 | publicada |
 | Supernae Maiestatis Praesidio | Latrão V | 1516 | latim | 2149 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L112)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-simplicio-cuperem-quidem`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L112/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Cuperem Quidem | Simplício | 476 | latim | 1402 | publicada |
+| Carta ao rei Clóvis | Anastásio II | 497 | latim | 268 | publicada |
+| Iustum Est | Hormisdas | 515 | latim | 854 | publicada |
+| Multarum Transgressionum | Félix III | 484 | latim | 745 | publicada |
+| Licet inter Varias | Gelásio I | 490? | latim | 942 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

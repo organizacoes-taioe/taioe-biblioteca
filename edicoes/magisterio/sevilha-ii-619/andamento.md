@@ -1,0 +1,1 @@
+- Cân. IX-XII e XIII até Hilário lidos. Corrigidos: XI (tales = monges), XIII (derogatur 'faz injúria ao Pai'; 'manifestar a paixão').

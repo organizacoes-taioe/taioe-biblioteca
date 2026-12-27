@@ -1739,6 +1739,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gelasio
 | Canonização de Santo Ulrico | João XV | 993 | latim | 779 | publicada |
 | Proposueramus Quidem | Nicolau I | 865 | latim | 17615 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L114)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-orange-i-441`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L114/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Orange I | Concílio de Orange | 441 | latim | 1541 | publicada |
+| Concílio de Vaison I | Concílio de Vaison | 442 | latim | 1084 | publicada |
+| Concílio de Agde | Concílio de Agde | 506 | latim | 4532 | publicada |
+| Concílio de Orléans I | Concílio de Orléans | 511 | latim | 2138 | publicada |
+| Concílio de Sevilha II | Concílio de Sevilha | 619 | latim | 7202 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

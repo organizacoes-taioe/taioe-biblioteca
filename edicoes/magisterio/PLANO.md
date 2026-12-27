@@ -1038,6 +1038,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-annus-q
 | *Accepimus praestantium* (a cruz nos altares) | Bento XIV | 1746 | latim | ~2,6 mil | pronto (Bullarium de Bento XIV, II) |
 | *Gravissimum supremi* (as missões no Reino de Nápoles) | Bento XIV | 1745 | latim | ~3,9 mil | pronto (Bullarium de Bento XIV, I) |
 
+## Pedidos de 2026-12-26 (contínuo, L47)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-libentissime-quidem`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L47/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Libentissime quidem* (a disciplina do jejum e as dispensas da Quaresma) | Bento XIV | 1745 | latim | ~3,4 mil | pronto (Bullarium de Bento XIV, I) |
+| *Cum semper oblatas* (a Missa pelo povo e a conventual) | Bento XIV | 1744 | latim | ~3,6 mil | pronto (Bullarium de Bento XIV, I) |
+| *Inter omnigenas* (a vida cristã sob os otomanos) | Bento XIV | 1744 | latim | ~3,1 mil | pronto (Bullarium de Bento XIV, I) |
+| *Nimiam licentiam* (os matrimônios na Polônia) | Bento XIV | 1743 | latim | ~2,8 mil | pronto (Bullarium de Bento XIV, I) |
+| *Quemadmodum preces* (as preces pelos príncipes) | Bento XIV | 1743 | latim | ~0,9 mil | pronto (Bullarium de Bento XIV, I) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

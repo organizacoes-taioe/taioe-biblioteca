@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-libentissime-quidem",
+ "rotulo": "Libentissime quidem (Bento XIV, 1745)",
+ "url": "/biblioteca/igreja-catolica/libentissime-quidem/",
+ "escolhas": [
+  {
+   "id": "reus-resurrectionis",
+   "titulo": "*Reus Resurrectionis Dominicae* (cânon de Toledo, § 16): «réu da Ressurreição do Senhor» ou «culpado contra a Páscoa»?",
+   "ref": "§ 16, citando Toledo VIII, can. 9: «non solum erit reus Resurrectionis Dominicae, verùm etiam alienus ab ejusdem diei Sancta Communione»",
+   "contexto": "O cânon diz que quem come carne na Quaresma sem necessidade será *reus Resurrectionis Dominicae* e privado da comunhão «desse dia». *Reus* com genitivo é fórmula jurídica de culpa: pode ser «culpado em relação à Ressurreição», isto é, da festa da Páscoa, privado de celebrá-la, ou literalmente «réu da Ressurreição». Hoje no texto: «réu da Ressurreição do Senhor», fiel à letra, com a leitura jurídica na nota do tradutor.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«réu da Ressurreição do Senhor», como está",
+     "nota": "Fiel à letra do cânon; o leitor percebe a gravidade sem que o texto decida o alcance da pena.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«culpado perante a Ressurreição do Senhor» (ou «da Páscoa do Senhor»)",
+     "nota": "Mais claro em português, mas já escolhe uma leitura da fórmula."
+    }
+   ]
+  },
+  {
+   "id": "toties-quoties",
+   "titulo": "*Toties quoties opus fuerit* (§ 13): a que se refere, à dispensa ou à reverência devida à Sé Apostólica?",
+   "ref": "§ 13: «cum debita Apostolicae hujus Sanctae Sedis reverentia, a Quadragesimali Jejunio dispensationem, toties quoties opus fuerit, concedendam»",
+   "contexto": "Na frase do Breve de 1741, «tantas vezes quantas for preciso» pode modificar a dispensa (concedida sempre que houver necessidade) ou a reverência à Santa Sé (recorrer a ela sempre que preciso). O sentido da carta, que trata de dispensas repetidas, pende para a primeira. Hoje no texto: «com a devida reverência a esta Santa Sé Apostólica, tantas vezes quantas for preciso», com a ambiguidade do latim mantida.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter a ordem do latim, como está",
+     "nota": "Não decide por conta própria a que o inciso se liga.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Ligar à dispensa: «que a dispensa se conceda, tantas vezes quantas for preciso, com a devida reverência…»",
+     "nota": "Dá o sentido mais provável ao leitor, mas fecha a ambiguidade do latim."
+    }
+   ]
+  }
+ ]
+}

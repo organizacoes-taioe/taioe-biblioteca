@@ -1583,6 +1583,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-latrao-
 | Carta a Rústico de Narbona | São Leão Magno | 458 | latim | 2425 | publicada |
 | Tractatus de Anathematis Vinculo | São Gelásio I | c. 495 | latim | 4183 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L102)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-xiii-ao-cardeal-richard-ordenacoes-anglicanas-1896`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L102/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Religioni apud Anglos | Leão XIII | 1896 | latim | 388 | publicada |
+| Abrogata | Leão XIII | 1897 | latim | 304 | publicada |
+| Quam Religiosa | Leão XIII | 1898 | latim | 1100 | publicada |
+| Gratae Vehementer | Leão XIII | 1899 | latim | 267 | publicada |
+| Rite Auspicando | Leão XIII | 1899 | latim | 368 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

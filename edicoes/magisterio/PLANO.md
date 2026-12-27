@@ -1485,6 +1485,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-hormisd
 | Carta a Eulógio de Alexandria | São Gregório Magno | 597 | latim | 653 | publicada |
 | Carta ao rei Etelberto de Kent | São Gregório Magno | 601 | latim | 726 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L92)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-bonifacio-viii-periculoso`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L92/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Periculoso | Bonifácio VIII | 1298 | latim | 845 | publicada |
+| Salvator Mundi | Bonifácio VIII | 1301 | latim | 920 | publicada |
+| Rem Non Novam | Bonifácio VIII | 1303 | latim | 569 | publicada |
+| Molesta Nobis | Clemente VI | 1349 | latim | 1168 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

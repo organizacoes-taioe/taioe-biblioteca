@@ -1939,6 +1939,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gregori
 | Carta a Lanfranco | Gregório VII | 1079 | latim | 349 | publicada |
 | Carta a Guilherme, rei dos ingleses | Gregório VII | 1080 | latim | 828 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L132)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gregorio-vii-aos-armenios-sinada`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L132/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta ao arcebispo de Sinada, sobre os armênios | Gregório VII | 1080 | latim | 1227 | publicada |
+| Carta a todos os cristãos, sobre a injúria à Sé Apostólica | Gregório VII | 1076 | latim | 315 | publicada |
+| Carta a Henrique IV (1075) | Gregório VII | 1075 | latim | 1428 | publicada |
+| Carta aos fiéis do reino dos teutônicos (1077) | Gregório VII | 1077 | latim | 614 | publicada |
+| Carta aos príncipes teutônicos, de Canossa | Gregório VII | 1077 | latim | 829 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

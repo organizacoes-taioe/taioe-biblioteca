@@ -1951,6 +1951,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gregori
 | Carta aos fiéis do reino dos teutônicos (1077) | Gregório VII | 1077 | latim | 614 | publicada |
 | Carta aos príncipes teutônicos, de Canossa | Gregório VII | 1077 | latim | 829 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L130)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-oxford-1222`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L130/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Oxford (1222) | Concílio de Oxford | 1222 | latim | 6669 | publicada |
+| Concílio de Lambeth (1281) | Concílio de Lambeth | 1281 | latim | 8421 | publicada |
+| Movemur Ratione | Hilário | c. 464 | latim | 458 | publicada |
+| Sínodo romano de 465 | Hilário | 465 | latim | 1623 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

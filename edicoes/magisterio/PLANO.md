@@ -1473,6 +1473,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-ix-
 | Ad Apostolicae Dignitatis Apicem | Concílio de Lyon I | 1245 | latim | 3181 | publicada |
 | Ad Providam | Clemente V | 1312 | latim | 1961 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L90)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-hormisdas-ad-iustinum`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L90/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta ao imperador Justino | São Hormisdas | 519 | latim | 736 | publicada |
+| Carta sinodal aos patriarcas | São Gregório Magno | 591 | latim | 4650 | publicada |
+| Carta a João de Constantinopla | São Gregório Magno | 595 | latim | 2456 | publicada |
+| Carta a Eulógio de Alexandria | São Gregório Magno | 597 | latim | 653 | publicada |
+| Carta ao rei Etelberto de Kent | São Gregório Magno | 601 | latim | 726 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

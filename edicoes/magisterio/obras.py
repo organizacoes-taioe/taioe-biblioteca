@@ -2361,6 +2361,15 @@ DOCS = {
         'Constituição', 'Nicolau III', '15 de agosto de 1279', 1279, 'latim', 'la',
         'Corpus iuris canonici, ed. Friedberg, parte II (Leipzig, 1881), Liber Sextus V,12,3, col. 1109-1121', None,
         'https://archive.org/details/BD1141952'),
+    'leao-xiii-conditae-a-christo': ('Conditae a Christo', 'Sobre as congregações religiosas de votos simples',
+        'Constituição apostólica', 'Leão XIII', '8 de dezembro de 1900', 1900, 'latim', 'la',
+        'ASS 33 (1900-1901), p. 341-347',
+        'https://www.vatican.va/content/leo-xiii/la/apost_constitutions/documents/hf_l-xiii_apc_19001208_conditae-a-christo.html',
+        'https://www.vatican.va/archive/ass/documents/ASS-33-1900-01-ocr.pdf'),
+    'leao-xiii-romanos-pontifices': ('Romanos Pontifices', 'Sobre as controvérsias entre os Bispos e os missionários regulares da Inglaterra e da Escócia',
+        'Constituição apostólica', 'Leão XIII', '8 de maio de 1881', 1881, 'latim', 'la',
+        'ASS 13 (1880-1881), p. 481-498', None,
+        'https://www.vatican.va/archive/ass/documents/ASS-13-1880-ocr.pdf'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -6979,6 +6988,12 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
                                              'por isso não há marca à margem.',
     'nicolau-iii-exiit-qui-seminat': 'A constituição não numera os parágrafos, e o site do Vaticano não a tem; por isso não há marca à margem. '
                                       'Nas edições o texto corre em um bloco só: os parágrafos são nossos.',
+    'leao-xiii-conditae-a-christo': 'A constituição não numera os parágrafos, e o site do Vaticano não a tem em outra '
+                                    'língua; por isso não há marca à margem. Os números romanos das prescrições (I a XI) '
+                                    'são os do próprio documento.',
+    'leao-xiii-romanos-pontifices': 'A constituição não numera os parágrafos, e o site do Vaticano não a tem; por isso '
+                                    'não há marca à margem. As notas do rodapé, que nas _Acta_ recomeçam a cada página, '
+                                    'aqui seguem em numeração contínua.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -10278,6 +10293,15 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
                                       'a diferença entre propriedade e uso de fato, o domínio das coisas que usam, que a Sé Apostólica '
                                       'toma para si, o uso do dinheiro por meio de pessoas interpostas, os legados, as vendas e trocas, '
                                       'a pregação e o noviciado. Entrou no _Liber Sextus_ (1298).',
+    'leao-xiii-conditae-a-christo': 'Constituição apostólica de Leão XIII, de 8 de dezembro de 1900, sobre as relações '
+                                    'entre os Bispos e as congregações religiosas de votos simples: estabelece, em dois '
+                                    'conjuntos de prescrições, o que cabe ao Bispo em relação aos institutos diocesanos '
+                                    'e o que lhe cabe em relação aos que a Sé Apostólica aprovou ou recomendou.',
+    'leao-xiii-romanos-pontifices': 'Constituição apostólica de Leão XIII, de 8 de maio de 1881, que decide, depois de ouvida '
+                                    'uma Congregação de Cardeais, as controvérsias entre os Bispos e os missionários '
+                                    'regulares da Inglaterra e da Escócia: a isenção dos regulares das missões, o '
+                                    'comparecimento às reuniões e Sínodos, o desmembramento das missões, as escolas, a '
+                                    'fundação de novas casas e a administração dos bens das missões.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -12346,6 +12370,18 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'nicolau-iii-exiit-qui-seminat': 'Foram corrigidos erros evidentes do impresso, listados nas notas do tradutor; o que pesa: no começo, '
                                       'Friedberg imprime «Gregório nono» onde o Concílio de Lião (1274) foi de Gregório décimo (assim em '
                                       'Sbaralea); a data: Friedberg tem XVIII das calendas de setembro (15 de agosto) e Sbaralea XIX (14).',
+    'leao-xiii-conditae-a-christo': 'Os erros de digitalização do site foram corrigidos pela imagem das _Acta_: '
+                                    '_fundabatur_ por _fundabitur_, _probant_ por _probarit_, _collauda_ por '
+                                    '_collaticia_, _extinguuntur_ por _extinguantur_, _itum_ por _tum_, '
+                                    '_significatam_ por _significationi_, mais palavras partidas. O site põe a nota '
+                                    'de rodapé («Sess. XXV, cap. XVII, de Regul. et Monial.») dentro do texto, entre '
+                                    'parênteses, e omite a fórmula final («Visa», «Loco Plumbi», «Reg. in Secret. '
+                                    'Brevium»); aqui a nota volta ao rodapé e a fórmula entra, como no impresso.',
+    'leao-xiii-romanos-pontifices': 'Seis erros evidentes do próprio impresso foram corrigidos: _execercendis_ por '
+                                    '_exercendis_, _Gregoiii_ por _Gregorii_, _Urbani VII_ por _Urbani VIII_ (o autor da '
+                                    'constituição _Romanus Pontifex_ é Urbano VIII), _coemeterii_ por _coemeteriis_, '
+                                    '_praeests_ por _praeest_ e _regulas_ por _regulares_ (na citação de Bento XIV). As '
+                                    'divergências de leitura entre as duas digitalizações do volume foram decididas na imagem.',
 }
 
 
@@ -12896,6 +12932,8 @@ FACSIMILE = {
     'pio-xi-vigilanti-cura': 'https://archive.org/details/sim_acta-apostolicae-sedis_1936-07-15_28_8',
     'gregorio-magno-libellus-responsionum': 'https://archive.org/details/venerabilisbaed01bede',
     'nicolau-iii-exiit-qui-seminat': 'https://archive.org/details/BD1141952',
+    'leao-xiii-conditae-a-christo': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1900-1901_33',
+    'leao-xiii-romanos-pontifices': 'https://archive.org/details/sim_acta-sanctae-sedis-ephemerides-romanae_1880_13',
 }
 
 

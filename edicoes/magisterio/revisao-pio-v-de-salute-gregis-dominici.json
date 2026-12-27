@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-pio-v-de-salute-gregis-dominici",
+ "rotulo": "De salute gregis dominici (São Pio V, 1567)",
+ "url": "/biblioteca/igreja-catolica/pio-v-de-salute-gregis-dominici/",
+ "escolhas": [
+  {
+   "id": "sepultura",
+   "titulo": "§ 3: «Quod si quis eorum ibi mortuus fuerit»: quem a privação da sepultura atinge?",
+   "ref": "§ 3",
+   "contexto": "O § 3 diz só «se algum deles morrer ali» (eorum: os que enfrentam os touros e as feras, citados no fim do § 2: soldados e outras pessoas). Hoje no texto: «se alguém deles morrer ali», com o sujeito dos combatentes.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«alguém deles», os combatentes, como está",
+     "nota": "Segue o antecedente gramatical (os que «congredi audeant»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "estender a todos os que morrerem no espetáculo",
+     "nota": "Mais amplo do que o latim, que fala só de «eorum»."
+    }
+   ]
+  }
+ ]
+}

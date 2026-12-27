@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-paulo-iv-cum-nimis-absurdum",
+ "rotulo": "Cum nimis absurdum (Paulo IV, 1555)",
+ "url": "/biblioteca/igreja-catolica/paulo-iv-cum-nimis-absurdum/",
+ "escolhas": [
+  {
+   "id": "sintaxe",
+   "titulo": "§ 4 a § 9: guardar a série de infinitivos, com o verbo só no § 7, ou completar cada parágrafo com «não presumam»?",
+   "ref": "§ 4 a § 9",
+   "contexto": "No latim, §§ 4-6 são infinitivos soltos que só se ligam ao «nullatenus praesumant» do § 7, e o § 9 não tem verbo. Hoje no texto: cada parágrafo é uma proibição curta, com o verbo no ponto em que o latim o põe («Que não tenham também…», «nem trabalhem…», «e não presumam…»).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "como está, com o verbo onde o latim o põe",
+     "nota": "Guarda a construção e os parágrafos do original, sem acrescentar palavra.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "repetir «não presumam» em cada parágrafo",
+     "nota": "Mais claro para quem lê um parágrafo isolado, mas acrescenta um verbo que o texto só dá uma vez."
+    }
+   ]
+  }
+ ]
+}

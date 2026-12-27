@@ -1653,6 +1653,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-xi-
 | Decreto sobre os «Amigos de Israel» | Santo Ofício | 1928 | latim | 395 | publicada |
 | Pactos de Latrão | Pio XI | 1929 | italiano | 8886 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L106)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-x-decet-romanum-pontificem`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L106/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Decet Romanum Pontificem | Leão X | 1521 | latim | 1825 | publicada |
+| Cum Nimis Absurdum | Paulo IV | 1555 | latim | 1165 | publicada |
+| Cum Primum Apostolatus Officium | São Pio V | 1566 | latim | 2300 | publicada |
+| De Salute Gregis Dominici | São Pio V | 1567 | latim | 780 | publicada |
+| Quod a Nobis | São Pio V | 1568 | latim | 1825 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

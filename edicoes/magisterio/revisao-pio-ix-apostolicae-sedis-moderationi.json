@@ -1,0 +1,31 @@
+{
+ "id": "magisterio-pio-ix-apostolicae-sedis-moderationi",
+ "rotulo": "Pio IX, Apostolicae Sedis moderationi (1869)",
+ "url": "/biblioteca/igreja-catolica/pio-ix-apostolicae-sedis-moderationi/",
+ "escolhas": [
+  {
+   "id": "crimine-criminoso",
+   "titulo": "Reservadas ao Papa, art. XVI: *in crimine criminoso* como «em seu ato criminoso», ou literal, ou «no crime pelo qual foi excomungado»?",
+   "ref": "«Os que comunicam com o excomungado nominalmente pelo Papa em seu ato criminoso, isto é, prestando-lhe auxílio ou favor» (_Communicantes cum excommunicato nominatim a Papa in crimine criminoso, ei scilicet impendendo auxilium vel favorem_)",
+   "contexto": "*In crimine criminoso* é fórmula técnica do direito antigo: incorre quem comunica com o excomungado no ato criminoso dele, isto é, ajudando-o ou favorecendo-o nele; a oração seguinte do texto («prestando-lhe auxílio ou favor») diz no que consiste. «No crime criminoso» seria pleonasmo em português. Hoje no texto: «em seu ato criminoso», sem glosa.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«em seu ato criminoso», como está",
+     "nota": "Dá o sentido da fórmula sem acrescentar nada que o Papa não tenha dito.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«no crime pelo qual foi excomungado»",
+     "nota": "Mais explícito, mas é interpretação dos canonistas: põe no texto o que o Papa não escreveu."
+    },
+    {
+     "id": "c",
+     "texto": "«no crime criminoso», literal",
+     "nota": "Fiel à letra; soa a pleonasmo."
+    }
+   ]
+  }
+ ]
+}

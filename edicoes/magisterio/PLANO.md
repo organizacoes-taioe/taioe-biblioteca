@@ -1398,6 +1398,15 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-bento-x
 | Conditae a Christo | Leão XIII | 1900 | latim | 2651 | publicada |
 | Romanos Pontifices | Leão XIII | 1881 | latim | 8095 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L85)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-ix-apostolicae-sedis-moderationi`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L85/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Apostolicae Sedis Moderationi | Pio IX | 1869 | latim | 3252 | publicada |
+| Sollicita ac Provida | Bento XIV | 1753 | latim | 5505 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

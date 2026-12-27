@@ -1119,6 +1119,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-nequaqu
 | *Si conditiones* (condições contra a substância do matrimônio) | Gregório IX | 1227-1234 | latim | ~0,1 mil | pronto (Friedberg, II) |
 | *Apostolicae Sedis primatus* (o primado e a união com os gregos) | Inocêncio III | 1199 | latim | ~2,6 mil | pronto (PL 214) |
 
+## Pedidos de 2026-12-26 (contínuo, L55)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-alexandre-iii-ex-litteris-tuis`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L55/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Ex litteris tuis* (a instrução da fé ao sultão de Icônio) | Alexandre III | c. 1169 | latim | ~2,7 mil | pronto (PL 207) |
+| *Ex publico instrumento*, *Licet praeter solitum* e *Verum post* (matrimônio e vida religiosa) | Alexandre III | 1159-1181 | latim | ~0,5 mil | pronto (Friedberg, Corpus Iuris Canonici, II) |
+| A forma do batismo e o batismo sob condição (a Pôncio de Clermont) | Alexandre III | 1159-1181 | latim | ~0,1 mil | pronto (Friedberg, II) |
+| Cartas à Espanha (Constantinopla III e Honório) | São Leão II | 683 | latim | ~2,8 mil | pronto (Mansi 11) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

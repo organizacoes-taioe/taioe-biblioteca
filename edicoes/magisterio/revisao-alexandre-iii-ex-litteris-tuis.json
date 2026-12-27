@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-alexandre-iii-ex-litteris-tuis",
+ "rotulo": "Ex litteris tuis (Alexandre III ao sultão de Icônio)",
+ "url": "/biblioteca/igreja-catolica/alexandre-iii-ex-litteris-tuis/",
+ "escolhas": [
+  {
+   "id": "livro-da-sabedoria",
+   "titulo": "A carta cita Provérbios 8,22-30 como «no livro da Sabedoria»: manter a designação da carta ou dizer «Provérbios»?",
+   "ref": "«Filius etiam David Salomon… in libro Sapientiae, si tamen eum recipis, ita dicit: Dominus possedit me in initio viarum suarum…»",
+   "contexto": "O trecho citado (*Dominus possedit me in initio viarum suarum*) é de Provérbios 8,22-30, em que a Sabedoria fala em pessoa; a carta o atribui a Salomão e o chama «livro da Sabedoria», talvez no sentido amplo de livro sapiencial (o sultão recebera só o Pentateuco, Isaías, Jeremias, Paulo, João e Mateus, e por isso o papa ressalva «se é que o recebes»). Migne e Mateus Paris coincidem. Hoje no texto: «no livro da Sabedoria, se é que o recebes».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«no livro da Sabedoria», como a carta, como está",
+     "nota": "Não corrige o autor nem lhe atribui o que ele não disse; quem conhece a Bíblia reconhece o trecho de Pr 8.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«no livro dos Provérbios», corrigindo a designação",
+     "nota": "Evita a confusão com o livro deuterocanônico da Sabedoria, mas troca o nome que o texto dá e acrescenta ao original."
+    }
+   ]
+  },
+  {
+   "id": "filius-noster",
+   "titulo": "«Dixit igitur filius noster, quasi Jonas»: «o nosso Filho, como Jonas» (Migne) ou «o Filho, como nosso Jonas» (Mateus Paris)?",
+   "ref": "«Dixit igitur filius noster, quasi Jonas, cum ait: *Ego sum qui peccavi, projicite me in mare*»",
+   "contexto": "Cristo é comparado a Jonas, que se oferece ao mar para salvar os companheiros. Migne tem «filius noster, quasi Jonas, cum ait», e Mateus Paris, «Filius quasi noster Jonas, qui ait», ordem diferente que muda quem é «nosso»: o Filho (nosso irmão) ou Jonas (a figura do nosso Redentor). Hoje no texto, a de Migne: «Disse, pois, o nosso Filho, como Jonas, quando diz: …».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o nosso Filho, como Jonas», a ordem de Migne, como está",
+     "nota": "Segue a base escolhida; «nosso Filho» é estranho (o Filho de Deus é «nosso» por ser nosso irmão, como a carta diz em seguida), mas o texto de Migne é inequívoco.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o Filho, como nosso Jonas», a ordem de Mateus Paris",
+     "nota": "Lê-se com mais naturalidade (Cristo é o nosso Jonas), mas é lição de outra recensão, e a base do texto é Migne."
+    }
+   ]
+  }
+ ]
+}

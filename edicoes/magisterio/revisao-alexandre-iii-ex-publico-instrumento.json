@@ -1,0 +1,26 @@
+{
+  "id": "magisterio-alexandre-iii-ex-publico-instrumento",
+  "rotulo": "Ex publico instrumento, Licet praeter solitum e Verum post (Alexandre III)",
+  "url": "/biblioteca/igreja-catolica/alexandre-iii-ex-publico-instrumento/",
+  "escolhas": [
+    {
+      "id": "mandato-nostro",
+      "titulo": "O bispo de Verona recebeu a causa «por mandado nosso» (Friedberg) ou «por mandado vosso» (edição romana)?",
+      "ref": "*Ex publico instrumento*: «venerabilis frater [noster O.] Veronensis episcopus de mandato nostro causam matrimonii… suscepisset»; «Quod quum renueret, de mandato nostro… fuit vinculo excommunicationis adstricta»",
+      "contexto": "Friedberg traz *de mandato nostro* (do papa) na primeira ocorrência, e a edição romana das *Decretais* (1747), *de mandato vestro* (do bispo de Bréscia, a quem a carta é dirigida), o que muda quem delegou o julgamento. O texto de Friedberg restitui a *Compilatio prima*, anterior ao corte de Raimundo de Peñafort. Hoje no texto: «havendo tomado por mandado nosso a causa do matrimônio» (e, na excomunhão, também «por mandado nosso»).",
+      "opcoes": [
+        {
+          "id": "a",
+          "texto": "«por mandado nosso», como Friedberg, como está",
+          "nota": "Segue a base escolhida, que dá o mesmo «nosso» nas duas ocorrências; é o papa quem delegara o caso e mandara excomungar.",
+          "recomendada": true
+        },
+        {
+          "id": "b",
+          "texto": "«por mandado vosso», como a edição romana de 1747",
+          "nota": "Faria do bispo de Bréscia o delegante, mas a lição é só da edição romana e destoa do segundo «mandato nostro»."
+        }
+      ]
+    }
+  ]
+}

@@ -1492,6 +1492,7 @@ insert into biblioteca.obras (obra, titulo) values
   ('igreja-catolica/latrao-iii-1179', 'Concílio de Latrão III'),
   ('igreja-catolica/latrao-iv', 'Concílio de Latrão IV'),
   ('igreja-catolica/latrao-v-inter-sollicitudines', 'Inter Sollicitudines (1515)'),
+  ('igreja-catolica/latrao-v-supernae-dispositionis', 'Supernae Dispositionis Arbitrio (1514)'),
   ('igreja-catolica/le-armi-valorose', 'Le Armi Valorose'),
   ('igreja-catolica/leao-ii-espanha-683', 'Cartas à Espanha'),
   ('igreja-catolica/leao-iii-798', 'Sínodo romano contra Félix de Urgel'),

@@ -1539,6 +1539,14 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-latrao-
 | Concílio de Lyon I | Concílio de Lyon I | 1245 | latim | 5287 | publicada |
 | Ubi Periculum | Concílio de Lyon II | 1274 | latim | 1776 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L98)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-latrao-v-supernae-dispositionis`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L98/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Supernae Dispositionis Arbitrio (1514) | Concílio de Latrão V | 1514 | latim | 6167 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

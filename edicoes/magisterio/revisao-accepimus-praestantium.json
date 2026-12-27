@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-accepimus-praestantium",
+ "rotulo": "Accepimus Praestantium (Bento XIV, 1746)",
+ "url": "/biblioteca/igreja-catolica/accepimus-praestantium/",
+ "escolhas": [
+  {
+   "id": "novatores",
+   "titulo": "*Novatores* (a «Ceia» dos Inovadores): como traduzir o termo?",
+   "ref": "4º parágrafo do corpo",
+   "contexto": "O Papa diz que os *Novatores ipsi* temeram tirar a Cruz do meio do altar «quando instituem a sua Ceia» (*suam Coenam*). *Novatores* é o termo da época para os reformadores protestantes, mas não os nomeia, e a Santa Sé o usa com tom polêmico. Hoje no texto: «os próprios Inovadores, ainda mais hostis».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Inovadores», como está",
+     "nota": "Calca o latim e guarda o tom da carta, sem dizer mais do que ela diz; o contexto («a sua Ceia») deixa claro de quem se fala.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«protestantes»",
+     "nota": "Claro para o leitor de hoje, mas troca o termo do Papa por outro que a carta não usa."
+    },
+    {
+     "id": "c",
+     "texto": "«Inovadores» com nota explicando que são os protestantes",
+     "nota": "Evita a dúvida, mas pesa o texto com explicação que o contexto já dá."
+    }
+   ]
+  },
+  {
+   "id": "rem-divinam",
+   "titulo": "*Rem Divinam facere / confici*: «celebrar o rito divino» ou «celebrar a missa»?",
+   "ref": "vários lugares",
+   "contexto": "A carta alterna *Sacrum fieri / peragere*, *Missae Sacrificium celebrare* e a locução *rem Divinam facere* (dita do bispo consagrante e do sacerdote ao altar). *Rem Divinam* é a ação sagrada em geral, que aqui é a missa, mas o latim não a nomeia. Hoje no texto: «celebrar o rito divino» para *rem Divinam*, e «celebrar a missa» para *Sacrum* e *Missae Sacrificium*.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«rito divino» para *rem Divinam* e «missa» para *Sacrum*, como está",
+     "nota": "Guarda a diferença das expressões do latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«celebrar a missa» em todos os casos",
+     "nota": "Mais fluente, mas apaga a locução e o que ela tem de solene."
+    },
+    {
+     "id": "c",
+     "texto": "«celebrar as coisas divinas»",
+     "nota": "Literal, porém soa estranho e menos claro em português."
+    }
+   ]
+  }
+ ]
+}

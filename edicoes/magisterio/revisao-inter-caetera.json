@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-inter-caetera",
+ "rotulo": "Inter caetera (Bento XIV, 1748)",
+ "url": "/biblioteca/igreja-catolica/inter-caetera/",
+ "escolhas": [
+  {
+   "id": "festa-dos-loucos",
+   "titulo": "A festa que o papa chama «_fatuorum_» fica «Festa dos loucos»?",
+   "ref": "«quod vulgò _fatuorum_ appellabatur»",
+   "contexto": "O papa cita, sem a nomear, a censura de uma Universidade católica contra uma festa escandalosa «vulgarmente chamada dos _fatuos_». *Fatuus* é «tolo, insensato»; a festa medieval é conhecida em português como «Festa dos loucos» (francês *fête des fous*). Hoje no texto: «_dos loucos_».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Festa dos loucos», como está",
+     "nota": "É o nome consagrado da festa; o leitor a reconhece de imediato.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Festa dos tolos»",
+     "nota": "Mais próximo de *fatuus*, mas ninguém chama assim a festa."
+    }
+   ]
+  },
+  {
+   "id": "calendas-isaias",
+   "titulo": "No texto de Isaías (1,14), *Kalendas vestras* fica «as vossas Calendas»?",
+   "ref": "«Kalendas vestras, et solemnitates vestras odivit anima mea»",
+   "contexto": "O papa cita Isaías na forma da Vulgata, que traduz o hebraico «neomênias» (o começo do mês) por *Kalendae*. Mais adiante o papa fala das Calendas de janeiro pagãs. Hoje no texto: «As vossas Calendas e as vossas solenidades odiou a minha alma».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Calendas», como está",
+     "nota": "Traduz o que o papa escreve (a Vulgata) e preserva o eco com as Calendas de Jano, de que ele fala adiante.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«neomênias»",
+     "nota": "Segue o sentido do hebraico e as Bíblias modernas, mas se afasta do texto que o papa cita."
+    }
+   ]
+  }
+ ]
+}

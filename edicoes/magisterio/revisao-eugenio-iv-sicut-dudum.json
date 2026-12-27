@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-eugenio-iv-sicut-dudum",
+ "rotulo": "Sicut dudum (Eugênio IV, 1435)",
+ "url": "/biblioteca/igreja-catolica/eugenio-iv-sicut-dudum/",
+ "escolhas": [
+  {
+   "id": "servitus",
+   "titulo": "*Servitus*, *servituti subjicere*: «servidão» ou «escravidão»?",
+   "ref": "Exposição e mandato",
+   "contexto": "A bula usa sempre *servitus* («sujeitaram à servidão perpétua», «sujeitá-los à servidão»), ao lado de *captivi*, *vendiderunt* e *libertas*; não usa a palavra que se traduziria por «escravidão». O sentido é o de escravidão, e o título da página já fala em «escravização». Hoje no texto: «servidão» em todas as ocorrências.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«servidão», como está",
+     "nota": "Guarda a palavra do latim e a sua ambiguidade jurídica; o leitor entende pelo contexto (venda, cativeiro, libertação).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«escravidão»",
+     "nota": "Diz sem rodeio o que a bula descreve, mas troca o termo do latim por um que ele não usa."
+    }
+   ]
+  },
+  {
+   "id": "alcance",
+   "titulo": "*Eosdem Canarios baptizatos, aut ad Baptismum voluntarie venientes*: a nova excomunhão vale só para eles?",
+   "ref": "Mandato, segunda sanção",
+   "contexto": "A primeira sanção (restituir a liberdade em quinze dias) atinge os que têm cativos «chamados canários», sem distinção. A segunda («semelhante sentença») cai sobre quem tentar capturar, vender ou escravizar os canários «batizados ou que vêm voluntariamente ao Batismo». O texto não diz o que vale para os demais canários. Hoje no texto: a letra, sem acréscimo.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "A letra: «os mesmos canários, batizados ou vindos voluntariamente ao Batismo»",
+     "nota": "Não amplia nem restringe: o alcance para os não batizados fica em aberto, como no latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os mesmos canários, quer batizados, quer vindos voluntariamente ao Batismo» com nota de que a sanção não cobre os demais",
+     "nota": "Fixa uma leitura restritiva que o texto não afirma."
+    }
+   ]
+  }
+ ]
+}

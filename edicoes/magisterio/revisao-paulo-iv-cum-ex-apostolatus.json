@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-paulo-iv-cum-ex-apostolatus",
+ "rotulo": "Paulo IV, Cum ex apostolatus officio (1559)",
+ "url": "/biblioteca/igreja-catolica/paulo-iv-cum-ex-apostolatus/",
+ "escolhas": [
+  {
+   "id": "scientius",
+   "titulo": "Exórdio: «mais conscientemente» (*scientius*) ou «mais licenciosamente» (*licentius*)?",
+   "ref": "Exórdio: «os que… se levantam, *scientius* e mais perniciosamente que de costume, contra a disciplina da fé ortodoxa»",
+   "contexto": "O Bullarium de Turim imprime *scientius* («com mais ciência», sabendo o que fazem) e anota que Cherubini e Mattheus leem *licentius* («com mais licença»). Os dois sentidos cabem: o primeiro agrava a culpa dos que erram por ciência; o segundo, a licença com que o fazem. Hoje no texto: «mais conscientemente», a lição de Turim, nossa base, com a variante dita nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«mais conscientemente» (*scientius*), a lição de Turim, como está",
+     "nota": "É o texto da edição de base e o da Wikisource latina; a variante fica registrada nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«mais licenciosamente» (*licentius*), a lição de Cherubini e de Mattheus",
+     "nota": "Dá um sentido mais corrente (heresia como desregramento), mas deixa a edição de base."
+    }
+   ]
+  },
+  {
+   "id": "intestabiles",
+   "titulo": "§ 5: *intestabiles* quer dizer «incapazes de testar» ou «incapazes de testemunhar»?",
+   "ref": "§ 5: «sint etiam intestabiles, nec ad haereditatis successionem accedant»",
+   "contexto": "No direito romano, *intestabilis* é o infame que não pode fazer testamento nem servir de testemunha em testamento ou ato solene; o texto, porém, já diz noutro lugar que os culpados não são admitidos «a prestar testemunho» (*testimonium perhibendum*), e o que segue («nem entrem na sucessão de herança») trata de herdar. Hoje no texto: «incapazes de testar», a leitura que combina com a sucessão, com a explicação nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«incapazes de testar» (não podem fazer testamento), como está",
+     "nota": "Distingue a frase do «prestar testemunho» já dito e faz par com a exclusão da herança.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«incapazes de testemunhar e de testar» (os dois sentidos do termo)",
+     "nota": "Cobre o sentido pleno do direito romano, mas repete o que a frase anterior já diz e acrescenta ao texto."
+    }
+   ]
+  }
+ ]
+}

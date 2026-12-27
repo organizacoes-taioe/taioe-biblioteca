@@ -1,0 +1,7 @@
+# Notas do tradutor: Decreto do Santo Ofício sobre o batismo com água e sublimado (21.8.1901)
+
+Decreto do Santo Ofício (Leão XIII), de 21 de agosto de 1901; latim. Base: o latim das *Acta Sanctae Sedis* 34 (1901-1902), p. 319-320, lido na **imagem das páginas** (archive.org, `sim_acta-sanctae-sedis-ephemerides-romanae_1901-1902_34`, folhas n322 e n323: p. 319 = n322), conferido com o *Enchiridion* de Denzinger, 1911 (n. 1977). O vatican.va não tem página com o texto. Nenhuma tradução anterior nossa. 15 blocos, sem notas e sem marcas `{§ n}`.
+
+- **Recorte.** Da seção «DUBIA quoad aquam mixtam…» (a súplica do Arcebispo de Utrecht) à assinatura de Mancini. Antes, na p. 319, vem a carta de 30.8.1901 do Cardeal Parocchi sobre farinha e vinho adulterados; é outro documento e fica fora.
+- **Correções.** Só leituras de máquina. O impresso põe uma chamada de nota depois de «voto» (*RR. DD. CC. S. Officii voto*) que a página não traz; omitida.
+- **Termos.** *hydrargyrum bichloratum corrosivum* → «bicloreto de mercúrio corrosivo» (o «sublimado» do título é o nome corrente dos médicos); *chloreti hydrargyrici* → «cloreto de mercúrio»; *in utero matris* → «no seio da mãe»; *Commissarius S. O.* → «Comissário do Santo Ofício»; *Providebitur in 2* → «Já se respondeu na 2ª» (fórmula da Congregação: a resposta é a mesma da segunda dúvida); *Leo Div. Prov. PP. XIII* → «Leão XIII, pela divina Providência Papa».

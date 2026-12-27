@@ -1689,6 +1689,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-sisto-v
 | Universa per Orbem | Urbano VIII | 1642 | latim | 1369 | publicada |
 | Romanum Decet Pontificem | Inocêncio XII | 1692 | latim | 2872 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L110)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-santo-oficio-cremacao-1886`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L110/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Decretos sobre a cremação dos cadáveres | Santo Ofício | 1886 | latim | 487 | publicada |
+| Decreto sobre o divórcio civil | Santo Ofício | 1886 | latim | 417 | publicada |
+| Respostas sobre a craniotomia do feto vivo | Santo Ofício | 1884–1889 | latim | 340 | publicada |
+| Respostas sobre o vinho da Missa | Santo Ofício | 1887–1890 | latim | 424 | publicada |
+| Decreto sobre o batismo com sublimado | Santo Ofício | 1901 | latim | 304 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

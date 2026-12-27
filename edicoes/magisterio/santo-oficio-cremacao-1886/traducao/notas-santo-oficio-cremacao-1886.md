@@ -1,0 +1,9 @@
+# Notas do tradutor: Decretos do Santo Ofício sobre a cremação (19.5 e 15.12.1886)
+
+Dois decretos do Santo Ofício (Leão XIII); latim. Base: o latim das *Acta Sanctae Sedis* lido na **imagem das páginas**: decreto de 19 de maio, ASS 19 (1886-1887), p. 46 (archive.org, `sim_acta-sanctae-sedis-ephemerides-romanae_1886-1887_19`, folha n47); decreto de 15 de dezembro, ASS 25 (1892-1893), p. 63 (`…_1892-1893_25`, folha n64), conferidos com o *Enchiridion* de Denzinger, 1911 (n. 1863 s.). O vatican.va não tem página com o texto. Nenhuma tradução anterior nossa (o Magistério temático não os traz). 16 blocos, 1 nota, sem títulos de seção e sem marcas `{§ n}`.
+
+- **Recorte.** O brief dava só ASS 17 e 19; o de 19.5 está em ASS 19, p. 46, e o de 15.12 só foi publicado em ASS 25, p. 63 (a nota do impresso remete ao vol. XIX, 46). A referência «ASS 17 (1884), 601» do Denzinger é de outro decreto (do duelo), sem relação.
+- **Correções.** Só leituras de máquina do OCR. O impresso traz «decernet» (futuro, «decidirá»); o Denzinger omite a oração final («qui accurate perpensis … iudicaverit»), que está na página. Cabeçalhos e assinatura (Mancini) como no impresso; o decreto de dezembro não tem assinatura.
+- **Termos.** *Sacrorum Antistites* → «Prelados sagrados»; *massonica secta* → «seita maçônica»; *ethnici* → «pagãos»; *cavillationes* → «sofismas»; *societates filiales* → «sociedades filiais»; *Ritualis Romani, Tit. Quibus non licet dare ecclesiasticam sepulturam* → «A quem não é lícito dar sepultura eclesiástica» (título do Ritual, em itálico); *Ecclesiae ritus et suffragia* → «ritos e sufrágios da Igreja».
+- **Datas.** 19.5.1886 e 15.12.1886 são quartas-feiras (*Feria IV*).
+- *Remoto scandalo*: «afastado o escândalo», condição dos ritos, como mostra a frase seguinte. *Nomen dare* → «inscrever-se».

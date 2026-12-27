@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-pio-viii-litteris-altero-abhinc",
+ "rotulo": "Litteris Altero Abhinc Anno (Pio VIII, 1830)",
+ "url": "/biblioteca/igreja-catolica/pio-viii-litteris-altero-abhinc/",
+ "escolhas": [
+  {
+   "id": "altero-abhinc",
+   "titulo": "*Altero abhinc anno*: «há dois anos» ou «no ano passado»?",
+   "ref": "1º período («Literis altero abhinc anno ad Leonem XII… datis»)",
+   "contexto": "Em latim, *altero abhinc anno* é o ano anterior ao anterior (contagem inclusiva): «há dois anos». Em português corrente, quem lê «há um ano» entende o ano passado. A carta dos bispos a Leão XII (†10 de fevereiro de 1829) é de 1828 ou do começo de 1829, e o breve é de 25 de março de 1830, o que concorda com «há dois anos». Hoje no texto: «Na carta que, há dois anos, dirigistes a Leão XII».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«há dois anos», como está",
+     "nota": "O sentido do latim, coerente com as datas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«no ano passado» / «há um ano»",
+     "nota": "Soa mais natural, mas contradiz o latim e a data da carta a Leão XII."
+    }
+   ]
+  }
+ ]
+}

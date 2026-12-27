@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-inocencio-xi-ciencia-confessionario-1682",
+ "rotulo": "Decreto do Santo Ofício sobre o uso da ciência adquirida em confissão (Inocêncio XI, 1682)",
+ "url": "/biblioteca/igreja-catolica/inocencio-xi-ciencia-confessionario-1682/",
+ "escolhas": [
+  {
+   "id": "prius",
+   "titulo": "«Prius meritò contemnatur»: o que é «a primeira» coisa que se pode desprezar?",
+   "ref": "«…a não ser que do não uso se siga outra coisa muito mais grave, em comparação da qual a primeira se possa com razão desprezar»",
+   "contexto": "*Prius* retoma o primeiro termo da comparação: o gravame do penitente (que o uso da ciência causaria), posto diante do outro mal, o do não uso. O *Magistério temático* traduz «a primeira», sem decidir; outra leitura seria «aquele primeiro», ou explicitar «o gravame». Hoje no texto: «a primeira», sem explicitar, como o latim.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a primeira», sem explicitar, como está",
+     "nota": "Mantém a ambiguidade do latim e a forma do temático; o leitor entende pelo contexto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o primeiro gravame», explicitando",
+     "nota": "Clareia a frase, mas põe no decreto palavra que o impresso não tem."
+    }
+   ]
+  },
+  {
+   "id": "gravamen",
+   "titulo": "«Gravamen»: «gravame» ou «prejuízo»?",
+   "ref": "«…sem revelação direta ou indireta e sem gravame do penitente…»",
+   "contexto": "*Gravamen* é o termo-chave do decreto: o peso ou incômodo imposto ao penitente pelo uso da ciência (não só dano material). Hoje no texto: «gravame», em toda parte.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«gravame», como está",
+     "nota": "Guarda o termo técnico do latim e o do temático.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«prejuízo»",
+     "nota": "Mais corrente, mas restringe a ideia de ônus a dano."
+    }
+   ]
+  }
+ ]
+}

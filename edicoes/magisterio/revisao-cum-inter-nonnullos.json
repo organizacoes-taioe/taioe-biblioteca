@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-cum-inter-nonnullos",
+ "rotulo": "Cum inter nonnullos (João XXII, 1323)",
+ "url": "/biblioteca/igreja-catolica/cum-inter-nonnullos/",
+ "escolhas": [
+  {
+   "id": "fides-evacuans",
+   "titulo": "«Eius in totum fidem evacuans»: de quem é a «fides» esvaziada, e como dizê-lo?",
+   "ref": "«ipsam scripturam sacram… eius in totum fidem evacuans, fidem catholicam reddat, eius probationem adimens, dubiam et incertam»: «ao esvaziar por inteiro o crédito da Escritura, torna a fé católica, a quem tira a sua prova, duvidosa e incerta»",
+   "contexto": "O período joga duas vezes com *fides*: a primeira, de *eius* (a Escritura), é a confiança que ela merece; a segunda, a *fides catholica*, é o conjunto do que se crê. A afirmação negada, diz o Papa, esvazia a primeira e, ao tirar a prova da segunda, a torna duvidosa. Hoje no texto: «crédito da Escritura» na primeira e «fé católica» na segunda.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o crédito da Escritura» e «a fé católica», como está",
+     "nota": "Distingue os dois sentidos de *fides*, que o latim aproxima de propósito.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a fé na Escritura» e «a fé católica»",
+     "nota": "Conserva a repetição da palavra, como o latim, mas «fé na Escritura» faz da Escritura objeto de fé, e não a prova da fé, que é o que o Papa diz."
+    }
+   ]
+  },
+  {
+   "id": "non-iusta",
+   "titulo": "«In praemissis non iusta»: «não justos» ou «sem direito»?",
+   "ref": "«talis assertio ipsorum usum et gesta evidenter includat, in praemissis non iusta»: «inclui evidentemente o uso e os atos deles, nas matérias ditas, como não justos»",
+   "contexto": "*Iusta* é neutro plural e concorda com *usum et gesta*: a afirmação de que lhes faltou o *ius* os faria injustos. O latim aproxima *ius* e *iustus*, jogo que o português reproduz mal. Hoje no texto: «como não justos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«como não justos», como está",
+     "nota": "Fiel à letra e ao tom moral do Papa («é ímpio pensar assim»); o jogo com *ius* fica só implícito.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«como feitos sem direito»",
+     "nota": "Deixa à mostra a ligação com *ius utendi*, mas troca um juízo moral (injusto) por um jurídico (sem direito), que o latim não diz."
+    }
+   ]
+  }
+ ]
+}

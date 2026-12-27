@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-regis-pacifici",
+ "rotulo": "Regis pacifici (Paulo V, 1616) e os decretos de 1617 e 1622",
+ "url": "/biblioteca/igreja-catolica/regis-pacifici/",
+ "escolhas": [
+  {
+   "id": "grave-nimis-heresia",
+   "titulo": "Sisto IV, em «Regis pacifici»: quem fica sujeito às penas, os que acusam de heresia os que negam a Conceição imaculada, ou os que a negam?",
+   "ref": "«Similibusque poenae et censuris subiecit eos, qui ausi essent asserere contrariam opinionem, tenentes videlicet, gloriosam Virginem Mariam cum originali peccato conceptam fuisse, haeresis crimen, vel peccatum incurrere mortale»",
+   "contexto": "O impresso é elíptico: falta o sujeito de *incurrere*. A constituição de Sisto IV (*Grave nimis*, 1483), que Paulo V resume, condena os dois lados (os que chamam hereges os que sustentam a imaculada Conceição, e os que chamam hereges os que a negam). Hoje no texto: «a saber, que os que sustentam ter sido a gloriosa Virgem Maria concebida com o pecado original incorrem no crime de heresia, ou em pecado mortal», ou seja, sujeita às mesmas penas quem acusa de heresia os adversários, e não os adversários mesmos.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Sujeito às penas quem acusa de heresia ou pecado mortal os que negam a Conceição imaculada, como está",
+     "nota": "Leitura da própria *Grave nimis*, que o texto de Paulo V resume; a página «Sobre» a cita em nota.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Sujeito às penas quem sustenta que Maria foi concebida com o pecado original, lendo «contrariam opinionem tenentes» como os próprios adversários",
+     "nota": "Segue a letra mais curta do impresso, mas põe na boca de Sisto IV uma condenação da opinião que ele disse expressamente não decidida (o fecho, «cum nondum id esset decisum», vale para os dois lados)."
+    }
+   ]
+  },
+  {
+   "id": "conclusoes",
+   "titulo": "«Conclusiones» nos atos públicos: «conclusões» ou «teses»?",
+   "ref": "«in publicis concionibus, lectionibus, conclusionibus, et actibus publicis»: «pregações públicas, lições, conclusões e atos públicos»",
+   "contexto": "Os decretos de 1617 e de 1622 proíbem afirmar que Maria foi concebida em pecado original em quatro tipos de ato público; o terceiro, *conclusiones*, são as teses que o aluno ou o mestre defendia numa disputa escolar. Hoje no texto: «conclusões», o termo escolástico em português, com a explicação nas notas do tradutor.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«conclusões», como está",
+     "nota": "Mantém o termo técnico do ensino escolástico, que aparece assim nas edições portuguesas e acompanha o latim; as notas do tradutor o explicam.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«teses defendidas em disputa»",
+     "nota": "Mais claro para quem não conhece as disputas escolares, mas acrescenta ao texto uma explicação que o latim não traz."
+    }
+   ]
+  }
+ ]
+}

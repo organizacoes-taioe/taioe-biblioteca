@@ -1,0 +1,668 @@
+{
+ "obra": "gelasio-post-quingentos",
+ "palavras": [
+  {
+   "lema": "subverter",
+   "formas": [
+    "subverter",
+    "subvertida"
+   ],
+   "classe": "verbo",
+   "def": "derrubar, destruir o que está estabelecido",
+   "exemplo": "querem subverter as ordenações de Cristo",
+   "capitulo": 1
+  },
+  {
+   "lema": "sínodo",
+   "formas": [
+    "sínodo"
+   ],
+   "classe": "substantivo masculino",
+   "def": "assembleia de bispos para decidir assuntos da Igreja; concílio",
+   "exemplo": "condenado por um sínodo do Oriente",
+   "capitulo": 1
+  },
+  {
+   "lema": "sé",
+   "formas": [
+    "sé"
+   ],
+   "classe": "substantivo feminino",
+   "def": "sede de um bispo; a Sé Apostólica é a de Roma",
+   "exemplo": "porque esta sé não consentiu",
+   "capitulo": 1
+  },
+  {
+   "lema": "insânia",
+   "formas": [
+    "insânia"
+   ],
+   "classe": "substantivo feminino",
+   "def": "loucura; aqui, o erro herético",
+   "exemplo": "cúmplice da sua insânia",
+   "capitulo": 1
+  },
+  {
+   "lema": "apocrisiário",
+   "formas": [
+    "apocrisiário"
+   ],
+   "classe": "substantivo masculino",
+   "def": "representante de um bispo ou patriarca junto ao imperador",
+   "exemplo": "Era apocrisiário, tudo lhe pertencia",
+   "capitulo": 1
+  },
+  {
+   "lema": "perjurar",
+   "formas": [
+    "perjurou"
+   ],
+   "classe": "verbo",
+   "def": "jurar em falso, faltar a um juramento",
+   "exemplo": "ele perjurou contra ti",
+   "capitulo": 1
+  },
+  {
+   "lema": "nefando",
+   "formas": [
+    "nefando"
+   ],
+   "classe": "adjetivo",
+   "def": "abominável, que não se pode nomear sem horror",
+   "exemplo": "gerador nefando",
+   "capitulo": 1
+  },
+  {
+   "lema": "nefandamente",
+   "formas": [
+    "nefandamente",
+    "nefariamente"
+   ],
+   "classe": "advérbio",
+   "def": "de modo abominável, criminoso",
+   "exemplo": "fazendo nefandamente todas as coisas",
+   "capitulo": 1
+  },
+  {
+   "lema": "perfídia",
+   "formas": [
+    "perfídia"
+   ],
+   "classe": "substantivo feminino",
+   "def": "traição à fé; falsidade, deslealdade",
+   "exemplo": "se revolveu na perfídia",
+   "capitulo": 1
+  },
+  {
+   "lema": "pérfido",
+   "formas": [
+    "pérfido",
+    "pérfidos"
+   ],
+   "classe": "adjetivo e substantivo",
+   "def": "traidor da fé, desleal",
+   "exemplo": "um pérfido, cúmplice de parricídio",
+   "capitulo": 1
+  },
+  {
+   "lema": "revolver-se",
+   "formas": [
+    "revolveu"
+   ],
+   "classe": "verbo",
+   "def": "aqui, ficar metido, chafurdar",
+   "exemplo": "se revolveu na perfídia",
+   "capitulo": 1
+  },
+  {
+   "lema": "cerviz",
+   "formas": [
+    "cervizes"
+   ],
+   "classe": "substantivo feminino",
+   "def": "nuca, pescoço; aqui, a cabeça submetida",
+   "exemplo": "sobre as cervizes dos fiéis",
+   "capitulo": 1
+  },
+  {
+   "lema": "sequaz",
+   "formas": [
+    "sequazes"
+   ],
+   "classe": "substantivo masculino",
+   "def": "seguidor, partidário de uma doutrina ou de alguém",
+   "exemplo": "instituído pelos sequazes de Timóteo",
+   "capitulo": 1
+  },
+  {
+   "lema": "discrepante",
+   "formas": [
+    "discrepantes"
+   ],
+   "classe": "adjetivo",
+   "def": "que diverge, que discorda",
+   "exemplo": "discrepantes da comunhão de Timóteo",
+   "capitulo": 1
+  },
+  {
+   "lema": "depravação",
+   "formas": [
+    "depravação"
+   ],
+   "classe": "substantivo feminino",
+   "def": "corrupção, perversão; aqui, a heresia",
+   "exemplo": "condenada a depravação",
+   "capitulo": 1
+  },
+  {
+   "lema": "depravado",
+   "formas": [
+    "depravados",
+    "depravadas"
+   ],
+   "classe": "adjetivo",
+   "def": "corrompido, perverso",
+   "exemplo": "o furor dos depravados",
+   "capitulo": 1
+  },
+  {
+   "lema": "libelo",
+   "formas": [
+    "libelos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, documento escrito em que o herege declara renunciar ao erro",
+   "exemplo": "recebidos os libelos dos hereges",
+   "capitulo": 1
+  },
+  {
+   "lema": "alçada",
+   "formas": [
+    "alçada"
+   ],
+   "classe": "substantivo feminino",
+   "def": "limite de poder ou de competência de uma autoridade",
+   "exemplo": "nem era da sua alçada de pontífice",
+   "capitulo": 1
+  },
+  {
+   "lema": "século",
+   "formas": [
+    "século"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, a vida fora da Igreja, o mundo; «poderes do século»: o poder civil",
+   "exemplo": "aos poderes do século",
+   "capitulo": 1
+  },
+  {
+   "lema": "usurpar",
+   "formas": [
+    "usurpar",
+    "usurpara",
+    "usurpe"
+   ],
+   "classe": "verbo",
+   "def": "tomar para si, à força ou sem direito, o que é de outro",
+   "exemplo": "nada usurpe contra a disposição",
+   "capitulo": 1
+  },
+  {
+   "lema": "prostituir",
+   "formas": [
+    "prostituiu"
+   ],
+   "classe": "verbo",
+   "def": "aqui, entregar vilmente, aviltar",
+   "exemplo": "prostituiu-lhe a fé católica",
+   "capitulo": 1
+  },
+  {
+   "lema": "prevaricação",
+   "formas": [
+    "prevaricação"
+   ],
+   "classe": "substantivo feminino",
+   "def": "falta grave de quem trai o dever ou a fé que devia guardar",
+   "exemplo": "a prevaricação de Acácio",
+   "capitulo": 1
+  },
+  {
+   "lema": "prevaricador",
+   "formas": [
+    "prevaricador",
+    "prevaricadora",
+    "prevaricadores"
+   ],
+   "classe": "adjetivo e substantivo",
+   "def": "que trai o dever ou a fé que devia guardar",
+   "exemplo": "é prevaricador Acácio",
+   "capitulo": 1
+  },
+  {
+   "lema": "perpetrar",
+   "formas": [
+    "perpetrado",
+    "perpetrar"
+   ],
+   "classe": "verbo",
+   "def": "cometer (um crime ou ato mau)",
+   "exemplo": "perpetrado por necessidade",
+   "capitulo": 1
+  },
+  {
+   "lema": "premer",
+   "formas": [
+    "premido",
+    "premisse"
+   ],
+   "classe": "verbo",
+   "def": "apertar, forçar; aqui, constranger",
+   "exemplo": "se a necessidade não o premisse",
+   "capitulo": 1
+  },
+  {
+   "lema": "pregoeiro",
+   "formas": [
+    "pregoeiro"
+   ],
+   "classe": "substantivo masculino",
+   "def": "quem anuncia em voz alta; aqui, quem proclama com louvor",
+   "exemplo": "por que se faz pregoeiro",
+   "capitulo": 1
+  },
+  {
+   "lema": "apregoar",
+   "formas": [
+    "apregoa"
+   ],
+   "classe": "verbo",
+   "def": "anunciar em voz alta, proclamar",
+   "exemplo": "o que junto de nós apregoa",
+   "capitulo": 1
+  },
+  {
+   "lema": "aquiescer",
+   "formas": [
+    "aquiesce"
+   ],
+   "classe": "verbo",
+   "def": "concordar, consentir",
+   "exemplo": "aquiesce ele a quem pede contra Deus",
+   "capitulo": 1
+  },
+  {
+   "lema": "anuir",
+   "formas": [
+    "anuir"
+   ],
+   "classe": "verbo",
+   "def": "concordar, atender ao pedido",
+   "exemplo": "anuir aos que desejam coisas depravadas",
+   "capitulo": 1
+  },
+  {
+   "lema": "perdurar",
+   "formas": [
+    "perdura",
+    "perduram"
+   ],
+   "classe": "verbo",
+   "def": "durar, permanecer",
+   "exemplo": "porque perduram na mesma comunhão",
+   "capitulo": 1
+  },
+  {
+   "lema": "saciar",
+   "formas": [
+    "sacia"
+   ],
+   "classe": "verbo",
+   "def": "fartar, satisfazer plenamente",
+   "exemplo": "respira e se sacia com a abundância",
+   "capitulo": 1
+  },
+  {
+   "lema": "calcar",
+   "formas": [
+    "calcou",
+    "calcadas"
+   ],
+   "classe": "verbo",
+   "def": "pisar; aqui, desprezar, desrespeitar",
+   "exemplo": "calcou o que foi imposto",
+   "capitulo": 1
+  },
+  {
+   "lema": "anátema",
+   "formas": [
+    "anátema"
+   ],
+   "classe": "substantivo masculino",
+   "def": "condenação da Igreja que exclui da comunhão dos fiéis",
+   "exemplo": "dizei todos anátema a Pedro",
+   "capitulo": 1
+  },
+  {
+   "lema": "jactar-se",
+   "formas": [
+    "jactais"
+   ],
+   "classe": "verbo",
+   "def": "gabar-se, vangloriar-se",
+   "exemplo": "vos jactais de manter a fé católica",
+   "capitulo": 1
+  },
+  {
+   "lema": "solicitude",
+   "formas": [
+    "solicitude"
+   ],
+   "classe": "substantivo feminino",
+   "def": "cuidado atento, zelo",
+   "exemplo": "a nossa solicitude discuta",
+   "capitulo": 1
+  },
+  {
+   "lema": "vociferar",
+   "formas": [
+    "vociferar"
+   ],
+   "classe": "verbo",
+   "def": "gritar com raiva, bradar",
+   "exemplo": "a vociferar contra o sínodo",
+   "capitulo": 1
+  },
+  {
+   "lema": "ilesa",
+   "formas": [
+    "ilesa"
+   ],
+   "classe": "adjetivo",
+   "def": "sem dano, intacta",
+   "exemplo": "para que ela se conservasse ilesa",
+   "capitulo": 1
+  },
+  {
+   "lema": "lisonjear",
+   "formas": [
+    "lisonjeamos"
+   ],
+   "classe": "verbo",
+   "def": "agradar com elogios, adular",
+   "exemplo": "o aterrorizamos, o lisonjeamos",
+   "capitulo": 1
+  },
+  {
+   "lema": "conjurar",
+   "formas": [
+    "conjurando"
+   ],
+   "classe": "verbo",
+   "def": "pedir com insistência e solenidade",
+   "exemplo": "persuadindo, conjurando",
+   "capitulo": 1
+  },
+  {
+   "lema": "despender",
+   "formas": [
+    "despendidos"
+   ],
+   "classe": "verbo",
+   "def": "gastar; aqui, empregados, aplicados",
+   "exemplo": "trabalhos despendidos pela fé",
+   "capitulo": 1
+  },
+  {
+   "lema": "desídia",
+   "formas": [
+    "desídia"
+   ],
+   "classe": "substantivo feminino",
+   "def": "descuido, negligência",
+   "exemplo": "por sua desídia",
+   "capitulo": 1
+  },
+  {
+   "lema": "prefixar",
+   "formas": [
+    "prefixado"
+   ],
+   "classe": "verbo",
+   "def": "fixar de antemão",
+   "exemplo": "tempo prefixado",
+   "capitulo": 1
+  },
+  {
+   "lema": "relaxar",
+   "formas": [
+    "relaxada",
+    "relaxados",
+    "relaxe",
+    "relaxemos"
+   ],
+   "classe": "verbo",
+   "def": "aqui, abrandar uma pena, desobrigar dela",
+   "exemplo": "a sentença foi relaxada para estes",
+   "capitulo": 1
+  },
+  {
+   "lema": "remitir",
+   "formas": [
+    "remitida",
+    "remitimos"
+   ],
+   "classe": "verbo",
+   "def": "perdoar, dispensar de uma pena",
+   "exemplo": "foi remitida",
+   "capitulo": 1
+  },
+  {
+   "lema": "remissão",
+   "formas": [
+    "remissão"
+   ],
+   "classe": "substantivo feminino",
+   "def": "perdão, anulação de uma culpa",
+   "exemplo": "pareça justa a nossa remissão",
+   "capitulo": 1
+  },
+  {
+   "lema": "insolúvel",
+   "formas": [
+    "insolúvel"
+   ],
+   "classe": "adjetivo",
+   "def": "aqui, que não pode ser desfeito, irrevogável",
+   "exemplo": "sentença insolúvel",
+   "capitulo": 1
+  },
+  {
+   "lema": "solúvel",
+   "formas": [
+    "solúvel"
+   ],
+   "classe": "adjetivo",
+   "def": "aqui, que pode ser desfeito ou revogado",
+   "exemplo": "será solúvel",
+   "capitulo": 1
+  },
+  {
+   "lema": "infligir",
+   "formas": [
+    "infligida",
+    "infligiram"
+   ],
+   "classe": "verbo",
+   "def": "impor (uma pena, um castigo)",
+   "exemplo": "a sentença foi infligida",
+   "capitulo": 1
+  },
+  {
+   "lema": "delinquir",
+   "formas": [
+    "delinque",
+    "delinquido",
+    "delinquiram"
+   ],
+   "classe": "verbo",
+   "def": "cometer delito, pecar",
+   "exemplo": "delinque por vontade",
+   "capitulo": 1
+  },
+  {
+   "lema": "escusa",
+   "formas": [
+    "escusa"
+   ],
+   "classe": "substantivo feminino",
+   "def": "desculpa, justificativa",
+   "exemplo": "tem escusa",
+   "capitulo": 1
+  },
+  {
+   "lema": "escusável",
+   "formas": [
+    "escusada",
+    "escusados",
+    "escusáveis"
+   ],
+   "classe": "adjetivo",
+   "def": "desculpável, livre de culpa",
+   "exemplo": "mais escusáveis",
+   "capitulo": 1
+  },
+  {
+   "lema": "constranger",
+   "formas": [
+    "constranges",
+    "constrangidos"
+   ],
+   "classe": "verbo",
+   "def": "forçar, obrigar",
+   "exemplo": "por que me constranges",
+   "capitulo": 1
+  },
+  {
+   "lema": "periclitar",
+   "formas": [
+    "periclita"
+   ],
+   "classe": "verbo",
+   "def": "estar em perigo, correr risco",
+   "exemplo": "a religião periclita",
+   "capitulo": 1
+  },
+  {
+   "lema": "fastígio",
+   "formas": [
+    "fastígio"
+   ],
+   "classe": "substantivo masculino",
+   "def": "ponto mais alto, cume; aqui, a suprema dignidade",
+   "exemplo": "o fastígio da Sé Apostólica",
+   "capitulo": 1
+  },
+  {
+   "lema": "consorte",
+   "formas": [
+    "consorte"
+   ],
+   "classe": "substantivo masculino",
+   "def": "companheiro, sócio; aqui, cúmplice",
+   "exemplo": "me fazer consorte dos que",
+   "capitulo": 1
+  },
+  {
+   "lema": "grassar",
+   "formas": [
+    "grassava"
+   ],
+   "classe": "verbo",
+   "def": "espalhar-se, alastrar-se",
+   "exemplo": "a falsidade grassava em muitos",
+   "capitulo": 1
+  },
+  {
+   "lema": "molesto",
+   "formas": [
+    "molesto"
+   ],
+   "classe": "adjetivo",
+   "def": "incômodo, que perturba",
+   "exemplo": "Eu não lhe sou molesto",
+   "capitulo": 1
+  },
+  {
+   "lema": "ingerir-se",
+   "formas": [
+    "ingere"
+   ],
+   "classe": "verbo",
+   "def": "intrometer-se onde não é chamado",
+   "exemplo": "por que ele se ingere",
+   "capitulo": 1
+  },
+  {
+   "lema": "opróbrio",
+   "formas": [
+    "opróbrio"
+   ],
+   "classe": "substantivo masculino",
+   "def": "vergonha, desonra pública",
+   "exemplo": "é opróbrio da minha leviandade",
+   "capitulo": 1
+  },
+  {
+   "lema": "irrupção",
+   "formas": [
+    "irrupção"
+   ],
+   "classe": "substantivo feminino",
+   "def": "entrada violenta e repentina",
+   "exemplo": "uma irrupção de hereges",
+   "capitulo": 1
+  },
+  {
+   "lema": "ministrar",
+   "formas": [
+    "ministraria"
+   ],
+   "classe": "verbo",
+   "def": "fornecer, dar",
+   "exemplo": "não o ministraria",
+   "capitulo": 1
+  },
+  {
+   "lema": "ministério",
+   "formas": [
+    "ministério"
+   ],
+   "classe": "substantivo masculino",
+   "def": "função, encargo; aqui, o serviço sagrado",
+   "exemplo": "o ministério que foi atribuído a outro",
+   "capitulo": 1
+  },
+  {
+   "lema": "comungar",
+   "formas": [
+    "comunga",
+    "comungado",
+    "comungam",
+    "comungamos",
+    "comungando",
+    "comungar",
+    "comungaram",
+    "comungarem",
+    "comungassem",
+    "comungava",
+    "comungavam",
+    "comungou"
+   ],
+   "classe": "verbo",
+   "def": "estar em comunhão com alguém, unido na mesma fé e Igreja, sem sentido de receber a hóstia",
+   "exemplo": "com quem nunca comungou",
+   "capitulo": 1
+  }
+ ]
+}

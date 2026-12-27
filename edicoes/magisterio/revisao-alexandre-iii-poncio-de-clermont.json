@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-alexandre-iii-poncio-de-clermont",
+ "rotulo": "A forma do batismo e o batismo sob condição (Alexandre III a Pôncio de Clermont)",
+ "url": "/biblioteca/igreja-catolica/alexandre-iii-poncio-de-clermont/",
+ "escolhas": [
+  {
+   "id": "baptizantur",
+   "titulo": "A segunda decretal: «são batizados» (indicativo do latim) ou «batizem-se» (regra)?",
+   "ref": "Segunda decretal: *De quibus dubium est, an baptizati fuerint, baptizantur his verbis praemissis*",
+   "contexto": "O latim tem o presente do indicativo (*baptizantur*), como é costume das decretais quando fixam uma regra. O *Magistério temático* (eixo 9) já a traduz no imperativo («batizem-se, antepondo estas palavras»), e o leitor de hoje entende melhor como norma. Hoje no texto: «Aqueles de quem há dúvida se foram batizados são batizados com estas palavras ditas antes: “Se és batizado, não te batizo; mas, se ainda não és batizado, eu te batizo etc.”»",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«são batizados com estas palavras ditas antes», o indicativo do latim, como está",
+     "nota": "Fiel à letra; a regra se entende pelo sentido, como no latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«batizem-se, antepondo estas palavras», o imperativo do *Magistério temático*",
+     "nota": "Diz claramente que é norma, mas muda o modo do verbo e põe uma ordem onde o texto só descreve a prática."
+    }
+   ]
+  }
+ ]
+}

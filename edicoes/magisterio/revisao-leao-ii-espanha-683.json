@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-leao-ii-espanha-683",
+ "rotulo": "São Leão II, Cartas à Espanha (683)",
+ "url": "/biblioteca/igreja-catolica/leao-ii-espanha-683/",
+ "escolhas": [
+  {
+   "id": "honorio-confovit",
+   "titulo": "Honório «negligendo confovit»: «a alimentou, negligenciando-a», «a fomentou» ou «deixou que se aquecesse»?",
+   "ref": "Aos bispos da Espanha: «cum Honorio, qui flammam haeretici dogmatis, non ut decuit apostolicam auctoritatem, incipientem extinxit, sed negligendo confovit»",
+   "contexto": "É a frase central da carta contra Honório. *Confovere* é «aquecer», «manter vivo», «alimentar» (um fogo, e também alguém, com carinho); com *negligendo* («descuidando», «por descuido») diz que Honório, em vez de apagar a chama do erro quando começava, a manteve acesa por negligência. A carta a Ervígio diz o mesmo de outro modo (*maculari consensit*, «consentiu que fosse manchada»), e a carta ao imperador (`regi-regum`) usa o verbo mais duro, «tentou subverter». Mansi anota à margem: «a negligência de Honório, não a heresia, é o que se lhe imputa». Hoje no texto: «não a extinguiu, como convinha à autoridade apostólica, mas, negligenciando-a, a alimentou».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a alimentou, negligenciando-a», como está",
+     "nota": "Guarda a imagem do fogo e a ideia de que a chama continuou por descuido, sem dizer que Honório a quis.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a fomentou, por negligência»",
+     "nota": "Mais curto e mais próximo do latim de uso corrente (*fovere*, «fomentar»), mas «fomentar» soa, em português, como incentivo ativo, o que a frase não diz."
+    },
+    {
+     "id": "c",
+     "texto": "«deixou que ela se mantivesse aquecida, por negligência»",
+     "nota": "Mantém o descuido como causa e evita o verbo ativo, mas se afasta da frase e perde a antítese com *extinxit*."
+    }
+   ]
+  },
+  {
+   "id": "quirico-contradicta",
+   "titulo": "Na carta a Quirico, o impresso truncado «contradictaque facientes eidem responsa»: «e, aos que a contradizem, as respostas», «e as respostas às objeções feitas contra ela» ou deixar o trecho marcado como corrompido?",
+   "ref": "A Quirico: «ad gloriosum comitem, contradictaque facientes eidem responsa circa definitionem venerabilis synodi»",
+   "contexto": "Mansi e Migne imprimem assim, e a nota deles remete à emenda de Aguirre, tirada de um manuscrito: «ad gloriosumque comitem: contradi quoque facientes, etc.», também truncada. A frase fala do que Pedro leva a Toledo (circular aos bispos, cartas ao rei e ao conde) e não tem saída evidente: *responsa* pode ser as respostas «aos que contradizem» (a definição) ou as respostas a objeções (*contradicta*) já feitas. Hoje no texto: «ao glorioso conde, e, aos que a contradizem, as respostas a respeito da definição do venerável sínodo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«e, aos que a contradizem, as respostas a respeito da definição», como está",
+     "nota": "Lê *contradictaque facientes* como «os que contradizem»; é o sentido mais corrente no contexto, mas força um pouco o latim.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«e as respostas às objeções feitas contra ela»",
+     "nota": "Toma *contradicta* como substantivo («as objeções»); lê-se bem, mas supõe que já houvera objeções, o que a carta não diz."
+    },
+    {
+     "id": "c",
+     "texto": "Traduzir o que se entende e marcar o trecho como corrompido, com nota",
+     "nota": "Mais honesto com o impresso, mas põe uma nota num documento que o site entrega sem notas."
+    }
+   ]
+  }
+ ]
+}

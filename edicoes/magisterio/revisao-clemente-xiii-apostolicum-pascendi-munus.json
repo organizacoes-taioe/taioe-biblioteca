@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-clemente-xiii-apostolicum-pascendi-munus",
+ "rotulo": "Clemente XIII, Apostolicum pascendi munus (1765)",
+ "url": "/biblioteca/igreja-catolica/clemente-xiii-apostolicum-pascendi-munus/",
+ "escolhas": [
+  {
+   "id": "dezenove-predecessores",
+   "titulo": "§ 2: «dezenove Predecessores» é o total dos papas que favoreceram a Companhia, ou só os que vieram além dos seis nomeados?",
+   "ref": "§ 2: «…approbatum, saepius confirmatum et ab iisdem, pluribusque aliis ab novendecim praedecessoribus Nostris ornatum peculiaribus favoribus, et gratiis…»",
+   "contexto": "O Papa nomeia seis predecessores (Paulo III, Júlio III, Paulo IV, Gregório XIII, Gregório XIV, Paulo V) e diz que o Instituto foi ornado de favores «por eles e por vários outros, até dezenove». O latim junta os dois grupos numa só enumeração (*iisdem pluribusque aliis ab novendecim*), mas não diz se o 19 inclui os seis. Hoje no texto: «por eles e por vários outros, até dezenove dos Nossos Predecessores» (o total).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Dezenove no total, os seis incluídos, como está",
+     "nota": "Segue a construção do latim, em que «eles» e «outros» dependem do mesmo «por… predecessores».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Dezenove além dos seis nomeados",
+     "nota": "Soma 25 papas; o latim não pede essa leitura."
+    }
+   ]
+  }
+ ]
+}

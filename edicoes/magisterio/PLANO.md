@@ -1263,6 +1263,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-nicolau
 |---|---|---|---|---|---|
 | Ad Consulta Vestra | São Nicolau I | 866 | latim | 19933 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L70)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-clemente-xiii-apostolicum-pascendi-munus`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L70/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Apostolicum Pascendi Munus | Clemente XIII | 1765 | latim | 1343 | publicada |
+| Dominus ac Redemptor | Clemente XIV | 1773 | latim | 8064 | publicada |
+| Quare Lacrymae | Pio VI | 1793 | latim | 3976 | publicada |
+| Ecclesia Christi | Pio VII | 1801 | latim | 3324 | publicada |
+| Qui Christi Domini Vices | Pio VII | 1801 | latim | 2984 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

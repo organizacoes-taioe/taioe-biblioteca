@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-pio-vi-quare-lacrymae",
+ "rotulo": "Pio VI, Quare lacrymae (1793)",
+ "url": "/biblioteca/igreja-catolica/pio-vi-quare-lacrymae/",
+ "escolhas": [
+  {
+   "id": "antequam",
+   "titulo": "§ 7: «quam» é o «antes… quam» (pouco antes de Luís cair) ou resto de «quum» (tendo Luís caído)?",
+   "ref": "§ 7: «Qua tam iniqua sententia paulo ante declarata, quam Ludovicus in vitae miserrimas incidisset vices, palam omnibus factum est, quae illius origo fuerit aerumnarum»",
+   "contexto": "A sentença é a afirmação de Hugo Rosarius, num livro de 1787 (§ 6), que defende eliminar o príncipe que não se submeta à religião reformada. O impresso traz *paulo ante… quam… incidisset*, com subjuntivo: o *antequam* partido em dois, «pouco antes de Luís cair». A outra leitura tomaria *quam* por erro de *quum* («tendo Luís caído»). Hoje no texto: «Declarada tão iníqua sentença pouco antes de Luís cair nas mais miseráveis vicissitudes da vida, tornou-se claro a todos qual foi a origem das suas aflições».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Pouco antes de Luís cair…» (antequam em tmese), como está",
+     "nota": "Segue a letra do impresso e o subjuntivo; a cronologia fecha (1787, antes da queda).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Declarada tão iníqua sentença, e tendo Luís caído…» (quam por quum)",
+     "nota": "Emenda o impresso; muda a cronologia, pondo a sentença depois da queda."
+    }
+   ]
+  },
+  {
+   "id": "capitulo",
+   "titulo": "§ 8: «que a Igreja ceda ao capítulo» (o impresso) ou «ao Capitólio»?",
+   "ref": "§ 8: «Quid superest, quam, ut ecclesia capitulo cedat?»",
+   "contexto": "Depois de Cipriano («como pode ser que julguem do cristão os hereges…»), o Papa pergunta o que resta senão que a Igreja ceda ao *capitulo*. O Bullarium traz *capitulo* («capítulo», ou o cabido); pode ser uma forma mal impressa de *Capitolio* («ao Capitólio», isto é, ao poder pagão e civil, como na fórmula «cedat ecclesia Capitolio»), que combina melhor com o tema da Igreja submetida ao Estado. Não há segunda edição em fac-símile para conferir. Hoje no texto: *capitulo* e «capítulo», como o impresso.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ao capítulo», como o impresso",
+     "nota": "Mantém a letra do Bullarium; o sentido fica obscuro (capítulo, cabido ou assembleia), mas não se inventa uma leitura.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ao Capitólio», emendando para *Capitolio*",
+     "nota": "Dá sentido claro (a Igreja cedendo ao poder civil), mas é conjetura sobre um único exemplar impresso."
+    }
+   ]
+  }
+ ]
+}

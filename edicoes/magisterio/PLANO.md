@@ -1618,6 +1618,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-ix-
 | Luctuosis Exagitati | Pio IX | 1877 | latim | 4527 | publicada |
 | Multiplices Inter (1869) | Pio IX | 1869 | latim | 3584 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L104)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-x-maxima-cura`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L104/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Maxima Cura | São Pio X | 1910 | latim | 4008 | publicada |
+| Cum Omnes Catholicos | São Pio X | 1912 | latim | 592 | publicada |
+| Tradita ab Antiquis | São Pio X | 1912 | latim | 2704 | publicada |
+| Dei Providentis | Bento XV | 1917 | latim | 742 | publicada |
+| Dès le Début | Bento XV | 1917 | francês | 1202 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

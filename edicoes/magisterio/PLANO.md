@@ -1451,6 +1451,16 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-ix-
 | Dolore Haud Mediocri | Pio IX | 1860 | latim | 733 | publicada |
 | Quum Non Sine | Pio IX | 1864 | latim | 1677 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L89)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-latrao-v-inter-sollicitudines`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L89/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| In Requirendis | Santo Inocêncio I | 417 | latim | 2015 | publicada |
+| Carta a Possessor | São Hormisdas | 520 | latim | 1212 | publicada |
+| Inter Sollicitudines (1515) | Concílio de Latrão V | 1515 | latim | 718 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-latrao-v-inter-sollicitudines",
+ "rotulo": "Inter Sollicitudines (Concílio de Latrão V, 1515)",
+ "url": "/biblioteca/igreja-catolica/latrao-v-inter-sollicitudines/",
+ "escolhas": [
+  {
+   "id": "excomunhao",
+   "titulo": "A «pena de excomunhão» do exame: sobre quem recai, os examinadores ou o impressor?",
+   "ref": "Terceiro parágrafo, «per eorum manu propria subscriptionem, sub excommunicationis sententia gratis & sine dilatione imponendam, approbentur»",
+   "contexto": "O adjetivo *imponendam* concorda com *subscriptionem*: a subscrição dos examinadores (feita «de graça e sem demora») é imposta *sub excommunicationis sententia*. Pode-se entender que a excomunhão ameaça os examinadores que cobrem ou demorem, ou, de modo mais amplo, que a obrigação de subscrever vem sob a mesma pena que o impressor sofre. Hoje no texto: «seja aprovado por subscrição de próprio punho deles, a ser dada gratuitamente e sem demora, sob pena de excomunhão».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«…a ser dada gratuitamente e sem demora, sob pena de excomunhão», como está",
+     "nota": "Guarda a construção latina e a ambiguidade: a pena recai sobre a subscrição, isto é, sobre quem deve dá-la.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«…que os examinadores devem dar gratuitamente e sem demora, sob pena de excomunhão para eles»",
+     "nota": "Diz claramente que a excomunhão ameaça os examinadores que cobrarem ou demorarem; é a leitura mais provável, mas acrescenta o «para eles», que o latim não tem."
+    }
+   ]
+  }
+ ]
+}

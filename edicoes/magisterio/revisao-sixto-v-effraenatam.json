@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-sixto-v-effraenatam",
+ "rotulo": "Sisto V, Effraenatam (1588)",
+ "url": "/biblioteca/igreja-catolica/sixto-v-effraenatam/",
+ "escolhas": [
+  {
+   "id": "aborto-efetivo",
+   "titulo": "§ 1: a condição «de modo que o aborto de fato se tenha seguido» vale também para as mulheres grávidas?",
+   "ref": "§ 1: «ita ut re ipsa abortus inde secutus fuerit, ac etiam praegnantes ipsas mulieres, quae scienter praemissa fecerint, poenas… incurrere»",
+   "contexto": "O latim põe a condição (*re ipsa abortus inde secutus fuerit*) na oração de quem procura o aborto e liga as mulheres com *ac etiam*, sem repeti-la. Lê-se que também elas só incorrem na pena se o aborto se seguiu, mas a frase não o diz. Hoje no texto: a mesma ordem do latim, sem repetir a condição para elas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter a ordem do latim, sem repetir a condição para as mulheres, como está",
+     "nota": "Fiel ao impresso; a leitura (a condição vale para elas, pois «o que se disse» a inclui) fica ao leitor.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Explicitar: «e também as mulheres grávidas que, sabendo-o, tiverem feito o que se disse, desde que o aborto se tenha seguido»",
+     "nota": "Tira a dúvida, mas decide por nós uma questão que os canonistas discutiram, e acrescenta ao texto."
+    }
+   ]
+  },
+  {
+   "id": "cientia",
+   "titulo": "«Medicamenta cientia» (sexto sínodo de Constantinopla): «que provocam o aborto» ou «sabendo-o»?",
+   "ref": "Abertura: «personae quae dant abortionem cientia medicamenta»",
+   "contexto": "O impresso traz *cientia*, que não é forma comum. Lido como particípio neutro plural de *ciere* («provocar»), concorda com *medicamenta*; lido como erro de *scienter* ou *scientes*, mudaria o sentido (as pessoas que dão, sabendo, os medicamentos). Hoje no texto: «as pessoas que dão medicamentos que provocam o aborto».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«medicamentos que provocam o aborto» (*cientia* de *ciere*), como está",
+     "nota": "Gramatical e sem emenda; é o sentido que o cânon antigo (fármacos abortivos) pede.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«as pessoas que, sabendo, dão medicamentos»",
+     "nota": "Exigiria emendar o impresso para *scientes* ou *scienter*; acrescentaria uma exigência de ciência que o cânon antigo não tem."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-alexandre-vi-inter-caetera-1493",
+ "rotulo": "Inter Caetera, 4 de maio de 1493 (Alexandre VI)",
+ "url": "/biblioteca/igreja-catolica/alexandre-vi-inter-caetera-1493/",
+ "escolhas": [
+  {
+   "id": "actualiter",
+   "titulo": "*Actualiter possessae*: «realmente possuídas» ou «efetivamente ocupadas»?",
+   "ref": "§ 6 e § 7",
+   "contexto": "A doação exclui as terras que outro príncipe cristão já tivesse *actualiter* em posse até o Natal de 1492; o § 7 repete a cláusula e salva o «direito adquirido» desses príncipes. O advérbio decide o alcance da doação (posse de fato, ou também título), e é dos pontos mais discutidos da bula. Hoje no texto: «realmente possuídas» (§ 6) e «realmente possuído» (§ 7).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«realmente possuídas», como está",
+     "nota": "Fica perto do latim e não decide se basta ocupação de fato ou se conta o título.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«efetivamente ocupadas»",
+     "nota": "Mais claro, mas troca *possidere* por «ocupar» e já escolhe a leitura da posse de fato."
+    }
+   ]
+  },
+  {
+   "id": "deprimantur",
+   "titulo": "*Barbaricae nationes deprimantur*: «sejam abatidas» ou «sejam submetidas»?",
+   "ref": "Proêmio",
+   "contexto": "O verbo *deprimere* é o ponto mais discutido do proêmio: abater, rebaixar, humilhar (sentido próprio), ou, no uso da Igreja, submeter ao jugo da fé. A frase liga-se a «reconduzidas à mesma fé». Hoje no texto: «as nações bárbaras sejam abatidas e reconduzidas à mesma fé».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sejam abatidas», como está",
+     "nota": "Fica na letra do verbo e deixa ao leitor o sentido; é o que o latim diz.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sejam submetidas»",
+     "nota": "Mais corrente no uso histórico, mas já interpreta o verbo num sentido político."
+    }
+   ]
+  }
+ ]
+}

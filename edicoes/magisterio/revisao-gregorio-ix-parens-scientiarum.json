@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-gregorio-ix-parens-scientiarum",
+ "rotulo": "Parens scientiarum (Gregório IX, 1231)",
+ "url": "/biblioteca/igreja-catolica/gregorio-ix-parens-scientiarum/",
+ "escolhas": [
+  {
+   "id": "libri-naturales",
+   "titulo": "*Libris illis naturalibus… prohibiti*: «livros naturais» ou «livros de filosofia natural»?",
+   "ref": "Bloco «Ad hec jubemus»",
+   "contexto": "A bula proíbe em Paris os «livros naturais» proibidos no concílio provincial (o de 1210, que o editor cita em nota) até serem examinados. A expressão designa a filosofia natural e a metafísica de Aristóteles e dos seus comentadores, mas o texto não diz nem «Aristóteles» nem «filosofia». Hoje no texto: «livros naturais».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«livros naturais», como está",
+     "nota": "Fica na letra do latim; o leitor entende pelo contexto (mestres de artes, Prisciano) e o sentido exato fica dito nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«livros de filosofia natural»",
+     "nota": "Mais claro, mas acrescenta o que o texto não diz e já interpreta o alcance da proibição."
+    }
+   ]
+  },
+  {
+   "id": "prisciano",
+   "titulo": "*Unam lectionem de Prisciano et unum post alium*: como entender a frase elíptica?",
+   "ref": "Bloco «Ad hec jubemus»",
+   "contexto": "O latim manda os mestres de artes lerem «uma lição de Prisciano e um após outro» (*unum post alium*), sem dizer de que é «um»: de outros livros, de outros autores, ou de outros mestres, cada um por sua vez. Hoje no texto: «uma lição de Prisciano e um após outro», literal, com a elipse como no latim.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Literal, como está",
+     "nota": "Guarda a elipse do latim e não escolhe entre as leituras; a dificuldade fica dita nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Com complemento: «uma lição de Prisciano e, depois dela, as outras, uma após outra»",
+     "nota": "Lê-se melhor, mas já escolhe uma das leituras possíveis e acrescenta ao texto."
+    }
+   ]
+  }
+ ]
+}

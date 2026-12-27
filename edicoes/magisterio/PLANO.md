@@ -1221,6 +1221,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gregori
 | Ausculta Fili | Bonifácio VIII | 1301 | latim | 3321 | publicada |
 | Venerabilem | Inocêncio III | 1202 | latim | 1385 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L67)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gregorio-ix-parens-scientiarum`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L67/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Parens Scientiarum | Gregório IX | 1231 | latim | 1388 | publicada |
+| Sicut Dudum | Eugênio IV | 1435 | latim | 714 | publicada |
+| Inter Caetera (1493) | Alexandre VI | 1493 | latim | 1549 | publicada |
+| Cum ex Apostolatus Officio | Paulo IV | 1559 | latim | 2666 | publicada |
+| Effraenatam | Sisto V | 1588 | latim | 1804 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

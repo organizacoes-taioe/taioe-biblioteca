@@ -1751,6 +1751,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-orange-
 | Concílio de Orléans I | Concílio de Orléans | 511 | latim | 2138 | publicada |
 | Concílio de Sevilha II | Concílio de Sevilha | 619 | latim | 7202 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L115)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-toledo-viii-653`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L115/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Elvira | Concílio de Elvira | c. 306 | latim | 3199 | publicada |
+| Concílio de Gangra | Concílio de Gangra | c. 340 | latim | 1659 | publicada |
+| Concílio de Toledo VIII | Concílio de Toledo | 653 | latim | 11457 | publicada |
+| Concílio de Toledo X | Concílio de Toledo | 656 | latim | 5103 | publicada |
+| Concílio de Toledo XII | Concílio de Toledo | 681 | latim | 6961 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

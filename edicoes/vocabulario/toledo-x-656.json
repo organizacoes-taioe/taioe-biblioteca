@@ -1,0 +1,550 @@
+{
+ "obra": "toledo-x-656",
+ "palavras": [
+  {
+   "lema": "calendas",
+   "formas": [
+    "calendas"
+   ],
+   "classe": "substantivo feminino plural",
+   "def": "o primeiro dia de cada mês no calendário romano; contava-se os dias para trás a partir dele",
+   "exemplo": "no dia das calendas de dezembro",
+   "capitulo": 1
+  },
+  {
+   "lema": "salutar",
+   "formas": [
+    "salutar"
+   ],
+   "classe": "adjetivo",
+   "def": "que faz bem, que salva",
+   "exemplo": "frequência da salutar disciplina",
+   "capitulo": 1
+  },
+  {
+   "lema": "orbe",
+   "formas": [
+    "orbe"
+   ],
+   "classe": "substantivo masculino",
+   "def": "o mundo, a terra inteira",
+   "exemplo": "em todo o orbe da terra",
+   "capitulo": 1
+  },
+  {
+   "lema": "celebérrimo",
+   "formas": [
+    "celebérrimo"
+   ],
+   "classe": "adjetivo",
+   "def": "muito célebre, solene",
+   "exemplo": "seja celebérrimo e ilustre",
+   "capitulo": 1
+  },
+  {
+   "lema": "genitora",
+   "formas": [
+    "genitora"
+   ],
+   "classe": "substantivo feminino",
+   "def": "mãe",
+   "exemplo": "também o dia da sua genitora",
+   "capitulo": 1
+  },
+  {
+   "lema": "solicitude",
+   "formas": [
+    "solicitude"
+   ],
+   "classe": "substantivo feminino",
+   "def": "cuidado atento, empenho",
+   "exemplo": "a solicitude honesta se apressa",
+   "capitulo": 1
+  },
+  {
+   "lema": "religioso",
+   "formas": [
+    "religiosos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "clérigo ou monge, quem vive consagrado à vida religiosa",
+   "exemplo": "Dos juramentos dos religiosos",
+   "capitulo": 1
+  },
+  {
+   "lema": "pontífice",
+   "formas": [
+    "pontífices"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, bispo",
+   "exemplo": "certos pontífices, esquecidos do preceito",
+   "capitulo": 1
+  },
+  {
+   "lema": "apascentar",
+   "formas": [
+    "apascentai",
+    "apascenta"
+   ],
+   "classe": "verbo",
+   "def": "levar o rebanho a pastar; aqui, cuidar dos fiéis como pastor",
+   "exemplo": "Apascentai o rebanho que está entre vós",
+   "capitulo": 1
+  },
+  {
+   "lema": "paroquial",
+   "formas": [
+    "paroquiais"
+   ],
+   "classe": "adjetivo",
+   "def": "de paróquia, a igreja local de uma comunidade",
+   "exemplo": "mosteiros e igrejas paroquiais",
+   "capitulo": 1
+  },
+  {
+   "lema": "rescindir",
+   "formas": [
+    "rescinda"
+   ],
+   "classe": "verbo",
+   "def": "desfazer, anular",
+   "exemplo": "se rescinda agora tal ato",
+   "capitulo": 1
+  },
+  {
+   "lema": "nefando",
+   "formas": [
+    "nefanda",
+    "nefandos"
+   ],
+   "classe": "adjetivo",
+   "def": "abominável, que não se pode nomear sem horror",
+   "exemplo": "presunção nefanda",
+   "capitulo": 1
+  },
+  {
+   "lema": "oráculo",
+   "formas": [
+    "oráculo"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, decisão solene, tida por inspirada",
+   "exemplo": "este novo oráculo de sanção",
+   "capitulo": 1
+  },
+  {
+   "lema": "sanção",
+   "formas": [
+    "sanção",
+    "sanções"
+   ],
+   "classe": "substantivo feminino",
+   "def": "decreto ou lei solene que obriga",
+   "exemplo": "com sanções de certos decretos",
+   "capitulo": 1
+  },
+  {
+   "lema": "lisonjear",
+   "formas": [
+    "lisonjeiam"
+   ],
+   "classe": "verbo",
+   "def": "aqui, iludir-se, comprazer-se numa ideia",
+   "exemplo": "se lisonjeiam de não estarem presas",
+   "capitulo": 1
+  },
+  {
+   "lema": "subscrição",
+   "formas": [
+    "subscrição"
+   ],
+   "classe": "substantivo feminino",
+   "def": "assinatura",
+   "exemplo": "com um sinal ou subscrição",
+   "capitulo": 1
+  },
+  {
+   "lema": "provável",
+   "formas": [
+    "provável"
+   ],
+   "classe": "adjetivo",
+   "def": "aqui, comprovada, de que se tem prova",
+   "exemplo": "sinal de santidade provável",
+   "capitulo": 1
+  },
+  {
+   "lema": "prevaricação",
+   "formas": [
+    "prevaricação"
+   ],
+   "classe": "substantivo feminino",
+   "def": "traição ao dever; aqui, abandono da vida religiosa prometida",
+   "exemplo": "na audácia da prevaricação",
+   "capitulo": 1
+  },
+  {
+   "lema": "condigno",
+   "formas": [
+    "condigna"
+   ],
+   "classe": "adjetivo",
+   "def": "merecido, proporcional à culpa",
+   "exemplo": "condigna sentença de excomunhão",
+   "capitulo": 1
+  },
+  {
+   "lema": "edito",
+   "formas": [
+    "edito",
+    "editos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "ordem escrita de uma autoridade",
+   "exemplo": "fez mudar o edito de uma honesta constituição",
+   "capitulo": 1
+  },
+  {
+   "lema": "tonsura",
+   "formas": [
+    "tonsura"
+   ],
+   "classe": "substantivo feminino",
+   "def": "corte de uma parte dos cabelos, sinal de quem entra no clero ou na vida religiosa",
+   "exemplo": "a tonsura da religião",
+   "capitulo": 1
+  },
+  {
+   "lema": "secular",
+   "formas": [
+    "secular"
+   ],
+   "classe": "adjetivo",
+   "def": "do mundo, não religioso; leigo",
+   "exemplo": "voltar ao hábito secular",
+   "capitulo": 1
+  },
+  {
+   "lema": "levita",
+   "formas": [
+    "levitas",
+    "levita"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, clérigo de grau inferior, ajudante dos sacerdotes",
+   "exemplo": "sacerdotes e levitas",
+   "capitulo": 1
+  },
+  {
+   "lema": "convicto",
+   "formas": [
+    "convicto"
+   ],
+   "classe": "adjetivo",
+   "def": "aqui, declarado culpado, com o crime provado",
+   "exemplo": "convicto, morra de morte",
+   "capitulo": 1
+  },
+  {
+   "lema": "vaticinar",
+   "formas": [
+    "vaticinaram"
+   ],
+   "classe": "verbo",
+   "def": "anunciar o futuro, profetizar",
+   "exemplo": "os profetas que o vaticinaram",
+   "capitulo": 1
+  },
+  {
+   "lema": "holocausto",
+   "formas": [
+    "holocaustos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "sacrifício em que a vítima era toda queimada",
+   "exemplo": "os holocaustos sobre o teu altar",
+   "capitulo": 1
+  },
+  {
+   "lema": "imarcescível",
+   "formas": [
+    "imarcescível"
+   ],
+   "classe": "adjetivo",
+   "def": "que não murcha, que dura para sempre",
+   "exemplo": "a imarcescível coroa da glória",
+   "capitulo": 1
+  },
+  {
+   "lema": "sectário",
+   "formas": [
+    "sectário"
+   ],
+   "classe": "substantivo masculino",
+   "def": "seguidor fanático de uma seita ou de um erro",
+   "exemplo": "quem quer que seja esse sectário",
+   "capitulo": 1
+  },
+  {
+   "lema": "libação",
+   "formas": [
+    "libações"
+   ],
+   "classe": "substantivo feminino",
+   "def": "oferta de vinho ou outro líquido derramado em sacrifício",
+   "exemplo": "oferecer libações ao Senhor Deus",
+   "capitulo": 1
+  },
+  {
+   "lema": "ablução",
+   "formas": [
+    "ablução"
+   ],
+   "classe": "substantivo feminino",
+   "def": "lavagem religiosa; aqui, purificação",
+   "exemplo": "para a ablução dos nossos pecados",
+   "capitulo": 1
+  },
+  {
+   "lema": "corbona",
+   "formas": [
+    "corbona"
+   ],
+   "classe": "substantivo masculino",
+   "def": "cofre das ofertas do Templo de Jerusalém",
+   "exemplo": "O “corbona” é, com efeito",
+   "capitulo": 1
+  },
+  {
+   "lema": "recesso",
+   "formas": [
+    "recesso"
+   ],
+   "classe": "substantivo masculino",
+   "def": "lugar recolhido, interior",
+   "exemplo": "o recesso dos nossos peitos",
+   "capitulo": 1
+  },
+  {
+   "lema": "visitação",
+   "formas": [
+    "visitação"
+   ],
+   "classe": "substantivo feminino",
+   "def": "aqui, a intervenção de Deus para castigar",
+   "exemplo": "o ano da sua visitação",
+   "capitulo": 1
+  },
+  {
+   "lema": "rapaz",
+   "formas": [
+    "rapaces"
+   ],
+   "classe": "adjetivo",
+   "def": "que arrebata, voraz",
+   "exemplo": "por dentro são lobos rapaces",
+   "capitulo": 1
+  },
+  {
+   "lema": "soldo",
+   "formas": [
+    "soldos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "pagamento de soldado",
+   "exemplo": "contentai-vos com os vossos soldos",
+   "capitulo": 1
+  },
+  {
+   "lema": "azenha",
+   "formas": [
+    "azenha"
+   ],
+   "classe": "substantivo feminino",
+   "def": "moinho de água",
+   "exemplo": "uma mó de azenha",
+   "capitulo": 1
+  },
+  {
+   "lema": "detrimento",
+   "formas": [
+    "detrimento"
+   ],
+   "classe": "substantivo masculino",
+   "def": "dano, prejuízo",
+   "exemplo": "sofrer detrimento na sua alma",
+   "capitulo": 1
+  },
+  {
+   "lema": "recôndito",
+   "formas": [
+    "recôndito"
+   ],
+   "classe": "adjetivo",
+   "def": "escondido, mais íntimo",
+   "exemplo": "do fundo recôndito dos nossos corações",
+   "capitulo": 1
+  },
+  {
+   "lema": "equidade",
+   "formas": [
+    "equidade"
+   ],
+   "classe": "substantivo feminino",
+   "def": "justiça que leva em conta o caso concreto",
+   "exemplo": "dispor com equidade",
+   "capitulo": 1
+  },
+  {
+   "lema": "estupro",
+   "formas": [
+    "estupro"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, relação sexual ilícita, pecado carnal",
+   "exemplo": "tão grande estupro feminino",
+   "capitulo": 1
+  },
+  {
+   "lema": "refrigério",
+   "formas": [
+    "refrigério"
+   ],
+   "classe": "substantivo masculino",
+   "def": "descanso, alívio",
+   "exemplo": "à mansão do refrigério",
+   "capitulo": 1
+  },
+  {
+   "lema": "mansão",
+   "formas": [
+    "mansão"
+   ],
+   "classe": "substantivo feminino",
+   "def": "morada",
+   "exemplo": "à mansão do refrigério",
+   "capitulo": 1
+  },
+  {
+   "lema": "metrópole",
+   "formas": [
+    "metrópole"
+   ],
+   "classe": "substantivo feminino",
+   "def": "aqui, sede do arcebispo, a que as outras dioceses da província se ligam",
+   "exemplo": "toda a metrópole da província da Galécia",
+   "capitulo": 1
+  },
+  {
+   "lema": "sé",
+   "formas": [
+    "sé"
+   ],
+   "classe": "substantivo feminino",
+   "def": "sede do bispo, a igreja principal da diocese",
+   "exemplo": "Igreja da sé de Toledo",
+   "capitulo": 1
+  },
+  {
+   "lema": "incolumidade",
+   "formas": [
+    "incolumidade"
+   ],
+   "classe": "substantivo feminino",
+   "def": "estado de quem está são e salvo",
+   "exemplo": "pela incolumidade dessa Igreja",
+   "capitulo": 1
+  },
+  {
+   "lema": "vexação",
+   "formas": [
+    "vexação"
+   ],
+   "classe": "substantivo feminino",
+   "def": "tormento, maus-tratos",
+   "exemplo": "aterrorizado por vexação de alguma violência",
+   "capitulo": 1
+  },
+  {
+   "lema": "conjurar",
+   "formas": [
+    "conjurando"
+   ],
+   "classe": "verbo",
+   "def": "pedir com insistência e em nome de algo sagrado; rogar",
+   "exemplo": "conjurando-o em atestação do nome divino",
+   "capitulo": 1
+  },
+  {
+   "lema": "constringer",
+   "formas": [
+    "constringer"
+   ],
+   "classe": "verbo",
+   "def": "apertar, obrigar",
+   "exemplo": "procurou constringer uma",
+   "capitulo": 1
+  },
+  {
+   "lema": "liberalidade",
+   "formas": [
+    "liberalidade"
+   ],
+   "classe": "substantivo feminino",
+   "def": "doação generosa",
+   "exemplo": "por alguma liberalidade",
+   "capitulo": 1
+  },
+  {
+   "lema": "família",
+   "formas": [
+    "famílias"
+   ],
+   "classe": "substantivo feminino",
+   "def": "aqui, conjunto dos escravos e dependentes de uma casa ou de uma igreja",
+   "exemplo": "artífices das famílias da Igreja",
+   "capitulo": 1
+  },
+  {
+   "lema": "liberto",
+   "formas": [
+    "libertos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "ex-escravo que recebeu a liberdade",
+   "exemplo": "fizera libertos alguns das famílias",
+   "capitulo": 1
+  },
+  {
+   "lema": "artífice",
+   "formas": [
+    "artífices"
+   ],
+   "classe": "substantivo masculino",
+   "def": "artesão, operário de ofício",
+   "exemplo": "do trabalho dos artífices",
+   "capitulo": 1
+  },
+  {
+   "lema": "discrição",
+   "formas": [
+    "discrição"
+   ],
+   "classe": "substantivo feminino",
+   "def": "aqui, discernimento, bom juízo",
+   "exemplo": "pela discrição do nosso venerável irmão",
+   "capitulo": 1
+  },
+  {
+   "lema": "subscrever",
+   "formas": [
+    "subscrevemos"
+   ],
+   "classe": "verbo",
+   "def": "assinar",
+   "exemplo": "subscrevemos este decreto",
+   "capitulo": 1
+  }
+ ]
+}

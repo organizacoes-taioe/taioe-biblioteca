@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-bento-xv-ubi-primum-1914",
+ "rotulo": "Bento XV, Ubi primum (1914)",
+ "url": "/biblioteca/igreja-catolica/bento-xv-ubi-primum-1914/",
+ "escolhas": [
+  {
+   "id": "quoad",
+   "titulo": "«implorare Deum, *quoad*… deponat»: «até que» ou «para que» deponha o flagelo?",
+   "ref": "«arbitrum ac dominatorem rerum implorare Deum, quoad, suae misericordiae memor, hoc flagellum iracundiae… deponat»: «implorar a Deus… até que, lembrado da sua misericórdia, deponha este flagelo da ira»",
+   "contexto": "*Quoad* com subjuntivo pode marcar o termo da súplica («até que», o sentido temporal) ou, na latinidade tardia e eclesiástica, quase o fim («a fim de que»). Muda se o papa pede perseverança na oração até a guerra acabar ou só a pede com esse fim. Hoje no texto: «até que… deponha», lido pelo verbo da frase anterior («pergant, insistant, contendant»).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«até que… deponha», como está",
+     "nota": "Combina com «prossigam, insistam, esforcem-se»: a súplica dura até Deus pôr fim ao flagelo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«para que… deponha»",
+     "nota": "Leitura final (fim da súplica); mais simples, mas apaga a duração que os três verbos pedem."
+    }
+   ]
+  }
+ ]
+}

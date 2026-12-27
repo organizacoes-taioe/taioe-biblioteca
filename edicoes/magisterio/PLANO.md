@@ -1358,6 +1358,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-xi
 | Amantissimae Voluntatis | Leão XIII | 1895 | latim | 4692 | publicada |
 | Notre Consolation | Leão XIII | 1892 | francês | 2161 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L76)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-x-vinea-electa`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L76/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Quantavis Diligentia | São Pio X | 1911 | latim | 343 | publicada |
+| Cum Iuris Canonici | Bento XV | 1917 | latim | 628 | publicada |
+| Ubi Primum | Bento XV | 1914 | latim | 628 | publicada |
+| Vinea Electa | São Pio X | 1909 | latim | 2030 | publicada |
+| Bonum Sane | Bento XV | 1920 | latim | 1475 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

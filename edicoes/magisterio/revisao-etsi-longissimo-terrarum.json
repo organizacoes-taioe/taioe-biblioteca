@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-etsi-longissimo-terrarum",
+ "rotulo": "Etsi longissimo terrarum (Pio VII, 1816)",
+ "url": "/biblioteca/igreja-catolica/etsi-longissimo-terrarum/",
+ "escolhas": [
+  {
+   "id": "destinatarios",
+   "titulo": "Destinatários: «a América sujeita ao Rei Católico» (o impresso) ou «a América católica, sujeita ao Rei» (a Wikisource)?",
+   "ref": "Endereço: «Cleri Americae Catholico Hispaniarum Regi subjectae»",
+   "contexto": "O único fac-símile que achei (a carta pastoral de Lima, de 1817, com a Real Cédula de 1816) traz *Americae Catholico Hispaniarum Regi subjectae*: *Catholico* concorda com *Regi*. A transcrição da Wikisource latina tem *Americae catholicae, Hispaniarum Regi subiecti*, o que faria da América «católica». O breve não está no *Bullarium* nem nas *Acta*, e não tenho segunda impressão para decidir. Hoje no texto: «do clero da América sujeita ao Rei Católico das Espanhas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a América sujeita ao Rei Católico das Espanhas», como o impresso, como está",
+     "nota": "É a letra da única impressão vista e o título tradicional do rei da Espanha; a concordância é correta.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a América católica, sujeita ao Rei das Espanhas», como a Wikisource",
+     "nota": "Leitura moderna sem fonte indicada; muda o adjetivo de lugar sem apoio em impresso antigo."
+    }
+   ]
+  },
+  {
+   "id": "defectio",
+   "titulo": "*defectionum damna*: «danos das defecções» ou «danos das rebeliões»?",
+   "ref": "«teterrima et gravissima defectionum damna»",
+   "contexto": "*Defectio* é o ato de desertar, de abandonar a obediência: aqui, as colônias que se levantam contra o rei. A palavra «defecção» é fiel e rara em português; «rebelião» ou «deserção» é mais comum, mas apaga o sentido de abandono da fidelidade devida. Hoje no texto: «os horrendos e gravíssimos danos das defecções».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«defecções», como está",
+     "nota": "Mantém o termo do latim e o sentido de abandono da obediência; é o termo das notas do tradutor.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«rebeliões»",
+     "nota": "Mais corrente, mas o breve usa *seditio* e *motus* para rebelião e reserva *defectio* para o abandono da fidelidade."
+    }
+   ]
+  }
+ ]
+}

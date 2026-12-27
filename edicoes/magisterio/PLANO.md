@@ -1915,6 +1915,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-bari-10
 | Concílio de Toulouse (1119) | Calisto II | 1119 | latim | 828 | publicada |
 | Concílio de Soissons (1121) | Concílio de Soissons | 1121 | latim | 1704 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L129)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-worms-1122-concordata`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L129/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concordata de Worms (1122) | Calisto II | 1122 | latim | 829 | publicada |
+| Concílio de Clermont (1130) | Inocêncio II | 1130 | latim | 1486 | publicada |
+| Concílio de Reims (1131) | Inocêncio II | 1131 | latim | 1527 | publicada |
+| Concílio de Pisa (1135) | Inocêncio II | 1135 | latim | 623 | publicada |
+| Concílio de Westminster (1175) | Concílio de Westminster | 1175 | latim | 2419 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-apostolicae-sedis-primatus",
+ "rotulo": "Apostolicae Sedis primatus (Inocêncio III, 1199)",
+ "url": "/biblioteca/igreja-catolica/apostolicae-sedis-primatus/",
+ "escolhas": [
+  {
+   "id": "differre",
+   "titulo": "«nec pro disparitate rituum… differre debueris quin nobis… obedires»: o patriarca não deveria «demorar» em obedecer ou «deixar de» obedecer?",
+   "ref": "4.º parágrafo",
+   "contexto": "O Papa diz que, mesmo sem concílio, o patriarca não deveria, por diferença de ritos ou de dogmas, *differre quin obedires*. *Differre* é «adiar, demorar»; com *quin* pode ficar perto de «abster-se». O sentido muda a força da censura: adiar a obediência, ou recusá-la. Hoje no texto: «demorar em obedecer-nos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«não devesses… demorar em obedecer-nos»",
+     "nota": "Segue o sentido próprio de *differre* (adiar); a carta convida logo depois ao concílio, o que combina com um atraso.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«não devesses… deixar de obedecer-nos»",
+     "nota": "Lê *differre quin* como «abster-se»; torna a censura mais dura, como recusa e não demora."
+    }
+   ]
+  },
+  {
+   "id": "sustinuit",
+   "titulo": "«solum Petrum sustinuit sibi Dominus… vicarium»: o que fez o Senhor com Pedro: «quis ter para si» ou «admitiu»?",
+   "ref": "2.º parágrafo, a propósito de «Tu me sequere»",
+   "contexto": "«sed solum Petrum sustinuit sibi Dominus et in officio vicarium et in magisterio successorem». *Sustinere* tem vários usos no latim medieval: «sustentar, aguentar, esperar, consentir». Hoje no texto: «só a Pedro o Senhor quis ter para si como vigário no ofício e como sucessor no magistério».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«quis ter para si como vigário… e sucessor»",
+     "nota": "Lê *sustinuit* como escolha deliberada, no sentido do que o argumento pede (só Pedro, e não os outros crucificados).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«admitiu como seu vigário… e sucessor»",
+     "nota": "Lê *sustinuit* como «consentiu, houve por bem»; mais neutro, mas enfraquece o contraste com André e os outros."
+    }
+   ]
+  }
+ ]
+}

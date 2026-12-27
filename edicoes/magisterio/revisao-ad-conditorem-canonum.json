@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-ad-conditorem-canonum",
+ "rotulo": "Ad conditorem canonum (João XXII, 1322)",
+ "url": "/biblioteca/igreja-catolica/ad-conditorem-canonum/",
+ "escolhas": [
+  {
+   "id": "bona",
+   "titulo": "«Tanta bona, quanta dicti fratres faciunt»: os bens materiais ou as boas obras dos frades?",
+   "ref": "bloco «Nós, pois, que somos obrigados a cultivar a verdade…»",
+   "contexto": "O Papa diz que não quer que, sob o manto do «domínio temporal, verbal, nu e enigmático», se infectem *tanta bona, quanta dicti fratres faciunt*, nem se dê alimento a *tantis malis, quanta procedunt ex simulatione huiusmodi*. *Bona* aparece em oposição a *mala* («males que procedem da simulação»), o que favorece «bens» no sentido de coisas boas, as obras dos frades; mas a constituição inteira trata de bens materiais, e *bona* é a palavra que o texto usa para eles. Hoje no texto: «se infectem tantos bens quantos os ditos frades fazem, nem se dê alimento a tantos males quantos procedem de tal simulação».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«tantos bens quantos os ditos frades fazem» (bens, no sentido de coisas boas que eles fazem), como está",
+     "nota": "Fiel à ambiguidade do latim e ao par bens/males; deixa claro, pelo verbo «fazem», que são ações. Recomendada.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«tantas boas obras quantas os ditos frades fazem»",
+     "nota": "Explicita a leitura moral e perde o jogo com *bona* dos bens materiais, que o resto do texto usa."
+    },
+    {
+     "id": "c",
+     "texto": "«os muitos bens dos ditos frades» (bens materiais)",
+     "nota": "Seguiria o uso comum de *bona* na bula, mas não combina com *faciunt* nem com *mala*."
+    }
+   ]
+  },
+  {
+   "id": "respondet-legi",
+   "titulo": "«Dum respondet legi, dicenti, non posse usumfructum a dominio perpetuo separari»: «responde à lei» (rebate o que a lei diz) ou «corresponde à lei» (conforma-se a ela)?",
+   "ref": "bloco «Dicere siquidem, quod in talibus rebus usus iuris vel facti…» (o Papa explica por que Nicolau IV não entendeu as coisas que se consomem)",
+   "contexto": "Para mostrar que Nicolau IV não pensava nas coisas que se consomem com o uso, o Papa diz que isso se vê «dum respondet legi» que proíbe separar para sempre o usufruto do domínio. *Respondere legi* pode ser «responder (a uma objeção tirada) da lei» ou, no latim jurídico, «corresponder à lei», isto é, ajustar-se a ela. Hoje no texto: «quando responde à lei que diz que o usufruto não pode separar-se perpetuamente do domínio».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«responde à lei» (trata da objeção da lei), como está",
+     "nota": "É o sentido mais comum de *respondere* e combina com o argumento: Nicolau, ao tratar da lei, só a aplica às coisas que não se consomem. Recomendada.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«corresponde à lei» (conforma-se a ela)",
+     "nota": "Também cabe no latim jurídico e dá o mesmo argumento (a disposição respeita a lei), mas é menos direto."
+    }
+   ]
+  }
+ ]
+}

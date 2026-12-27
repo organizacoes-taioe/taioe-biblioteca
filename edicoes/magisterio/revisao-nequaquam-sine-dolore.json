@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-nequaquam-sine-dolore",
+ "rotulo": "Nequaquam sine dolore (João XXII, 1321)",
+ "url": "/biblioteca/igreja-catolica/nequaquam-sine-dolore/",
+ "escolhas": [
+  {
+   "id": "haec-est",
+   "titulo": "«Haec est vere pugnanti clypeus, arrha sponsae»: o escudo e o penhor são a doutrina ou a Igreja Romana?",
+   "ref": "bloco do 1º trecho: «Haec est igitur doctrina, quam tenet et praedicat sacrosancta Romana ecclesia, quae justos vivificat… Haec est vere pugnanti clypeus, arrha sponsae, praemium et triumphus»",
+   "contexto": "O Papa acaba de dizer que «esta é a doutrina» que a Igreja Romana mantém, e põe logo depois uma oração relativa («que vivifica os justos, firma os que vacilam, purifica os corações»), cujo antecedente pode ser a Igreja ou a doutrina. Em seguida, «Haec est… clypeus, arrha sponsae, praemium et triumphus». Hoje no texto: «Esta é, em verdade, o escudo de quem combate, o penhor da esposa, o prêmio e o triunfo», sem dizer a que «Esta» se refere.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "A doutrina é o escudo e o penhor (como está)",
+     "nota": "«Haec» retoma «haec doctrina», a mesma palavra que abre a frase; o «penhor da esposa» é então a doutrina dada à Igreja. A construção em português deixa a leitura aberta, que é a do latim. Recomendada.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "A Igreja Romana é o escudo e o penhor",
+     "nota": "Segue a oração relativa, que descreve a Igreja («que vivifica…»). Mas «arrha sponsae» já a nomearia como esposa e como penhor ao mesmo tempo."
+    }
+   ]
+  },
+  {
+   "id": "superior",
+   "titulo": "«Per solum episcopum vel superiorem ipso antistite»: o crisma é consagrado pelo bispo ou por alguém de grau superior ao do próprio bispo?",
+   "ref": "3º trecho, confirmação: «chrismate, in coena Domini per solum episcopum vel superiorem ipso antistite consecrato»; extrema-unção: «per episcopum vel superiorem, ut praedicitur, benedicto»",
+   "contexto": "O texto diz que o crisma é consagrado na ceia do Senhor (Quinta-feira Santa) «só pelo bispo ou por um superior ao próprio prelado», sem dizer quem é esse superior (o Papa, um patriarca, um arcebispo?), e repete a fórmula na extrema-unção. Hoje no texto: «por um superior ao próprio prelado»; sem nota.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«por um superior ao próprio prelado», sem dizer quem (como está)",
+     "nota": "Não afirma o que a carta não diz; o leitor vê que se trata de um grau acima do bispo. Recomendada.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«pelo bispo ou por um prelado superior (o Papa ou um patriarca)», com explicação entre parênteses",
+     "nota": "Mais claro, mas o texto não diz quem; a identificação seria nossa."
+    }
+   ]
+  }
+ ]
+}

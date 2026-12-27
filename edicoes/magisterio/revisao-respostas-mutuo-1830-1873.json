@@ -1,0 +1,79 @@
+{
+ "id": "magisterio-respostas-mutuo-1830-1873",
+ "rotulo": "Respostas romanas sobre o lucro do mútuo (1780-1872)",
+ "url": "/biblioteca/igreja-catolica/respostas-mutuo-1830-1873/",
+ "escolhas": [
+  {
+   "id": "stare-mandatis",
+   "titulo": "«Stare mandatis Sanctae Sedis»: «acatar» ou «ater-se aos» mandatos da Santa Sé?",
+   "ref": "resoluções V, VI, IX e XI («parati sint stare mandatis Sanctae Sedis»)",
+   "contexto": "É a condição de que depende a absolvição de quem recebe o lucro pelo título da lei civil: estar «pronto» a _stare mandatis_ da Santa Sé. A resolução IX mostra que a condição é objeto de disputa (se atinge a restituição ou só a boa disposição), e a IX escreve _standi mandatis_, enquanto as outras escrevem _stare_. _Stare_ com ablativo é «manter-se firme em, ater-se a», e não só «obedecer». Hoje no texto: «acatar os mandatos da Santa Sé».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«acatar os mandatos da Santa Sé», como está",
+     "nota": "Dá a ideia de submissão pronta ao que a Santa Sé vier a determinar, que é o que as resoluções querem.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ater-se aos mandatos da Santa Sé»",
+     "nota": "Mais literal (_stare_ = manter-se firme em), mas menos claro em português sobre o que se promete: cumprir, e não apenas respeitar."
+    },
+    {
+     "id": "c",
+     "texto": "«obedecer às ordens da Santa Sé»",
+     "nota": "Corrente, mas troca _mandata_ (determinações) por «ordens» e pende para a obediência a uma ordem já dada, quando a decisão ainda não existe."
+    }
+   ]
+  },
+  {
+   "id": "provisum-in-primo",
+   "titulo": "«Provisum in primo»: como dizer em português?",
+   "ref": "resoluções III, V e VII («Ad II. Provisum in primo»)",
+   "contexto": "É a resposta à segunda dúvida, que depende da primeira: o confessor pode ser exortado a seguir tal modo de agir, o penitente pode aquietar-se. _Provisum_ é «providenciado, regulado»: a segunda questão já está resolvida pela resposta à primeira. Hoje no texto: «Já se providenciou no primeiro» (e «na resposta anterior», na V).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Já se providenciou no primeiro», como está",
+     "nota": "Conserva o verbo da chancelaria (_providere_) e a remissão ao primeiro quesito.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Está resolvido no primeiro»",
+     "nota": "Mais claro, mas apaga o sentido de «prover», de dar a providência."
+    },
+    {
+     "id": "c",
+     "texto": "«Remete-se ao primeiro»",
+     "nota": "Soa a simples remissão, e o latim afirma que a coisa já está resolvida."
+    }
+   ]
+  },
+  {
+   "id": "lex-principis",
+   "titulo": "«Lex Principis»: «lei do Príncipe» ou «lei do soberano»?",
+   "ref": "resoluções IV, V, VII e IX («lex Principis», «titulus legis civilis»)",
+   "contexto": "É o título que as resoluções aceitam na prática: o acréscimo permitido pela lei do poder civil. O latim diz «lex Principis» (IV, V, VII, IX), «lex civilis» (V, IX, conclusão) e, na VIII, «regia lex» do Piemonte; a I fala em «lei do Reino». Hoje no texto: «lei do Príncipe» para _lex Principis_, «lei civil» para _lex civilis_ e «lei régia» para _regia lex_.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«lei do Príncipe» e «lei civil», como está",
+     "nota": "Conserva a variação do latim e o tom da época; o leitor entende que se trata do poder civil.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«lei do soberano» ou «lei do Estado»",
+     "nota": "Mais claro hoje, mas apaga a palavra _Princeps_, que as resoluções usam em contraste com a «lei divina» e a «lei eclesiástica»."
+    },
+    {
+     "id": "c",
+     "texto": "«lei civil» em todos os casos",
+     "nota": "Uniformiza, mas perde a diferença entre os termos do latim, entre eles o contraste da IV entre a lei do Príncipe e a lei divina."
+    }
+   ]
+  }
+ ]
+}

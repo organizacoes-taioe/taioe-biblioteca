@@ -1086,6 +1086,15 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-comissa
 | Proposições sobre o pecado filosófico | Santo Ofício (Alexandre VIII) | 1690 | latim | ~0,4 mil | pronto (Bullarium Romanum, Turim, XX) |
 | Decreto sobre a atrição | Santo Ofício (Alexandre VII) | 1667 | latim | ~0,3 mil | pronto (Du Plessis d'Argentré, Collectio judiciorum, III) |
 
+## Pedidos de 2026-12-26 (contínuo, L51)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-penitenciaria-uso-matrimonio-1880-1932`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L51/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Resposta da Comissão Bíblica de 1910 (os Salmos) | Pontifícia Comissão Bíblica | 1910 | latim | ~0,6 mil | pronto (AAS 2) |
+| Instrução da Propaganda Fide sobre o lucro do mútuo (resoluções de 1780 a 1872) | Propaganda Fide | 1873 | latim e italiano | ~5,7 mil | pronto (Collectanea S. C. de Propaganda Fide, II) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

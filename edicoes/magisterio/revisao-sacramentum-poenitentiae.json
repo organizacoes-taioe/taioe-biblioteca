@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-sacramentum-poenitentiae",
+ "rotulo": "Sacramentum Poenitentiae e as declarações de 1745 (Bento XIV)",
+ "url": "/biblioteca/igreja-catolica/sacramentum-poenitentiae/",
+ "escolhas": [
+  {
+   "id": "huc-revocandae",
+   "titulo": "§ 1: as proposições 6 e 7 de Alexandre VII, «huc revocandae»: o que a expressão diz?",
+   "ref": "§ 1: «propositiones, sexta videlicet, et septima, huc revocandae, damnatae, et prohibitae fuerunt»",
+   "contexto": "O impresso (Veneza, 1754; no ponto, igual em Prato, 1845) traz *huc revocandae*, «a trazer de volta aqui», no meio de uma frase em que as duas proposições já foram condenadas e proibidas (*fuerunt*). A construção é dura e talvez corrompida (*revocatae*? *hic recensendae*?). Hoje no texto: «a sexta e a sétima, que aqui se devem recordar, foram condenadas e proibidas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«que aqui se devem recordar», como está",
+     "nota": "Segue a letra do impresso e não decide a emenda: as duas proposições são lembradas aqui, pois a constituição as confirma.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«a que aqui se remete»",
+     "nota": "Mais fluente, mas lê *huc revocandae* como remissão a outro lugar, o que o impresso não diz."
+    }
+   ]
+  }
+ ]
+}

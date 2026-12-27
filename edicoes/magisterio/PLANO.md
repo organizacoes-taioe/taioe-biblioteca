@@ -1701,6 +1701,20 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-santo-o
 | Respostas sobre o vinho da Missa | Santo Ofício | 1887–1890 | latim | 424 | publicada |
 | Decreto sobre o batismo com sublimado | Santo Ofício | 1901 | latim | 304 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L109)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-santo-oficio-apuc-bispos-da-inglaterra-1864`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L109/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta aos Bispos da Inglaterra (APUC) | Santo Ofício | 1864 | latim | 1297 | publicada |
+| Decisão sobre a transubstanciação | Santo Ofício | 1875 | latim | 432 | publicada |
+| Decisão sobre o batismo dos convertidos | Santo Ofício | 1878 | latim | 184 | publicada |
+| Instrução sobre a seita dos maçons | Santo Ofício | 1884 | latim | 2063 | publicada |
+| Resposta sobre o médico num duelo | Santo Ofício | 1884 | latim | 233 | publicada |
+| Decreto sobre a forma breve da Extrema-Unção | Santo Ofício | 1906 | latim | 153 | publicada |
+| Supernae Maiestatis Praesidio | Latrão V | 1516 | latim | 2149 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

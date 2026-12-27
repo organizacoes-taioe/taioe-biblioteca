@@ -1559,6 +1559,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-inocenc
 | Concílio de Lyon II | Concílio de Lyon II | 1274 | latim | 6077 | publicada |
 | Exivi de Paradiso | Concílio de Vienne | 1312 | latim | 5164 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L96)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gelasio-i-ep-14-lucania`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L96/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta aos bispos da Lucânia, do Brútio e da Sicília | São Gelásio I | 494 | latim | 3894 | publicada |
+| Etsi Tibi Frater | Santo Inocêncio I | 404 | latim | 2038 | publicada |
+| Carta ao imperador Maurício | São Gregório Magno | 595 | latim | 1335 | publicada |
+| Carta a João de Siracusa | São Gregório Magno | 598 | latim | 534 | publicada |
+| In Terra Pax Hominibus | São Leão IX | 1053 | latim | 13480 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

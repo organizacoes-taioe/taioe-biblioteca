@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-gelasio-i-ep-14-lucania",
+ "rotulo": "Carta aos bispos da Lucânia (São Gelásio I, 494)",
+ "url": "/biblioteca/igreja-catolica/gelasio-i-ep-14-lucania/",
+ "escolhas": [
+  {
+   "id": "summo-pontifice",
+   "titulo": "§ 6: «sem o sumo pontífice» (summo pontifice): o Papa ou o bispo?",
+   "ref": "§ 6: «Nec sibi meminerit ulla ratione concedi, sine summo pontifice subdiaconum aut acolythum jus habere faciendi»",
+   "contexto": "Gelásio proíbe aos presbíteros fazer subdiáconos e acólitos sem o *summus pontifex*. No contexto (a «Carta» é para bispos), o termo pode designar o bispo diocesano; Thiel discute se não será o próprio Papa, e mostra que outros textos da época chamam assim qualquer bispo. Hoje no texto: «sem o sumo pontífice», à letra.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sem o sumo pontífice», como está",
+     "nota": "Fiel ao latim e sem decidir a discussão que o próprio editor deixa em aberto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sem o bispo»",
+     "nota": "Mais claro para quem lê, mas escolhe um dos sentidos possíveis."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "magisterio-inocencio-i-etsi-tibi-frater",
+ "rotulo": "Etsi tibi frater (Santo Inocêncio I, 404)",
+ "url": "/biblioteca/igreja-catolica/inocencio-i-etsi-tibi-frater/",
+ "escolhas": [
+  {
+   "id": "mulierem",
+   "titulo": "§ 7: «mulher que já foi esposa de outro» ou, à letra, «mulher» (mulierem)?",
+   "ref": "§ 7: «Ut mulierem clericus non ducat uxorem; quia scriptum est: Sacerdos uxorem virginem accipiat, non viduam, non ejectam»",
+   "contexto": "O impresso diz só *mulierem* (sem *viduam*). A citação de Lv 21, 13-14 que a segue, «virgem, não viúva, não repudiada», mostra que se trata da mulher que não é virgem. Hoje no texto: «mulher que já foi esposa de outro», que acrescenta essa leitura; no § 8, *mulierem* fica «mulher».",
+   "opcoes": [
+    {"id": "a", "texto": "«mulher que já foi esposa de outro», como está", "nota": "Segue o que a citação seguinte pede; o sentido fica claro já na norma.", "recomendada": true},
+    {"id": "b", "texto": "«mulher», à letra", "nota": "Nada acrescenta ao impresso e deixa a citação explicar; mas a norma, lida sozinha, parece proibir qualquer casamento."}
+   ]
+  }
+ ]
+}

@@ -1998,6 +1998,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pascoal
 | Concílio de Sens (1198) | Inocêncio III | 1198 | latim | 1934 | publicada |
 | Concílio de Paris (1210) | Concílio de Paris | 1210 | latim | 2041 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L136)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-rouen-1214-roberto-de-courcon`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L136/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Rouen (1214), parte I | Roberto de Courçon | 1214 | latim | 2228 | publicada |
+| Constituições sinodais de Odão, bispo de Paris | Odão de Sully | c. 1200 | latim | 5464 | publicada |
+| Concílio de Montpellier (1215) | Pedro de Benevento | 1215 | latim | 3437 | publicada |
+| Concílio de Salzburgo (1281) | Concílio de Salzburgo | 1281 | latim | 1974 | publicada |
+| Concílio de Avinhão (1282) | Concílio de Avinhão | 1282 | latim | 2400 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

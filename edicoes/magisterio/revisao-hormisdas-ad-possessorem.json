@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-hormisdas-ad-possessorem",
+ "rotulo": "Carta a Possessor (São Hormisdas, 520)",
+ "url": "/biblioteca/igreja-catolica/hormisdas-ad-possessorem/",
+ "escolhas": [
+  {
+   "id": "regionibus",
+   "titulo": "§ 3: a dissensão foi expulsa «das suas regiões» (*de regionibus*) ou «da sua religião» (*de religione*)?",
+   "ref": "§ 3",
+   "contexto": "O Papa conta que, se o povo fiel não tivesse resistido, os monges citas teriam suscitado dissensão e discórdia, *per quos adjutorio Dei de regionibus eorum est pulsa dissensio*. Thiel (com o manuscrito G¹ e Maxêncio) lê *regionibus*; Migne e outras edições leem *religione*. Muda quem é «eles» e o que foi expulso. Hoje no texto: «pelos quais, com o auxílio de Deus, fora expulsa das suas regiões a dissensão».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«das suas regiões», como está (Thiel)",
+     "nota": "Segue a edição crítica de Thiel e os manuscritos mais antigos; Thiel entende que os citas haviam ajudado a expulsar o cisma das suas terras.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«da sua religião», como em Migne",
+     "nota": "A leitura das edições antigas; dá o sentido de que a dissensão foi afastada da fé deles, mas o antecedente de *quos* fica ainda mais obscuro."
+    }
+   ]
+  }
+ ]
+}

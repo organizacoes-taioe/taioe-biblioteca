@@ -1799,6 +1799,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-trento-
 | Non ut Apponeres | Inocêncio III | 1206 | latim | 195 | publicada |
 | Ex Parte Tua | Inocêncio III | 1206 | latim | 471 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L119)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-inocencio-iii-de-homine-qui`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L119/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| De Homine Qui | Inocêncio III | 1208 | latim | 472 | publicada |
+| Decreto de 1647 sobre S. Pedro e S. Paulo | Santo Ofício | 1647 | latim | 154 | publicada |
+| Instrução sobre os ritos dos ítalo-gregos | Clemente VIII | 1595 | latim | 1267 | publicada |
+| Postquam Dei Munere | Pio IX | 1870 | latim | 765 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

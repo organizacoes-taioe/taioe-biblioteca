@@ -1727,6 +1727,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-simplic
 | Multarum Transgressionum | Félix III | 484 | latim | 745 | publicada |
 | Licet inter Varias | Gelásio I | 490? | latim | 942 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L113)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gelasio-aos-bispos-orientais-492`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L113/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Post Quingentos | Gelásio I | 488–489 | latim | 9392 | publicada |
+| Sínodo romano Palmar | Símaco | 502 | latim | 2529 | publicada |
+| Carta do Concílio de Milevi | Concílio de Milevi | 416 | latim | 909 | publicada |
+| Canonização de Santo Ulrico | João XV | 993 | latim | 779 | publicada |
+| Proposueramus Quidem | Nicolau I | 865 | latim | 17615 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1810,6 +1810,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-inocenc
 | Instrução sobre os ritos dos ítalo-gregos | Clemente VIII | 1595 | latim | 1267 | publicada |
 | Postquam Dei Munere | Pio IX | 1870 | latim | 765 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L120)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-xi-infinita-dei-misericordia`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L120/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Infinita Dei Misericordia | Pio XI | 1924 | latim | 2352 | publicada |
+| Misericordiarum Deus | Pio XI | 1925 | latim | 7381 | publicada |
+| Providentissimus Deus (1931) | Pio XI | 1931 | latim | 2346 | publicada |
+| In Thesauris Sapientiae | Pio XI | 1931 | latim | 5238 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-leao-xii-quod-divina-sapientia",
+ "rotulo": "Leão XII, Quod divina sapientia (1824)",
+ "url": "/biblioteca/igreja-catolica/leao-xii-quod-divina-sapientia/",
+ "escolhas": [
+  {
+   "id": "a-studiis-art-275",
+   "titulo": "Art. 275, isenção de despesas: «a studiis» dos advogados da aula consistorial são «os que estudam» ou os seus auxiliares de estudo (praticantes)?",
+   "ref": "«Consanguinei, et a studiis advocatorum aulae consistorialis ab omnibus impensis sint immunes»",
+   "contexto": "Depois dos parentes dos membros dos colégios e dos professores, o artigo isenta de todas as despesas (taxas de graus e semelhantes) os consanguíneos e os «a studiis» dos advogados consistoriais. A expressão é do uso da cúria romana: *a studiis* diz quem trabalha no escritório (*studium*) de um advogado, como auxiliar ou aprendiz; mas o texto não a define, e ela também poderia ser lida de modo mais solto, como estudantes ligados a eles. Hoje no texto: «os que estudam», dos advogados da aula consistorial.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«os auxiliares de estudo (praticantes)» dos advogados da aula consistorial",
+     "nota": "Segue o uso curial de *a studiis*; faz do artigo uma isenção de parentes e de pessoal do estudo dos advogados.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os que estudam» (mantido como está)",
+     "nota": "Leitura mais solta e literal de *a studiis*; não diz de quem eles são alunos nem em que função."
+    }
+   ]
+  },
+  {
+   "id": "ferias-contineantur",
+   "titulo": "Art. 287, férias de Natal e de carnaval: «compreendam-se entre» as datas, ou «limitem-se a» elas?",
+   "ref": "«Feriae sanctae Natalitiae contineantur die vicesima quarta decembris, et die primo januarii. Carnis privi includantur die sabbati qui dominicae sexagesimae praecedit immediate, et die Cinerum»",
+   "contexto": "Os verbos *contineantur* e *includantur* aceitam duas leituras: as férias vão de um dia ao outro (24/12 a 1º/1; do sábado antes da Sexagésima até as Cinzas), ou se reduzem aos dois dias nomeados. A primeira é a que faz sentido para o carnaval (o sábado e as Cinzas ficam a dias de distância) e coincide com o uso das universidades; o impresso não tem outra frase que decida. Hoje no texto: «compreendam-se entre» as duas datas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«compreendam-se entre» o primeiro e o segundo dia, como está",
+     "nota": "Leitura de período, a única que dá sentido às duas datas do carnaval.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«limitem-se aos dias» nomeados",
+     "nota": "Mais próxima do pé da letra de *contineantur*, mas faria das férias de carnaval um só dia e das de Natal dois."
+    }
+   ]
+  }
+ ]
+}

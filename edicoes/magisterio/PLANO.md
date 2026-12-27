@@ -1296,6 +1296,14 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-bento-x
 | Probe Te Meminisse | Bento XIV | 1751 | latim | 8593 | publicada |
 | Beatus Andreas | Bento XIV | 1755 | latim | 9585 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L83)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-xii-quod-divina-sapientia`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L83/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Quod Divina Sapientia | Leão XII | 1824 | latim | 14335 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

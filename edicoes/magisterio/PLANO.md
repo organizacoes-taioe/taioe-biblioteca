@@ -1547,6 +1547,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-latrao-
 |---|---|---|---|---|---|
 | Supernae Dispositionis Arbitrio (1514) | Concílio de Latrão V | 1514 | latim | 6167 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L97)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-inocencio-iii-per-venerabilem`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L97/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Per Venerabilem | Inocêncio III | 1202 | latim | 1652 | publicada |
+| Quia Maior | Inocêncio III | 1213 | latim | 2581 | publicada |
+| Super Cathedram | Bonifácio VIII | 1300 | latim | 1866 | publicada |
+| Concílio de Lyon II | Concílio de Lyon II | 1274 | latim | 6077 | publicada |
+| Exivi de Paradiso | Concílio de Vienne | 1312 | latim | 5164 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

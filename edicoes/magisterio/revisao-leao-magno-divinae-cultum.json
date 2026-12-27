@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-leao-magno-divinae-cultum",
+ "rotulo": "Divinae Cultum (São Leão Magno, 445)",
+ "url": "/biblioteca/igreja-catolica/leao-magno-divinae-cultum/",
+ "escolhas": [
+  {
+   "id": "transtulerunt",
+   "titulo": "§ 3, *ad ea se occulta cordis ipsius transtulerunt*: quem «passou» aos segredos do coração de Hilário?",
+   "ref": "§ 3",
+   "contexto": "Os Ballerini imprimem um verbo no plural, sem sujeito expresso, depois de falar só de Hilário: «Quando Hilário não teve resposta razoável que pudesse dar no concílio, *ad ea se occulta cordis ipsius transtulerunt*, que nenhum leigo diria e nenhum sacerdote poderia ouvir.» Os manuscritos de Quesnel dão a mesma forma, e Quesnel acrescenta à margem 1Cor 14,25. Hoje no texto: «passaram eles aos segredos do seu coração».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«passaram eles aos segredos do seu coração», como está",
+     "nota": "Segue o impresso, com sujeito indeterminado (os que falavam com ele, ou as suas falas); não se emenda o texto sem manuscrito que o peça.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ele passou aos segredos do seu coração» (lendo *transtulit*)",
+     "nota": "Dá ao período um sujeito claro, Hilário; mas é emenda que nenhum manuscrito conhecido pelos Ballerini apoia."
+    }
+   ]
+  }
+ ]
+}

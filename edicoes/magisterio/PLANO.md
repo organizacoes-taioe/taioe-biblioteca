@@ -1571,6 +1571,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gelasio
 | Carta a João de Siracusa | São Gregório Magno | 598 | latim | 534 | publicada |
 | In Terra Pax Hominibus | São Leão IX | 1053 | latim | 13480 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L95)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-latrao-v-pastor-aeternus-1516`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L95/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Pastor Aeternus (1516) | Concílio de Latrão V | 1516 | latim | 2805 | publicada |
+| Dum Intra Mentis Arcana | Concílio de Latrão V | 1516 | latim | 2347 | publicada |
+| Divinae Cultum | São Leão Magno | 445 | latim | 2588 | publicada |
+| Carta a Rústico de Narbona | São Leão Magno | 458 | latim | 2425 | publicada |
+| Tractatus de Anathematis Vinculo | São Gelásio I | c. 495 | latim | 4183 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

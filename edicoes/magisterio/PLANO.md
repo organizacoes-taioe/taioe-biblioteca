@@ -1517,6 +1517,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-ma
 | Remeantibus ad Nos Fratribus | São Leão Magno | 453 | latim | 2107 | publicada |
 | Valde Mirati Sumus | São Gelásio I | 495 | latim | 7221 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L93)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-sisto-iv-exigit-sincerae-devotionis`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L93/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| In Consistoriali | Pio IX | 1850 | latim | 2666 | publicada |
+| Nunquam Fore | Pio IX | 1856 | latim | 2803 | publicada |
+| Novos et Ante | Pio IX | 1860 | latim | 2323 | publicada |
+| Multis Gravibusque | Pio IX | 1860 | latim | 2581 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

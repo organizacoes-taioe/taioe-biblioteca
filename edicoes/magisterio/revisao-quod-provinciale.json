@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quod-provinciale",
+ "rotulo": "Quod provinciale (Bento XIV, 1754)",
+ "url": "/biblioteca/igreja-catolica/quod-provinciale/",
+ "escolhas": [
+  {
+   "id": "virtualem",
+   "titulo": "§ 1: _virtualem Fidei negationem_: «negação virtual da Fé» (como está) ou «negação implícita da Fé»?",
+   "ref": "§ 1: «isso encerra mentira em matéria gravíssima e inclui uma negação virtual da Fé»",
+   "contexto": "_Virtualis_ é termo da escola: o que está contido na ação ou na causa sem ser dito nem querido em si mesmo. O Papa quer dizer que fingir nome maometano, ainda que a fé fique no coração, equivale a negá-la, sem que a pessoa a renegue em palavras. «Virtual», em português corrente, pode soar como «quase» ou «de mentira», ao contrário do sentido do texto. Hoje no texto: «negação virtual da Fé», sem nota.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«negação virtual da Fé», como está",
+     "nota": "Calco do latim e termo corrente na teologia moral em português (a «negação virtual»); fica ao leitor o sentido técnico.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«negação implícita da Fé»",
+     "nota": "Diz o sentido em linguagem comum, mas perde o termo técnico e o paralelo com o latim."
+    }
+   ]
+  },
+  {
+   "id": "privatam",
+   "titulo": "§ 2: «dissimulação tão particular e detestável» (como no impresso) ou emendar _privatam_ para _pravam_ («perversa»)?",
+   "ref": "§ 2: «nada notando em tão particular e detestável fingimento»",
+   "contexto": "O _Bullarium_ de Prato traz _ad tam privatam ac detestabilem simulationem_, e o mesmo traz uma edição de 1762 (_Bullarium_, t. IV). O _Magnum Bullarium Romanum_ (1758, parte XIII) traz _pravam_ («perversa»). _Privatam_ («particular», «própria de cada um») combina mal com _detestabilem_ e com uma prática geral e pública; _pravam_ lê melhor, mas é a leitura de uma só cópia, e a do texto de base tem apoio de outra. Hoje no texto: _privatam_ mantido, «particular».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter _privatam_: «tão particular e detestável fingimento», como está",
+     "nota": "Segue o texto de base e a edição de 1762; a variante _pravam_ fica dita nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Emendar para _pravam_: «tão perverso e detestável fingimento»",
+     "nota": "Lê melhor e tem o apoio do _Magnum Bullarium Romanum_ (1758), mas contra o texto de base e a edição de 1762."
+    }
+   ]
+  }
+ ]
+}

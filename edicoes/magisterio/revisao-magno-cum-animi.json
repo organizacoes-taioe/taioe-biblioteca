@@ -1,0 +1,69 @@
+{
+ "id": "magisterio-magno-cum-animi",
+ "rotulo": "Magno cum animi (Bento XIV, 1751)",
+ "url": "/biblioteca/igreja-catolica/magno-cum-animi/",
+ "escolhas": [
+  {
+   "id": "latae-sententiae",
+   "titulo": "*Censuras latae sententiae*, no Decreto de Clemente XI: deixar o termo latino ou pôr em português?",
+   "ref": "Decreto anexo: «ad poenas praescriptas per idem Sacrum Concilium… usque ad Censuras latae Sententiae»",
+   "contexto": "O Decreto manda os Ordinários procederem contra os Religiosos infratores, «até às censuras *latae sententiae*». A expressão técnica do direito canônico (censura em que se incorre pelo próprio fato, sem sentença do juiz) não tem equivalente português curto: «de sentença proferida» induz ao erro, e «automáticas» acrescenta palavra. Hoje no texto: *latae sententiae*, em itálico, como o direito canônico em português a usa.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Deixar «Censuras _latae sententiae_», em itálico, como está",
+     "nota": "É a forma corrente nos tratados e dicionários canônicos em português; o leitor a acha fora daqui.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Censuras em que se incorre pelo próprio fato»",
+     "nota": "Claro, mas é explicação que o latim não traz."
+    },
+    {
+     "id": "c",
+     "texto": "«Censuras de sentença proferida» (forma antiga)",
+     "nota": "Traduz *lata* à letra, mas hoje se lê como se já houvesse julgamento."
+    }
+   ]
+  },
+  {
+   "id": "suspiciamus",
+   "titulo": "No § 33, o impresso de Roma (*suspiciamus*) ou o de Prato (*suscipiamus*)?",
+   "ref": "§ 33: «absque eo quod nostris rationibus… Nos idem roborandum suspiciamus» (Roma 1753, p. 388; Prato 1846, p. 295: «suscipiamus»)",
+   "contexto": "Roma, o texto de base, imprime *suspiciamus*; Prato, uma reimpressão tardia, *suscipiamus* («tomar a si»), que se constrói bem com o gerundivo *roborandum*. A leitura de Roma pode ser erro de impressão ou uma forma de *suspicere* («ter em conta»). Hoje no texto: segue Roma, com tradução que serve às duas leituras: «sem que Nós… queiramos corroborá-lo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Manter *suspiciamus* (Roma) e a tradução neutra, como está",
+     "nota": "Fiel ao texto de base; a frase em português fica correta em qualquer das leituras.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Emendar para *suscipiamus* (Prato)",
+     "nota": "Dá o sentido mais limpo, mas muda o original por uma única edição tardia."
+    }
+   ]
+  },
+  {
+   "id": "indultarii",
+   "titulo": "*Indultarii* e *Indultariae personae*: «indultários» e «pessoas indultárias», ou outra forma?",
+   "ref": "§ 14 («Indultariorum praesentia»), § 15 («Indultariae personae»), § 16, § 17",
+   "contexto": "É o termo-chave dos §§ 14 a 17: as pessoas nomeadas no frontispício do Breve, sem cuja presença a Missa não se celebra. O texto português usa «Indultários» (§ 14) e «pessoas indultárias» (§ 15 e seguintes). Hoje no texto: as duas formas, ambas derivadas do latim, com a definição do § 15 («as nomeadas no frontispício… do Breve») ao lado.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "As duas formas, derivadas do latim, como estão",
+     "nota": "Segue o latim e a prática canônica; o § 15 define o termo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Uma só: «beneficiários do indulto»",
+     "nota": "Uniforme e claro, mas perde a palavra *Indultum*, central na carta."
+    }
+   ]
+  }
+ ]
+}

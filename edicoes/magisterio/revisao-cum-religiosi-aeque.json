@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-cum-religiosi-aeque",
+ "rotulo": "Cum religiosi aeque (Bento XIV, 1754)",
+ "url": "/biblioteca/igreja-catolica/cum-religiosi-aeque/",
+ "escolhas": [
+  {
+   "id": "afficiat",
+   "titulo": "§ 1: quem a ignorância «aflige com certa tristeza»: os que esperam a dispensa ou os próprios ministros?",
+   "ref": "§ 1: «esse mesmo fato aflija com certa tristeza os que pedem a dispensa e a esperam, os quais, apertados pela pobreza…»",
+   "contexto": "O latim é _idipsum moerore quodam non afficiat dispensationem exposcentes, expectantesque, qui cum paupertate vexentur…_, sem pontuação depois de _afficiat_. Gramaticalmente, _dispensationem exposcentes, expectantesque_ pode ser o objeto de _afficiat_ (os peticionários) ou começar uma oração própria, e a tristeza ser dos ministros. A cópia do _Magnum Bullarium Romanum_ (1758) traz a mesma pontuação. Hoje no texto: a tristeza é dos peticionários (objeto de _afficiat_), ao lado do trabalho dos ministros.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "A tristeza é dos que pedem e esperam a dispensa, como está",
+     "nota": "Leitura mais direta do acusativo; combina com a descrição que segue (pobres, ansiosos por voltar para casa).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "A tristeza é dos ministros, que veem os peticionários nessa situação",
+     "nota": "Combina com «além do cuidado e do trabalho» dos ministros, mas força a sintaxe."
+    }
+   ]
+  }
+ ]
+}

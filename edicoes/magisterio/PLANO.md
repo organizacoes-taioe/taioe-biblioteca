@@ -990,6 +990,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-appeten
 | *A quo die* (a primeira encíclica) | Clemente XIII | 1758 | latim | ~4,2 mil | pronto (Bullarii Romani Continuatio, I) |
 | *Venimus in altitudinem* (o jubileu do início do pontificado) | Clemente XIII | 1758 | latim | ~1,3 mil | pronto (Bullarii Romani Continuatio, I) |
 
+## Pedidos de 2026-12-26 (contínuo, L44)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quod-provinciale`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L44/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Quod provinciale* (os cristãos da Albânia com nomes muçulmanos) | Bento XIV | 1754 | latim | ~1,0 mil | pronto (Bullarium de Bento XIV, Prato) |
+| *Cum religiosi aeque* (o ensino da doutrina cristã) | Bento XIV | 1754 | latim | ~1,3 mil | pronto (Bullarium de Bento XIV, Prato) |
+| *A quo primum* (os judeus nas cidades dos cristãos, Polônia) | Bento XIV | 1751 | latim | ~2,2 mil | pronto (Bullarium de Bento XIV, III) |
+| *Magno cum animi* (os oratórios privados na Polônia) | Bento XIV | 1751 | latim | ~6,4 mil | pronto (Bullarium de Bento XIV, III) |
+| *Elapso proxime anno* (os hereges que buscam asilo em igreja) | Bento XIV | 1751 | latim | ~1,0 mil | pronto (Bullarium de Bento XIV, III) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

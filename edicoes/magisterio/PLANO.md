@@ -1002,6 +1002,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quod-pr
 | *Magno cum animi* (os oratórios privados na Polônia) | Bento XIV | 1751 | latim | ~6,4 mil | pronto (Bullarium de Bento XIV, III) |
 | *Elapso proxime anno* (os hereges que buscam asilo em igreja) | Bento XIV | 1751 | latim | ~1,0 mil | pronto (Bullarium de Bento XIV, III) |
 
+## Pedidos de 2026-12-26 (contínuo, L43)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-quam-grave`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L43/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| *Quam grave* (os que celebram Missa sem ser sacerdotes) | Bento XIV | 1757 | latim | ~2,6 mil | pronto (Bullarium de Bento XIV, Prato) |
+| *Ex omnibus Christiani orbis regionibus* (o Viático e a bula *Unigenitus*) | Bento XIV | 1756 | latim | ~1,7 mil | pronto (Bullarium de Bento XIV, Prato) |
+| *Ex quo primum* (a nova edição do Eucológio grego) | Bento XIV | 1756 | latim | ~18,9 mil | pronto (Bullarium de Bento XIV, Prato) |
+| *Allatae sunt* (os ritos orientais) | Bento XIV | 1755 | latim | ~14,7 mil | pronto (Bullarium de Bento XIV, Prato) |
+| *Peregrinantes* (o Jubileu de 1750) | Bento XIV | 1749 | latim | ~2,7 mil | pronto (Bullarium de Bento XIV, Prato) |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

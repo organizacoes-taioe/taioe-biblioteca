@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-quam-grave",
+ "rotulo": "Quam Grave (Bento XIV, 1757)",
+ "url": "/biblioteca/igreja-catolica/quam-grave/",
+ "escolhas": [
+  {
+   "id": "sacraria",
+   "titulo": "«Sacraria»: «sacristias» ou «sacrários»?",
+   "ref": "§ 19: «na presença dos que foram encarregados de zelar pelas sacristias das igrejas» (latim: _qui ad Ecclesiarum Sacraria moderanda deputati sunt_)",
+   "contexto": "O Papa manda que a condenação seja intimada diante dos encarregados dos _Sacraria_ das igrejas e que eles sejam advertidos a não deixar celebrar sacerdotes desconhecidos sem examinar as cartas de saída. _Sacrarium_ pode ser o lugar onde se guardam as coisas sagradas e se recebem os celebrantes (sacristia) ou o santuário. O contexto (quem admite quem a celebrar) é o de quem governa a sacristia. Hoje no texto: «sacristias».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sacristias», como está",
+     "nota": "É o lugar e o ofício de quem recebe e confere os sacerdotes forasteiros antes da Missa; dá sentido à advertência.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sacrários» (ou «santuários»)",
+     "nota": "Mais próximo da letra do latim, mas «sacrário» soa hoje como o lugar da reserva eucarística e o sentido da advertência se perde."
+    }
+   ]
+  },
+  {
+   "id": "diminutus",
+   "titulo": "«Constituto diminutus» (§ 15): «incompleto» ou «diminuto», e o que se exclui do privilégio?",
+   "ref": "§ 15: «a não ser que, no seu próprio depoimento, tenha sido, como dizem, incompleto» (latim: _nisi tamen in ipso suo Constituto diminutus, ut ajunt_)",
+   "contexto": "Quem se apresenta por si ao juiz e se denuncia é dispensado com penitências, salvo se for _diminutus_ no _Constitutum_ (o depoimento ou confissão judicial) ou se já tiver sido «antecipado» por outra via. É termo da prática criminal: a confissão «diminuta» é a que cala parte do fato ou das circunstâncias. Hoje no texto: «incompleto».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«incompleto», como está",
+     "nota": "Diz o sentido da confissão que cala parte do fato, sem termo técnico que o leitor de hoje não conhece.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«diminuto» (confissão diminuta)",
+     "nota": "Mais perto do latim e do uso dos criminalistas, mas soa estranho em português corrente."
+    }
+   ]
+  }
+ ]
+}

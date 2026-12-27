@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-ex-omnibus-christiani",
+ "rotulo": "Bento XIV, Ex omnibus Christiani Orbis regionibus (1756)",
+ "url": "/biblioteca/igreja-catolica/ex-omnibus-christiani/",
+ "escolhas": [
+  {
+   "id": "aegrotorum",
+   "titulo": "§ 9: «presunções contra os enfermos» (*aegrotorum*, Prato) ou «contra o enfermo» (*aegrotum*, Veneza)?",
+   "ref": "«aliunde vero validae adversus aegrotorum praesumptiones, et indicia gravia et urgentia militent»",
+   "contexto": "O texto de base (Prato, 1846) traz o plural, nítido na imagem; o *Bullarium* de Veneza (1758) traz o singular, que concorda com *aegrotantem alloqui* logo depois (o pároco fala com o doente). O sentido quase não muda, mas o plural lê-se como regra geral e o singular como o caso do doente. Hoje no texto: o plural de Prato, «contra os enfermos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«contra os enfermos», como Prato, como está",
+     "nota": "Fiel ao volume de base, que não tem erro evidente aqui.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«contra o enfermo», como Veneza",
+     "nota": "Combina com o singular que vem depois, mas é a lição de uma edição que não é a de base."
+    }
+   ]
+  }
+ ]
+}

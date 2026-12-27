@@ -1,0 +1,64 @@
+{
+ "id": "magisterio-ex-quo-primum",
+ "rotulo": "Bento XIV, Ex quo primum (1756)",
+ "url": "/biblioteca/igreja-catolica/ex-quo-primum/",
+ "escolhas": [
+  {
+   "id": "humberto-absque",
+   "titulo": "Em Humberto de Silva Cândida, «absque extremo periculo vitae» quer dizer «a não ser em extremo perigo da vida» ou «ainda que sem perigo extremo»?",
+   "ref": "§ 70: «sanguine, vel quocumque morticinio, aut aquis… praefocato, apud nos aliquando vescentibus, absque extremo periculo vitae hujus, poenitentia gravis imponatur»",
+   "contexto": "O Legado de Leão IX diz que os latinos também abominam o sangue e o sufocado. A frase pode fazer do perigo de vida a única exceção que livra da penitência, ou dizer que a penitência grave se impõe mesmo quando não havia perigo. Hoje no texto: «a não ser em extremo perigo da vida presente».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«a não ser em extremo perigo da vida»",
+     "nota": "Faz do perigo de morte a exceção que justifica o ato, como em toda a disciplina da época.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ainda que sem extremo perigo da vida»",
+     "nota": "Lê «absque» como simples ausência de perigo; sentido possível, mas menos natural."
+    }
+   ]
+  },
+  {
+   "id": "solummodo-uncao",
+   "titulo": "Na carta de Inocêncio IV, «Unctio aliqua solummodo» proíbe toda unção como penitência ou só a unção isolada?",
+   "ref": "§ 47-§ 48: «Nulli per Sacerdotes, vel Confessarios, pro satisfactione Poenitentiae, Unctio aliqua solummodo injungatur»",
+   "contexto": "O texto cita o Papa a propósito do abuso de impor a unção dos doentes como penitência. O advérbio «solummodo» está no fim da frase e pode ser entendido como reforço («unção alguma») ou como restrição («não se imponha apenas uma unção»). Hoje no texto: «unção alguma», sem traduzir «solummodo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«não imponham a ninguém unção alguma, como satisfação da penitência»",
+     "nota": "Bento XIV cita o texto como proibição do abuso e o renova na *Etsi Pastoralis*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«não se imponha a ninguém apenas uma unção»",
+     "nota": "Traduz o advérbio à letra, mas esvazia a proibição que o Papa quer reafirmar."
+    }
+   ]
+  },
+  {
+   "id": "quos-dominio",
+   "titulo": "Na resposta dos gregos católicos a Goar, «quos dominio expostulant» são os turcos ou os príncipes cristãos?",
+   "ref": "§ 28: «Solos ut piissimos… Reges Principes nostros Christianos profiteri, et quos dominio expostulant, fide jam et religione rectores dominosque in Ecclesiis praedicare»",
+   "contexto": "Goar perguntou se, nas preces pelos soberanos, eles rezavam pelos turcos. A oração relativa pode designar os que reclamam o domínio (os turcos), proclamados senhores só no plano civil, ou os próprios príncipes cristãos que eles pedem para governar. Em ambos os casos rezam só pelos cristãos. Hoje no texto: «os que reivindicam o domínio proclamam nas Igrejas como governantes e senhores já pela fé e pela religião».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "os que reivindicam o domínio (os turcos) são proclamados senhores só em sentido civil",
+     "nota": "Segue a ordem das palavras e a pergunta de Goar; é o que está no texto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os que reclamam para o governo» seriam os príncipes cristãos, senhores pela fé",
+     "nota": "Muda o sujeito de «praedicare» e dá à frase um sentido religioso que o contexto não pede."
+    }
+   ]
+  }
+ ]
+}

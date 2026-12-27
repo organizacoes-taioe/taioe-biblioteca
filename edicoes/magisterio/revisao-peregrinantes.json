@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-peregrinantes",
+ "rotulo": "Bento XIV, Peregrinantes (1749)",
+ "url": "/biblioteca/igreja-catolica/peregrinantes/",
+ "escolhas": [
+  {
+   "id": "hostiis",
+   "titulo": "§ 14: «com tais vítimas os Reis e os Príncipes tornarão Deus propício», ou «com tais sacrifícios»?",
+   "ref": "«His enim hostiis Reges potissimum et Principes Deum sibi placabilem reddent»",
+   "contexto": "As «hóstias» são a hospitalidade e a generosidade com os peregrinos pobres, que o Papa pede aos príncipes (alusão a Hb 13,16: «com tais sacrifícios se agrada a Deus»). *Hostia* é, ao pé da letra, «vítima» oferecida; em português «hóstia» designaria o pão eucarístico. Hoje no texto: «vítimas».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«vítimas», literal, como está",
+     "nota": "Segue a palavra do original; o leitor percebe a imagem sacrificial.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sacrifícios»",
+     "nota": "Mais corrente e mais próxima de Hb 13,16, mas deixa de lado a palavra própria do original."
+    }
+   ]
+  },
+  {
+   "id": "fraternitati",
+   "titulo": "§ 3: «para si e para toda a fraternidade» ou «para toda a comunidade dos fiéis»?",
+   "ref": "«Dei misericordiam et gratiam, tam sibi singuli, quam universae Fraternitati demereant»",
+   "contexto": "*Fraternitas* aqui é o conjunto dos fiéis, os irmãos em Cristo (como em 1 Pd 2,17, *fraternitatem diligite*). «Fraternidade» em português soa a virtude ou a associação. Hoje no texto: «toda a fraternidade».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«toda a fraternidade», como está",
+     "nota": "Literal, no sentido bíblico de 1 Pd 2,17 (a Bíblia da CNBB: «amai a fraternidade»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«toda a comunidade dos fiéis»",
+     "nota": "Mais claro, mas perde o termo bíblico e interpreta."
+    }
+   ]
+  }
+ ]
+}

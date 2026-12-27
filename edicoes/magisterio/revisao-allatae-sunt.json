@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-allatae-sunt",
+ "rotulo": "Allatae Sunt (Bento XIV, 1755)",
+ "url": "/biblioteca/igreja-catolica/allatae-sunt/",
+ "escolhas": [
+  {
+   "id": "probatum-paragrafo-22",
+   "titulo": "No § 22, «probatum fuerit, atque nunc etiam probetur»: «foi aprovado, e ainda se aprova» ou «se provou, e ainda se prova»?",
+   "ref": "§ 22: «eo quod alias probatum fuerit, atque nunc etiam probetur, Orientales, et Graecos Latinum aliquem Ritum sectari»",
+   "contexto": "O verbo *probare* pode ser «aprovar» ou «provar». A objeção é que os orientais já seguem ritos latinos; a resposta que se segue (§ 23) mostra que alguns os seguem com a aprovação dos seus bispos e da Sé Apostólica, o que favorece «aprovar». Hoje no texto: «foi aprovado, e agora também se aprova, que orientais e gregos sigam algum rito latino».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«foi aprovado … se aprova que … sigam»",
+     "nota": "Combina com o § 23, que fala de usos latinos aprovados pelos bispos e pela Sé Apostólica.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«se provou … se prova que … seguem»",
+     "nota": "Lê o verbo como constatação de fato; o texto fica mais seco, mas sem aprovação de ninguém."
+    }
+   ]
+  },
+  {
+   "id": "lacuna-paragrafo-1",
+   "titulo": "A frase do § 1 que fica sem verbo («tão estreito que, para as funções sagradas…»): traduzir como está ou suprir o que falta?",
+   "ref": "§ 1 (o parágrafo sem número): «qui peculiare quidem habent Templum, sed adeo angustum, ut Sacris Functionibus, ideoque ad Ecclesiam Latinorum plerumque se conferunt»",
+   "contexto": "No impresso (Prato, 1846), a oração consecutiva «ut Sacris Functionibus, ideoque … se conferunt» não tem o verbo que dê sentido a «Sacris Functionibus» (algo como «não baste»): parece omissão do impresso, já que o resto da frase é claro (o templo é tão estreito que vão à igreja dos latinos). A edição de 1762 traz a mesma frase, e não dá para corrigir sem inventar. Hoje no texto: tradução literal, sem acrescentar palavra: «tão estreito que, para as funções sagradas, por isso mesmo, vão em geral à igreja dos latinos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Traduzir como está, sem suprir o verbo",
+     "nota": "Fiel ao impresso; o sentido geral não se perde.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Suprir entre colchetes: «tão estreito que [não basta] para as funções sagradas e, por isso, vão…»",
+     "nota": "Dá a frase completa, mas acrescenta ao texto uma palavra que o Papa pode ter escrito de outro modo."
+    }
+   ]
+  }
+ ]
+}

@@ -1595,6 +1595,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-xi
 | Gratae Vehementer | Leão XIII | 1899 | latim | 267 | publicada |
 | Rite Auspicando | Leão XIII | 1899 | latim | 368 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L101)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-xiii-magni-discriminis`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L101/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Rem Magni Discriminis | Leão XIII | 1890 | latim | 1299 | publicada |
+| Redditae Mihi Sunt | Leão XIII (card. Rampolla) | 1890 | latim | 755 | publicada |
+| In Hoc Diuturno Crudelique Bello | Leão XIII | 1891 | latim | 412 | publicada |
+| Quale Debba Essere Il Contegno | Leão XIII | 1895 | italiano | 307 | publicada |
+| Unitatis Christianae | Leão XIII | 1895 | latim | 2041 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

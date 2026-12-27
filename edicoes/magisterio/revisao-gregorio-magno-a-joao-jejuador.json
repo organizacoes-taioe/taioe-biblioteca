@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-gregorio-magno-a-joao-jejuador",
+ "rotulo": "Carta a João de Constantinopla (São Gregório Magno, 595)",
+ "url": "/biblioteca/igreja-catolica/gregorio-magno-a-joao-jejuador/",
+ "escolhas": [
+  {
+   "id": "petrus",
+   "titulo": "*Petrus apostolorum primus, membrum sanctae et universalis Ecclesiae*: qual leitura seguir?",
+   "ref": "3º parágrafo",
+   "contexto": "Gregório diz que Pedro, Paulo, André e João são «cabeças de povos singulares» e, no entanto, membros sob uma só cabeça. Os manuscritos (Vaticanos, ingleses, normandos, de Corbie) trazem «Petrus apostolorum primus, membrum sanctae et universalis Ecclesiae»; as edições antigas trazem «Petrus apostolus primum membrum… Ecclesiae est». Hoje no texto: «Pedro, o primeiro dos apóstolos, membro da santa Igreja universal».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "A dos manuscritos, como está: «o primeiro dos apóstolos, membro»",
+     "nota": "É a que Gussanville dá nas notas como a dos códices e a que Migne imprime.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "A das edições antigas: «Pedro, apóstolo, primeiro membro da santa Igreja universal»",
+     "nota": "Põe Pedro como primeiro membro, não como primeiro dos apóstolos; é a leitura que mais se cita, mas vem de edições anteriores aos códices."
+    }
+   ]
+  }
+ ]
+}

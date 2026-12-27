@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-hormisdas-ad-iustinum",
+ "rotulo": "Carta ao imperador Justino (São Hormisdas, 519)",
+ "url": "/biblioteca/igreja-catolica/hormisdas-ad-iustinum/",
+ "escolhas": [
+  {
+   "id": "non-demiserit",
+   "titulo": "*In qua si se cura clementiae vestrae non demiserit*: o «non» de Thiel vale?",
+   "ref": "4º parágrafo",
+   "contexto": "Sobre a correção das Igrejas de Alexandria e de Antioquia, os códices trazem «se curam… demiserit» ou «suam curam… immiserit», sem «non». Thiel acrescentou o «non» (nota 5 da p. 879). Com ele: «se o cuidado da vossa clemência não esmorecer». Sem ele, *se demittere* seria «aplicar-se, descer a»: «se o cuidado da vossa clemência se aplicar a ela». Hoje no texto: «se o cuidado da vossa clemência não esmorecer».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Com o «non» de Thiel, como está",
+     "nota": "É o texto impresso da base, e dá bom sentido («não afrouxar»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Sem o «non»: «se o cuidado… se aplicar a ela»",
+     "nota": "Segue os códices; mas *demittere se* com sentido de «aplicar-se» é raro, e a frase pede esforço continuado."
+    }
+   ]
+  }
+ ]
+}

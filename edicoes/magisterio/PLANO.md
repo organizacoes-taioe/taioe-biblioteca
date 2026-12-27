@@ -1974,6 +1974,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gregori
 | Carta a Hugo, abade de Cluny | Urbano II | c. 1088 | latim | 271 | publicada |
 | Concílio romano de 1089 | Urbano II | 1089 | latim | 550 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L134)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-melfi-1089`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L134/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Melfi | Urbano II | 1089 | latim | 1728 | publicada |
+| Concílio de Nîmes | Urbano II | 1096 | latim | 1599 | publicada |
+| Carta a Henrique V, imperador | Pascoal II | c. 1111 | latim | 617 | publicada |
+| Carta a Anselmo, arcebispo de Cantuária | Pascoal II | 1100–1103 | latim | 358 | publicada |
+| Carta a Henrique I, rei dos ingleses | Pascoal II | 1101–1105 | latim | 1214 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

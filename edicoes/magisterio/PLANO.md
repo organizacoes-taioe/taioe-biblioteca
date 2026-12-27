@@ -1891,6 +1891,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-roma-10
 | Concílio romano de 1080 | Gregório VII | 1080 | latim | 2525 | publicada |
 | Concílio de Piacenza (1095) | Urbano II | 1095 | latim | 1864 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L126)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-braga-ii-572`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L126/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Braga II | Concílio de Braga | 572 | latim | 2369 | publicada |
+| Concílio de Pavia (876) | Concílio de Pavia | 876 | latim | 2945 | publicada |
+| Concílio de Troyes (878) | João VIII | 878 | latim | 2523 | publicada |
+| Concílio de Mantaille | Concílio de Mantaille | 879 | latim | 1697 | publicada |
+| Concílio Romano de 898 | João IX | 898 | latim | 2338 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-toledo-iii-589",
+ "rotulo": "Concílio de Toledo III (589)",
+ "url": "/biblioteca/igreja-catolica/toledo-iii-589/",
+ "escolhas": [
+  {
+   "id": "judeus-opus-est",
+   "titulo": "Cânon XIV: «nulla officia publica eos opus est agere» é proibição de cargos públicos aos judeus, ou só «não é preciso que os exerçam»?",
+   "ref": "«nulla officia publica eos opus est agere per quae eis occasio tribuatur poenam christianis inferre»: «não lhes convém exercer ofício público algum pelo qual se lhes dê ocasião de infligir pena aos cristãos»",
+   "contexto": "A frase fecha a lista do cânon (os judeus não podem ter esposas ou concubinas cristãs nem comprar escravos cristãos; os filhos dessas uniões são batizados). O verbo «opus est» diria, ao pé da letra, «é preciso», o que não faria sentido aqui; o resumo do edito do rei, no fim das atas, diz «non liceat… publica officia peragere», e o sentido pedido pelo contexto é o de proibição. Hoje no texto: «não lhes convém exercer», que fica entre as duas leituras.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Não lhes convém exercer ofício público algum»: proibição, como o resumo do edito",
+     "nota": "Segue o sentido do edito do rei e do contexto, sem forçar o verbo.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Não é preciso que exerçam ofício público algum», ao pé da letra",
+     "nota": "Fiel ao verbo, mas dá uma frase sem força jurídica e contradiz o edito."
+    }
+   ]
+  },
+  {
+   "id": "peccatoribus-cedere",
+   "titulo": "Cânon XXII: «vel peccatoribus se proximos aut familias cedere», o que o impresso traz, ou a leitura conjectural «pectoribus se proximos aut familias caedere» (bater no peito)?",
+   "ref": "«nam funebre carmen quod vulgo defunctis cantari solet, vel peccatoribus se proximos aut familias cedere, omnino prohibemus»: «pois proibimos em absoluto o canto fúnebre que o vulgo costuma cantar pelos defuntos, e que os próximos ou as famílias cedam aos pecadores»",
+   "contexto": "González e Migne imprimem a mesma frase, que não dá sentido claro: ceder aos pecadores. O contexto é a proibição dos lamentos fúnebres pagãos (o canto e, em outros textos, o bater no peito dos parentes). A conjectura é do tradutor; os dois impressos a contradizem. Hoje no texto: o impresso, traduzido ao pé da letra.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "O impresso, ao pé da letra: «e que os próximos ou as famílias cedam aos pecadores»",
+     "nota": "Não corrige o que ninguém pode conferir; deixa o leitor ver a frase obscura como a edição a dá, com a explicação nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Emendar para «pectoribus… caedere»: «e que os próximos ou as famílias batam no peito»",
+     "nota": "Lê-se bem e combina com a proibição do canto fúnebre, mas é conjectura contra os dois impressos e contra o que se pode conferir."
+    }
+   ]
+  }
+ ]
+}

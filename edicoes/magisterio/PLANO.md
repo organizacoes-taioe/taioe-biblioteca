@@ -1233,6 +1233,16 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gregori
 | Cum ex Apostolatus Officio | Paulo IV | 1559 | latim | 2666 | publicada |
 | Effraenatam | Sisto V | 1588 | latim | 1804 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L63)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-toledo-iii-589`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L63/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Toledo III | Concílio de Toledo III | 589 | latim | 7583 | publicada |
+| Concílio de Toledo XV | Concílio de Toledo XV | 688 | latim | 7817 | publicada |
+| Sínodo de Frankfurt | Sínodo de Frankfurt | 794 | latim | 2498 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

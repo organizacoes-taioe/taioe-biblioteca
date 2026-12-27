@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-toledo-xv-688",
+ "rotulo": "Concílio de Toledo XV (688)",
+ "url": "/biblioteca/igreja-catolica/toledo-xv-688/",
+ "escolhas": [
+  {
+   "id": "unius-naturae",
+   "titulo": "«Secundum divinitatem, unius cum Patre naturae; secundum humanitatem, unius naturae nobiscum»: «de uma só natureza» (à letra) ou «consubstancial» (o sentido do *homoousios*)?",
+   "ref": "«…secundum divinitatem, unius cum patre naturae; secundum humanitatem, unius naturae nobiscum»: «…segundo a divindade, de uma só natureza com o Pai; segundo a humanidade, de uma só natureza conosco»",
+   "contexto": "É a definição de Calcedônia, como os Padres de Toledo a citam no fim da defesa das três substâncias (bloco 40). O texto latino que eles usam traz *unius naturae* onde a versão corrente de Calcedônia tem *consubstantialem*; o Credo, poucos blocos antes, diz *homousion Patri, hoc est, eiusdem cum Patre substantiae*. Em português, «de uma só natureza conosco» pode soar como a negação das duas naturezas de Cristo, que o mesmo período afirma em seguida (*in duas naturas inconfuse*); mas Juliano distingue *natura* e *substantia*, e a tradução literal conserva o vocabulário do texto. Hoje no texto: «de uma só natureza».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de uma só natureza com o Pai… conosco», à letra, como está",
+     "nota": "Fiel ao latim e ao uso de *natura* nas atas; o sentido se esclarece pelo que vem logo depois («em duas naturezas, sem confusão»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«consubstancial ao Pai… a nós», pelo sentido de Calcedônia",
+     "nota": "Mais claro para o leitor, mas apaga a palavra *natura* do texto e a distinção que Juliano faz entre natureza e substância."
+    }
+   ]
+  },
+  {
+   "id": "vontade-da-vontade",
+   "titulo": "«Voluntas ex voluntate… sapientia ex sapientia»: «vontade da vontade» ou «vontade a partir da vontade»?",
+   "ref": "«Voluntas genuit voluntatem… Voluntas ex voluntate, sicut et sapientia ex sapientia»: «A vontade gerou a vontade… vontade da vontade, como também sabedoria da sabedoria»",
+   "contexto": "É a frase de Juliano que Bento II censurou e em que se apoia toda a defesa dos blocos 12 a 19 (Juliano a justifica com Agostinho: *voluntas de voluntate*, *sapientia de sapientia*). A preposição latina, *ex* ou *de*, é a mesma do Credo (*lumen de lumine*, «luz da luz»), e o texto a compara a *essentia de essentia*. «Da» soa como simples genitivo («a vontade de uma vontade»), mas Juliano a toma como origem, e diz que não há duas vontades, e sim uma só. Hoje no texto: «vontade da vontade», com «gerou» no enunciado de Bento II e «da» nas citações de Agostinho.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«vontade da vontade», como está",
+     "nota": "Paralelo de «luz da luz» do Credo e da expressão corrente da tradição; é também o que traduziu o *Magistério temático*.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«vontade a partir da vontade» (ou «proveniente da vontade»)",
+     "nota": "Deixa clara a origem, mas se afasta do paralelo com «luz da luz» e do vocabulário já usado para o Credo nas outras traduções."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-frankfurt-794",
+ "rotulo": "Sínodo de Frankfurt (794)",
+ "url": "/biblioteca/igreja-catolica/frankfurt-794/",
+ "escolhas": [
+  {
+   "id": "sobrinus",
+   "titulo": "Tassilo, «sobrinus» de Carlos: «primo» ou «sobrinho»?",
+   "ref": "Cap. 3: «Tasiloni, qui dudum Baioariae dux fuerat, sobrinus videlicet domni Karoli regis»: «que fora outrora duque da Baviera e era primo do senhor rei Carlos»",
+   "contexto": "No latim medieval *sobrinus* é o primo (filho de irmão ou irmã); Tassilo III era filho de Hiltrude, irmã do rei Pepino, e portanto primo de Carlos. «Sobrinho» seria a letra do dicionário clássico e daria um parentesco falso. Hoje no texto: «primo», sem nota na página.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«primo», como está",
+     "nota": "É o parentesco real e o sentido da palavra no latim carolíngio; as notas do tradutor explicam.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sobrinho», pela letra",
+     "nota": "Segue o dicionário clássico, mas diz do rei o que a história desmente."
+    }
+   ]
+  },
+  {
+   "id": "non-absolute",
+   "titulo": "Cap. 28: «não se ordenem de modo absoluto» ou «sem título (sem destino a uma igreja)»?",
+   "ref": "Cap. 28: «Ut non absolute ordinentur»: «Que não se ordenem de modo absoluto»",
+   "contexto": "O capítulo tem só estas palavras e remete à regra antiga (Calcedônia, cân. 6) de que ninguém se ordene sem estar ligado a uma igreja. A tradução literal é obscura para o leitor; a glosa explica, mas acrescenta o que o texto não diz. Hoje no texto: a letra, com a explicação só nas notas do tradutor.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«de modo absoluto», como está",
+     "nota": "Fiel à letra; o termo é técnico (*ordinatio absoluta*) e a regra do concílio fica ao leitor que conhece a história do direito canônico.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sem título, isto é, sem destino a uma igreja»",
+     "nota": "Mais claro, mas é interpretação e põe no texto palavras que o original não tem."
+    }
+   ]
+  }
+ ]
+}

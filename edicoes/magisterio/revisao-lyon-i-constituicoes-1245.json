@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-lyon-i-constituicoes-1245",
+ "rotulo": "Concílio de Lyon I (1245): constituições",
+ "url": "/biblioteca/igreja-catolica/lyon-i-constituicoes-1245/",
+ "escolhas": [
+  {
+   "id": "estatuto-anterior",
+   "titulo": "Const. VIII, o estatuto ampliado: de Inocêncio III (impresso) ou de Gregório IX (o Sexto)?",
+   "ref": "Const. VIII: «…ampliando o estatuto publicado sobre isso por Inocêncio III, de feliz memória, decretamos que, se alguém quiser mover contra outro várias questões pessoais, procure obter cartas sobre todas essas questões não para juízes diversos, mas para os mesmos.»",
+   "contexto": "O texto de base (Hardouin, t. VII, col. 387) diz *Innocentii Papae III*; a margem do mesmo Hardouin dá a variante «al. Gregorii Papae IX praedecessoris nostri», e é essa a redação do *Liber Sextus* (I,3), segundo Friedberg: «statutum felicis recordationis Gregorii papae IX praedecessoris nostri». O impresso de Labbe também tem Inocêncio III. Hoje no texto: Inocêncio III, o impresso, com a variante nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Inocêncio III, como o impresso, com a variante nas notas, como está",
+     "nota": "Segue a edição de base; a variante do Sexto (que é recolha posterior, de 1298) fica dita.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Gregório IX, «nosso predecessor», como o Sexto e a margem de Hardouin",
+     "nota": "É a leitura que a Igreja passou a citar (o Sexto é o direito vigente), mas muda o texto da edição de base e o original ao lado deixa de ser o de Hardouin neste ponto."
+    }
+   ]
+  }
+ ]
+}

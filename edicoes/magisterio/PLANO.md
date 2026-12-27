@@ -1528,6 +1528,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-sisto-i
 | Novos et Ante | Pio IX | 1860 | latim | 2323 | publicada |
 | Multis Gravibusque | Pio IX | 1860 | latim | 2581 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L94)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-latrao-i-1123`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L94/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Latrão I | Concílio de Latrão I | 1123 | latim | 1551 | publicada |
+| Concílio de Latrão III | Concílio de Latrão III | 1179 | latim | 6063 | publicada |
+| Concílio de Lyon I | Concílio de Lyon I | 1245 | latim | 5287 | publicada |
+| Ubi Periculum | Concílio de Lyon II | 1274 | latim | 1776 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1,0 +1,982 @@
+{
+ "obra": "lyon-i-constituicoes-1245",
+ "palavras": [
+  {
+   "lema": "rescrito",
+   "formas": [
+    "rescritos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "resposta escrita do Papa a um pedido, com ordem ou decisão sobre um caso",
+   "exemplo": "feitas no Concílio geral de Lyon.     I. Sobre os rescritos.  Como em muitos artigos do direito se reprova a i",
+   "capitulo": 1
+  },
+  {
+   "lema": "impetrante",
+   "formas": [
+    "impetrante"
+   ],
+   "classe": "substantivo masculino",
+   "def": "quem pede e obtém uma carta ou graça da autoridade",
+   "exemplo": "s ou quatro pessoas; os nomes delas, exprima-os o impetrante na primeira citação, para que não se deixe talvez",
+   "capitulo": 1
+  },
+  {
+   "lema": "delegado",
+   "formas": [
+    "delegados"
+   ],
+   "classe": "adjetivo e substantivo",
+   "def": "encarregado pelo Papa de julgar uma causa em seu nome",
+   "exemplo": "dever estabelecer que a Sé Apostólica, ou os seus delegados, não cometam causas senão a pessoas que ou sejam d",
+   "capitulo": 1
+  },
+  {
+   "lema": "colegiada",
+   "formas": [
+    "colegiadas"
+   ],
+   "classe": "substantivo feminino",
+   "def": "igreja servida por um grupo de cônegos, sem ser a sede do bispo",
+   "exemplo": "m constituídas nas igrejas catedrais ou em outras colegiadas honoráveis; e que tais causas não se tratem fora ",
+   "capitulo": 1
+  },
+  {
+   "lema": "insigne",
+   "formas": [
+    "insignes"
+   ],
+   "classe": "adjetivo",
+   "def": "notável, importante",
+   "exemplo": " tratem fora das cidades, ou de lugares grandes e insignes, onde se possa ter abundância de peritos em direito",
+   "capitulo": 1
+  },
+  {
+   "lema": "estatuto",
+   "formas": [
+    "estatuto"
+   ],
+   "classe": "substantivo masculino",
+   "def": "lei ou norma estabelecida",
+   "exemplo": "peritos em direito. E aos juízes que, contra este estatuto, citarem para outros lugares uma das partes, ou amb",
+   "capitulo": 1
+  },
+  {
+   "lema": "postulação",
+   "formas": [
+    "postulações"
+   ],
+   "classe": "substantivo feminino",
+   "def": "pedido de eleição de alguém que não preenche todos os requisitos, para um cargo eclesiástico",
+   "exemplo": "re a eleição e o poder do eleito.  Nas eleições e postulações, e nos escrutínios de que nasce o direito de ele",
+   "capitulo": 1
+  },
+  {
+   "lema": "escrutínio",
+   "formas": [
+    "escrutínios"
+   ],
+   "classe": "substantivo masculino",
+   "def": "votação, apuração de votos",
+   "exemplo": "der do eleito.  Nas eleições e postulações, e nos escrutínios de que nasce o direito de eleger, reprovamos por",
+   "capitulo": 1
+  },
+  {
+   "lema": "conservador",
+   "formas": [
+    "conservadores"
+   ],
+   "classe": "substantivo masculino",
+   "def": "juiz que o Papa nomeava para defender os direitos de uma pessoa ou instituição",
+   "exemplo": "e o poder do juiz delegado.  Estabelecemos que os conservadores, que com frequência concedemos, possam defende",
+   "capitulo": 1
+  },
+  {
+   "lema": "calúnia",
+   "formas": [
+    "calúnia"
+   ],
+   "classe": "substantivo feminino",
+   "def": "aqui, juramento das partes, no começo do processo, de que agem de boa-fé",
+   "exemplo": "ra dizer a verdade ou para prestar o juramento de calúnia, a necessidade do direito exija que as partes lhe se",
+   "capitulo": 1
+  },
+  {
+   "lema": "contestação da lide",
+   "formas": [
+    "lide"
+   ],
+   "classe": "substantivo feminino",
+   "def": "resposta do réu que abre formalmente o processo; lide: causa, litígio",
+   "exemplo": "adas pessoalmente.     VI. Sobre a contestação da lide.  A oposição de uma exceção peremptória, ou de qualquer",
+   "capitulo": 1
+  },
+  {
+   "lema": "peremptória",
+   "formas": [
+    "peremptória"
+   ],
+   "classe": "adjetivo",
+   "def": "aqui, diz-se da defesa que encerra o pleito definitivamente",
+   "exemplo": "a contestação da lide.  A oposição de uma exceção peremptória, ou de qualquer defesa que contenha o conhecimen",
+   "capitulo": 1
+  },
+  {
+   "lema": "exceptuar",
+   "formas": [
+    "exceptue"
+   ],
+   "classe": "verbo",
+   "def": "opor defesa, alegar exceção em juízo",
+   "exemplo": "de a contestação da lide, a menos que o litigante exceptue de coisa julgada, transigida ou finda; ainda que o ",
+   "capitulo": 1
+  },
+  {
+   "lema": "transigida",
+   "formas": [
+    "transigida"
+   ],
+   "classe": "adjetivo",
+   "def": "resolvida por acordo entre as partes",
+   "exemplo": " menos que o litigante exceptue de coisa julgada, transigida ou finda; ainda que o opositor diga que o rescrit",
+   "capitulo": 1
+  },
+  {
+   "lema": "dolo",
+   "formas": [
+    "dolo"
+   ],
+   "classe": "substantivo masculino",
+   "def": "fraude, má-fé",
+   "exemplo": "sse sido exposto a quem delegou.     VII. Sobre o dolo e a contumácia.  O autor que mandou citar o adversário ",
+   "capitulo": 1
+  },
+  {
+   "lema": "contumácia",
+   "formas": [
+    "contumácia"
+   ],
+   "classe": "substantivo feminino",
+   "def": "recusa teimosa de comparecer a juízo",
+   "exemplo": "exposto a quem delegou.     VII. Sobre o dolo e a contumácia.  O autor que mandou citar o adversário para um t",
+   "capitulo": 1
+  },
+  {
+   "lema": "réu",
+   "formas": [
+    "réu"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, a parte demandada em um processo",
+   "exemplo": "e termo seja legitimamente condenado, em favor do réu que veio, nas despesas feitas por isso; e não seja de mo",
+   "capitulo": 1
+  },
+  {
+   "lema": "dispêndio",
+   "formas": [
+    "dispêndios"
+   ],
+   "classe": "substantivo masculino",
+   "def": "gasto, despesa",
+   "exemplo": "estringir, com o empenho de que somos capazes, os dispêndios dos pleitos, em proveito da equidade, e ampliando",
+   "capitulo": 1
+  },
+  {
+   "lema": "pleito",
+   "formas": [
+    "pleitos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "causa em juízo, disputa judicial",
+   "exemplo": "o empenho de que somos capazes, os dispêndios dos pleitos, em proveito da equidade, e ampliando o estatuto pub",
+   "capitulo": 1
+  },
+  {
+   "lema": "equidade",
+   "formas": [
+    "equidade"
+   ],
+   "classe": "substantivo feminino",
+   "def": "justiça segundo a razão, sem aplicar a lei de modo estrito",
+   "exemplo": "apazes, os dispêndios dos pleitos, em proveito da equidade, e ampliando o estatuto publicado sobre isso por In",
+   "capitulo": 1
+  },
+  {
+   "lema": "benefício",
+   "formas": [
+    "benefício",
+    "benefícios"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, cargo eclesiástico que dá renda",
+   "exemplo": "esmo juízo, tiver declarado o autor sujeito, pelo benefício da reconvenção ou da convenção, caso prefira obter",
+   "capitulo": 1
+  },
+  {
+   "lema": "reconvenção",
+   "formas": [
+    "reconvenção"
+   ],
+   "classe": "substantivo feminino",
+   "def": "ação do réu contra o autor, no mesmo processo",
+   "exemplo": "iver declarado o autor sujeito, pelo benefício da reconvenção ou da convenção, caso prefira obter cartas contr",
+   "capitulo": 1
+  },
+  {
+   "lema": "imitido",
+   "formas": [
+    "imitido"
+   ],
+   "classe": "adjetivo",
+   "def": "posto em posse de um bem",
+   "exemplo": " se fizer o contrário.     IX. Sobre aquele que é imitido na posse para a conservação da coisa.  Estabelecemos",
+   "capitulo": 1
+  },
+  {
+   "lema": "personado",
+   "formas": [
+    "personado"
+   ],
+   "classe": "substantivo masculino",
+   "def": "cargo eclesiástico de honra, ligado a uma igreja",
+   "exemplo": "e litiga com algum possuidor sobre uma dignidade, personado ou benefício eclesiástico a obter não seja imitido",
+   "capitulo": 1
+  },
+  {
+   "lema": "contumaz",
+   "formas": [
+    "contumaz"
+   ],
+   "classe": "adjetivo",
+   "def": "que se recusa a comparecer em juízo",
+   "exemplo": " lícito, suprindo a presença divina a ausência do contumaz, mesmo sem contestação da lide, examinado diligente",
+   "capitulo": 1
+  },
+  {
+   "lema": "confesso",
+   "formas": [
+    "confessos",
+    "confissão"
+   ],
+   "classe": "adjetivo",
+   "def": "que admite o que lhe é imputado",
+   "exemplo": "cio, terminá-lo com o devido fim.     X. Sobre os confessos.  Estabelecemos que os juízes possam admitir as po",
+   "capitulo": 1
+  },
+  {
+   "lema": "recusação",
+   "formas": [
+    "recusações"
+   ],
+   "classe": "substantivo feminino",
+   "def": "ato de recusar um juiz por suspeição",
+   "exemplo": "virem que convém.     XI. Sobre as apelações e as recusações.  Designada contra o juiz uma causa legítima de s",
+   "capitulo": 1
+  },
+  {
+   "lema": "árbitro",
+   "formas": [
+    "árbitros"
+   ],
+   "classe": "substantivo masculino",
+   "def": "quem as partes escolhem para decidir uma questão",
+   "exemplo": "eleitos pelas partes, segundo a forma do direito, árbitros que dela conheçam, acontece com frequência que eles",
+   "capitulo": 1
+  },
+  {
+   "lema": "prorrogar",
+   "formas": [
+    "prorrogada"
+   ],
+   "classe": "verbo",
+   "def": "adiar, estender o prazo",
+   "exemplo": "avor às partes, desprezam por muito tempo. Assim, prorrogada a causa mais do que devia, não se passa ao conhec",
+   "capitulo": 1
+  },
+  {
+   "lema": "monição",
+   "formas": [
+    "monição"
+   ],
+   "classe": "substantivo feminino",
+   "def": "advertência formal antes de uma pena",
+   "exemplo": "es ouse excomungar com excomunhão maior, antes de monição canônica, os que participam com excomungados por ele",
+   "capitulo": 1
+  },
+  {
+   "lema": "censura",
+   "formas": [
+    "censura",
+    "censuras"
+   ],
+   "classe": "substantivo feminino",
+   "def": "aqui, pena da Igreja, como excomunhão, suspensão ou interdito",
+   "exemplo": "monição canônica, condenar tais participantes com censura semelhante. De outro modo, a excomunhão proferida co",
+   "capitulo": 1
+  },
+  {
+   "lema": "usura",
+   "formas": [
+    "usuras"
+   ],
+   "classe": "substantivo feminino",
+   "def": "empréstimo de dinheiro a juros",
+   "exemplo": "poderão temer a pena legítima.     XIII. Sobre as usuras.  O cuidado pastoral nos solicita e exorta a socorrer",
+   "capitulo": 1
+  },
+  {
+   "lema": "remisso",
+   "formas": [
+    "remissos"
+   ],
+   "classe": "adjetivo",
+   "def": "descuidado, negligente",
+   "exemplo": "guns prelados se mostram em extremo negligentes e remissos quanto ao pagamento das dívidas, sobretudo das cont",
+   "capitulo": 1
+  },
+  {
+   "lema": "desidioso",
+   "formas": [
+    "desidiosos"
+   ],
+   "classe": "adjetivo",
+   "def": "preguiçoso, negligente",
+   "exemplo": "ir dívidas maiores e a obrigar os bens da Igreja; desidiosos também na guarda dos bens encontrados; preferindo",
+   "capitulo": 1
+  },
+  {
+   "lema": "escusar",
+   "formas": [
+    "escusar-se"
+   ],
+   "classe": "verbo",
+   "def": "desculpar-se, livrar-se de uma obrigação",
+   "exemplo": " ruínas: nós, para que daqui em diante não possam escusar-se, ao menos, de uma administração útil, nem lançar ",
+   "capitulo": 1
+  },
+  {
+   "lema": "decano",
+   "formas": [
+    "decanos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "clérigo que preside o cabido ou um grupo de paróquias",
+   "exemplo": "ação do presente concílio, que os bispos, abades, decanos e os demais que exercem uma administração legítima e",
+   "capitulo": 1
+  },
+  {
+   "lema": "capítulo",
+   "formas": [
+    "capítulo"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, assembleia dos cônegos de uma igreja ou dos monges de um mosteiro",
+   "exemplo": "eclesiástica idônea e fiel, e estando presentes o capítulo ou o convento convocados especialmente para isso, m",
+   "capitulo": 1
+  },
+  {
+   "lema": "paramento",
+   "formas": [
+    "paramentos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "veste ou ornamento usado nas cerimônias da Igreja",
+   "exemplo": "os instrumentos, os privilégios, os ornamentos ou paramentos eclesiásticos, e tudo o que pertence ao aparelham",
+   "capitulo": 1
+  },
+  {
+   "lema": "aparelhamento",
+   "formas": [
+    "aparelhamento"
+   ],
+   "classe": "substantivo masculino",
+   "def": "o que se usa para fazer uma propriedade render; instalações e apetrechos",
+   "exemplo": "aramentos eclesiásticos, e tudo o que pertence ao aparelhamento da propriedade urbana ou rústica, bem como as ",
+   "capitulo": 1
+  },
+  {
+   "lema": "rústica",
+   "formas": [
+    "rústica"
+   ],
+   "classe": "adjetivo",
+   "def": "do campo, da lavoura",
+   "exemplo": "ertence ao aparelhamento da propriedade urbana ou rústica, bem como as dívidas e os créditos; a fim de que o s",
+   "capitulo": 1
+  },
+  {
+   "lema": "sufragâneo",
+   "formas": [
+    "sufragâneos",
+    "sufragâneo"
+   ],
+   "classe": "substantivo masculino",
+   "def": "bispo ligado a um arcebispo, de uma mesma província",
+   "exemplo": "têm superior, procurem chamar para isso algum dos sufragâneos, para que intervenha pessoalmente ou por outro, ",
+   "capitulo": 1
+  },
+  {
+   "lema": "isento",
+   "formas": [
+    "isentos",
+    "isenta"
+   ],
+   "classe": "adjetivo",
+   "def": "aqui, livre da autoridade do bispo local, ligado direto ao Papa",
+   "exemplo": "e acima; e os abades e os demais prelados menores isentos, um bispo vizinho que não reivindique para si nenhum",
+   "capitulo": 1
+  },
+  {
+   "lema": "colégio",
+   "formas": [
+    "colégio"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, o conjunto dos cônegos ou monges que formam a comunidade",
+   "exemplo": "os selos, tanto do prelado que assume como do seu colégio, e também do sufragâneo superior ou do bispo vizinho",
+   "capitulo": 1
+  },
+  {
+   "lema": "empossado",
+   "formas": [
+    "empossado"
+   ],
+   "classe": "substantivo masculino",
+   "def": "quem recebe a posse do cargo",
+   "exemplo": "reja com a devida cautela. E, além disso, tanto o empossado como o prelado chamado para isso tenham consigo um",
+   "capitulo": 1
+  },
+  {
+   "lema": "oneroso",
+   "formas": [
+    "onerosas"
+   ],
+   "classe": "adjetivo",
+   "def": "que pesa, custa caro",
+   "exemplo": " pagamento das dívidas que forem usurárias ou até onerosas, deduzidas desses rendimentos apenas as despesas ne",
+   "capitulo": 1
+  },
+  {
+   "lema": "gravame",
+   "formas": [
+    "gravame"
+   ],
+   "classe": "substantivo masculino",
+   "def": "ônus, encargo pesado",
+   "exemplo": "las próprias igrejas, dívidas das quais possa vir gravame. Se, porém, urgir uma necessidade evidente, ou acons",
+   "capitulo": 1
+  },
+  {
+   "lema": "penhor",
+   "formas": [
+    "penhor"
+   ],
+   "classe": "substantivo masculino",
+   "def": "bem entregue como garantia de uma dívida",
+   "exemplo": "em lugar seguro, não sejam de modo algum dados em penhor; nem também outros bens, a não ser, porventura, por d",
+   "capitulo": 1
+  },
+  {
+   "lema": "irrefragavelmente",
+   "formas": [
+    "irrefragavelmente"
+   ],
+   "classe": "advérbio",
+   "def": "de modo que não se pode contestar",
+   "exemplo": " venha dela, julgamos dever ordenar e estabelecer irrefragavelmente que todos os abades e priores, e também os",
+   "capitulo": 1
+  },
+  {
+   "lema": "prior",
+   "formas": [
+    "priores"
+   ],
+   "classe": "substantivo masculino",
+   "def": "superior de uma casa religiosa, abaixo do abade",
+   "exemplo": "tabelecer irrefragavelmente que todos os abades e priores, e também os decanos ou prepósitos das catedrais ou ",
+   "capitulo": 1
+  },
+  {
+   "lema": "prepósito",
+   "formas": [
+    "prepósitos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "superior de uma casa ou comunidade religiosa",
+   "exemplo": "todos os abades e priores, e também os decanos ou prepósitos das catedrais ou de outras igrejas, prestem, ao m",
+   "capitulo": 1
+  },
+  {
+   "lema": "mesa",
+   "formas": [
+    "mesa"
+   ],
+   "classe": "substantivo feminino",
+   "def": "aqui, o conjunto dos bens e rendas do bispo",
+   "exemplo": "administração dos bens pertencentes à sua própria mesa, igualmente a cada ano, aos seus capítulos, e além diss",
+   "capitulo": 1
+  },
+  {
+   "lema": "cômputo",
+   "formas": [
+    "cômputo"
+   ],
+   "classe": "substantivo masculino",
+   "def": "conta, cálculo",
+   "exemplo": "a memória, no tesouro da igreja, a fim de que, no cômputo dos anos seguintes, se faça uma diligente comparação",
+   "capitulo": 1
+  },
+  {
+   "lema": "depreender",
+   "formas": [
+    "depreenda"
+   ],
+   "classe": "verbo",
+   "def": "concluir, tirar como conclusão",
+   "exemplo": "o tempo passado e do presente, da qual o superior depreenda a diligência ou a negligência de quem administra; ",
+   "capitulo": 1
+  },
+  {
+   "lema": "destra",
+   "formas": [
+    "destra"
+   ],
+   "classe": "substantivo feminino",
+   "def": "mão direita",
+   "exemplo": "sos, e com lamentável derramamento de sangue, e a destra de tão grande auxílio não tenha podido, impedindo-o o",
+   "capitulo": 1
+  },
+  {
+   "lema": "jugo",
+   "formas": [
+    "jugo"
+   ],
+   "classe": "substantivo masculino",
+   "def": "peça que prende bois ao arado; aqui, domínio opressor",
+   "exemplo": " os pecados, arrancar por inteiro esse império do jugo dos inimigos, razão por que nos perturba, não sem motiv",
+   "capitulo": 1
+  },
+  {
+   "lema": "debilidade",
+   "formas": [
+    "debilidade"
+   ],
+   "classe": "substantivo feminino",
+   "def": "fraqueza",
+   "exemplo": " vergonhosa e suportaria o dano de uma lamentável debilidade, e poderia com justiça imputar-se à nossa desídia",
+   "capitulo": 1
+  },
+  {
+   "lema": "desídia",
+   "formas": [
+    "desídia"
+   ],
+   "classe": "substantivo feminino",
+   "def": "preguiça, descuido",
+   "exemplo": "ilidade, e poderia com justiça imputar-se à nossa desídia e à da própria Igreja que ele fosse privado do auxíl",
+   "capitulo": 1
+  },
+  {
+   "lema": "asserção",
+   "formas": [
+    "asserção"
+   ],
+   "classe": "substantivo feminino",
+   "def": "afirmação, doutrina que se sustenta",
+   "exemplo": " da Igreja, sua mãe; e, depois da cegueira de uma asserção errônea, recobre a vista pela profissão da fé catól",
+   "capitulo": 1
+  },
+  {
+   "lema": "prebenda",
+   "formas": [
+    "prebendas"
+   ],
+   "classe": "substantivo feminino",
+   "def": "renda ligada a um cargo na Igreja",
+   "exemplo": "s, tanto das dignidades e dos personados como das prebendas e dos outros benefícios eclesiásticos, das pessoas",
+   "capitulo": 1
+  },
+  {
+   "lema": "marco",
+   "formas": [
+    "marcos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "antiga unidade de peso de ouro e prata, também usada como moeda",
+   "exemplo": "ebem de rendas eclesiásticas mais do valor de cem marcos de prata, destine-se integralmente por três anos, a c",
+   "capitulo": 1
+  },
+  {
+   "lema": "indulto",
+   "formas": [
+    "indultos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "concessão especial da Sé Apostólica que dispensa de uma lei ou pena",
+   "exemplo": " costumes ou estatutos das igrejas, nem quaisquer indultos concedidos pela Sé Apostólica às mesmas igrejas ou ",
+   "capitulo": 1
+  },
+  {
+   "lema": "imunidade",
+   "formas": [
+    "imunidade"
+   ],
+   "classe": "substantivo feminino",
+   "def": "isenção de obrigações e encargos",
+   "exemplo": "queremos que gozem do mesmo privilégio e da mesma imunidade que se concedem aos que socorrem a referida terra.",
+   "capitulo": 1
+  },
+  {
+   "lema": "aspersão",
+   "formas": [
+    "aspersão"
+   ],
+   "classe": "substantivo feminino",
+   "def": "ato de borrifar, derramar sobre",
+   "exemplo": "dimir a terra que o Filho de Deus consagrou com a aspersão do seu sangue, sabe-se que a universalidade dos fil",
+   "capitulo": 1
+  },
+  {
+   "lema": "conjurar",
+   "formas": [
+    "conjuramos",
+    "conjurando"
+   ],
+   "classe": "verbo",
+   "def": "pedir com insistência, em nome de algo sagrado",
+   "exemplo": ". Pedimos, pois, a toda a vossa comunidade, e vos conjuramos no Senhor Jesus Cristo, mandando que cada um de v",
+   "capitulo": 1
+  },
+  {
+   "lema": "Romania",
+   "formas": [
+    "romania"
+   ],
+   "classe": "nome próprio",
+   "def": "nome dado ao Império Latino de Constantinopla, fundado pelos cruzados",
+   "exemplo": " coisa em socorro da Terra Santa ou do Império da Romania, para a remissão dos seus pecados; cuidando com maio",
+   "capitulo": 1
+  },
+  {
+   "lema": "tártaro",
+   "formas": [
+    "tártaros"
+   ],
+   "classe": "substantivo masculino",
+   "def": "nome medieval dos mongóis",
+   "exemplo": "emo o prêmio da glória celeste.     XVI. Sobre os tártaros.  Desejando acima de tudo que o culto da religião c",
+   "capitulo": 1
+  },
+  {
+   "lema": "dardo",
+   "formas": [
+    "dardo"
+   ],
+   "classe": "substantivo masculino",
+   "def": "pequena lança de arremesso",
+   "exemplo": "ais largamente pelo orbe, somos trespassados pelo dardo de uma dor inestimável quando alguns se opõem assim ao",
+   "capitulo": 1
+  },
+  {
+   "lema": "encarniçar",
+   "formas": [
+    "encarniçou"
+   ],
+   "classe": "verbo",
+   "def": "atirar-se com fúria e crueldade",
+   "exemplo": " em outras regiões dos cristãos, e de tal modo se encarniçou contra elas, devastando-as, que, não poupando a s",
+   "capitulo": 1
+  },
+  {
+   "lema": "solércia",
+   "formas": [
+    "solércia"
+   ],
+   "classe": "substantivo feminino",
+   "def": "esperteza, habilidade para descobrir",
+   "exemplo": "ndando com instância que, investigando com toda a solércia o caminho e as entradas por onde essa gente poderia",
+   "capitulo": 1
+  },
+  {
+   "lema": "núncio",
+   "formas": [
+    "núncios"
+   ],
+   "classe": "substantivo masculino",
+   "def": "enviado do Papa",
+   "exemplo": "so intimado a todos os fiéis por pregadores e por núncios nossos especiais, todos os que se tiverem disposto a",
+   "capitulo": 1
+  },
+  {
+   "lema": "rancor",
+   "formas": [
+    "rancor"
+   ],
+   "classe": "substantivo masculino",
+   "def": "ressentimento, ódio guardado",
+   "exemplo": "ões e rivalidades, e banidos de si inteiramente o rancor e a inveja, para que, assim munidos de armas espiritu",
+   "capitulo": 1
+  },
+  {
+   "lema": "comezaina",
+   "formas": [
+    "comezainas"
+   ],
+   "classe": "substantivo feminino",
+   "def": "comida farta, banquete",
+   "exemplo": "upérfluas, mas sobretudo daquelas que se fazem em comezainas e banquetes, as convertam em socorro das pessoas ",
+   "capitulo": 1
+  },
+  {
+   "lema": "tergiversação",
+   "formas": [
+    "tergiversação"
+   ],
+   "classe": "substantivo feminino",
+   "def": "rodeio, evasiva para fugir de uma obrigação",
+   "exemplo": ", e, se for necessário, os obrigue, cessando toda tergiversação, por sentenças de excomunhão contra as pessoas",
+   "capitulo": 1
+  },
+  {
+   "lema": "interdito",
+   "formas": [
+    "interdito"
+   ],
+   "classe": "substantivo masculino",
+   "def": "pena que proíbe os atos de culto numa pessoa ou lugar",
+   "exemplo": "or sentenças de excomunhão contra as pessoas e de interdito sobre as terras deles. Além disso, para que nada d",
+   "capitulo": 1
+  },
+  {
+   "lema": "cura de almas",
+   "formas": [
+    "cura"
+   ],
+   "classe": "substantivo feminino",
+   "def": "aqui, o cuidado espiritual dos fiéis, próprio de párocos e bispos",
+   "exemplo": "rcas, arcebispos, bispos, abades e outros que têm cura de almas proponham com zelo aos que lhes foram confiado",
+   "capitulo": 1
+  },
+  {
+   "lema": "magnata",
+   "formas": [
+    "magnatas"
+   ],
+   "classe": "substantivo masculino",
+   "def": "pessoa muito rica e poderosa",
+   "exemplo": "ríncipes, marqueses, condes e barões, e os outros magnatas, e também as comunas das cidades, aldeias e vilas, ",
+   "capitulo": 1
+  },
+  {
+   "lema": "comuna",
+   "formas": [
+    "comunas"
+   ],
+   "classe": "substantivo feminino",
+   "def": "cidade medieval que se governava por si, com seus magistrados",
+   "exemplo": "ondes e barões, e os outros magnatas, e também as comunas das cidades, aldeias e vilas, a que os que não forem",
+   "capitulo": 1
+  },
+  {
+   "lema": "unigênito",
+   "formas": [
+    "unigênito"
+   ],
+   "classe": "adjetivo",
+   "def": "filho único; título de Cristo",
+   "exemplo": " que segurança poderão comparecer diante do Filho unigênito de Deus, Jesus Cristo, a quem o Pai deu todas as c",
+   "capitulo": 1
+  },
+  {
+   "lema": "coleta",
+   "formas": [
+    "coletas"
+   ],
+   "classe": "substantivo feminino",
+   "def": "contribuição em dinheiro imposta",
+   "exemplo": "errogativa especial, sejam os cruzados isentos de coletas, talhas e outros gravames; as suas pessoas e os seus",
+   "capitulo": 1
+  },
+  {
+   "lema": "talha",
+   "formas": [
+    "talhas"
+   ],
+   "classe": "substantivo feminino",
+   "def": "imposto cobrado do povo por um senhor",
+   "exemplo": "a especial, sejam os cruzados isentos de coletas, talhas e outros gravames; as suas pessoas e os seus bens, de",
+   "capitulo": 1
+  },
+  {
+   "lema": "compelir",
+   "formas": [
+    "compelidos"
+   ],
+   "classe": "verbo",
+   "def": "obrigar, forçar",
+   "exemplo": "pagar usuras, mandamos que os seus credores sejam compelidos, com o mesmo rigor, a perdoar-lhes o juramento pr",
+   "capitulo": 1
+  },
+  {
+   "lema": "remitir",
+   "formas": [
+    "remitir",
+    "remitirem"
+   ],
+   "classe": "verbo",
+   "def": "perdoar, dar por quitado",
+   "exemplo": "e os judeus sejam compelidos pelo poder secular a remitir as usuras; e enquanto não as remitirem, seja-lhes ne",
+   "capitulo": 1
+  },
+  {
+   "lema": "dilação",
+   "formas": [
+    "dilação"
+   ],
+   "classe": "substantivo feminino",
+   "def": "adiamento de prazo",
+   "exemplo": "eus, provejam os príncipes seculares com uma útil dilação, de modo que, depois de iniciada a viagem, até que s",
+   "capitulo": 1
+  },
+  {
+   "lema": "computar",
+   "formas": [
+    "computar"
+   ],
+   "classe": "verbo",
+   "def": "contar, somar",
+   "exemplo": "rejuízos das usuras; sendo os judeus compelidos a computar no capital, deduzidas as despesas necessárias, os r",
+   "capitulo": 1
+  },
+  {
+   "lema": "corsário",
+   "formas": [
+    "corsários"
+   ],
+   "classe": "substantivo masculino",
+   "def": "pirata autorizado por um governo a atacar navios inimigos",
+   "exemplo": " serão gravemente punidos.  Além disso, porque os corsários e piratas estorvam em demasia o socorro da Terra S",
+   "capitulo": 1
+  },
+  {
+   "lema": "estorvar",
+   "formas": [
+    "estorvam"
+   ],
+   "classe": "verbo",
+   "def": "atrapalhar, impedir",
+   "exemplo": "nidos.  Além disso, porque os corsários e piratas estorvam em demasia o socorro da Terra Santa, capturando e d",
+   "capitulo": 1
+  },
+  {
+   "lema": "fautor",
+   "formas": [
+    "fautores"
+   ],
+   "classe": "substantivo masculino",
+   "def": "quem favorece ou apoia, em geral algo mau",
+   "exemplo": "nós os atamos, e aos seus principais auxiliares e fautores, com o vínculo da excomunhão; proibindo, sob ameaça",
+   "capitulo": 1
+  },
+  {
+   "lema": "anátema",
+   "formas": [
+    "anátema"
+   ],
+   "classe": "substantivo masculino",
+   "def": "condenação da Igreja que exclui da comunhão dos fiéis",
+   "exemplo": "o vínculo da excomunhão; proibindo, sob ameaça de anátema, que alguém comunique cientemente com eles em qualqu",
+   "capitulo": 1
+  },
+  {
+   "lema": "anatematizar",
+   "formas": [
+    "anatematizamos"
+   ],
+   "classe": "verbo",
+   "def": "condenar solenemente, declarar separado da Igreja",
+   "exemplo": "everidade eclesiástica. Excomungamos além disso e anatematizamos aqueles falsos e ímpios cristãos que levam co",
+   "capitulo": 1
+  },
+  {
+   "lema": "galera",
+   "formas": [
+    "galeras"
+   ],
+   "classe": "substantivo feminino",
+   "def": "navio de guerra a remos e a vela",
+   "exemplo": "isto e o povo cristão armas, ferro e madeira para galeras; e também os que lhes vendem galeras ou naves; e os ",
+   "capitulo": 1
+  },
+  {
+   "lema": "sarraceno",
+   "formas": [
+    "sarracenos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "nome medieval dos muçulmanos",
+   "exemplo": "aleras ou naves; e os que nas naves piráticas dos sarracenos exercem o governo do leme, ou lhes prestam algum ",
+   "capitulo": 1
+  },
+  {
+   "lema": "leme",
+   "formas": [
+    "leme"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, o comando do navio",
+   "exemplo": "ves piráticas dos sarracenos exercem o governo do leme, ou lhes prestam algum auxílio ou conselho nas máquinas",
+   "capitulo": 1
+  },
+  {
+   "lema": "torneio",
+   "formas": [
+    "torneios"
+   ],
+   "classe": "substantivo masculino",
+   "def": "combate de cavaleiros em campo, como exibição ou competição",
+   "exemplo": "umava provir daí em não pequena medida. Embora os torneios estejam em diversos concílios geralmente proibidos ",
+   "capitulo": 1
+  },
+  {
+   "lema": "sínodo",
+   "formas": [
+    "sínodo"
+   ],
+   "classe": "substantivo masculino",
+   "def": "reunião de bispos para decidir assuntos da Igreja; concílio",
+   "exemplo": " estabelecemos, por conselho do santo e universal sínodo, que durante quatro anos se observe a paz em todo o o",
+   "capitulo": 1
+  },
+  {
+   "lema": "trégua",
+   "formas": [
+    "trégua"
+   ],
+   "classe": "substantivo feminino",
+   "def": "suspensão combinada das guerras e violências por certo tempo",
+   "exemplo": " prelados das igrejas à plena paz, ou a uma firme trégua a observar inviolavelmente; e os que porventura desde",
+   "capitulo": 1
+  },
+  {
+   "lema": "contrito",
+   "formas": [
+    "contritos"
+   ],
+   "classe": "adjetivo",
+   "def": "arrependido dos pecados, de coração",
+   "exemplo": "o pleno perdão dos seus pecados, de que estiverem contritos de coração e confessos de boca, e lhes prometemos,",
+   "capitulo": 1
+  },
+  {
+   "lema": "sufrágio",
+   "formas": [
+    "sufrágio"
+   ],
+   "classe": "substantivo masculino",
+   "def": "oração ou boa obra oferecida por alguém, em favor de outro",
+   "exemplo": " nesta obra, o santo e universal sínodo concede o sufrágio das suas orações e dos seus benefícios, para que lh",
+   "capitulo": 1
+  }
+ ]
+}

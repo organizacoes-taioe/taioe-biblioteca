@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-liberio-357",
+ "rotulo": "Libério, cartas do exílio (357)",
+ "url": "/biblioteca/igreja-catolica/liberio-357/",
+ "escolhas": [
+  {
+   "id": "temor",
+   "titulo": "Em «Pro deifico timore sancta fides vestra Deo cognita est» (§ 2), «Pro deifico timore» diz por que a fé deles é conhecida de Deus, ou é invocação de Libério?",
+   "ref": "§ 2: «Pro deifico timore sancta fides vestra Deo cognita est et hominibus bonae voluntatis»",
+   "contexto": "A frase de abertura é seca e o latim não diz de que depende «pro deifico timore». Lido com «cognita est», o temor a Deus é o que torna a fé deles conhecida (e o que a anima); lido como fórmula de abertura («Por temor de Deus…»), é o que move Libério a escrever. O _Magistério temático_ tem «Por temor de Deus». Hoje no texto: «Em virtude do temor a Deus, a vossa santa fé é conhecida de Deus e dos homens de boa vontade».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«Em virtude do temor a Deus, a vossa santa fé é conhecida…», como está",
+     "nota": "Liga o temor a Deus à fé conhecida dos orientais; é a leitura mais literal da ordem das palavras.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«Por temor de Deus, [digo que] a vossa santa fé é conhecida…», como no _Magistério temático_",
+     "nota": "Faz do temor a Deus o motivo de Libério e uniformiza com o outro projeto, mas pede um verbo que o latim não tem."
+    }
+   ]
+  },
+  {
+   "id": "epicteto",
+   "titulo": "Em «Quia scio» II, quem deve saber da paz de Libério com Epicteto e Auxêncio: eles mesmos (por meio dos destinatários) ou os destinatários?",
+   "ref": "§ 5: «Scire autem per vos volo etiam fratres et coepiscopos nostros Epictetum et Auxentium, pacem me et communionem ecclesiasticam cum ipsis habere»",
+   "contexto": "«Fratres… Epictetum et Auxentium» pode ser sujeito de «scire» (eles é que devem saber, por meio de Ursácio, Valente e Germínio, que estão na corte, onde os dois bispos também andam) ou, lido como objeto, a pessoa com quem Libério tem paz (os destinatários devem saber que ele tem paz com os dois). O _Magistério temático_ lê assim: «quero que saibais, por vós, que tenho paz com E. e A.». Hoje no texto: «Quero também que, por meio de vós, saibam os nossos irmãos e coepíscopos Epicteto e Auxêncio que tenho paz e comunhão eclesiástica com eles».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Epicteto e Auxêncio são os que devem saber, por meio dos destinatários, como está",
+     "nota": "Segue o acusativo com infinitivo («scire… fratres… habere») e o que se segue («quos credo gratanter hæc suscepturos»: eles é que receberão a notícia).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Os destinatários é que devem saber da paz com Epicteto e Auxêncio, como no _Magistério temático_",
+     "nota": "Evita a estranheza de «cum ipsis» depois de «fratres», mas deixa «quos credo… suscepturos» sem sentido natural."
+    }
+   ]
+  }
+ ]
+}

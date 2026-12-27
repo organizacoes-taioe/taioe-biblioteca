@@ -1177,6 +1177,15 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-omnem-q
 | Carta aos de Antioquia | São Júlio I | 341 | grego | 5453 | publicada |
 | Cartas sobre o batismo dos hereges | Santo Estêvão I | 256 | latim | 104 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L60)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-cornelio-fabio-251`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L60/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta a Fábio de Antioquia | São Cornélio | 251 | grego | 1043 | publicada |
+| Cartas do exílio | Libério | 357 | latim | 1079 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

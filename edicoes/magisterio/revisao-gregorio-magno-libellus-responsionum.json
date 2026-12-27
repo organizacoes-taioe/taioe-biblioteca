@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-gregorio-magno-libellus-responsionum",
+ "rotulo": "Libellus responsionum (São Gregório Magno, 601)",
+ "url": "/biblioteca/igreja-catolica/gregorio-magno-libellus-responsionum/",
+ "escolhas": [
+  {
+   "id": "ortandi",
+   "titulo": "*Cum uero non amor ortandi subolis*: o que se traduz?",
+   "ref": "Resposta VIII, na passagem sobre o uso do matrimônio",
+   "contexto": "Plummer imprime *ortandi* (talvez *hortandi*), que não dá sentido; o Registro, na edição de Hartmann, tem *creandae* (e *procreandae* em dois códices) *subolis*, «de gerar a prole». Hoje no texto: «o amor de gerar a prole», com *ortandi* mantido no original e a emenda de sentido registrada nas notas.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«o amor de gerar a prole», como está",
+     "nota": "Lê *ortandi* como *creandi/creandae*, como o resto do parágrafo (*creandorum liberorum gratia*).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«o amor de exortar a prole» (leitura literal de *hortandi*)",
+     "nota": "Segue a letra de Plummer, mas não dá sentido ao período (o amor de «exortar» a descendência)."
+    }
+   ]
+  }
+ ]
+}

@@ -1416,6 +1416,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-x-s
 | Sapienti Consilio | São Pio X | 1908 | latim | 9691 | publicada |
 | Deus Scientiarum Dominus | Pio XI | 1931 | latim | 11954 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L86)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-ix-quisque-vestrum`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L86/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Quisque Vestrum | Pio IX | 1847 | latim | 1271 | publicada |
+| Ubi Primum (1847) | Pio IX | 1847 | latim | 2005 | publicada |
+| Multiplices Inter (1851) | Pio IX | 1851 | latim | 1223 | publicada |
+| Ad Apostolicae | Pio IX | 1851 | latim | 2006 | publicada |
+| Carta a Vítor Emanuel II | Pio IX | 1852 | italiano | 1951 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

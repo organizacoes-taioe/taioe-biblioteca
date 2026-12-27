@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-cornelio-fabio-251",
+ "rotulo": "São Cornélio, Carta a Fábio de Antioquia (251)",
+ "url": "/biblioteca/igreja-catolica/cornelio-fabio-251/",
+ "escolhas": [
+  {
+   "id": "alistados",
+   "titulo": "No § 9, os homens que trancaram os bispos eram «perturbados» (τεταραγμένων) ou «alistados» (τεταγμένων)?",
+   "ref": "§ 9: «συγκλεισθέντας ὑπό τινων ὁμοίων αὐτῷ τεταραγμένων ἀνθρώπων»",
+   "contexto": "Os bispos de Novaciano foram trancados por «alguns homens semelhantes a ele». A maioria dos manuscritos e a edição de Schwartz leem «τεταραγμένων» (perturbados, turbulentos); o códice A e a edição de Schwegler leem «τεταγμένων» (alistados, postos em ordem, isto é, seus partidários arregimentados). Muda a palavra, não a doutrina. Hoje no texto: «alguns homens perturbados, semelhantes a ele».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«perturbados», com Schwartz e a maioria dos manuscritos",
+     "nota": "Segue o texto crítico de base; combina com o tom da carta (homens bêbados e tontos, «tumultuados»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«alistados», com o códice A e Schwegler",
+     "nota": "Dá um sentido mais preciso (partidários seus arregimentados), mas sai do texto crítico e de quase todos os manuscritos."
+    }
+   ]
+  },
+  {
+   "id": "batismo",
+   "titulo": "No § 14, o verbo sem objeto: dizer «recebeu o batismo» ou só «recebeu»?",
+   "ref": "§ 14: «περιχυθεὶς ἔλαβεν, εἴ γε χρὴ λέγειν τὸν τοιοῦτον εἰληφέναι»",
+   "contexto": "Cornélio fala do batismo de Novaciano, dado no leito, doente, com água derramada em volta («περιχυθείς»), mas o grego não diz o objeto de «ἔλαβεν… εἰληφέναι» (o leitor antigo o supria). A tradução o expressa. Hoje no texto: «recebeu o batismo, derramada a água ao redor dele… se é que se deve dizer que um tal homem o recebeu».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«recebeu o batismo», com o objeto expresso, como está",
+     "nota": "Entendimento certo (o contexto o impõe: § 15, o resto do que se deve receber) e legível; acrescenta uma palavra que o grego não tem, dita nas notas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«recebeu», sem objeto, como o grego",
+     "nota": "Fiel à letra, mas em português o verbo fica no ar e o leitor pode não entender de que se trata."
+    }
+   ]
+  }
+ ]
+}

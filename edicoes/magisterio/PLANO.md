@@ -1508,6 +1508,15 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-ix
 | Licet Perfidia Judaeorum | Inocêncio III | 1199 | latim | 468 | publicada |
 | Carta ao imperador Constantino IX Monômaco | São Leão IX | 1054 | latim | 2010 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L99)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-magno-remeantibus`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L99/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Remeantibus ad Nos Fratribus | São Leão Magno | 453 | latim | 2107 | publicada |
+| Valde Mirati Sumus | São Gelásio I | 495 | latim | 7221 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

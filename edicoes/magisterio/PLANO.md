@@ -1428,6 +1428,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-ix-
 | Ad Apostolicae | Pio IX | 1851 | latim | 2006 | publicada |
 | Carta a Vítor Emanuel II | Pio IX | 1852 | italiano | 1951 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L64)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-latrao-ii-1139`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L64/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Latrão II | Concílio de Latrão II | 1139 | latim | 2607 | publicada |
+| Decretais sobre a usura | vários papas | 1163–1234 | latim | 2423 | publicada |
+| Sacramentum Poenitentiae | Bento XIV | 1741–1745 | latim | 4202 | publicada |
+| Esquema «Supremi pastoris» | Concílio Vaticano I | 1870 | latim | 8116 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -1,0 +1,31 @@
+{
+ "id": "magisterio-usura-decretais-1139-1236",
+ "rotulo": "Decretais sobre a usura (Liber Extra, V, 19)",
+ "url": "/biblioteca/igreja-catolica/usura-decretais-1139-1236/",
+ "escolhas": [
+  {
+   "id": "naviganti",
+   "titulo": "Cap. 19 (*Naviganti*): «deve ser considerado usurário» (impresso) ou «não deve», como acrescenta o Magistério temático?",
+   "ref": "Cap. 19: «Quem empresta certa quantia de dinheiro a quem navega ou vai às feiras, para receber algo além do capital em troca de assumir em si o perigo, deve ser considerado usurário.»",
+   "contexto": "Friedberg imprime *usurarius est censendus* (o aparato não dá variante). O *Magistério temático* traduziu «[não] deve ser considerado usurário», pondo o «não» entre colchetes, porque a frase seguinte («Também aquele que dá dez soldos… não deve por isso ser reputado usurário») parece continuar uma isenção. Essa é, de fato, uma crux conhecida: a leitura do impresso condena o empréstimo marítimo com prêmio de risco, e a seguinte isenta os contratos em que o preço é duvidoso. Pela regra do lote vale o impresso, e o «não» fica numa nota. Hoje no texto: «deve ser considerado usurário».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«deve ser considerado usurário», como está",
+     "nota": "Segue o impresso; o «não» fica nas notas, como leitura discutida.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«[não] deve ser considerado usurário», como o Magistério temático",
+     "nota": "Acrescenta o que o impresso não traz, mas concorda com a frase seguinte."
+    },
+    {
+     "id": "c",
+     "texto": "Como está, com nota na própria página sobre as duas leituras",
+     "nota": "Mantém o impresso e mostra a divergência, mas depende do lote de notas gerais."
+    }
+   ]
+  }
+ ]
+}

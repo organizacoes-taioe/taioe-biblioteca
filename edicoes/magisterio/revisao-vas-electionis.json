@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-vas-electionis",
+ "rotulo": "Pelágio I, Vas electionis (c. 557)",
+ "url": "/biblioteca/igreja-catolica/vas-electionis/",
+ "escolhas": [
+  {
+   "id": "tentandum",
+   "titulo": "Exórdio: *nihil… esse tentandum* («nada se deve tentar») ou a variante *tentatum* («nada foi tentado»)?",
+   "ref": "«Et possemus quidem totius causae rationem… explicare; nihilque contra fidem Patrum contraque quatuor synodorum firmitatem ullatenus esse tentandum, lucidissimis approbationibus demonstrare»",
+   "contexto": "Migne imprime *possemus… tentandum* e dá entre colchetes *possumus… tentatum*, que seria: «podemos… demonstrar que nada foi tentado contra a fé dos Padres». O sentido da variante é mais natural na defesa do Papa; o texto impresso diz «poderíamos… demonstrar que nada se deve tentar», com a mesma conclusão. Hoje no texto: «nada se deve de modo algum tentar», a lição impressa.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«nada se deve de modo algum tentar», como está",
+     "nota": "É a lição impressa; o sentido é bom: nada se deve atentar contra os quatro concílios.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«nada foi tentado» (variante *tentatum*)",
+     "nota": "Responde diretamente à acusação, mas é conjectura dos editores, sem testemunho."
+    }
+   ]
+  },
+  {
+   "id": "absoluti",
+   "titulo": "Os absolvidos pelos quatro concílios: «absolvidos» ou «declarados inocentes/reabilitados»?",
+   "ref": "quicumque ab iisdem quatuor conciliis absoluti sunt, me esse orthodoxos habiturum",
+   "contexto": "Pelágio promete ter por ortodoxos «todos os que *absoluti sunt* pelos quatro concílios»; adiante nomeia Teodoreto e Ibas, o centro dos Três Capítulos. O verbo pode ser o jurídico, «absolvidos» (julgados e inocentados em Calcedônia), ou o de «reabilitados» (readmitidos à comunhão depois de condenados antes). Hoje no texto: «absolvidos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«absolvidos», como está",
+     "nota": "Literal e jurídico, como o latim; vale para quem Calcedônia julgou e livrou de condenação.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«reabilitados»",
+     "nota": "Dá o resultado prático (voltaram à comunhão), mas escolhe um sentido que o verbo não diz sozinho."
+    }
+   ]
+  }
+ ]
+}

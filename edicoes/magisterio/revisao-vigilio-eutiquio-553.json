@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-vigilio-eutiquio-553",
+ "rotulo": "Carta a Eutíquio (Vigílio, 553)",
+ "url": "/biblioteca/igreja-catolica/vigilio-eutiquio-553/",
+ "escolhas": [
+  {
+   "id": "habeamus",
+   "titulo": "«Collationem cum unitis fratribus habeamus»: Vigílio confere com os irmãos ou eles entre si («habeatis»)?",
+   "ref": "collationem cum unitis fratribus habeamus [for. habeatis]",
+   "contexto": "Vigílio consente numa reunião sobre os Três Capítulos «em que tenhamos conferência com os irmãos unidos». Mansi anota «for. habeatis» (para que *vós* a tenhais) e, ao mesmo tempo, «verum nihil mutandum arbitror»; o grego tem a primeira pessoa do plural. Hoje no texto: «tenhamos» (o papa participa).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«tenhamos conferência com os irmãos unidos», como está",
+     "nota": "Segue o impresso, o códice de Joly e o grego; o papa preside e toma parte.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«tenhais conferência com os irmãos unidos» (conjectura *habeatis*)",
+     "nota": "Faria de Vigílio mero espectador; só a margem de Mansi a sugere, e o próprio editor a recusa."
+    }
+   ]
+  },
+  {
+   "id": "unitis",
+   "titulo": "«Cum unitis fratribus»: «irmãos unidos» (em comunhão) ou «irmãos que se uniram»?",
+   "ref": "collationem cum unitis fratribus habeamus",
+   "contexto": "Vigílio consente numa conferência «com os *unitis fratribus*». O particípio pode dizer os irmãos que estão unidos em comunhão (Eutíquio e os bispos que o seguem, agora em paz com Roma e entre si, como o diz a abertura: «reformou a paz») ou os que acabam de se reunir. Hoje no texto: «os irmãos unidos».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«os irmãos unidos», como está",
+     "nota": "Literal; deixa ao leitor o sentido de «unidos em comunhão», o da carta toda.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os irmãos que se uniram (a nós)»",
+     "nota": "Faz do particípio um fato recente, mas o latim não traz «a nós» nem o agente da união."
+    }
+   ]
+  }
+ ]
+}

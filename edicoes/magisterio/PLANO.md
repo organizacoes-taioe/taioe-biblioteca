@@ -1880,6 +1880,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-autun-6
 | Concílio de Toledo XIV | Concílio de Toledo | 684 | latim | 2032 | publicada |
 | Concílio Quinissexto (Trulo) | Concílio in Trullo | 692 | grego | 12705 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L127)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-roma-1075`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L127/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio romano de 1075 | Gregório VII | 1075 | latim | 256 | publicada |
+| Excomunhão de Henrique IV (1076) | Gregório VII | 1076 | latim | 846 | publicada |
+| Concílio romano de 1080 | Gregório VII | 1080 | latim | 2525 | publicada |
+| Concílio de Piacenza (1095) | Urbano II | 1095 | latim | 1864 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

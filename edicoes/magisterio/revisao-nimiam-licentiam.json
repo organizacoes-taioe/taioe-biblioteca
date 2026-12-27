@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-nimiam-licentiam",
+ "rotulo": "Nimiam Licentiam (Bento XIV, 1743)",
+ "url": "/biblioteca/igreja-catolica/nimiam-licentiam/",
+ "escolhas": [
+  {
+   "id": "vere-nec-ne",
+   "titulo": "§ 16, *qua vere, nec ne*: o Papa põe em dúvida o que se diz do Núncio, ou a «indulgência» é que seria verdadeira ou não?",
+   "ref": "§ 16: «a excessiva indulgência … com a qual, seja isso verdade ou não, o Núncio ordinário … concede as mesmas delegações e dispensas»",
+   "contexto": "O Papa diz que se afirma (*asseritur*) que o exemplo do Núncio levou os bispos a dar delegações e dispensas à toa, e intercala *qua vere, nec ne, … Nuntius … easdem commissiones dispensationesque impertitur*. A locução *vere, nec ne* («verdadeiramente ou não») pode afetar o que o Núncio faz (se ele de fato concede com tanta largueza, o que o Papa não afirma) ou o rumor sobre o exemplo dado. Em ambos os casos o Papa proíbe ao Núncio essa largueza e pede aos bispos que se abstenham. Hoje no texto: a dúvida cobre o fato de o Núncio conceder (a «indulgência» do Núncio, seja verdade ou não).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«seja isso verdade ou não», como está",
+     "nota": "Mantém a ressalva do Papa sobre a veracidade do que se conta, sem decidir se o Núncio de fato a tinha. Não força o texto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«com a qual, em verdade, o Núncio concede»",
+     "nota": "Lê o *vere* como afirmação e ignora o *nec ne*; dá ao Papa uma acusação que o latim deixa em suspenso."
+    },
+    {
+     "id": "c",
+     "texto": "«a qual, verdadeiramente ou não, o Núncio emprega»",
+     "nota": "Mais literal, mas o português soa como se a «indulgência» fosse a verdadeira ou falsa, o que não faz sentido."
+    }
+   ]
+  },
+  {
+   "id": "bonorum",
+   "titulo": "*Gravi bonorum offensione* (intr. e § 6): «ofensa dos bons» ou «ofensa dos bens»?",
+   "ref": "Proêmio: «não sem grave ofensa dos bons»; § 6: «não sem gravíssima ofensa dos bons e escândalo»",
+   "contexto": "*Bonorum* pode ser genitivo de *boni* (os bons, as pessoas de bem, ofendidas pelo escândalo das dissoluções) ou de *bona* (os bens, os valores). O § 6 junta «et scandalo» («não sem gravíssima ofensa dos bons, e escândalo»), o que favorece as pessoas; o § 14 fala de «summa cum nonnullorum offensione scandaloque». Hoje no texto: «dos bons».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«ofensa dos bons», como está",
+     "nota": "Leitura de pessoas: os fiéis de bem se escandalizam; combina com «escândalo» e com «offensione» do § 14 (de «alguns»).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«ofensa dos bens» (do que é bom, valioso)",
+     "nota": "Leitura de coisas (o bem do matrimônio, da Igreja), possível pela forma do latim, mas menos natural com *offensio*, que pede pessoas ofendidas."
+    }
+   ]
+  }
+ ]
+}

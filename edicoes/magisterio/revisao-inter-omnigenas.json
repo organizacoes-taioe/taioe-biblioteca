@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-inter-omnigenas",
+ "rotulo": "Inter Omnigenas (Bento XIV, 1744)",
+ "url": "/biblioteca/igreja-catolica/inter-omnigenas/",
+ "escolhas": [
+  {
+   "id": "conjunctae",
+   "titulo": "*Nullo Sacramentalis fidei jure conjunctae*: o que quer dizer, nas mulheres raptadas pelos turcos?",
+   "ref": "§ 13: «ligadas sem direito algum de fé sacramental, perseveram em ilícito concubinato com infiéis»",
+   "contexto": "O Papa fala das cristãs raptadas à força e casadas com turcos «violentamente, ou na infância», e diz que não estão unidas *nullo Sacramentalis fidei jure*. A expressão pode significar que não há entre elas e o marido nenhum direito nem vínculo próprio do matrimônio sacramental (leitura mais provável: por isso é «concubinato»), ou, mais estritamente, que falta o direito que nasce da fé sacramental, isto é, do batismo recebido. Hoje no texto: «ligadas sem direito algum de fé sacramental», fiel à letra e sem escolher.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«sem direito algum de fé sacramental», como está",
+     "nota": "Guarda a letra e deixa as duas leituras abertas; fica um pouco obscuro.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«sem nenhum vínculo de matrimônio sacramental»",
+     "nota": "Explica pela primeira leitura; é mais claro, mas decide o que o latim não diz."
+    }
+   ]
+  },
+  {
+   "id": "infectum",
+   "titulo": "*Infectum a schismaticis principium habent*: o que ficou «viciado» pelos cismáticos?",
+   "ref": "§ 17: «têm princípio viciado pelos cismáticos, a quem pertence atar aos homens fardos pesados e insuportáveis»",
+   "contexto": "Sobre os parentescos espirituais inventados na região (pelo cabelo, pela assistência ao matrimônio), o Papa diz que são desconhecidos da Igreja e *infectum a schismaticis principium habent*. *Infectum a schismaticis* admite duas leituras: o princípio foi contaminado pelos cismáticos (que o adulteraram), ou a sua origem contaminada vem dos cismáticos (foram eles que o introduziram). Hoje no texto: «têm princípio viciado pelos cismáticos», com a alusão a Mt 23,4 que se segue.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«têm princípio viciado pelos cismáticos», como está",
+     "nota": "Lê *infectum* como «contaminado, viciado»; combina com a censura aos cismáticos que se segue.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«têm origem nos cismáticos, que a contaminaram»",
+     "nota": "Põe em primeiro plano o autor da prática; sai mais livre do que o latim."
+    }
+   ]
+  }
+ ]
+}

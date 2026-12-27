@@ -1,0 +1,45 @@
+{
+ "id": "magisterio-cum-semper-oblatas",
+ "rotulo": "Cum semper oblatas (Bento XIV, 1744)",
+ "url": "/biblioteca/igreja-catolica/cum-semper-oblatas/",
+ "escolhas": [
+  {
+   "id": "judicia-exigi",
+   "titulo": "*Judicia exigi & conferri* (§ 1): «aferidos e confrontados» ou «conformados» à carta?",
+   "ref": "§ 1: «ad earum praescriptum, tam ipsorum Tribunalium resolutiones, quàm de Vestris decretis ... judicia, exigi & conferri mandamus»",
+   "contexto": "O papa manda guardar a carta nos registros dos tribunais e que, «segundo o seu prescrito», as decisões deles e os juízos sobre os decretos dos bispos sejam *exigi et conferri*. No latim jurídico, *exigere ad* é medir por uma norma e *conferre* é comparar: a carta serve de medida. Pode-se ler também, mais forte, que as decisões sejam levadas a conformar-se com ela. Hoje no texto: «sejam aferidos e confrontados com o que ela prescreve».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«aferidos e confrontados com o que ela prescreve», como está",
+     "nota": "Fiel aos dois verbos; a carta é a medida do juízo, sem dizer o que fazer quando divergirem.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«conformados ao que ela prescreve»",
+     "nota": "Dá o efeito prático (os juízos devem seguir a carta), mas deixa de traduzir os dois verbos."
+    }
+   ]
+  },
+  {
+   "id": "curarentur-distribuicoes",
+   "titulo": "*Vix foret, ut ab aliquo curarentur* (§ 19): ninguém quereria as distribuições, ou ninguém serviria no coro por elas?",
+   "ref": "§ 19: «exiguitatem hujusmodi distributionum, quae ... ad nihilum ferè redactae, vix foret, ut ab aliquo curarentur, cum magno detrimento servitii Ecclesiae praestandi»",
+   "contexto": "Os cônegos alegam que, sem a oferta diária da Missa conventual, as distribuições (a parte paga pela presença no coro) ficariam quase nulas. O sujeito de *curarentur* é as distribuições: «mal haveria quem delas se ocupasse», isto é, quem se desse ao trabalho de ganhá-las, com prejuízo do serviço do coro. Pode-se entender também «quem cuidasse de cobrá-las». Hoje no texto: «dificilmente haveria quem delas quisesse ocupar-se».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«dificilmente haveria quem delas quisesse ocupar-se», como está",
+     "nota": "Mantém a vaguidade do verbo; o contexto (prejuízo do serviço) mostra que se trata de servir por elas.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«dificilmente alguém se daria ao trabalho de ganhá-las servindo no coro»",
+     "nota": "Mais claro, mas acrescenta o complemento que o latim não traz."
+    }
+   ]
+  }
+ ]
+}

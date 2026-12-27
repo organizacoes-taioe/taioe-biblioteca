@@ -1,0 +1,55 @@
+{
+ "id": "magisterio-quemadmodum-preces",
+ "rotulo": "Quemadmodum preces (1743)",
+ "url": "/biblioteca/igreja-catolica/quemadmodum-preces/",
+ "escolhas": [
+  {
+   "id": "santuario",
+   "titulo": "«Sanctuarii jura»: «direitos do Santuário», «direitos da Igreja» ou «direitos do culto»?",
+   "ref": "§ 7: «Nolumus enim, ad Supremum Dei Tribunal vocati, de neglectis Sanctuarii juribus sontes judicari»",
+   "contexto": "*Sanctuarium* é o lugar sagrado e, por extensão, a Igreja e o seu culto; aqui são os direitos que o Papa deve defender diante do poder leigo (preces e Missa). O texto não usa *Ecclesia* nesta frase. Hoje no texto: «direitos do Santuário», com maiúscula, como o impresso.",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«direitos do Santuário», como está",
+     "nota": "Fiel à letra e à imagem do impresso; o leitor entende a Igreja e o culto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«direitos da Igreja»",
+     "nota": "Mais claro, mas perde a imagem do lugar sagrado, ligada às preces da Missa."
+    },
+    {
+     "id": "c",
+     "texto": "«direitos do culto»",
+     "nota": "Combina com o assunto (preces e Missa), mas restringe o que o latim deixa amplo."
+    }
+   ]
+  },
+  {
+   "id": "sacramenta",
+   "titulo": "Celestino: *Sacerdotalium Sacramenta* = «ritos das súplicas sacerdotais», «mistérios» ou «sacramentos»?",
+   "ref": "§ 2: «Obsecrationum quoque Sacerdotalium Sacramenta respiciamus . . . ut legem credendi lex statuat supplicandi»",
+   "contexto": "*Sacramenta* aqui não são os sete sacramentos, mas as fórmulas e os ritos das súplicas que os sacerdotes recitam em toda a Igreja (é o que Bento XIV quer provar: a fórmula da oração é da Igreja). Nas CONVENCOES, *sacramentum* em Leão Magno é «mistério», mas o contexto é outro. Hoje no texto: «ritos das súplicas sacerdotais».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«os ritos das súplicas sacerdotais», como está",
+     "nota": "Dá o sentido (as fórmulas rituais) sem sugerir os sete sacramentos; é a única escolha que explica por que a lei do crer ‘fixa’ o suplicar.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«os mistérios das súplicas sacerdotais»",
+     "nota": "Segue a tabela de Leão Magno, mas «mistérios» sugere doutrina oculta e não fórmula de oração."
+    },
+    {
+     "id": "c",
+     "texto": "«os sacramentos das súplicas sacerdotais»",
+     "nota": "É a letra do latim, e o leitor católico lê «sacramentos» como os sete; engana."
+    }
+   ]
+  }
+ ]
+}

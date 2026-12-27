@@ -1312,6 +1312,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-bento-x
 |---|---|---|---|---|---|
 | Postremo Mense | Bento XIV | 1747 | latim | 17623 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L72)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gregorio-xvi-sollicitudo-ecclesiarum`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L72/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Sollicitudo Ecclesiarum | Gregório XVI | 1831 | latim | 1289 | publicada |
+| Jamdudum Cernimus | Pio IX | 1861 | latim | 2836 | publicada |
+| Meminit Unusquisque | Pio IX | 1861 | latim | 1805 | publicada |
+| Si Semper Antea | Pio IX | 1850 | latim | 2887 | publicada |
+| Cum Catholica Ecclesia | Pio IX | 1860 | latim | 2705 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

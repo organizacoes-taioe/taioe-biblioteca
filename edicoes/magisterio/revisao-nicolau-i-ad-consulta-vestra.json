@@ -1,0 +1,50 @@
+{
+ "id": "magisterio-nicolau-i-ad-consulta-vestra",
+ "rotulo": "Nicolau I, Respostas aos búlgaros, Ad consulta vestra (866)",
+ "url": "/biblioteca/igreja-catolica/nicolau-i-ad-consulta-vestra/",
+ "escolhas": [
+  {
+   "id": "nullum-oportet",
+   "titulo": "Cap. XVI, o falso presbítero que batizou: «quod praeter sacerdotem in tam evidenti necessitate agere nullum oportet» deve ser lido com negação («nada que só o sacerdote possa fazer») ou à letra («o que ninguém, fora o sacerdote, deve fazer»)?",
+   "ref": "«non tamen in baptizando egit quod praeter sacerdotem in tam evidenti necessitate agere nullum oportet»",
+   "contexto": "Nicolau defende que os búlgaros não deviam ter punido o grego que se fingira presbítero e batizara muitos. Aqui ele diz que, ao batizar, o grego não fez o que, fora o sacerdote, ninguém deve fazer. Ao pé da letra, «nullum oportet» diz que o batismo seria coisa só do sacerdote, o que contradiz o argumento (em necessidade qualquer um batiza, e o Papa o repete nos caps. XIV e XV). O sentido pede «nullum non oportet» (ou «quod nullum non possit»). O impresso (PL 119, col. 987-988) traz «nullum oportet» sem variante nas margens. Hoje no texto: o latim de Migne, traduzido com o sentido da negação («nada que, em tão evidente necessidade, não possa fazer quem não é sacerdote»).",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Latim de Migne, traduzido com o sentido «quem não é sacerdote também pode fazer», como está",
+     "nota": "Combina com o resto do capítulo e com os caps. XIV-XV; o latim fica como no impresso e a nota registra o ponto.",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Emendar o latim para «nullum non oportet» e traduzir o mesmo",
+     "nota": "O português fica igual; o original ao lado deixaria de ser o de Migne neste ponto."
+    },
+    {
+     "id": "c",
+     "texto": "Traduzir à letra («o que ninguém, fora o sacerdote, deve fazer»)",
+     "nota": "Fiel ao impresso, mas faria o Papa dizer que o grego não batizou, ou que batizar é só do sacerdote, o contrário do que ele argumenta."
+    }
+   ]
+  },
+  {
+   "id": "juramento-suspeito",
+   "titulo": "Cap. XCV, os que se refugiam na igreja: «a suspecto juramento praestito» quer dizer que o suspeito presta juramento e é restituído à segurança, ou que fica livre de um juramento suspeito?",
+   "ref": "«et jam sibi a suspecto juramento praestito omni pristinae securitati restitui»",
+   "contexto": "Nicolau diz que quem foge para a igreja alcança a remissão dos delitos, como os ladrões no asilo de Rômulo alcançavam impunidade. A frase final é difícil e o impresso não traz variante: «a suspecto» pode ser o suspeito que jura (ablativo agente, com «praestito» concordando com «juramento») ou o juramento que se tornou suspeito, de que a pessoa fica livre. Hoje no texto: «já prestado juramento por aquele de quem suspeitam, ser restituídos a toda a sua antiga segurança».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "O suspeito presta juramento e é restituído à antiga segurança, como está",
+     "nota": "É o juramento de purgação que o direito da época pedia a quem era suspeito; combina com «restituir a antiga segurança».",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "Libertos do juramento suspeito que haviam prestado, restituídos à antiga segurança",
+     "nota": "Dá sentido ao «a» como separação («livre de»), mas supõe um juramento que o texto não explica e que o capítulo não menciona antes."
+    }
+   ]
+  }
+ ]
+}

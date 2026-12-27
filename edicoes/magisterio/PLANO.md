@@ -1255,6 +1255,14 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-v-c
 | Demissas Preces | Bento XIII | 1724 | latim | 876 | publicada |
 | Licet ab Initio | Paulo III | 1542 | latim | 1530 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L80)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-nicolau-i-ad-consulta-vestra`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L80/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Ad Consulta Vestra | São Nicolau I | 866 | latim | 19933 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

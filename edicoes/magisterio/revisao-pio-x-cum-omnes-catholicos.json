@@ -1,0 +1,26 @@
+{
+ "id": "magisterio-pio-x-cum-omnes-catholicos",
+ "rotulo": "Cum omnes catholicos (São Pio X, 1912)",
+ "url": "/biblioteca/igreja-catolica/pio-x-cum-omnes-catholicos/",
+ "escolhas": [
+  {
+   "id": "temporibus",
+   "titulo": "*Temporibus succurramus*: «nas necessidades do seu tempo» ou «a tempo»?",
+   "ref": "«quo quidem horum omnium filiorum temporibus succurramus»",
+   "contexto": "*Tempora* pode ser «as circunstâncias», «a hora de necessidade», ou o «tempo» no sentido de «a tempo». Hoje no texto: «socorramos todos esses filhos nas necessidades do seu tempo».",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "«nas necessidades do seu tempo», como está",
+     "nota": "Segue o sentido de *tempora* como «circunstâncias, situações», que cabe ao contexto (comércio, transportes, números crescentes).",
+     "recomendada": true
+    },
+    {
+     "id": "b",
+     "texto": "«socorramos a tempo todos esses filhos»",
+     "nota": "Lê *temporibus* como «a tempo, oportunamente»; mais enxuto, mas apaga a referência às circunstâncias do tempo."
+    }
+   ]
+  }
+ ]
+}

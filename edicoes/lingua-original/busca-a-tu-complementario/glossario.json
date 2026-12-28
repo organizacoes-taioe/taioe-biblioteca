@@ -1,0 +1,16 @@
+{
+  "verbetes": {
+    "busca": {"lema": "buscar", "classe": "verbo", "forma": "imperativo, 2ª pessoa do singular", "def": ["Esforçar-se por encontrar ou achar algo ou alguém."], "nota": "Imperativo: «busca»."},
+    "a": {"lema": "a", "classe": "preposição", "def": ["Indica o complemento que regem certos verbos e alguns adjetivos."], "nota": "Marca o complemento de pessoa: não se traduz."},
+    "tu": {"lema": "tu", "classe": "adjetivo possessivo", "def": ["Variante de «tuyo» (teu), usada antes do substantivo."]},
+    "complementario": {"lema": "complementario", "classe": "adjetivo", "def": ["Que complementa."], "nota": "Aqui, substantivado: aquele que te completa."},
+    "que": {"lema": "que", "classe": "pronome relativo", "def": ["Palavra usada para fazer referência a uma palavra ou frase expressa antes, o antecedente, ligando-a a uma ideia que será expressa depois."]},
+    "marcha": {"lema": "marchar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Ir a pé de um lado para outro."]},
+    "siempre": {"lema": "siempre", "classe": "advérbio", "def": ["Em todo tempo; sempre."]},
+    "contigo": {"lema": "contigo", "classe": "pronome pessoal", "def": ["Forma da preposição «con» com o pronome da segunda pessoa do singular «ti»: contigo."]},
+    "y": {"lema": "y", "classe": "conjunção", "def": ["Conjunção copulativa que une palavras ou orações."]},
+    "suele": {"lema": "soler", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Acostumar, ser frequente."]},
+    "ser": {"lema": "ser", "classe": "verbo", "forma": "infinitivo", "def": ["Ter algo determinada natureza, propriedade ou qualidade estável."]},
+    "contrario": {"lema": "contrario", "classe": "adjetivo", "forma": "masculino singular", "def": ["Oposto a uma coisa; pessoa que tem inimizade com outra."], "nota": "Aqui, substantivado: o teu oposto."}
+  }
+}

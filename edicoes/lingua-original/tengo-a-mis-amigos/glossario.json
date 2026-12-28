@@ -1,0 +1,18 @@
+{
+  "verbetes": {
+    "tengo": {"lema": "tener", "classe": "verbo", "forma": "presente do indicativo, 1ª pessoa do singular", "def": ["Possuir, ser dono de algo."]},
+    "a": {"lema": "a", "classe": "preposição", "def": ["Indica o complemento que regem certos verbos e alguns adjetivos."], "nota": "Marca o complemento de pessoa: «tenho os meus amigos»."},
+    "mis": {"lema": "mi", "classe": "adjetivo possessivo", "forma": "plural", "def": ["Adjetivo possessivo da primeira pessoa do singular; de mim."]},
+    "amigos": {"lema": "amigo", "classe": "substantivo masculino", "forma": "plural", "def": ["Pessoa com quem se tem uma relação de amizade."]},
+    "en": {"lema": "en", "classe": "preposição", "def": ["Com respeito a um entorno temporal, cronológico ou conceitual: circunstância sob a qual algo se realiza."]},
+    "mi": {"lema": "mi", "classe": "adjetivo possessivo", "def": ["Adjetivo possessivo da primeira pessoa do singular; de mim."]},
+    "soledad": {"lema": "soledad", "classe": "substantivo feminino", "def": ["Falta de companhia; tristeza ou melancolia que se sente pela ausência de alguma pessoa ou coisa."]},
+    "cuando": {"lema": "cuando", "classe": "conjunção", "def": ["Introduz uma oração que indica o momento em que ocorre algo."]},
+    "estoy": {"lema": "estar", "classe": "verbo", "forma": "presente do indicativo, 1ª pessoa do singular", "def": ["Encontrar-se em determinado lugar, estado ou situação."]},
+    "con": {"lema": "con", "classe": "preposição", "def": ["Em companhia de."]},
+    "ellos": {"lema": "ellos", "classe": "pronome pessoal", "forma": "masculino plural", "def": ["Forma do pronome pessoal de terceira pessoa do plural, masculino."]},
+    "qué": {"lema": "qué", "classe": "pronome interrogativo", "def": ["Em exclamações, indica a intensidade ou a qualidade de algo: que, como."], "nota": "«¡Qué lejos están!»: como estão longe!"},
+    "lejos": {"lema": "lejos", "classe": "advérbio de lugar", "def": ["A grande distância."]},
+    "están": {"lema": "estar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do plural", "def": ["Encontrar-se em determinado lugar, estado ou situação."]}
+  }
+}

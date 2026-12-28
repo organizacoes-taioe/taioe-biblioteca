@@ -1,0 +1,31 @@
+{
+  "verbetes": {
+    "rima": {"lema": "rima", "wiki": "en:Spanish", "classe": "substantivo feminino", "def": ["No plural, poemas; poesia."]},
+    "xx": {"lema": "XX", "wiki": "en:Translingual", "classe": "numeral", "def": ["Numeral romano que representa o número vinte (20)."], "nota": "É o número do poema nas «Rimas»."},
+    "sabe": {"lema": "saber", "classe": "verbo", "forma": "imperativo, 2ª pessoa do singular", "def": ["Ter conhecimento de algo."], "nota": "Imperativo: «sabe», fica sabendo."},
+    "si": {"lema": "si", "classe": "conjunção", "def": ["Introduz uma condição ou uma hipótese."]},
+    "alguna": {"lema": "alguno", "classe": "adjetivo indefinido", "forma": "feminino singular", "def": ["Aplica-se de modo indeterminado a pessoas ou coisas, indicando um subconjunto de um grupo maior."]},
+    "vez": {"lema": "vez", "classe": "substantivo feminino", "def": ["Tempo ou ocasião determinada em que se executa uma ação."]},
+    "tus": {"lema": "tu", "classe": "adjetivo possessivo", "forma": "plural", "def": ["Variante de «tuyo», usada diante do substantivo."]},
+    "labios": {"lema": "labio", "classe": "substantivo masculino", "forma": "plural", "def": ["Qualquer das duas bordas carnosas e móveis da boca."]},
+    "rojos": {"lema": "rojo", "classe": "adjetivo", "forma": "masculino plural", "def": ["Da cor vermelha, uma das sete do arco-íris."]},
+    "quema": {"lema": "quemar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Consumir pelo fogo; queimar."]},
+    "invisible": {"lema": "invisible", "classe": "adjetivo", "def": ["Que não se pode ver."]},
+    "atmósfera": {"lema": "atmósfera", "classe": "substantivo feminino", "def": ["O ar em um lugar em particular."]},
+    "abrasada": {"lema": "abrasar", "classe": "verbo", "forma": "particípio passado, feminino singular", "def": ["Queimar até converter em brasa."], "nota": "«Abrasada» concorda com «atmósfera»: um ar em brasa."},
+    "que": {"lema": "que", "classe": "conjunção", "def": ["Enlaça o verbo com outras partes da oração."], "nota": "Introduz o que se deve saber."},
+    "el": {"lema": "el", "classe": "artigo definido", "def": ["Artigo definido masculino singular."]},
+    "alma": {"lema": "alma", "classe": "substantivo feminino", "def": ["Parte imaterial do ser humano, sede dos sentimentos; alma."]},
+    "que#2": {"lema": "que", "classe": "pronome relativo", "def": ["Palavra usada para fazer referência a uma palavra ou frase expressa antes, o antecedente, ligando-a a uma ideia que será expressa depois."], "nota": "Retoma «el alma»."},
+    "hablar": {"lema": "hablar", "classe": "verbo", "forma": "infinitivo", "def": ["Expressar algo usando palavras de viva voz."]},
+    "puede": {"lema": "poder", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Ter a capacidade ou a possibilidade de fazer algo."]},
+    "con": {"lema": "con", "classe": "preposição", "def": ["Em companhia de."]},
+    "los": {"lema": "los", "classe": "artigo definido", "forma": "masculino plural", "def": ["Artigo definido masculino plural."]},
+    "ojos": {"lema": "ojo", "classe": "substantivo masculino", "forma": "plural", "def": ["Órgão da visão; olho."]},
+    "también": {"lema": "también", "classe": "advérbio", "def": ["Usado para acrescentar algo ao que foi mencionado antes."]},
+    "besar": {"lema": "besar", "classe": "verbo", "forma": "infinitivo", "def": ["Tocar com os lábios como demonstração de amor, apreço ou respeito."]},
+    "la": {"lema": "la", "classe": "artigo definido", "forma": "feminino singular", "def": ["Artigo definido feminino singular. Antecede substantivos femininos, indicando que devem ser tomados como informação conhecida."]},
+    "mirada": {"lema": "mirada", "classe": "substantivo feminino", "def": ["Ato de olhar; olhar."]}
+  },
+  "ocorrencias": {"3.4": "que#2"}
+}

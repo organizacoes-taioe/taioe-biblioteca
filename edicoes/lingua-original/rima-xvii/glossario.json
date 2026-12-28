@@ -1,0 +1,31 @@
+{
+  "verbetes": {
+    "rima": {"lema": "rima", "wiki": "en:Spanish", "classe": "substantivo feminino", "def": ["No plural, poemas; poesia."]},
+    "xvii": {"lema": "XVII", "wiki": "en:Translingual", "classe": "numeral", "def": ["Numeral romano que representa o número dezessete (17)."], "nota": "É o número do poema nas «Rimas»."},
+    "hoy": {"lema": "hoy", "classe": "advérbio", "def": ["No dia presente."]},
+    "la": {"lema": "la", "classe": "artigo definido", "forma": "feminino singular", "def": ["Artigo definido feminino singular. Antecede substantivos femininos, indicando que devem ser tomados como informação conhecida."]},
+    "tierra": {"lema": "tierra", "classe": "substantivo feminino", "def": ["Superfície do planeta Terra que não está coberta por água."]},
+    "y": {"lema": "y", "classe": "conjunção", "def": ["Conjunção copulativa que une palavras ou orações."]},
+    "los": {"lema": "los", "classe": "artigo definido", "forma": "masculino plural", "def": ["Artigo definido masculino plural."]},
+    "cielos": {"lema": "cielo", "classe": "substantivo masculino", "forma": "plural", "def": ["Parte da atmosfera e do espaço exterior visível a partir da superfície de um corpo celeste."]},
+    "me": {"lema": "me", "classe": "pronome pessoal", "def": ["Pronome pessoal da primeira pessoa do singular, para os objetos direto e indireto."]},
+    "sonríen": {"lema": "sonreír", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do plural", "def": ["Fazer com a boca um gesto parecido com o de rir, sem fazer ruído.", "Ser favorável a alguém."]},
+    "llega": {"lema": "llegar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Terminar uma viagem ou um movimento por ter alcançado o destino."]},
+    "al": {"lema": "al", "classe": "contração", "def": ["Contração da preposição «a» com o artigo «el» (masculino singular)."]},
+    "fondo": {"lema": "fondo", "classe": "substantivo masculino", "def": ["Lugar mais para dentro ou profundo de um sítio fechado."]},
+    "de": {"lema": "de", "classe": "preposição", "def": ["Indica pertença."]},
+    "mi": {"lema": "mi", "classe": "adjetivo possessivo", "def": ["Adjetivo possessivo da primeira pessoa do singular; de mim."]},
+    "alma": {"lema": "alma", "classe": "substantivo feminino", "def": ["Parte imaterial do ser humano, sede dos sentimentos; alma."]},
+    "el": {"lema": "el", "classe": "artigo definido", "def": ["Artigo definido masculino singular."]},
+    "sol": {"lema": "sol", "classe": "substantivo masculino", "def": ["Estrela em torno da qual gira a Terra; sol."]},
+    "la#2": {"lema": "la", "classe": "pronome pessoal", "def": ["Forma do pronome pessoal de terceira pessoa feminino no acusativo."], "nota": "Retoma a mulher amada, sem nomeá-la: «eu a vi»."},
+    "he": {"lema": "haber", "classe": "verbo auxiliar", "forma": "presente do indicativo, 1ª pessoa do singular", "def": ["Combina-se com o particípio de outros verbos para conjugá-los nos tempos compostos."]},
+    "visto": {"lema": "ver", "classe": "verbo", "forma": "particípio passado", "def": ["Perceber com os olhos."]},
+    "ha": {"lema": "haber", "classe": "verbo auxiliar", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Combina-se com o particípio de outros verbos para conjugá-los nos tempos compostos."]},
+    "mirado": {"lema": "mirar", "classe": "verbo", "forma": "particípio passado", "def": ["Fixar a vista em um objeto, aplicando juntamente a atenção."]},
+    "creo": {"lema": "creer", "classe": "verbo", "forma": "presente do indicativo, 1ª pessoa do singular", "def": ["Estar persuadido de que algo é certo."]},
+    "en": {"lema": "en", "classe": "preposição", "def": ["Indica o lugar onde ocorre o fato ou a ação."]},
+    "dios": {"lema": "Dios", "wiki": "en:Spanish", "classe": "nome próprio", "def": ["O ser supremo das religiões monoteístas; Deus."]}
+  },
+  "ocorrencias": {"3.2": "la#2", "3.5": "la#2"}
+}

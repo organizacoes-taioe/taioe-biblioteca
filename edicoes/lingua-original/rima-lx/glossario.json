@@ -1,0 +1,30 @@
+{
+  "verbetes": {
+    "rima": {"lema": "rima", "wiki": "en:Spanish", "classe": "substantivo feminino", "def": ["No plural, poemas; poesia."]},
+    "lx": {"lema": "LX", "wiki": "en:Translingual", "classe": "numeral", "def": ["Numeral romano que representa o número sessenta (60)."], "nota": "É o número do poema nas «Rimas»."},
+    "mi": {"lema": "mi", "classe": "adjetivo possessivo", "def": ["Adjetivo possessivo da primeira pessoa do singular; de mim."]},
+    "vida": {"lema": "vida", "classe": "substantivo feminino", "def": ["Existência de uma pessoa."]},
+    "es": {"lema": "ser", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Ter algo uma determinada natureza, propriedade ou qualidade estável."]},
+    "un": {"lema": "un", "classe": "artigo indefinido", "forma": "masculino singular", "def": ["Artigo indefinido masculino singular."]},
+    "erial": {"lema": "erial", "classe": "substantivo masculino", "def": ["Terreno, terra ou campo sem cultivar nem lavrar."], "nota": "Terra que nada produz: a vida estéril."},
+    "flor": {"lema": "flor", "classe": "substantivo feminino", "def": ["Órgão reprodutivo das angiospermas, caracterizado geralmente por ter cores vivas."]},
+    "que": {"lema": "que", "classe": "pronome relativo", "def": ["Palavra usada para fazer referência a uma palavra ou frase expressa antes, o antecedente, ligando-a a uma ideia que será expressa depois."], "nota": "Retoma «flor»: a flor que eu toco."},
+    "toco": {"lema": "tocar", "classe": "verbo", "forma": "presente do indicativo, 1ª pessoa do singular", "def": ["Perceber as qualidades de um objeto pelo sentido do tato."]},
+    "se": {"lema": "se", "classe": "pronome pessoal", "def": ["Pronome reflexivo anafórico que estabelece correferência com o sujeito da oração em terceira pessoa."], "nota": "Verbo pronominal: o «se» acompanha o verbo sem indicar que alguém de fora faz a ação. «Se deshoja» é «desfolha-se»."},
+    "deshoja": {"lema": "deshojar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Remover as folhas de uma planta ou as pétalas de uma flor."]},
+    "que#2": {"lema": "que", "classe": "conjunção", "def": ["Enlaça o verbo com outras partes da oração."], "nota": "No terceiro verso, «que» vale «pois», «porque»; em «para que», forma com «para» a finalidade."},
+    "en": {"lema": "en", "classe": "preposição", "def": ["Indica o lugar onde ocorre o fato ou a ação."]},
+    "camino": {"lema": "camino", "classe": "substantivo masculino", "def": ["Série de ações ou decisões que alguém realiza ao longo do tempo."]},
+    "fatal": {"lema": "fatal", "classe": "adjetivo", "def": ["Que não se pode evitar; que depende do destino."]},
+    "alguien": {"lema": "alguien", "classe": "pronome indefinido", "def": ["Pessoa que se menciona sem especificar a identidade, por ser desconhecida ou irrelevante."]},
+    "va": {"lema": "ir", "classe": "verbo auxiliar", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Usa-se com o gerúndio para exprimir uma ação que se desenvolve de modo continuado."], "nota": "«Va sembrando» é «vai semeando»."},
+    "sembrando": {"lema": "sembrar", "classe": "verbo", "forma": "gerúndio", "def": ["Espalhar ou enterrar sementes na terra para que se desenvolvam e se reproduzam.", "Espalhar algo."]},
+    "el": {"lema": "el", "classe": "artigo definido", "def": ["Artigo definido masculino singular."]},
+    "mal": {"lema": "mal", "classe": "substantivo masculino", "def": ["Aquilo que é contrário ao bem; dano, desgraça."]},
+    "para": {"lema": "para", "classe": "preposição", "def": ["Indica o objetivo ou finalidade da ação."]},
+    "yo": {"lema": "yo", "classe": "pronome pessoal", "def": ["Usa-se para designar o falante como sujeito da frase."]},
+    "lo": {"lema": "lo", "classe": "pronome pessoal", "def": ["Pronome pessoal de terceira pessoa, masculino ou neutro, no acusativo."], "nota": "Retoma «el mal»."},
+    "recoja": {"lema": "recoger", "classe": "verbo", "forma": "presente do subjuntivo, 1ª pessoa do singular", "def": ["Apanhar uma coisa caída ou algo do chão."]}
+  },
+  "ocorrencias": {"3.1": "que#2", "5.2": "que#2"}
+}

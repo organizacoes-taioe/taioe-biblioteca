@@ -2022,6 +2022,21 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-aquilei
 | Concílio de Ravena (1286) | Concílio de Ravena | 1286 | latim | 3504 | publicada |
 | Concílio de Rouen (1214), partes II e III | Roberto de Courçon | 1214 | latim | 8201 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L138)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-alexandre-iii-cum-christus`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L138/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Cum Christus | Alexandre III | 1177 | latim | 117 | publicada |
+| In Quadam Nostra | Inocêncio III | 1209 | latim | 989 | publicada |
+| Perniciosus Valde | Honório III | 1220 | latim | 82 | publicada |
+| Carta a Leandro, bispo de Sevilha | Gregório Magno | 591 | latim | 711 | publicada |
+| Carta a Virgílio de Arles e a Teodoro de Marselha | Gregório Magno | 591 | latim | 323 | publicada |
+| Carta a Domingos, bispo de Cartago | Gregório Magno | 594 | latim | 303 | publicada |
+| Carta à rainha Brunilda | Gregório Magno | 599 | latim | 787 | publicada |
+| Carta a Agostinho, bispo dos ingleses | Gregório Magno | 601 | latim | 414 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

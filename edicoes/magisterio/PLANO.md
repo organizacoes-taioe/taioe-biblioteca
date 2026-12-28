@@ -2322,6 +2322,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-ma
 | Alias Nos | Pio IV | 1564 | latim | 610 | publicada |
 | Cum Secundum Apostolum | Paulo IV | 1558 | latim | 2056 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L164)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-magno-ep-104-marciano-ambicao-de-anatolio`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L164/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta ao imperador Marciano (ep. 104) | Leão Magno | 452 | latim | 1200 | publicada |
+| Sancta Mater Ecclesia | Gregório XIII | 1584 | latim | 1077 | publicada |
+| Detestabilis Avaritiae | Sisto V | 1586 | latim | 1562 | publicada |
+| Lubricum Vitae Genus | Pio V | 1568 | latim | 996 | publicada |
+| Carta a Cirilo de Alexandria (ep. 1) | Sisto III | 432 | grego | 878 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

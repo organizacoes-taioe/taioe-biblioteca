@@ -2382,6 +2382,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-paulo-i
 | Etsi Alias | Clemente VIII | 1601 | latim | 761 | publicada |
 | In Apostolici Culminis Specula | Paulo III | 1542 | latim | 883 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L170)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-magno-ep-82-marciano-fe-e-paz`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L170/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta ao imperador Marciano (ep. 82) | Leão Magno | 451 | latim | 427 | publicada |
+| Carta ao imperador Marciano (ep. 83) | Leão Magno | 451 | latim | 592 | publicada |
+| Carta a Anatólio de Constantinopla (ep. 91) | Leão Magno | 451 | latim | 227 | publicada |
+| Carta ao imperador Marciano (ep. 94) | Leão Magno | 451 | latim | 384 | publicada |
+| Carta a Jorge e a Teodoro, de Constantinopla | Gregório Magno | 597 | latim | 561 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -2214,6 +2214,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-basilei
 | Carta a Teodósio II depois do latrocínio (ep. 44) | Leão Magno | 449 | latim | 944 | publicada |
 | Carta a Anatólio sobre os caídos (ep. 85) | Leão Magno | 451 | latim | 616 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L155)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-magno-ep-124-monges-da-palestina`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L155/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta aos monges da Palestina (ep. 124) | Leão Magno | 453 | latim | 2969 | publicada |
+| Magnas Omnipotenti | Eugênio IV | 1437 | latim | 536 | publicada |
+| Cum Tam Divino Quam Humano Iure | Júlio II | 1505 | latim | 1566 | publicada |
+| Sacrosanctae Romanae Ecclesiae | Júlio II | 1511 | latim | 5409 | publicada |
+| Ad Dominici Gregis Curam | Paulo III | 1536 | latim | 1430 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

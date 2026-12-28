@@ -2334,6 +2334,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-ma
 | Lubricum Vitae Genus | Pio V | 1568 | latim | 996 | publicada |
 | Carta a Cirilo de Alexandria (ep. 1) | Sisto III | 432 | grego | 878 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L166)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-magno-ep-37-teodosio-legados-a-efeso`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L166/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta ao imperador Teodósio II (ep. 37) | Leão Magno | 449 | latim | 264 | publicada |
+| Carta a Flaviano de Constantinopla (ep. 38) | Leão Magno | 449 | latim | 364 | publicada |
+| Carta a Flaviano de Constantinopla (ep. 39) | Leão Magno | 449 | latim | 213 | publicada |
+| Carta a Pulquéria Augusta (ep. 112) | Leão Magno | 453 | latim | 496 | publicada |
+| Carta aos bispos da Itália | Gregório Magno | 590/591 | latim | 145 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

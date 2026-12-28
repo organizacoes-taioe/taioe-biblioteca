@@ -1,0 +1,25 @@
+{
+  "verbetes": {
+    "nada": {"lema": "nada", "classe": "pronome indefinido", "def": ["Nenhuma coisa."]},
+    "te": {"lema": "te", "classe": "pronome pessoal", "def": ["Pronome pessoal da segunda pessoa do singular, para os objetos direto e indireto."]},
+    "turbe": {"lema": "turbar", "classe": "verbo", "forma": "presente do subjuntivo, 3ª pessoa do singular", "def": ["Alterar ou comover o estado ou curso natural de uma coisa.", "Interromper, de modo violento ou incômodo, a quietude."], "nota": "«Nada te turbe» é desejo ou conselho: que nada te perturbe."},
+    "espante": {"lema": "espantar", "classe": "verbo", "forma": "presente do subjuntivo, 3ª pessoa do singular", "def": ["Causar espanto, dar susto, infundir medo."]},
+    "todo": {"lema": "todo", "classe": "pronome indefinido", "def": ["Todas as coisas."]},
+    "se": {"lema": "se", "classe": "pronome pessoal", "def": ["Pronome reflexivo anafórico que estabelece correferência com o sujeito da oração em terceira pessoa."], "nota": "Verbo pronominal: o «se» acompanha o verbo sem indicar que alguém de fora faz a ação. «Todo se pasa» é «tudo passa»."},
+    "pasa": {"lema": "pasar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Passar de um lugar a outro; transcorrer, no caso do tempo."]},
+    "dios": {"lema": "Dios", "wiki": "en:Spanish", "classe": "nome próprio", "def": ["O ser supremo das religiões monoteístas; Deus."]},
+    "no": {"lema": "no", "classe": "advérbio", "def": ["Advérbio de negação, que nega a frase ou a expressão que segue."]},
+    "muda": {"lema": "mudar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Dar ou tomar outro ser ou natureza, outro estado, figura, lugar etc.; trocar."], "nota": "«Dios no se muda»: Deus não muda."},
+    "la": {"lema": "la", "classe": "artigo definido", "forma": "feminino singular", "def": ["Artigo definido feminino singular. Antecede substantivos femininos, indicando que devem ser tomados como informação conhecida."]},
+    "paciencia": {"lema": "paciencia", "classe": "substantivo feminino", "def": ["Capacidade para tolerar situações incômodas."]},
+    "lo": {"lema": "lo", "classe": "pronome pessoal", "def": ["Pronome pessoal de terceira pessoa, masculino ou neutro, no acusativo."], "nota": "Repete o complemento «todo»: tudo alcança."},
+    "alcanza": {"lema": "alcanzar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Chegar a ter algo que se desejava ou se buscava."]},
+    "quien": {"lema": "quien", "classe": "pronome relativo", "def": ["Faz referência a uma pessoa já mencionada ou subentendida."], "nota": "«Quien a Dios tiene»: quem tem a Deus."},
+    "a": {"lema": "a", "classe": "preposição", "def": ["Indica o complemento que regem certos verbos e alguns adjetivos."], "nota": "Marca o complemento de pessoa antes de «Dios»."},
+    "tiene": {"lema": "tener", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Possuir, ser dono de algo."]},
+    "le": {"lema": "le", "classe": "pronome pessoal", "def": ["Dativo dos pronomes pessoais de terceira pessoa: ele, ela e isso."]},
+    "falta": {"lema": "faltar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Não ter algo, ou tê-lo de forma insuficiente."]},
+    "solo": {"lema": "solo", "classe": "advérbio", "def": ["Sem outra coisa, de uma só maneira, nada mais."], "nota": "«Solo», sem acento na ortografia atual, é «somente»: só Deus basta."},
+    "basta": {"lema": "bastar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Ser suficiente e proporcionado para alguma coisa."]}
+  }
+}

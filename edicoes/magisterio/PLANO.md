@@ -2131,6 +2131,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-joao-xx
 | Supra Montem | Nicolau IV | 1289 | latim | 2703 | publicada |
 | Fulgens Sicut Stella Matutina | Bento XII | 1335 | latim | 9489 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L148)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-inocencio-viii-dilectus-filius-pico`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L148/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Etsi ex Iniuncto Nobis | Inocêncio VIII | 1487 | latim | 1142 | publicada |
+| In Minoribus Agentes | Pio II | 1463 | latim | 5069 | publicada |
+| Ineffabilis Summi Providentia Patris | Pio II | 1464 | latim | 810 | publicada |
+| Summis Desiderantes Affectibus | Inocêncio VIII | 1484 | latim | 1106 | publicada |
+| Romanus Pontifex (1455) | Nicolau V | 1455 | latim | 3078 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

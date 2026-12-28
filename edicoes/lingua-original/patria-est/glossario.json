@@ -1,0 +1,49 @@
+{
+  "verbetes": {
+    "patria": {
+      "lema": "patria",
+      "classe": "substantivo feminino",
+      "forma": "nominativo singular",
+      "def": [
+        "A pátria."
+      ],
+      "nota": "Sujeito de est: a pátria."
+    },
+    "est": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Ser."
+      ]
+    },
+    "ubicumque": {
+      "lema": "ubicumque",
+      "classe": "advérbio",
+      "def": [
+        "Onde quer que."
+      ],
+      "nota": "Onde quer que."
+    },
+    "est#2": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Ser."
+      ],
+      "nota": "Impessoal, com bene: se está."
+    },
+    "bene": {
+      "lema": "bene",
+      "classe": "advérbio",
+      "def": [
+        "Bem."
+      ],
+      "nota": "Bem."
+    }
+  },
+  "ocorrencias": {
+    "1.4": "est#2"
+  }
+}

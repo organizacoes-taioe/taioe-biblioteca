@@ -1,0 +1,48 @@
+{
+  "verbetes": {
+    "sed": {
+      "lema": "sed",
+      "classe": "conjunção",
+      "def": [
+        "Mas."
+      ]
+    },
+    "plena": {
+      "lema": "plenus",
+      "classe": "adjetivo",
+      "forma": "nominativo neutro plural",
+      "def": [
+        "Cheio."
+      ],
+      "nota": "Predicativo de omnia: cheias."
+    },
+    "errorum": {
+      "lema": "error",
+      "classe": "substantivo masculino",
+      "forma": "genitivo plural",
+      "def": [
+        "O erro; engano."
+      ],
+      "nota": "De que estão cheias: de erros."
+    },
+    "sunt": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do plural",
+      "def": [
+        "Ser."
+      ],
+      "nota": "Estão."
+    },
+    "omnia": {
+      "lema": "omnis",
+      "classe": "adjetivo",
+      "forma": "nominativo neutro plural",
+      "def": [
+        "Todo."
+      ],
+      "nota": "Sujeito de sunt: todas as coisas, tudo."
+    }
+  },
+  "ocorrencias": {}
+}

@@ -1,0 +1,67 @@
+{
+  "verbetes": {
+    "est": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Ser."
+      ],
+      "nota": "Há."
+    },
+    "deus": {
+      "lema": "deus",
+      "classe": "substantivo masculino",
+      "forma": "nominativo singular",
+      "def": [
+        "O deus."
+      ],
+      "nota": "Sujeito de est: um deus."
+    },
+    "in": {
+      "lema": "in",
+      "classe": "preposição",
+      "forma": "preposição com ablativo",
+      "def": [
+        "Em; para dentro de."
+      ]
+    },
+    "nobis": {
+      "lema": "nos",
+      "classe": "pronome",
+      "forma": "ablativo plural",
+      "def": [
+        "Nós."
+      ],
+      "nota": "Depois de in: nós."
+    },
+    "agitante": {
+      "lema": "agito",
+      "classe": "verbo",
+      "forma": "particípio presente, ablativo masculino singular",
+      "def": [
+        "Agitar; impelir."
+      ],
+      "nota": "Concorda com illo: ablativo absoluto."
+    },
+    "calescimus": {
+      "lema": "calesco",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 1ª pessoa do plural",
+      "def": [
+        "Aquecer-se; esquentar."
+      ],
+      "nota": "Aquecemo-nos, ardemos."
+    },
+    "illo": {
+      "lema": "ille",
+      "classe": "pronome",
+      "forma": "ablativo masculino singular",
+      "def": [
+        "Aquele; ele."
+      ],
+      "nota": "Retoma deus; com agitante: quando ele nos agita."
+    }
+  },
+  "ocorrencias": {}
+}

@@ -1,0 +1,72 @@
+{
+  "verbetes": {
+    "non": {
+      "lema": "non",
+      "classe": "advérbio",
+      "def": [
+        "Não."
+      ]
+    },
+    "enim": {
+      "lema": "enim",
+      "classe": "conjunção",
+      "def": [
+        "Pois; com efeito."
+      ],
+      "nota": "Pois."
+    },
+    "vivere": {
+      "lema": "vivo",
+      "classe": "verbo",
+      "forma": "infinitivo presente",
+      "def": [
+        "Viver."
+      ],
+      "nota": "Sujeito de est: viver."
+    },
+    "bonum": {
+      "lema": "bonus",
+      "classe": "adjetivo",
+      "forma": "nominativo neutro singular",
+      "def": [
+        "Bom."
+      ],
+      "nota": "Predicativo de vivere: um bem."
+    },
+    "est": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Ser."
+      ]
+    },
+    "sed": {
+      "lema": "sed",
+      "classe": "conjunção",
+      "def": [
+        "Mas."
+      ]
+    },
+    "bene": {
+      "lema": "bene",
+      "classe": "advérbio",
+      "def": [
+        "Bem."
+      ],
+      "nota": "Bem."
+    },
+    "vivere#2": {
+      "lema": "vivo",
+      "classe": "verbo",
+      "forma": "infinitivo presente",
+      "def": [
+        "Viver."
+      ],
+      "nota": "Sujeito de bonum est, subentendido: viver."
+    }
+  },
+  "ocorrencias": {
+    "1.8": "vivere#2"
+  }
+}

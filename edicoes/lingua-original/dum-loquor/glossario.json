@@ -1,0 +1,40 @@
+{
+  "verbetes": {
+    "dum": {
+      "lema": "dum",
+      "classe": "conjunção",
+      "def": [
+        "Enquanto."
+      ],
+      "nota": "Enquanto."
+    },
+    "loquor": {
+      "lema": "loquor",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Falar."
+      ],
+      "nota": "Falo."
+    },
+    "hora": {
+      "lema": "hora",
+      "classe": "substantivo feminino",
+      "forma": "nominativo singular",
+      "def": [
+        "A hora."
+      ],
+      "nota": "Sujeito de fugit: a hora."
+    },
+    "fugit": {
+      "lema": "fugio",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Fugir."
+      ],
+      "nota": "Foge."
+    }
+  },
+  "ocorrencias": {}
+}

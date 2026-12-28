@@ -1,0 +1,65 @@
+{
+  "verbetes": {
+    "est": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Ser."
+      ]
+    },
+    "enim": {
+      "lema": "enim",
+      "classe": "conjunção",
+      "def": [
+        "Pois; com efeito."
+      ],
+      "nota": "Pois."
+    },
+    "is": {
+      "lema": "is",
+      "classe": "pronome",
+      "forma": "nominativo masculino singular",
+      "def": [
+        "Ele; este, isso."
+      ],
+      "nota": "Antecedente de qui: aquele."
+    },
+    "qui": {
+      "lema": "qui",
+      "classe": "pronome",
+      "forma": "nominativo masculino singular",
+      "def": [
+        "Que; o qual."
+      ],
+      "nota": "Relativo, sujeito do segundo est: que."
+    },
+    "tamquam": {
+      "lema": "tamquam",
+      "classe": "advérbio",
+      "def": [
+        "Como; assim como."
+      ],
+      "nota": "Como que."
+    },
+    "alter": {
+      "lema": "alter",
+      "classe": "adjetivo",
+      "forma": "nominativo masculino singular",
+      "def": [
+        "Outro (de dois)."
+      ],
+      "nota": "Com idem: um outro."
+    },
+    "idem": {
+      "lema": "idem",
+      "classe": "pronome",
+      "forma": "nominativo masculino singular",
+      "def": [
+        "O mesmo."
+      ],
+      "nota": "Com alter: outro eu, outro igual a si."
+    }
+  },
+  "ocorrencias": {}
+}

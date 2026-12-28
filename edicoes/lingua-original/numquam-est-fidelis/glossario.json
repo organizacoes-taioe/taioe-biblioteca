@@ -1,0 +1,56 @@
+{
+  "verbetes": {
+    "numquam": {
+      "lema": "numquam",
+      "classe": "advérbio",
+      "def": [
+        "Nunca; jamais."
+      ],
+      "nota": "Nunca."
+    },
+    "est": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Ser."
+      ]
+    },
+    "fidelis": {
+      "lema": "fidelis",
+      "classe": "adjetivo",
+      "forma": "nominativo feminino singular",
+      "def": [
+        "Fiel."
+      ],
+      "nota": "Concorda com societas: fiel, segura."
+    },
+    "cum": {
+      "lema": "cum",
+      "classe": "preposição",
+      "forma": "preposição com ablativo",
+      "def": [
+        "Com."
+      ]
+    },
+    "potente": {
+      "lema": "potens",
+      "classe": "adjetivo",
+      "forma": "ablativo masculino singular",
+      "def": [
+        "Poderoso."
+      ],
+      "nota": "Substantivado, depois de cum: o poderoso."
+    },
+    "societas": {
+      "lema": "societas",
+      "classe": "substantivo feminino",
+      "forma": "nominativo singular",
+      "def": [
+        "A sociedade; a aliança."
+      ],
+      "nota": "Sujeito de est: a aliança."
+    }
+  },
+  "ocorrencias": {}
+}

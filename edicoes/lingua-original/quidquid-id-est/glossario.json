@@ -1,0 +1,41 @@
+{
+  "verbetes": {
+    "quidquid": {
+      "lema": "quisquis",
+      "classe": "pronome",
+      "forma": "nominativo neutro singular",
+      "def": [
+        "Quem quer que; o que quer que."
+      ],
+      "nota": "Predicativo de est: o que quer que."
+    },
+    "id": {
+      "lema": "is",
+      "classe": "pronome",
+      "forma": "nominativo neutro singular",
+      "def": [
+        "Ele; este, isso."
+      ],
+      "nota": "Sujeito de est: isso."
+    },
+    "est": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Ser."
+      ],
+      "nota": "Seja."
+    },
+    "timeo": {
+      "lema": "timeo",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Temer."
+      ],
+      "nota": "Temo."
+    }
+  },
+  "ocorrencias": {}
+}

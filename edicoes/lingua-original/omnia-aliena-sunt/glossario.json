@@ -1,0 +1,74 @@
+{
+  "verbetes": {
+    "omnia": {
+      "lema": "omnis",
+      "classe": "adjetivo",
+      "forma": "nominativo neutro plural",
+      "def": [
+        "Todo."
+      ],
+      "nota": "Substantivado, sujeito de sunt: tudo."
+    },
+    "lucili": {
+      "lema": "Lucilius",
+      "classe": "nome próprio",
+      "forma": "vocativo singular",
+      "def": [
+        "Lucílio, o amigo a quem Sêneca escreve as cartas."
+      ],
+      "nota": "A quem ele escreve: Lucílio."
+    },
+    "aliena": {
+      "lema": "alienus",
+      "classe": "adjetivo",
+      "forma": "nominativo neutro plural",
+      "def": [
+        "Alheio; de outro."
+      ],
+      "nota": "Predicativo de omnia: alheias."
+    },
+    "sunt": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do plural",
+      "def": [
+        "Ser."
+      ]
+    },
+    "tempus": {
+      "lema": "tempus",
+      "classe": "substantivo neutro",
+      "forma": "nominativo singular",
+      "def": [
+        "O tempo."
+      ],
+      "nota": "Sujeito de est: o tempo."
+    },
+    "tantum": {
+      "lema": "tantum",
+      "classe": "advérbio",
+      "def": [
+        "Só; apenas."
+      ],
+      "nota": "Com tempus: só."
+    },
+    "nostrum": {
+      "lema": "noster",
+      "classe": "adjetivo",
+      "forma": "nominativo neutro singular",
+      "def": [
+        "Nosso."
+      ],
+      "nota": "Predicativo de tempus: nosso."
+    },
+    "est": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Ser."
+      ]
+    }
+  },
+  "ocorrencias": {}
+}

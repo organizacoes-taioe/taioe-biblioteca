@@ -2298,6 +2298,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-eugenio
 | Hebraeorum Gens Sola | Pio V | 1569 | latim | 1461 | publicada |
 | Carta aos metropolitas do Ilírico (ep. 13) | Leão Magno | 446 | latim | 734 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L162)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-magno-ep-43-teodosio-concilio-na-italia`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L162/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta ao imperador Teodósio II (ep. 43) | Leão Magno | 449 | latim | 667 | publicada |
+| Carta ao imperador Teodósio II (ep. 69) | Leão Magno | 450 | latim | 833 | publicada |
+| Carta a Anatólio de Constantinopla (ep. 80) | Leão Magno | 451 | latim | 839 | publicada |
+| Carta a Pulquéria Augusta (ep. 95) | Leão Magno | 451 | latim | 688 | publicada |
+| Romanus Pontifex (1585) | Sisto V | 1585 | latim | 2074 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

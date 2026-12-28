@@ -1,0 +1,18 @@
+{
+  "verbetes": {
+    "no": {"lema": "no", "classe": "advérbio", "def": ["Advérbio de negação, que nega a frase ou a expressão que segue."]},
+    "el": {"lema": "el", "classe": "artigo definido", "def": ["Artigo definido masculino singular."]},
+    "sol": {"lema": "sol", "classe": "substantivo masculino", "def": ["Estrela em torno da qual gira a Terra; sol."]},
+    "sino": {"lema": "sino", "classe": "conjunção", "def": ["Depois de uma expressão negativa, introduz uma positiva."], "nota": "«No el sol, sino la campana»: não o sol, mas o sino."},
+    "la": {"lema": "la", "classe": "artigo definido", "forma": "feminino singular", "def": ["Artigo definido feminino singular. Antecede substantivos femininos, indicando que devem ser tomados como informação conhecida."]},
+    "campana": {"lema": "campana", "classe": "substantivo feminino", "def": ["Instrumento metálico, geralmente de bronze, oco e aberto por baixo, que soa quando se bate nele com um badalo ou, às vezes, com um martelo exterior."], "nota": "O sino que desperta, pela manhã."},
+    "cuando": {"lema": "cuando", "classe": "conjunção", "def": ["Introduz uma oração que indica o momento em que ocorre algo."]},
+    "te": {"lema": "te", "classe": "pronome pessoal", "def": ["Pronome pessoal da segunda pessoa do singular, para os objetos direto e indireto."]},
+    "despierta": {"lema": "despertar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Interromper o sono de quem dorme."]},
+    "es": {"lema": "ser", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Ter algo uma determinada natureza, propriedade ou qualidade estável."]},
+    "lo": {"lema": "lo", "classe": "artigo definido", "def": ["Artigo determinado de gênero neutro que se usa para substantivar adjetivos ou frases."], "forma": "neutro", "nota": "«Lo mejor» é «o melhor»."},
+    "mejor": {"lema": "mejor", "classe": "adjetivo", "def": ["Comparativo de «bueno»: melhor."]},
+    "de": {"lema": "de", "classe": "preposição", "def": ["Indica pertença."]},
+    "mañana": {"lema": "mañana", "classe": "substantivo feminino", "def": ["Parte do dia que vai do amanhecer ao meio-dia."]}
+  }
+}

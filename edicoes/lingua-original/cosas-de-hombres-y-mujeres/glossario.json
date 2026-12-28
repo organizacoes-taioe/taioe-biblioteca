@@ -1,0 +1,22 @@
+{
+  "verbetes": {
+    "cosas": {"lema": "cosa", "classe": "substantivo feminino", "forma": "plural", "def": ["Tudo o que existe, real ou imaginário; coisa."]},
+    "de": {"lema": "de", "classe": "preposição", "def": ["Indica pertença."]},
+    "hombres": {"lema": "hombre", "classe": "substantivo masculino", "forma": "plural", "def": ["Pessoa do sexo masculino; homem."]},
+    "y": {"lema": "y", "classe": "conjunção", "def": ["Conjunção copulativa que une palavras ou orações."]},
+    "mujeres": {"lema": "mujer", "classe": "substantivo feminino", "forma": "plural", "def": ["Pessoa do sexo feminino; mulher."]},
+    "los": {"lema": "los", "classe": "artigo definido", "forma": "masculino plural", "def": ["Artigo definido masculino plural."]},
+    "amoríos": {"lema": "amorío", "classe": "substantivo masculino", "forma": "plural", "def": ["Namoro passageiro; aventura amorosa."]},
+    "de#2": {"lema": "de", "classe": "preposição", "def": ["Indica o momento."], "nota": "«De ayer» é «de ontem», do passado."},
+    "ayer": {"lema": "ayer", "classe": "advérbio", "def": ["Dia imediatamente anterior ao de hoje; por extensão, época recentemente passada."]},
+    "casi": {"lema": "casi", "classe": "advérbio de quantidade", "def": ["Que por pouca diferença não é, que tem muita semelhança."]},
+    "los#2": {"lema": "lo", "classe": "pronome pessoal", "def": ["Pronome pessoal de terceira pessoa, masculino ou neutro, no acusativo."], "forma": "masculino plural", "nota": "Retoma «los amoríos»: os tenho esquecidos."},
+    "tengo": {"lema": "tener", "classe": "verbo", "forma": "presente do indicativo, 1ª pessoa do singular", "def": ["Possuir, ser dono de algo."], "nota": "«Los tengo olvidados» é «tenho-os esquecidos», já os esqueci."},
+    "olvidados": {"lema": "olvidar", "classe": "verbo", "forma": "particípio passado, masculino plural", "def": ["Perder a lembrança ou a memória de algo."]},
+    "si": {"lema": "si", "classe": "conjunção", "def": ["Introduz uma condição ou uma hipótese."], "nota": "«Si fueron alguna vez»: se é que alguma vez existiram."},
+    "fueron": {"lema": "ser", "classe": "verbo", "forma": "pretérito perfeito do indicativo, 3ª pessoa do plural", "def": ["Ter algo uma determinada natureza, propriedade ou qualidade."], "nota": "Aqui «ser» vale existir, acontecer."},
+    "alguna": {"lema": "alguno", "classe": "adjetivo indefinido", "forma": "feminino singular", "def": ["Aplica-se de modo indeterminado a pessoas ou coisas, indicando um subconjunto de um grupo maior."]},
+    "vez": {"lema": "vez", "classe": "substantivo feminino", "def": ["Tempo ou ocasião determinada em que se executa uma ação."]}
+  },
+  "ocorrencias": {"2.3": "de#2", "3.2": "los#2"}
+}

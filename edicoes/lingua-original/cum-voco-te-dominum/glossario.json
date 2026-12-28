@@ -1,0 +1,126 @@
+{
+  "verbetes": {
+    "cum": {
+      "lema": "cum",
+      "classe": "conjunção",
+      "def": [
+        "Quando; no momento em que."
+      ],
+      "nota": "Conjunção: quando."
+    },
+    "voco": {
+      "lema": "voco",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Chamar; convidar."
+      ],
+      "nota": "Chamo."
+    },
+    "te": {
+      "lema": "tu",
+      "classe": "pronome",
+      "forma": "acusativo singular",
+      "def": [
+        "Tu."
+      ],
+      "nota": "Objeto de voco: te."
+    },
+    "dominum": {
+      "lema": "dominus",
+      "classe": "substantivo masculino",
+      "forma": "acusativo singular",
+      "def": [
+        "O senhor."
+      ],
+      "nota": "Predicativo de te: senhor."
+    },
+    "noli": {
+      "lema": "nolo",
+      "classe": "verbo",
+      "forma": "imperativo presente, 2ª pessoa do singular",
+      "def": [
+        "Não querer."
+      ],
+      "nota": "Com infinitivo, proibição: não."
+    },
+    "tibi": {
+      "lema": "tu",
+      "classe": "pronome",
+      "forma": "dativo singular",
+      "def": [
+        "Tu."
+      ],
+      "nota": "Com placere, a quem: a ti mesmo."
+    },
+    "cinna": {
+      "lema": "Cinna",
+      "classe": "nome próprio",
+      "forma": "vocativo singular",
+      "def": [
+        "Cina, um dos alvos dos epigramas de Marcial."
+      ],
+      "nota": "Nome próprio, Cina: a quem se fala."
+    },
+    "placere": {
+      "lema": "placeo",
+      "classe": "verbo",
+      "forma": "infinitivo presente",
+      "def": [
+        "Agradar; satisfazer."
+      ],
+      "nota": "Depende de noli: agradar."
+    },
+    "saepe": {
+      "lema": "saepe",
+      "classe": "advérbio",
+      "def": [
+        "Muitas vezes."
+      ]
+    },
+    "etiam": {
+      "lema": "etiam",
+      "classe": "advérbio",
+      "def": [
+        "Também; até."
+      ],
+      "nota": "Até."
+    },
+    "servum": {
+      "lema": "servus",
+      "classe": "substantivo masculino",
+      "forma": "acusativo singular",
+      "def": [
+        "O escravo; o servo."
+      ],
+      "nota": "Objeto de resaluto: o escravo."
+    },
+    "sic": {
+      "lema": "sic",
+      "classe": "advérbio",
+      "def": [
+        "Assim; desta maneira."
+      ],
+      "nota": "Assim, desse modo."
+    },
+    "resaluto": {
+      "lema": "resaluto",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Retribuir a saudação."
+      ],
+      "nota": "Cumprimento de volta."
+    },
+    "tuum": {
+      "lema": "tuus",
+      "classe": "adjetivo",
+      "forma": "acusativo masculino singular",
+      "def": [
+        "Teu."
+      ],
+      "nota": "Concorda com servum: teu."
+    }
+  },
+  "ocorrencias": {}
+}

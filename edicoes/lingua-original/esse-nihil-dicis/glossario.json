@@ -1,0 +1,113 @@
+{
+  "verbetes": {
+    "esse": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "infinitivo presente",
+      "def": [
+        "Ser."
+      ],
+      "nota": "Na oração infinitiva: que é."
+    },
+    "nihil": {
+      "lema": "nil",
+      "classe": "pronome",
+      "forma": "acusativo singular",
+      "def": [
+        "Nada."
+      ],
+      "nota": "Predicativo na oração infinitiva: que não é nada."
+    },
+    "dicis": {
+      "lema": "dico",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 2ª pessoa do singular",
+      "def": [
+        "Dizer."
+      ],
+      "nota": "Dizes."
+    },
+    "quidquid": {
+      "lema": "quisquis",
+      "classe": "pronome",
+      "forma": "acusativo neutro singular",
+      "def": [
+        "Quem quer que; o que quer que."
+      ],
+      "nota": "Objeto de petis: tudo o que."
+    },
+    "petis": {
+      "lema": "peto",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 2ª pessoa do singular",
+      "def": [
+        "Pedir."
+      ],
+      "nota": "Pedes."
+    },
+    "inprobe": {
+      "lema": "improbus",
+      "classe": "adjetivo",
+      "forma": "vocativo masculino singular",
+      "def": [
+        "Perverso; insaciável."
+      ],
+      "nota": "Concorda com Cinna: descarado."
+    },
+    "cinna": {
+      "lema": "Cinna",
+      "classe": "nome próprio",
+      "forma": "vocativo singular",
+      "def": [
+        "Cina, um dos alvos dos epigramas de Marcial."
+      ],
+      "nota": "Nome próprio, Cina: a quem se fala."
+    },
+    "si": {
+      "lema": "si",
+      "classe": "conjunção",
+      "def": [
+        "Se; condição."
+      ]
+    },
+    "nil": {
+      "lema": "nil",
+      "classe": "pronome",
+      "forma": "acusativo singular",
+      "def": [
+        "Nada."
+      ],
+      "nota": "Objeto de petis: nada."
+    },
+    "nil#2": {
+      "lema": "nil",
+      "classe": "pronome",
+      "forma": "acusativo singular",
+      "def": [
+        "Nada."
+      ],
+      "nota": "Objeto de nego: nada."
+    },
+    "tibi": {
+      "lema": "tu",
+      "classe": "pronome",
+      "forma": "dativo singular",
+      "def": [
+        "Tu."
+      ],
+      "nota": "Com nego, a quem: a ti."
+    },
+    "nego": {
+      "lema": "nego",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Negar; recusar."
+      ],
+      "nota": "Nego, recuso."
+    }
+  },
+  "ocorrencias": {
+    "2.5": "nil#2"
+  }
+}

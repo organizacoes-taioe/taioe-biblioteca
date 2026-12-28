@@ -1020,7 +1020,7 @@ BIBLIOTECA.autor({
   nomeCompleto: 'Teresa de Jesus (Teresa de Cepeda y Ahumada)',
   vida: '1515–1582',
   ordem: 'Teresa de Jesus, Santa',
-  nota: 'Carmelita de Ávila, reformadora do Carmelo e fundadora das carmelitas descalças, doutora da Igreja. Em tradução do castelhano, com o original ao lado.'
+  nota: 'Carmelita de Ávila, reformadora do Carmelo e fundadora das carmelitas descalças, doutora da Igreja. A prosa está em tradução do castelhano, com o original ao lado; os versos, no original, com glossário.'
 });
 
 BIBLIOTECA.autor({
@@ -1249,4 +1249,13 @@ BIBLIOTECA.autor({
   vida: '1882–1948',
   ordem: 'Lobato, Monteiro',
   nota: 'Contista, editor e escritor paulista, de Taubaté; criou o Sítio do Picapau Amarelo e os seus livros para crianças.'
+});
+
+BIBLIOTECA.autor({
+  id: 'tomas-de-iriarte',
+  nome: 'Tomás de Iriarte',
+  nomeCompleto: 'Tomás de Iriarte y Nieves Ravelo',
+  vida: '1750–1791',
+  lingua: 'es',
+  nota: 'Escritor espanhol do século XVIII, autor das _Fábulas literarias_.'
 });

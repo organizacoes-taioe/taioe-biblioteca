@@ -1,0 +1,20 @@
+{
+  "verbetes": {
+    "todo": {"lema": "todo", "classe": "adjetivo indefinido", "def": ["Que se considera completo tanto em seus atributos como em número."], "nota": "«Todo hombre» é «todo homem»."},
+    "hombre": {"lema": "hombre", "classe": "substantivo masculino", "def": ["Ser humano; homem."]},
+    "tiene": {"lema": "tener", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Possuir, ser dono de algo."]},
+    "dos": {"lema": "dos", "classe": "numeral", "def": ["Que consta de um mais que a unidade (1+1)."]},
+    "batallas": {"lema": "batalla", "classe": "substantivo feminino", "forma": "plural", "def": ["Combate em uma guerra."]},
+    "que": {"lema": "que", "classe": "pronome relativo", "def": ["Palavra usada para fazer referência a uma palavra ou frase expressa antes, o antecedente, ligando-a a uma ideia que será expressa depois."], "nota": "«Batallas que pelear»: batalhas para travar."},
+    "pelear": {"lema": "pelear", "classe": "verbo", "forma": "infinitivo", "def": ["Sustentar uma luta de dois ou mais participantes, especialmente se há agressão física."]},
+    "en": {"lema": "en", "classe": "preposição", "def": ["Com respeito a um entorno temporal, cronológico ou conceitual: circunstância sob a qual algo se realiza."]},
+    "sueños": {"lema": "sueño", "classe": "substantivo masculino", "forma": "plural", "def": ["Atividade mental produzida ao dormir, que consiste em imagens e vivências irreais e misturadas, baseadas nas experiências da pessoa."]},
+    "lucha": {"lema": "luchar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Esforçar-se com denodo em busca de um objetivo.", "Competir fisicamente, buscando a morte ou a submissão do adversário."]},
+    "con": {"lema": "con", "classe": "preposição", "def": ["Em companhia de."]},
+    "dios": {"lema": "Dios", "wiki": "en:Spanish", "classe": "nome próprio", "def": ["O ser supremo das religiões monoteístas; Deus."]},
+    "y": {"lema": "y", "classe": "conjunção", "def": ["Conjunção copulativa que une palavras ou orações."]},
+    "despierto": {"lema": "despierto", "classe": "adjetivo", "forma": "masculino singular", "def": ["Em estado de vigília, não dormindo."], "nota": "Refere-se ao homem: acordado, ele luta com o mar."},
+    "el": {"lema": "el", "classe": "artigo definido", "def": ["Artigo definido masculino singular."]},
+    "mar": {"lema": "mar", "classe": "substantivo ambíguo", "def": ["Corpo de água salgada que rodeia os continentes da Terra."], "nota": "O mar, aqui, é imagem do que se enfrenta na vida desperta."}
+  }
+}

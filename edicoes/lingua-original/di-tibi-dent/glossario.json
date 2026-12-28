@@ -1,0 +1,119 @@
+{
+  "verbetes": {
+    "di": {
+      "lema": "deus",
+      "classe": "substantivo masculino",
+      "forma": "nominativo plural",
+      "def": [
+        "O deus."
+      ],
+      "nota": "Sujeito de dent: os deuses."
+    },
+    "tibi": {
+      "lema": "tu",
+      "classe": "pronome",
+      "forma": "dativo singular",
+      "def": [
+        "Tu."
+      ],
+      "nota": "A quem: a ti."
+    },
+    "dent": {
+      "lema": "do",
+      "classe": "verbo",
+      "forma": "presente do subjuntivo, 3ª pessoa do plural",
+      "def": [
+        "Dar."
+      ],
+      "nota": "Desejo: deem."
+    },
+    "et": {
+      "lema": "et",
+      "classe": "conjunção",
+      "def": [
+        "E."
+      ],
+      "nota": "Também, e."
+    },
+    "tu": {
+      "lema": "tu",
+      "classe": "pronome",
+      "forma": "nominativo singular",
+      "def": [
+        "Tu."
+      ],
+      "nota": "Sujeito de (des), com dent: tu."
+    },
+    "caesar": {
+      "lema": "Caesar",
+      "classe": "nome próprio",
+      "forma": "vocativo singular",
+      "def": [
+        "César, o imperador (no epigrama, Domiciano)."
+      ],
+      "nota": "Nome próprio, César: a quem se fala."
+    },
+    "quaecumque": {
+      "lema": "quicumque",
+      "classe": "pronome",
+      "forma": "acusativo neutro plural",
+      "def": [
+        "Todo aquele que; quem quer que."
+      ],
+      "nota": "Objeto de mereris: tudo o que."
+    },
+    "mereris": {
+      "lema": "mereo",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 2ª pessoa do singular, voz passiva",
+      "def": [
+        "Merecer."
+      ],
+      "nota": "Mereces (mereor, depoente)."
+    },
+    "mihi": {
+      "lema": "ego",
+      "classe": "pronome",
+      "forma": "dativo singular",
+      "def": [
+        "Eu."
+      ],
+      "nota": "A quem: a mim."
+    },
+    "quae": {
+      "lema": "qui",
+      "classe": "pronome",
+      "forma": "acusativo neutro plural",
+      "def": [
+        "Que; o qual."
+      ],
+      "nota": "Relativo, objeto de volo: as coisas que."
+    },
+    "volo": {
+      "lema": "volo",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Querer."
+      ],
+      "nota": "Quero."
+    },
+    "si": {
+      "lema": "si",
+      "classe": "conjunção",
+      "def": [
+        "Se; condição."
+      ]
+    },
+    "merui": {
+      "lema": "mereo",
+      "classe": "verbo",
+      "forma": "perfeito do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Merecer."
+      ],
+      "nota": "Mereci."
+    }
+  },
+  "ocorrencias": {}
+}

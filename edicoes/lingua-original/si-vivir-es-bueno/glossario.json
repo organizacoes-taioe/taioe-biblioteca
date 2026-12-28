@@ -1,0 +1,15 @@
+{
+  "verbetes": {
+    "si": {"lema": "si", "classe": "conjunção", "def": ["Introduz uma condição ou uma hipótese."]},
+    "vivir": {"lema": "vivir", "classe": "verbo", "forma": "infinitivo", "def": ["Ter vida; existir."]},
+    "es": {"lema": "ser", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Ter algo uma determinada natureza, propriedade ou qualidade estável."]},
+    "bueno": {"lema": "bueno", "classe": "adjetivo", "forma": "masculino singular", "def": ["Que tem bondade; útil e a propósito para algo."]},
+    "mejor": {"lema": "mejor", "classe": "adjetivo", "def": ["Comparativo de «bueno»: melhor."]},
+    "soñar": {"lema": "soñar", "classe": "verbo", "forma": "infinitivo", "def": ["Ver ou experimentar acontecimentos imaginários, na mente e durante o sono."]},
+    "y": {"lema": "y", "classe": "conjunção", "def": ["Conjunção copulativa que une palavras ou orações."]},
+    "que": {"lema": "que", "classe": "conjunção", "def": ["Introduz o segundo termo de uma comparação."], "nota": "«Mejor que todo»: melhor do que tudo."},
+    "todo": {"lema": "todo", "classe": "pronome indefinido", "def": ["Todas as coisas."]},
+    "madre": {"lema": "madre", "classe": "substantivo feminino", "def": ["Genitora de sexo feminino."], "nota": "Vocativo: «ó mãe»."},
+    "despertar": {"lema": "despertar", "classe": "verbo", "forma": "infinitivo", "def": ["Deixar de dormir, sair do sono."]}
+  }
+}

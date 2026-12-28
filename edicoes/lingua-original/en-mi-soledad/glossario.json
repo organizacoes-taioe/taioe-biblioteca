@@ -1,0 +1,16 @@
+{
+  "verbetes": {
+    "en": {"lema": "en", "classe": "preposição", "def": ["Com respeito a um entorno temporal, cronológico ou conceitual: circunstância sob a qual algo se realiza."]},
+    "mi": {"lema": "mi", "classe": "adjetivo possessivo", "def": ["Adjetivo possessivo da primeira pessoa do singular; de mim."]},
+    "soledad": {"lema": "soledad", "classe": "substantivo feminino", "def": ["Falta de companhia; tristeza ou melancolia que se sente pela ausência de alguma pessoa ou coisa."]},
+    "he": {"lema": "haber", "classe": "verbo auxiliar", "forma": "presente do indicativo, 1ª pessoa do singular", "def": ["Combina-se com o particípio de outros verbos para conjugá-los nos tempos compostos."]},
+    "visto": {"lema": "ver", "classe": "verbo", "forma": "particípio passado", "def": ["Perceber com os olhos."]},
+    "cosas": {"lema": "cosa", "classe": "substantivo feminino", "forma": "plural", "def": ["Tudo o que existe, real ou imaginário; coisa."]},
+    "muy": {"lema": "muy", "classe": "advérbio", "def": ["Em grau elevado, em grande quantidade."]},
+    "claras": {"lema": "claro", "classe": "adjetivo", "forma": "feminino plural", "def": ["Com muita luz; nítido, preciso."], "nota": "Claras: nítidas, evidentes à primeira vista."},
+    "que": {"lema": "que", "classe": "pronome relativo", "def": ["Palavra usada para fazer referência a uma palavra ou frase expressa antes, o antecedente, ligando-a a uma ideia que será expressa depois."], "nota": "Retoma «cosas muy claras»."},
+    "no": {"lema": "no", "classe": "advérbio", "def": ["Advérbio de negação, que nega a frase ou a expressão que segue."]},
+    "son": {"lema": "ser", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do plural", "def": ["Ter algo uma determinada natureza, propriedade ou qualidade estável."]},
+    "verdad": {"lema": "verdad", "classe": "substantivo feminino", "def": ["Conformidade das coisas com o conceito que a mente forma delas."]}
+  }
+}

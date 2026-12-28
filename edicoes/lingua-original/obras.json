@@ -172,10 +172,11 @@
     },
     {
       "pasta": "proverbios-y-cantares-xxix", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
-      "titulo": "Proverbios y cantares, XXIX", "ano": 1912,
+      "titulo": "Proverbios y cantares, XXIX", "ano": 1917,
       "livro": { "titulo": "Campos de Castilla", "ano": 1912 },
       "fontes": [
-        { "nome": "Campos de Castilla (1912), no Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Campos_de_Castilla)" }
+        { "nome": "Poesías completas (Madri, Residencia de Estudiantes, 1917), no Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/68525", "nota": "«Proverbios y cantares», XXIX; não está na 1ª edição de Campos de Castilla (1912)" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Campos_de_Castilla)" }
       ]
     },
     {
@@ -974,6 +975,419 @@
       "fontes": [
         { "nome": "Cuentos de la selva para los niños (Buenos Aires, Imprenta Mercatali, 1918), no Wikisource", "url": "https://es.wikisource.org/wiki/La_tortuga_gigante", "nota": "só o começo do conto, do início até «una lata de kerosene» (262 palavras), o homem doente no monte, antes do tigre e da tortuga; na acentuação de hoje («fue», «Él») e, no resto, como está na 1ª edição, com o diálogo em raya (—)" },
         { "nome": "Cuentos de la selva (Proyecto Fénix), no Internet Archive", "url": "https://archive.org/details/proyecto-fenix-quiroga-cuentos-de-la-selva", "nota": "edição de hoje, com a qual o texto foi confrontado: sem diferença de palavras" }
+      ]
+    },
+    {
+      "pasta": "nuestras-horas-son-minutos", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "Nuestras horas son minutos", "ano": 1912,
+      "n": "IV",
+      "livro": { "titulo": "Campos de Castilla", "ano": 1912 },
+      "fontes": [
+        { "nome": "Poesías completas (Madri, Residencia de Estudiantes, 1917), no Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/68525", "nota": "«Proverbios y cantares», IV; texto e pontuação desta edição" },
+        { "nome": "Campos de Castilla (Madri, Renacimiento, 1912), no Internet Archive", "url": "https://archive.org/details/camposdecastilla00mach", "nota": "a primeira publicação; para conferir" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Campos_de_Castilla)" }
+      ]
+    },
+    {
+      "pasta": "ni-vale-nada-el-fruto", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "Ni vale nada el fruto", "ano": 1912,
+      "n": "V",
+      "livro": { "titulo": "Campos de Castilla", "ano": 1912 },
+      "fontes": [
+        { "nome": "Poesías completas (Madri, Residencia de Estudiantes, 1917), no Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/68525", "nota": "«Proverbios y cantares», V; texto e pontuação desta edição" },
+        { "nome": "Campos de Castilla (Madri, Renacimiento, 1912), no Internet Archive", "url": "https://archive.org/details/camposdecastilla00mach", "nota": "a primeira publicação; para conferir" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Campos_de_Castilla)" }
+      ]
+    },
+    {
+      "pasta": "en-preguntar-lo-que-sabes", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "En preguntar lo que sabes", "ano": 1912,
+      "n": "VIII",
+      "livro": { "titulo": "Campos de Castilla", "ano": 1912 },
+      "fontes": [
+        { "nome": "Poesías completas (Madri, Residencia de Estudiantes, 1917), no Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/68525", "nota": "«Proverbios y cantares», VIII; texto e pontuação desta edição" },
+        { "nome": "Campos de Castilla (Madri, Renacimiento, 1912), no Internet Archive", "url": "https://archive.org/details/camposdecastilla00mach", "nota": "a primeira publicação; para conferir" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Campos_de_Castilla)" }
+      ]
+    },
+    {
+      "pasta": "ojos-que-a-la-luz-se-abrieron", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "Ojos que a la luz se abrieron", "ano": 1912,
+      "n": "XII",
+      "livro": { "titulo": "Campos de Castilla", "ano": 1912 },
+      "fontes": [
+        { "nome": "Poesías completas (Madri, Residencia de Estudiantes, 1917), no Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/68525", "nota": "«Proverbios y cantares», XII; texto e pontuação desta edição" },
+        { "nome": "Campos de Castilla (Madri, Renacimiento, 1912), no Internet Archive", "url": "https://archive.org/details/camposdecastilla00mach", "nota": "a primeira publicação; para conferir" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Campos_de_Castilla)" }
+      ]
+    },
+    {
+      "pasta": "ayer-sone-que-veia", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "Ayer soñé que veía", "ano": 1912,
+      "n": "XXI",
+      "livro": { "titulo": "Campos de Castilla", "ano": 1912 },
+      "fontes": [
+        { "nome": "Poesías completas (Madri, Residencia de Estudiantes, 1917), no Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/68525", "nota": "«Proverbios y cantares», XXI; texto e pontuação desta edição" },
+        { "nome": "Campos de Castilla (Madri, Renacimiento, 1912), no Internet Archive", "url": "https://archive.org/details/camposdecastilla00mach", "nota": "a primeira publicação; para conferir" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Campos_de_Castilla)" }
+      ]
+    },
+    {
+      "pasta": "cosas-de-hombres-y-mujeres", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "Cosas de hombres y mujeres", "ano": 1912,
+      "n": "XXII",
+      "livro": { "titulo": "Campos de Castilla", "ano": 1912 },
+      "fontes": [
+        { "nome": "Poesías completas (Madri, Residencia de Estudiantes, 1917), no Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/68525", "nota": "«Proverbios y cantares», XXII; texto e pontuação desta edição" },
+        { "nome": "Campos de Castilla (Madri, Renacimiento, 1912), no Internet Archive", "url": "https://archive.org/details/camposdecastilla00mach", "nota": "a primeira publicação, com o número XXI; para conferir" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Campos_de_Castilla)" }
+      ]
+    },
+    {
+      "pasta": "todo-hombre-tiene-dos", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "Todo hombre tiene dos", "ano": 1917,
+      "n": "XXVIII",
+      "livro": { "titulo": "Campos de Castilla", "ano": 1912 },
+      "fontes": [
+        { "nome": "Poesías completas (Madri, Residencia de Estudiantes, 1917), no Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/68525", "nota": "«Proverbios y cantares», XXVIII; texto e pontuação desta edição, a primeira em que o provérbio aparece em livro (não está na 1ª edição de Campos de Castilla, 1912)" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Campos_de_Castilla)", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "dices-que-nada-se-crea", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "¿Dices que nada se crea?", "ano": 1917,
+      "n": "XXXVII",
+      "livro": { "titulo": "Campos de Castilla", "ano": 1912 },
+      "fontes": [
+        { "nome": "Poesías completas (Madri, Residencia de Estudiantes, 1917), no Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/68525", "nota": "«Proverbios y cantares», XXXVII; texto e pontuação desta edição, a primeira em que o provérbio aparece em livro (não está na 1ª edição de Campos de Castilla, 1912)" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Campos_de_Castilla)", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "bueno-es-saber-que-los-vasos", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "Bueno es saber que los vasos", "ano": 1917,
+      "n": "XLI",
+      "livro": { "titulo": "Campos de Castilla", "ano": 1912 },
+      "fontes": [
+        { "nome": "Poesías completas (Madri, Residencia de Estudiantes, 1917), no Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/68525", "nota": "«Proverbios y cantares», XLI; texto e pontuação desta edição, a primeira em que o provérbio aparece em livro (não está na 1ª edição de Campos de Castilla, 1912)" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Campos_de_Castilla)", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "dices-que-nada-se-pierde", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "¿Dices que nada se pierde?", "ano": 1917,
+      "n": "XLII",
+      "livro": { "titulo": "Campos de Castilla", "ano": 1912 },
+      "fontes": [
+        { "nome": "Poesías completas (Madri, Residencia de Estudiantes, 1917), no Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/68525", "nota": "«Proverbios y cantares», XLII; texto e pontuação desta edição, a primeira em que o provérbio aparece em livro (não está na 1ª edição de Campos de Castilla, 1912)" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Campos_de_Castilla)", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "dices-que-nada-se-pierde-acaso", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "Dices que nada se pierde", "ano": 1917,
+      "n": "XLIII",
+      "livro": { "titulo": "Campos de Castilla", "ano": 1912 },
+      "fontes": [
+        { "nome": "Poesías completas (Madri, Residencia de Estudiantes, 1917), no Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/68525", "nota": "«Proverbios y cantares», XLIII; texto e pontuação desta edição, a primeira em que o provérbio aparece em livro (não está na 1ª edição de Campos de Castilla, 1912)" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Campos_de_Castilla)", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "todo-pasa-y-todo-queda", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "Todo pasa y todo queda", "ano": 1917,
+      "n": "XLIV",
+      "livro": { "titulo": "Campos de Castilla", "ano": 1912 },
+      "fontes": [
+        { "nome": "Poesías completas (Madri, Residencia de Estudiantes, 1917), no Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/68525", "nota": "«Proverbios y cantares», XLIV; texto e pontuação desta edição, a primeira em que o provérbio aparece em livro (não está na 1ª edição de Campos de Castilla, 1912)" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Campos_de_Castilla)", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "el-ojo-que-ves-no-es", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "El ojo que ves no es", "ano": 1924,
+      "n": "I",
+      "livro": { "titulo": "Nuevas canciones", "ano": 1924 },
+      "fontes": [
+        { "nome": "Nuevas canciones (Madri, Mundo Latino, 1924), no Internet Archive", "url": "https://archive.org/details/machadonuevascanciones", "nota": "«Proverbios y cantares», I; texto e pontuação desta edição" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Nuevas_canciones)", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "mas-busca-en-tu-espejo-al-otro", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "Mas busca en tu espejo al otro", "ano": 1924,
+      "n": "IV",
+      "livro": { "titulo": "Nuevas canciones", "ano": 1924 },
+      "fontes": [
+        { "nome": "Nuevas canciones (Madri, Mundo Latino, 1924), no Internet Archive", "url": "https://archive.org/details/machadonuevascanciones", "nota": "«Proverbios y cantares», IV; texto e pontuação desta edição" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Nuevas_canciones)", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "busca-a-tu-complementario", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "Busca a tu complementario", "ano": 1924,
+      "n": "XV",
+      "livro": { "titulo": "Nuevas canciones", "ano": 1924 },
+      "fontes": [
+        { "nome": "Nuevas canciones (Madri, Mundo Latino, 1924), no Internet Archive", "url": "https://archive.org/details/machadonuevascanciones", "nota": "«Proverbios y cantares», XV; texto e pontuação desta edição" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Nuevas_canciones)", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "en-mi-soledad", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "En mi soledad", "ano": 1924,
+      "n": "XVII",
+      "livro": { "titulo": "Nuevas canciones", "ano": 1924 },
+      "fontes": [
+        { "nome": "Nuevas canciones (Madri, Mundo Latino, 1924), no Internet Archive", "url": "https://archive.org/details/machadonuevascanciones", "nota": "«Proverbios y cantares», XVII; texto e pontuação desta edição" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Nuevas_canciones)", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "despacito-y-buena-letra", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "Despacito y buena letra", "ano": 1924,
+      "n": "XXIV",
+      "livro": { "titulo": "Nuevas canciones", "ano": 1924 },
+      "fontes": [
+        { "nome": "Nuevas canciones (Madri, Mundo Latino, 1924), no Internet Archive", "url": "https://archive.org/details/machadonuevascanciones", "nota": "«Proverbios y cantares», XXIV; texto e pontuação desta edição" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Nuevas_canciones)", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "tras-el-vivir-y-el-sonar", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "Tras el vivir y el soñar", "ano": 1924,
+      "n": "LIII",
+      "livro": { "titulo": "Nuevas canciones", "ano": 1924 },
+      "fontes": [
+        { "nome": "Nuevas canciones (Madri, Mundo Latino, 1924), no Internet Archive", "url": "https://archive.org/details/machadonuevascanciones", "nota": "«Proverbios y cantares», LIII; texto e pontuação desta edição" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Nuevas_canciones)", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "poned-atencion", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "Poned atención", "ano": 1924,
+      "n": "LXVI",
+      "livro": { "titulo": "Nuevas canciones", "ano": 1924 },
+      "fontes": [
+        { "nome": "Nuevas canciones (Madri, Mundo Latino, 1924), no Internet Archive", "url": "https://archive.org/details/machadonuevascanciones", "nota": "«Proverbios y cantares», LXVI; texto e pontuação desta edição" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Nuevas_canciones)", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "de-un-arte-de-bien-comer", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "De un «Arte de Bien Comer»", "ano": 1924,
+      "n": "LXXIII",
+      "livro": { "titulo": "Nuevas canciones", "ano": 1924 },
+      "fontes": [
+        { "nome": "Nuevas canciones (Madri, Mundo Latino, 1924), no Internet Archive", "url": "https://archive.org/details/machadonuevascanciones", "nota": "«Proverbios y cantares», LXXIII; texto e pontuação desta edição" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Nuevas_canciones)", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "si-vivir-es-bueno", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "Si vivir es bueno", "ano": 1924,
+      "n": "LXXXI",
+      "livro": { "titulo": "Nuevas canciones", "ano": 1924 },
+      "fontes": [
+        { "nome": "Nuevas canciones (Madri, Mundo Latino, 1924), no Internet Archive", "url": "https://archive.org/details/machadonuevascanciones", "nota": "«Proverbios y cantares», LXXXI; texto e pontuação desta edição" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Nuevas_canciones)", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "no-el-sol-sino-la-campana", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "No el sol, sino la campana", "ano": 1924,
+      "n": "LXXXII",
+      "livro": { "titulo": "Nuevas canciones", "ano": 1924 },
+      "fontes": [
+        { "nome": "Nuevas canciones (Madri, Mundo Latino, 1924), no Internet Archive", "url": "https://archive.org/details/machadonuevascanciones", "nota": "«Proverbios y cantares», LXXXII; texto e pontuação desta edição" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Nuevas_canciones)", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "tu-verdad-no-la-verdad", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "¿Tu verdad? No, la Verdad", "ano": 1924,
+      "n": "LXXXV",
+      "livro": { "titulo": "Nuevas canciones", "ano": 1924 },
+      "fontes": [
+        { "nome": "Nuevas canciones (Madri, Mundo Latino, 1924), no Internet Archive", "url": "https://archive.org/details/machadonuevascanciones", "nota": "«Proverbios y cantares», LXXXV; texto e pontuação desta edição" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Nuevas_canciones)", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "tengo-a-mis-amigos", "autor": "antonio-machado", "lingua": "es", "forma": "outras",
+      "titulo": "Tengo a mis amigos", "ano": 1924,
+      "n": "LXXXVI",
+      "livro": { "titulo": "Nuevas canciones", "ano": 1924 },
+      "fontes": [
+        { "nome": "Nuevas canciones (Madri, Mundo Latino, 1924), no Internet Archive", "url": "https://archive.org/details/machadonuevascanciones", "nota": "«Proverbios y cantares», LXXXVI; texto e pontuação desta edição" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Proverbios_y_cantares_(Nuevas_canciones)", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "rima-xvii", "autor": "gustavo-adolfo-becquer", "lingua": "es", "forma": "outras",
+      "titulo": "Rima XVII", "ano": 1871,
+      "livro": { "titulo": "Rimas", "ano": 1871 },
+      "fontes": [
+        { "nome": "Rimas, no Internet Archive", "url": "https://archive.org/details/gustavoadolfobecquerrimas", "nota": "pontuação das edições correntes" },
+        { "nome": "Poems of Gustavo Adolfo Bécquer: Rimas (Nova York, Appleton, 1897), no Internet Archive", "url": "https://archive.org/details/rimas00bcgoog", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "rima-xx", "autor": "gustavo-adolfo-becquer", "lingua": "es", "forma": "outras",
+      "titulo": "Rima XX", "ano": 1871,
+      "livro": { "titulo": "Rimas", "ano": 1871 },
+      "fontes": [
+        { "nome": "Rimas, no Internet Archive", "url": "https://archive.org/details/gustavoadolfobecquerrimas", "nota": "pontuação das edições correntes" },
+        { "nome": "Poems of Gustavo Adolfo Bécquer: Rimas (Nova York, Appleton, 1897), no Internet Archive", "url": "https://archive.org/details/rimas00bcgoog", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "rima-xxiii", "autor": "gustavo-adolfo-becquer", "lingua": "es", "forma": "outras",
+      "titulo": "Rima XXIII", "ano": 1871,
+      "livro": { "titulo": "Rimas", "ano": 1871 },
+      "fontes": [
+        { "nome": "Rimas, no Internet Archive", "url": "https://archive.org/details/gustavoadolfobecquerrimas", "nota": "pontuação das edições correntes" },
+        { "nome": "Poems of Gustavo Adolfo Bécquer: Rimas (Nova York, Appleton, 1897), no Internet Archive", "url": "https://archive.org/details/rimas00bcgoog", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "rima-xxxviii", "autor": "gustavo-adolfo-becquer", "lingua": "es", "forma": "outras",
+      "titulo": "Rima XXXVIII", "ano": 1871,
+      "livro": { "titulo": "Rimas", "ano": 1871 },
+      "fontes": [
+        { "nome": "Rimas, no Internet Archive", "url": "https://archive.org/details/gustavoadolfobecquerrimas", "nota": "pontuação das edições correntes" },
+        { "nome": "Poems of Gustavo Adolfo Bécquer: Rimas (Nova York, Appleton, 1897), no Internet Archive", "url": "https://archive.org/details/rimas00bcgoog", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "rima-lx", "autor": "gustavo-adolfo-becquer", "lingua": "es", "forma": "outras",
+      "titulo": "Rima LX", "ano": 1871,
+      "livro": { "titulo": "Rimas", "ano": 1871 },
+      "fontes": [
+        { "nome": "Rimas, no Internet Archive", "url": "https://archive.org/details/gustavoadolfobecquerrimas", "nota": "pontuação das edições correntes" },
+        { "nome": "Poems of Gustavo Adolfo Bécquer: Rimas (Nova York, Appleton, 1897), no Internet Archive", "url": "https://archive.org/details/rimas00bcgoog", "nota": "para conferir" }
+      ]
+    },
+    {
+      "pasta": "cuadrados-y-angulos", "autor": "alfonsina-storni", "lingua": "es", "forma": "outras",
+      "titulo": "Cuadrados y ángulos", "ano": 1918,
+      "livro": { "titulo": "El dulce daño", "ano": 1918 },
+      "fontes": [
+        { "nome": "El dulce daño (Buenos Aires, 1918), no Internet Archive", "url": "https://archive.org/details/stornieldulcedano" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Cuadrados_y_%C3%A1ngulos" }
+      ]
+    },
+    {
+      "pasta": "nada-te-turbe", "autor": "santa-teresa-de-jesus", "lingua": "es", "forma": "outras",
+      "titulo": "Nada te turbe", "ano": null,
+      "fontes": [
+        { "nome": "Obras de Santa Teresa de Jesús, ed. Silverio de Santa Teresa, tomo VI (Burgos, 1919), no Internet Archive", "url": "https://archive.org/details/BMC6ObrasDeSantaTeresaDeJessTomoVIConstitucionesPoessasEtAl", "nota": "«Eficacia de la paciencia»: a santa guardava estes versos no seu breviário; a autoria é a da tradição" },
+        { "nome": "Wikisource", "url": "https://es.wikisource.org/wiki/Nada_te_turbe", "nota": "pontuação de hoje; «solo» sem acento, pela ortografia atual" }
+      ]
+    },
+    {
+      "pasta": "el-burro-flautista", "autor": "tomas-de-iriarte", "lingua": "es", "forma": "apologos",
+      "titulo": "El burro flautista", "ano": 1782,
+      "livro": { "titulo": "Fábulas literarias", "ano": 1782 },
+      "fontes": [
+        { "nome": "Fábulas literarias (Barcelona, Piferrer, 1782), no Internet Archive", "url": "https://archive.org/details/fabulasliterari00iria", "nota": "ortografia atualizada («hay», «dejó», «dijo», «se hubo de colar»)" },
+        { "nome": "Fábulas literarias (Madri, Imprenta Real, 1782), no Wikisource", "url": "https://es.wikisource.org/wiki/El_Burro_Flautista" }
+      ]
+    },
+    {
+      "pasta": "cum-te-non-nossem", "autor": "marcial", "lingua": "la", "forma": "outras",
+      "titulo": "Cum te non nossem", "ano": 86,
+      "livro": { "titulo": "Epigrammata", "ano": 86 },
+      "fontes": [
+        { "nome": "M. Val. Martialis Epigrammata, ed. W. M. Lindsay (Oxford, 1902), no Internet Archive", "url": "https://archive.org/details/epigrammatarecog00martuoft", "nota": "livro I, epigrama 112, a Prisco; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "esse-nihil-dicis", "autor": "marcial", "lingua": "la", "forma": "outras",
+      "titulo": "Esse nihil dicis", "ano": 88,
+      "livro": { "titulo": "Epigrammata", "ano": 88 },
+      "fontes": [
+        { "nome": "M. Val. Martialis Epigrammata, ed. W. M. Lindsay (Oxford, 1902), no Internet Archive", "url": "https://archive.org/details/epigrammatarecog00martuoft", "nota": "livro III, epigrama 61, a Cina; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "cum-voco-te-dominum", "autor": "marcial", "lingua": "la", "forma": "outras",
+      "titulo": "Cum voco te dominum", "ano": 89,
+      "livro": { "titulo": "Epigrammata", "ano": 89 },
+      "fontes": [
+        { "nome": "M. Val. Martialis Epigrammata, ed. W. M. Lindsay (Oxford, 1902), no Internet Archive", "url": "https://archive.org/details/epigrammatarecog00martuoft", "nota": "livro V, epigrama 57, a Cina; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "di-tibi-dent", "autor": "marcial", "lingua": "la", "forma": "outras",
+      "titulo": "Di tibi dent", "ano": 91,
+      "livro": { "titulo": "Epigrammata", "ano": 91 },
+      "fontes": [
+        { "nome": "M. Val. Martialis Epigrammata, ed. W. M. Lindsay (Oxford, 1902), no Internet Archive", "url": "https://archive.org/details/epigrammatarecog00martuoft", "nota": "livro VI, epigrama 87, ao imperador Domiciano; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "oplomachus-nunc-es", "autor": "marcial", "lingua": "la", "forma": "outras",
+      "titulo": "Oplomachus nunc es", "ano": 94,
+      "livro": { "titulo": "Epigrammata", "ano": 94 },
+      "fontes": [
+        { "nome": "M. Val. Martialis Epigrammata, ed. W. M. Lindsay (Oxford, 1902), no Internet Archive", "url": "https://archive.org/details/epigrammatarecog00martuoft", "nota": "livro VIII, epigrama 74, ao oculista que virou gladiador; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "nescio-tam-multis", "autor": "marcial", "lingua": "la", "forma": "outras",
+      "titulo": "Nescio tam multis", "ano": 96,
+      "livro": { "titulo": "Epigrammata", "ano": 96 },
+      "fontes": [
+        { "nome": "M. Val. Martialis Epigrammata, ed. W. M. Lindsay (Oxford, 1902), no Internet Archive", "url": "https://archive.org/details/epigrammatarecog00martuoft", "nota": "livro XI, epigrama 64, a Fausto; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "omnia-promittis", "autor": "marcial", "lingua": "la", "forma": "outras",
+      "titulo": "Omnia promittis", "ano": 102,
+      "livro": { "titulo": "Epigrammata", "ano": 102 },
+      "fontes": [
+        { "nome": "M. Val. Martialis Epigrammata, ed. W. M. Lindsay (Oxford, 1902), no Internet Archive", "url": "https://archive.org/details/epigrammatarecog00martuoft", "nota": "livro XII, epigrama 12, a Polião; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "ne-laudet-dignos", "autor": "marcial", "lingua": "la", "forma": "outras",
+      "titulo": "Ne laudet dignos", "ano": 102,
+      "livro": { "titulo": "Epigrammata", "ano": 102 },
+      "fontes": [
+        { "nome": "M. Val. Martialis Epigrammata, ed. W. M. Lindsay (Oxford, 1902), no Internet Archive", "url": "https://archive.org/details/epigrammatarecog00martuoft", "nota": "livro XII, epigrama 80, sobre Calístrato; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "iucundum-mea-vita", "autor": "catulo", "lingua": "la", "forma": "outras",
+      "titulo": "Iucundum, mea vita", "ano": null,
+      "livro": { "titulo": "Carmina", "ano": null },
+      "fontes": [
+        { "nome": "Catullus, ed. Elmer Truesdell Merrill (Boston, Ginn and Company, 1893), no Perseus Digital Library", "url": "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0472.phi001.perseus-lat2:109/", "nota": "poema 109, a Lésbia; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "quinti-si-tibi-vis", "autor": "catulo", "lingua": "la", "forma": "outras",
+      "titulo": "Quinti, si tibi vis", "ano": null,
+      "livro": { "titulo": "Carmina", "ano": null },
+      "fontes": [
+        { "nome": "Catullus, ed. Elmer Truesdell Merrill (Boston, Ginn and Company, 1893), no Perseus Digital Library", "url": "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0472.phi001.perseus-lat2:82/", "nota": "poema 82, a Quíntio; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "huc-est-mens-deducta", "autor": "catulo", "lingua": "la", "forma": "outras",
+      "titulo": "Huc est mens deducta", "ano": null,
+      "livro": { "titulo": "Carmina", "ano": null },
+      "fontes": [
+        { "nome": "Catullus, ed. Elmer Truesdell Merrill (Boston, Ginn and Company, 1893), no Perseus Digital Library", "url": "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0472.phi001.perseus-lat2:75/", "nota": "poema 75, a Lésbia; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "vulpes-ad-personam-tragicam", "autor": "fedro", "lingua": "la", "forma": "outras",
+      "titulo": "Vulpes ad personam tragicam", "ano": null,
+      "livro": { "titulo": "Fabulae Aesopiae", "ano": null },
+      "fontes": [
+        { "nome": "Phaedri Augusti liberti Fabulae Aesopiae, ed. Lucian Müller (Leipzig, Teubner, 1876), no Perseus Digital Library", "url": "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0975.phi001.perseus-lat2:1.7/", "nota": "livro I, fábula 7" }
       ]
     }
   ]

@@ -1,0 +1,21 @@
+{
+  "verbetes": {
+    "ni": {"lema": "ni", "classe": "conjunção", "def": ["Liga palavras ou orações exprimindo uma negação."], "nota": "No primeiro verso, «ni» vale «nem» e abre a frase; em «ni aunque», «nem mesmo que»."},
+    "vale": {"lema": "valer", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Ter valor, ser digno de apreço ou estima."]},
+    "nada": {"lema": "nada", "classe": "pronome indefinido", "def": ["Nenhuma coisa."], "nota": "«Ni vale nada» é «não vale nada»."},
+    "el": {"lema": "el", "classe": "artigo definido", "def": ["Artigo definido masculino singular."]},
+    "fruto": {"lema": "fruto", "classe": "substantivo masculino", "def": ["Parte de uma planta, geralmente comestível e colorida, produzida depois da floração e que contém uma ou mais sementes.", "Resultado, recompensa."]},
+    "cogido": {"lema": "coger", "classe": "verbo", "forma": "particípio passado", "def": ["Aproximar as mãos de algo para retê-lo."], "nota": "«Cogido» é «colhido»."},
+    "sin": {"lema": "sin", "classe": "preposição", "def": ["Indica a ausência, carência ou falta de algo."]},
+    "sazón": {"lema": "sazón", "classe": "substantivo feminino", "def": ["Maturidade, perfeição de uma coisa que se desenvolve, especialmente da fruta.", "Momento oportuno ou adequado."], "nota": "«Cogido sin sazón» é colhido antes do tempo, sem estar maduro."},
+    "aunque": {"lema": "aunque", "classe": "conjunção", "def": ["Conjunção concessiva: introduz um obstáculo que não impede o que se afirma; «ainda que», «embora»."]},
+    "te": {"lema": "te", "classe": "pronome pessoal", "def": ["Pronome pessoal da segunda pessoa do singular, para os objetos direto e indireto."]},
+    "elogie": {"lema": "elogiar", "classe": "verbo", "forma": "presente do subjuntivo, 3ª pessoa do singular", "def": ["Fazer elogios."], "nota": "O sujeito é «un bruto», que vem depois do verbo."},
+    "un": {"lema": "un", "classe": "artigo indefinido", "forma": "masculino singular", "def": ["Artigo indefinido masculino singular."]},
+    "bruto": {"lema": "bruto", "classe": "substantivo masculino", "def": ["Que carece de racionalidade, de cultura ou de instrução."], "nota": "Aqui, substantivado: um ignorante."},
+    "ha": {"lema": "haber", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Usa-se com o infinitivo para expressar uma ação futura ou a necessidade, obrigação ou conveniência de fazer algo."], "nota": "«Ha de tener razón» é «há de ter razão»: o elogio do bruto não torna certo o que é verde."},
+    "de": {"lema": "de", "classe": "preposição", "def": ["Liga certos verbos ao infinitivo que vem depois."], "nota": "Não tem sentido próprio: faz parte da perífrase «haber de» + infinitivo, que indica obrigação ou futuro."},
+    "tener": {"lema": "tener", "classe": "verbo", "forma": "infinitivo", "def": ["Possuir, ser dono de algo."]},
+    "razón": {"lema": "razón", "classe": "substantivo feminino", "def": ["Aquilo que se oferece ou se aceita como explicação."]}
+  }
+}

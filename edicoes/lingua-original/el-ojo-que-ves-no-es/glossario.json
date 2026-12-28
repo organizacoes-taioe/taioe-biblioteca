@@ -1,0 +1,16 @@
+{
+  "verbetes": {
+    "el": {"lema": "el", "classe": "artigo definido", "def": ["Artigo definido masculino singular."]},
+    "ojo": {"lema": "ojo", "classe": "substantivo masculino", "def": ["Órgão da visão; olho."]},
+    "que": {"lema": "que", "classe": "pronome relativo", "def": ["Palavra usada para fazer referência a uma palavra ou frase expressa antes, o antecedente, ligando-a a uma ideia que será expressa depois."]},
+    "ves": {"lema": "ver", "classe": "verbo", "forma": "presente do indicativo, 2ª pessoa do singular", "def": ["Perceber algo com os olhos, através da luz refletida nos objetos."]},
+    "no": {"lema": "no", "classe": "advérbio", "def": ["Advérbio de negação, que nega a frase ou a expressão que segue."]},
+    "es": {"lema": "ser", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Ter algo uma determinada natureza, propriedade ou qualidade estável."]},
+    "porque": {"lema": "porque", "classe": "conjunção", "def": ["Introduz uma oração que explica a causa ou o motivo."]},
+    "tú": {"lema": "tú", "classe": "pronome pessoal", "def": ["Pronome pessoal de segunda pessoa do singular; tu."]},
+    "lo": {"lema": "lo", "classe": "pronome pessoal", "def": ["Pronome pessoal de terceira pessoa, masculino ou neutro, no acusativo."], "nota": "Retoma «el ojo»."},
+    "veas": {"lema": "ver", "classe": "verbo", "forma": "presente do subjuntivo, 2ª pessoa do singular", "def": ["Perceber algo com os olhos, através da luz refletida nos objetos."], "nota": "Subjuntivo depois de «no es porque»: «porque tu o vejas»."},
+    "te": {"lema": "te", "classe": "pronome pessoal", "def": ["Pronome pessoal da segunda pessoa do singular, para os objetos direto e indireto."]},
+    "ve": {"lema": "ver", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Perceber algo com os olhos por meio da luz que, refletida nos objetos, incide sobre eles."]}
+  }
+}

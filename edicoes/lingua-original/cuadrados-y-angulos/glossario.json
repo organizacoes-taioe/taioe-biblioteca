@@ -1,0 +1,31 @@
+{
+  "verbetes": {
+    "cuadrados": {"lema": "cuadrado", "classe": "substantivo masculino", "forma": "plural", "def": ["Retângulo equilátero."], "nota": "As casas e o que há nelas vistos como figuras iguais."},
+    "y": {"lema": "y", "classe": "conjunção", "def": ["Conjunção copulativa que une palavras ou orações."]},
+    "ángulos": {"lema": "ángulo", "classe": "substantivo masculino", "forma": "plural", "def": ["Porção do plano compreendida entre duas semirretas com uma origem comum chamada vértice."]},
+    "casas": {"lema": "casa", "classe": "substantivo feminino", "forma": "plural", "def": ["Edificação destinada a moradia."]},
+    "enfiladas": {"lema": "enfilar", "classe": "verbo", "forma": "particípio passado, feminino plural", "def": ["Pôr em fila várias coisas."], "nota": "Postas em fila, todas alinhadas."},
+    "las": {"lema": "las", "classe": "artigo definido", "forma": "feminino plural", "def": ["Artigo definido feminino plural. Antecede substantivos femininos no plural, indicando que devem ser tomados como informação geral conhecida."]},
+    "gentes": {"lema": "gente", "classe": "substantivo feminino", "forma": "plural", "def": ["Conjunto de pessoas."]},
+    "ya": {"lema": "ya", "classe": "advérbio", "def": ["Antes do momento em questão, muitas vezes o atual."]},
+    "tienen": {"lema": "tener", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do plural", "def": ["Possuir; ter alguém ou algo em certo estado."]},
+    "el": {"lema": "el", "classe": "artigo definido", "def": ["Artigo definido masculino singular."]},
+    "alma": {"lema": "alma", "classe": "substantivo feminino", "def": ["Parte imaterial do ser humano, sede dos sentimentos; alma."]},
+    "cuadrada": {"lema": "cuadrado", "classe": "adjetivo", "forma": "feminino singular", "def": ["Com a forma de um quadrado.", "Diz-se de uma pessoa socialmente convencional."], "nota": "Joga com os dois sentidos: a forma do quadrado e o que é convencional, sem surpresa; no fim, até a lágrima é quadrada."},
+    "ideas": {"lema": "idea", "classe": "substantivo feminino", "forma": "plural", "def": ["Forma com que uma coisa é representada na mente humana."]},
+    "en": {"lema": "en", "classe": "preposição", "def": ["Indica o lugar onde ocorre o fato ou a ação."]},
+    "fila": {"lema": "fila", "wiki": "en:Spanish", "classe": "substantivo feminino", "def": ["Linha, fileira."]},
+    "ángulo": {"lema": "ángulo", "classe": "substantivo masculino", "def": ["Espaço angular que se forma na zona interna onde se encontram duas paredes ou duas superfícies."], "nota": "Um canto, uma quina nas costas: a gente virada em figura geométrica."},
+    "la": {"lema": "la", "classe": "artigo definido", "forma": "feminino singular", "def": ["Artigo definido feminino singular. Antecede substantivos femininos, indicando que devem ser tomados como informação conhecida."]},
+    "espalda": {"lema": "espalda", "classe": "substantivo feminino", "def": ["Parte posterior do corpo humano que vai da base do pescoço e dos ombros às nádegas, oposta ao peito."]},
+    "yo": {"lema": "yo", "classe": "pronome pessoal", "def": ["Usa-se para designar o falante como sujeito da frase."]},
+    "misma": {"lema": "mismo", "classe": "adjetivo indefinido", "forma": "feminino singular", "def": ["Usa-se com pronomes pessoais e alguns advérbios para enfatizar a identidade, como reforço."], "nota": "«Yo misma» é «eu mesma»."},
+    "he": {"lema": "haber", "classe": "verbo auxiliar", "forma": "presente do indicativo, 1ª pessoa do singular", "def": ["Combina-se com o particípio de outros verbos para conjugá-los nos tempos compostos."]},
+    "vertido": {"lema": "verter", "classe": "verbo", "forma": "particípio passado", "def": ["Derramar ou esvaziar líquidos, e também coisas miúdas, como sal ou farinha."], "nota": "«He vertido una lágrima»: derramei uma lágrima."},
+    "ayer": {"lema": "ayer", "classe": "advérbio", "def": ["Dia imediatamente anterior ao de hoje; por extensão, época recentemente passada."]},
+    "una": {"lema": "una", "classe": "artigo indefinido", "forma": "feminino singular", "def": ["Artigo indefinido feminino singular."]},
+    "lágrima": {"lema": "lágrima", "classe": "substantivo feminino", "def": ["Gota do líquido que as glândulas lacrimais secretam; lágrima."]},
+    "dios": {"lema": "Dios", "wiki": "en:Spanish", "classe": "nome próprio", "def": ["O ser supremo das religiões monoteístas; Deus."]},
+    "mío": {"lema": "mío", "classe": "pronome possessivo", "forma": "masculino singular", "def": ["Pronome possessivo de primeira pessoa (yo). Refere-se ao que é próprio ou pertence a mim."], "nota": "«Dios mío» é a exclamação «meu Deus»."}
+  }
+}

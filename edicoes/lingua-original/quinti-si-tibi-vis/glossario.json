@@ -1,0 +1,191 @@
+{
+  "verbetes": {
+    "quinti": {
+      "lema": "Quintius",
+      "classe": "nome próprio",
+      "forma": "vocativo singular",
+      "def": [
+        "Quíntio, o amigo a quem Catulo pede que não lhe tire a amada."
+      ],
+      "nota": "Nome próprio, Quíntio: a quem se fala."
+    },
+    "si": {
+      "lema": "si",
+      "classe": "conjunção",
+      "def": [
+        "Se; condição."
+      ]
+    },
+    "tibi": {
+      "lema": "tu",
+      "classe": "pronome",
+      "forma": "dativo singular",
+      "def": [
+        "Tu."
+      ],
+      "nota": "Com debere, a quem: a ti."
+    },
+    "vis": {
+      "lema": "volo",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 2ª pessoa do singular",
+      "def": [
+        "Querer."
+      ],
+      "nota": "Queres."
+    },
+    "oculos": {
+      "lema": "oculus",
+      "classe": "substantivo masculino",
+      "forma": "acusativo plural",
+      "def": [
+        "O olho; o órgão da vista."
+      ],
+      "nota": "Objeto de debere: os olhos."
+    },
+    "debere": {
+      "lema": "debeo",
+      "classe": "verbo",
+      "forma": "infinitivo presente",
+      "def": [
+        "Dever; ter de."
+      ],
+      "nota": "Oração infinitiva, depende de vis: dever."
+    },
+    "catullum": {
+      "lema": "Catullus",
+      "classe": "nome próprio",
+      "forma": "acusativo singular",
+      "def": [
+        "Catulo, o próprio poeta."
+      ],
+      "nota": "Nome próprio, Catulo: sujeito de debere."
+    },
+    "aut": {
+      "lema": "aut",
+      "classe": "conjunção",
+      "def": [
+        "Ou; senão."
+      ]
+    },
+    "aliud": {
+      "lema": "alius",
+      "classe": "adjetivo",
+      "forma": "acusativo neutro singular",
+      "def": [
+        "Outro; diferente."
+      ],
+      "nota": "Com quid, objeto de debere: outra (coisa)."
+    },
+    "quid": {
+      "lema": "quis",
+      "classe": "pronome",
+      "forma": "nominativo neutro singular",
+      "def": [
+        "Quem?; o quê?"
+      ],
+      "nota": "Indefinido, depois de si: alguma coisa."
+    },
+    "carius": {
+      "lema": "carus",
+      "classe": "adjetivo",
+      "forma": "comparativo, nominativo neutro singular",
+      "def": [
+        "Caro; querido."
+      ],
+      "nota": "Predicativo de est: mais caro, mais querido."
+    },
+    "est": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Ser."
+      ],
+      "nota": "É."
+    },
+    "oculis": {
+      "lema": "oculus",
+      "classe": "substantivo masculino",
+      "forma": "ablativo plural",
+      "def": [
+        "O olho; o órgão da vista."
+      ],
+      "nota": "Comparação: do que os olhos."
+    },
+    "eripere": {
+      "lema": "eripio",
+      "classe": "verbo",
+      "forma": "infinitivo presente",
+      "def": [
+        "Arrancar; tirar."
+      ],
+      "nota": "Depende de noli: arrancar."
+    },
+    "ei": {
+      "lema": "is",
+      "classe": "pronome",
+      "forma": "dativo masculino singular",
+      "def": [
+        "Ele; este, isso."
+      ],
+      "nota": "Com eripere, de quem: dele, a ele."
+    },
+    "noli": {
+      "lema": "nolo",
+      "classe": "verbo",
+      "forma": "imperativo presente, 2ª pessoa do singular",
+      "def": [
+        "Não querer."
+      ],
+      "nota": "Com infinitivo, proibição: não."
+    },
+    "multo": {
+      "lema": "multus",
+      "classe": "adjetivo",
+      "forma": "ablativo neutro singular",
+      "def": [
+        "Muito."
+      ],
+      "nota": "Medida, com carius: muito."
+    },
+    "quod": {
+      "lema": "qui",
+      "classe": "pronome",
+      "forma": "nominativo neutro singular",
+      "def": [
+        "Que; o qual."
+      ],
+      "nota": "Relativo, sujeito de est: o que."
+    },
+    "illi": {
+      "lema": "ille",
+      "classe": "pronome",
+      "forma": "dativo masculino singular",
+      "def": [
+        "Aquele; ele."
+      ],
+      "nota": "Para quem: para ele."
+    },
+    "seu": {
+      "lema": "seu",
+      "classe": "conjunção",
+      "def": [
+        "Ou; quer."
+      ],
+      "nota": "Ou."
+    },
+    "quid#2": {
+      "lema": "quis",
+      "classe": "pronome",
+      "forma": "nominativo neutro singular",
+      "def": [
+        "Quem?; o quê?"
+      ],
+      "nota": "Indefinido: alguma coisa que."
+    }
+  },
+  "ocorrencias": {
+    "4.4": "quid#2"
+  }
+}

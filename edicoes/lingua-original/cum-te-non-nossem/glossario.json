@@ -1,0 +1,144 @@
+{
+  "verbetes": {
+    "cum": {
+      "lema": "cum",
+      "classe": "conjunção",
+      "def": [
+        "Quando; no momento em que."
+      ],
+      "nota": "Com subjuntivo: quando, como."
+    },
+    "te": {
+      "lema": "tu",
+      "classe": "pronome",
+      "forma": "acusativo singular",
+      "def": [
+        "Tu."
+      ],
+      "nota": "Objeto de nossem: te."
+    },
+    "non": {
+      "lema": "non",
+      "classe": "advérbio",
+      "def": [
+        "Não."
+      ]
+    },
+    "nossem": {
+      "lema": "nosco",
+      "classe": "verbo",
+      "forma": "mais-que-perfeito do subjuntivo, 1ª pessoa do singular",
+      "def": [
+        "Conhecer; vir a saber."
+      ],
+      "nota": "Depois de cum, com sentido de imperfeito: conhecia."
+    },
+    "dominum": {
+      "lema": "dominus",
+      "classe": "substantivo masculino",
+      "forma": "acusativo singular",
+      "def": [
+        "O senhor."
+      ],
+      "nota": "Predicativo de te: senhor."
+    },
+    "regemque": {
+      "partes": [
+        {
+          "lema": "rex",
+          "classe": "substantivo masculino",
+          "forma": "acusativo singular",
+          "def": [
+            "O rei."
+          ]
+        },
+        {
+          "lema": "-que",
+          "classe": "conjunção",
+          "def": [
+            "E."
+          ]
+        }
+      ],
+      "nota": "Predicativo de te: rei."
+    },
+    "vocabam": {
+      "lema": "voco",
+      "classe": "verbo",
+      "forma": "imperfeito do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Chamar; convidar."
+      ],
+      "nota": "Chamava."
+    },
+    "nunc": {
+      "lema": "nunc",
+      "classe": "advérbio",
+      "def": [
+        "Agora."
+      ]
+    },
+    "bene": {
+      "lema": "bene",
+      "classe": "advérbio",
+      "def": [
+        "Bem."
+      ]
+    },
+    "te#2": {
+      "lema": "tu",
+      "classe": "pronome",
+      "forma": "acusativo singular",
+      "def": [
+        "Tu."
+      ],
+      "nota": "Objeto de novi: te."
+    },
+    "novi": {
+      "lema": "nosco",
+      "classe": "verbo",
+      "forma": "perfeito do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Conhecer; vir a saber."
+      ],
+      "nota": "Perfeito com sentido de presente: conheço."
+    },
+    "iam": {
+      "lema": "iam",
+      "classe": "advérbio",
+      "def": [
+        "Já."
+      ]
+    },
+    "mihi": {
+      "lema": "ego",
+      "classe": "pronome",
+      "forma": "dativo singular",
+      "def": [
+        "Eu."
+      ],
+      "nota": "Para quem: para mim."
+    },
+    "priscus": {
+      "lema": "Priscus",
+      "classe": "nome próprio",
+      "forma": "nominativo singular",
+      "def": [
+        "Prisco, o homem que perde o título de senhor no epigrama; o nome quer dizer «antigo», e o verso joga com isso: agora és só Prisco, como antes."
+      ],
+      "nota": "Nome próprio, Prisco: predicativo de eris."
+    },
+    "eris": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "futuro do indicativo, 2ª pessoa do singular",
+      "def": [
+        "Ser."
+      ],
+      "nota": "Serás."
+    }
+  },
+  "ocorrencias": {
+    "2.3": "te#2"
+  }
+}

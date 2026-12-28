@@ -1,0 +1,17 @@
+{
+  "verbetes": {
+    "despacito": {"lema": "despacito", "wiki": "en:Spanish", "classe": "advérbio", "forma": "diminutivo de «despacio»", "def": ["Devagarinho, devagar."]},
+    "y": {"lema": "y", "classe": "conjunção", "def": ["Conjunção copulativa que une palavras ou orações."]},
+    "buena": {"lema": "bueno", "classe": "adjetivo", "forma": "feminino singular", "def": ["Que tem bondade; favorável."]},
+    "letra": {"lema": "letra", "classe": "substantivo feminino", "def": ["Forma característica que cada pessoa tem de escrever as letras; escrita."], "nota": "«Despacito y buena letra» é frase feita: devagar e com capricho."},
+    "el": {"lema": "el", "classe": "artigo definido", "def": ["Artigo definido masculino singular."], "nota": "«El hacer» substantiva o verbo: «o fazer»."},
+    "hacer": {"lema": "hacer", "classe": "verbo", "forma": "infinitivo", "def": ["Produzir ou criar algo."]},
+    "las": {"lema": "las", "classe": "artigo definido", "forma": "feminino plural", "def": ["Artigo definido feminino plural. Antecede substantivos femininos no plural, indicando que devem ser tomados como informação geral conhecida."]},
+    "cosas": {"lema": "cosa", "classe": "substantivo feminino", "forma": "plural", "def": ["Tudo o que existe, real ou imaginário; coisa."]},
+    "bien": {"lema": "bien", "classe": "advérbio", "def": ["Indica certo grau de perfeição ou de utilidade; de modo correto."]},
+    "importa": {"lema": "importar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Merecer atenção e valorização por sua entidade ou significatividade."]},
+    "más": {"lema": "más", "classe": "advérbio", "def": ["Em comparação implícita ou explícita, indica maior quantidade, excesso, aumento, superioridade, preferência."]},
+    "que": {"lema": "que", "classe": "conjunção", "def": ["Introduz o segundo termo de uma comparação."], "nota": "«Importa más que el hacerlas»: importa mais do que fazê-las."},
+    "hacerlas": {"lema": "hacer", "classe": "verbo", "forma": "infinitivo, com o pronome «las»", "def": ["Produzir ou criar algo."], "nota": "«El hacerlas» é «o fazê-las»."}
+  }
+}

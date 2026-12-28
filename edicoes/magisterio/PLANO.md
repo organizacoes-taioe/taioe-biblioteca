@@ -2274,6 +2274,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gregori
 | Carta a Pulquéria Augusta (ep. 60) | Leão Magno | 450 | latim | 315 | publicada |
 | Profissão de Fé dos Gregos | Gregório XIII | 1575 | latim | 1353 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L160)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-eugenio-iv-gregis-nobis-crediti`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L160/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Gregis Nobis Crediti | Eugênio IV | 1447 | latim | 1238 | publicada |
+| Cupientes Iudaeos | Paulo III | 1542 | latim | 1054 | publicada |
+| Cum Nos Nuper | Pio V | 1567 | latim | 997 | publicada |
+| Carta a Pulquéria Augusta (ep. 30) | Leão Magno | 449 | latim | 588 | publicada |
+| Carta a Pulquéria Augusta (ep. 31) | Leão Magno | 449 | latim | 1396 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

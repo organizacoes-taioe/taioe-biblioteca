@@ -2310,6 +2310,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-ma
 | Carta a Pulquéria Augusta (ep. 95) | Leão Magno | 451 | latim | 688 | publicada |
 | Romanus Pontifex (1585) | Sisto V | 1585 | latim | 2074 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L163)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-magno-ep-105-pulqueria-ambicao-de-anatolio`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L163/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta a Pulquéria Augusta (ep. 105) | Leão Magno | 452 | latim | 996 | publicada |
+| Carta a Juliano, bispo de Cós (ep. 109) | Leão Magno | 452 | latim | 860 | publicada |
+| Carta a Cirilo de Alexandria (ep. 2) | Sisto III | 432 | grego | 393 | publicada |
+| Alias Nos | Pio IV | 1564 | latim | 610 | publicada |
+| Cum Secundum Apostolum | Paulo IV | 1558 | latim | 2056 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

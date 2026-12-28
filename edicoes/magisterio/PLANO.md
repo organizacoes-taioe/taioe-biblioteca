@@ -2083,6 +2083,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gregori
 | Carta à imperatriz Constantina | Gregório Magno | 594 | latim | 944 | publicada |
 | Carta aos bispos da Gália, sobre a simonia e os sínodos | Gregório Magno | 599 | latim | 2336 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L144)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-inocencio-i-a-rufo-de-tessalonica`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L144/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta a Anísio de Tessalônica | Inocêncio I | c. 402 | latim | 299 | publicada |
+| Carta a Rufo de Tessalônica | Inocêncio I | 412 | latim | 530 | publicada |
+| Comonitório aos seus legados | Zósimo | 418 | latim | 398 | publicada |
+| Carta a Rufo, sobre Perigenes | Bonifácio I | c. 419 | latim | 497 | publicada |
+| Carta a Cirilo de Alexandria | Celestino I | 430 | latim | 936 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

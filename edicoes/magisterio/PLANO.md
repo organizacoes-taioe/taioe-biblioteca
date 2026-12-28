@@ -2010,6 +2010,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-rouen-1
 | Concílio de Salzburgo (1281) | Concílio de Salzburgo | 1281 | latim | 1974 | publicada |
 | Concílio de Avinhão (1282) | Concílio de Avinhão | 1282 | latim | 2400 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L137)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-aquileia-1282`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L137/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Aquileia (1282) | Raimundo della Torre | 1282 | latim | 4416 | publicada |
+| Concílio de Tours (1282) | Concílio de Tours | 1282 | latim | 1945 | publicada |
+| Concílio de Tarragona (1282) | Concílio de Tarragona | 1282 | latim | 1253 | publicada |
+| Concílio de Ravena (1286) | Concílio de Ravena | 1286 | latim | 3504 | publicada |
+| Concílio de Rouen (1214), partes II e III | Roberto de Courçon | 1214 | latim | 8201 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

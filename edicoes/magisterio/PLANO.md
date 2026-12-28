@@ -2037,6 +2037,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-alexand
 | Carta à rainha Brunilda | Gregório Magno | 599 | latim | 787 | publicada |
 | Carta a Agostinho, bispo dos ingleses | Gregório Magno | 601 | latim | 414 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L140)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-hormisdas-aos-ortodoxos-de-constantinopla`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L140/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta aos ortodoxos de Constantinopla | Hormisdas | 517 | latim | 414 | publicada |
+| Carta aos arquimandritas da Síria | Hormisdas | 518 | latim | 667 | publicada |
+| Carta aos bispos da província da Bética | Hormisdas | 521 | latim | 368 | publicada |
+| Decretal aos bispos da Hispânia | Hormisdas | 517 | latim | 1323 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

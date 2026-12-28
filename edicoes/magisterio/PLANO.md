@@ -2191,6 +2191,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-iv-
 | Concílio de Basileia, Sessão XIX | Concílio de Basileia | 1434 | latim | 1457 | publicada |
 | Concílio de Basileia, Sessão XXXIII | Concílio de Basileia | 1439 | latim | 555 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L153)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-basileia-sessao-34-deposicao-de-eugenio-iv`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L153/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Constança, Sessão XLIV | Concílio de Constança | 1418 | latim | 1639 | publicada |
+| Concílio de Constança, Sessão IV | Concílio de Constança | 1415 | latim | 995 | publicada |
+| Carta a João de Antioquia (ep. 6) | Sisto III | 433 | latim | 898 | publicada |
+| Carta a Proclo de Constantinopla (ep. 9) | Sisto III | 437 | latim | 506 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

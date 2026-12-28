@@ -2202,6 +2202,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-basilei
 | Carta a João de Antioquia (ep. 6) | Sisto III | 433 | latim | 898 | publicada |
 | Carta a Proclo de Constantinopla (ep. 9) | Sisto III | 437 | latim | 506 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L154)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-basileia-sessoes-20-e-21`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L154/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Basileia, Sessões XX e XXI | Concílio de Basileia | 1435 | latim | 3306 | publicada |
+| Carta a Séptimo de Altino (ep. 2) | Leão Magno | c. 442 | latim | 321 | publicada |
+| Carta ao segundo Sínodo de Éfeso (ep. 33) | Leão Magno | 449 | latim | 541 | publicada |
+| Carta a Teodósio II depois do latrocínio (ep. 44) | Leão Magno | 449 | latim | 944 | publicada |
+| Carta a Anatólio sobre os caídos (ep. 85) | Leão Magno | 451 | latim | 616 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

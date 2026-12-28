@@ -2262,6 +2262,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-paulo-i
 | Concílio de Constança, Sessão XLIII | Concílio de Constança | 1418 | latim | 9067 | publicada |
 | Concílio de Basileia, Sessão XXIII | Concílio de Basileia | 1436 | latim | 5874 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L159)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gregorio-xiii-provisionis-nostrae`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L159/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Provisionis Nostrae | Gregório XIII | 1580 | latim | 225 | publicada |
+| Cum Frequenter | Sisto V | 1587 | latim | 612 | publicada |
+| Sicut ad Sacrorum Conciliorum Decreta | Pio IV | 1564 | latim | 479 | publicada |
+| Carta a Pulquéria Augusta (ep. 60) | Leão Magno | 450 | latim | 315 | publicada |
+| Profissão de Fé dos Gregos | Gregório XIII | 1575 | latim | 1353 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

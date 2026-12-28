@@ -2107,6 +2107,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-clement
 | Romani Pontificis (1256) | Alexandre IV | 1256 | latim | 1364 | publicada |
 | Saepe Sanctam Ecclesiam | Bonifácio VIII | 1296 | latim | 700 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L145)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-celestino-i-aos-bispos-do-oriente-ep12`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L145/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta aos bispos do Oriente (ep. 12) | Celestino I | 430 | latim | 704 | publicada |
+| Carta aos bispos da Hispânia (sínodo de Toledo) | Inocêncio I | c. 400 | latim | 1901 | publicada |
+| Carta ao clero e ao povo de Constantinopla (c. 406) | Inocêncio I | c. 406 | latim | 718 | publicada |
+| Carta aos bispos da Gália sobre Arles | Zósimo | 417 | latim | 513 | publicada |
+| Carta ao clero e ao povo de Constantinopla (430) | Celestino I | 430 | latim | 2862 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

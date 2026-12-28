@@ -1,0 +1,102 @@
+{
+  "verbetes": {
+    "oplomachus": {
+      "lema": "oplomachus",
+      "classe": "substantivo masculino",
+      "forma": "nominativo singular",
+      "def": [
+        "Gladiador de armas pesadas."
+      ],
+      "nota": "Predicativo de es: gladiador."
+    },
+    "nunc": {
+      "lema": "nunc",
+      "classe": "advérbio",
+      "def": [
+        "Agora."
+      ]
+    },
+    "es": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 2ª pessoa do singular",
+      "def": [
+        "Ser."
+      ],
+      "nota": "És."
+    },
+    "fueras": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "mais-que-perfeito do indicativo, 2ª pessoa do singular",
+      "def": [
+        "Ser."
+      ],
+      "nota": "Tinhas sido, eras."
+    },
+    "opthalmicus": {
+      "lema": "ophthalmicus",
+      "classe": "substantivo masculino",
+      "forma": "nominativo singular",
+      "def": [
+        "O oculista."
+      ],
+      "nota": "Predicativo de fueras: oculista."
+    },
+    "ante": {
+      "lema": "ante",
+      "classe": "advérbio",
+      "def": [
+        "Antes."
+      ]
+    },
+    "fecisti": {
+      "lema": "facio",
+      "classe": "verbo",
+      "forma": "perfeito do indicativo, 2ª pessoa do singular",
+      "def": [
+        "Fazer."
+      ],
+      "nota": "Fizeste."
+    },
+    "medicus": {
+      "lema": "medicus",
+      "classe": "substantivo masculino",
+      "forma": "nominativo singular",
+      "def": [
+        "O médico; o doutor."
+      ],
+      "nota": "Em aposição ao sujeito, tu: quando médico."
+    },
+    "quod": {
+      "lema": "qui",
+      "classe": "pronome",
+      "forma": "acusativo neutro singular",
+      "def": [
+        "Que; o qual."
+      ],
+      "nota": "Relativo, objeto de facis: o que."
+    },
+    "facis": {
+      "lema": "facio",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 2ª pessoa do singular",
+      "def": [
+        "Fazer."
+      ],
+      "nota": "Fazes."
+    },
+    "oplomachus#2": {
+      "lema": "oplomachus",
+      "classe": "substantivo masculino",
+      "forma": "nominativo singular",
+      "def": [
+        "Gladiador de armas pesadas."
+      ],
+      "nota": "Em aposição ao sujeito, tu: como gladiador."
+    }
+  },
+  "ocorrencias": {
+    "2.5": "oplomachus#2"
+  }
+}

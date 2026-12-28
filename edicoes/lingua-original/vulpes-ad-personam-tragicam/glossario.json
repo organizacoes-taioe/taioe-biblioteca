@@ -1,0 +1,232 @@
+{
+  "verbetes": {
+    "personam": {
+      "lema": "persona",
+      "classe": "substantivo feminino",
+      "forma": "acusativo singular",
+      "def": [
+        "A pessoa; a máscara."
+      ],
+      "nota": "Objeto de viderat: a máscara."
+    },
+    "tragicam": {
+      "lema": "tragicus",
+      "classe": "adjetivo",
+      "forma": "acusativo feminino singular",
+      "def": [
+        "Trágico; da tragédia."
+      ],
+      "nota": "Concorda com personam: trágica."
+    },
+    "forte": {
+      "lema": "forte",
+      "classe": "advérbio",
+      "def": [
+        "Por acaso."
+      ],
+      "nota": "Por acaso."
+    },
+    "vulpes": {
+      "lema": "vulpes",
+      "classe": "substantivo feminino",
+      "forma": "nominativo singular",
+      "def": [
+        "A raposa."
+      ],
+      "nota": "Sujeito de viderat: a raposa."
+    },
+    "viderat": {
+      "lema": "video",
+      "classe": "verbo",
+      "forma": "mais-que-perfeito do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Ver."
+      ],
+      "nota": "Tinha visto."
+    },
+    "o": {
+      "lema": "o",
+      "classe": "interjeição",
+      "def": [
+        "Ó."
+      ]
+    },
+    "quanta": {
+      "lema": "quantus",
+      "classe": "adjetivo",
+      "forma": "nominativo feminino singular",
+      "def": [
+        "Quanto; quão grande."
+      ],
+      "nota": "Concorda com species: que grande."
+    },
+    "species": {
+      "lema": "species",
+      "classe": "substantivo feminino",
+      "forma": "nominativo singular",
+      "def": [
+        "A aparência; o aspecto."
+      ],
+      "nota": "Exclamação: a aparência, a beleza."
+    },
+    "inquit": {
+      "lema": "inquam",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Dizer; diz ele."
+      ],
+      "nota": "Diz a raposa."
+    },
+    "cerebrum": {
+      "lema": "cerebrum",
+      "classe": "substantivo neutro",
+      "forma": "acusativo singular",
+      "def": [
+        "O cérebro; os miolos."
+      ],
+      "nota": "Objeto de habet: o cérebro."
+    },
+    "non": {
+      "lema": "non",
+      "classe": "advérbio",
+      "def": [
+        "Não."
+      ]
+    },
+    "habet": {
+      "lema": "habeo",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Ter."
+      ],
+      "nota": "Tem."
+    },
+    "hoc": {
+      "lema": "hic",
+      "classe": "pronome",
+      "forma": "nominativo neutro singular",
+      "def": [
+        "Este."
+      ],
+      "nota": "Sujeito de dictum est: isto."
+    },
+    "illis": {
+      "lema": "ille",
+      "classe": "pronome",
+      "forma": "dativo masculino plural",
+      "def": [
+        "Aquele; ele."
+      ],
+      "nota": "Para quem: para aqueles."
+    },
+    "dictum": {
+      "lema": "dico",
+      "classe": "verbo",
+      "forma": "particípio perfeito, nominativo neutro singular",
+      "def": [
+        "Dizer."
+      ],
+      "nota": "Com est: foi dito (perfeito passivo)."
+    },
+    "est": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Ser."
+      ],
+      "nota": "Com dictum: foi dito."
+    },
+    "quibus": {
+      "lema": "qui",
+      "classe": "pronome",
+      "forma": "dativo masculino plural",
+      "def": [
+        "Que; o qual."
+      ],
+      "nota": "Relativo, retoma illis, a quem: aos quais."
+    },
+    "honorem": {
+      "lema": "honor",
+      "classe": "substantivo masculino",
+      "forma": "acusativo singular",
+      "def": [
+        "A honra; o respeito."
+      ],
+      "nota": "Objeto de tribuit: a honra."
+    },
+    "et": {
+      "lema": "et",
+      "classe": "conjunção",
+      "def": [
+        "E."
+      ]
+    },
+    "gloriam": {
+      "lema": "gloria",
+      "classe": "substantivo feminino",
+      "forma": "acusativo singular",
+      "def": [
+        "A glória."
+      ],
+      "nota": "Objeto de tribuit: a glória."
+    },
+    "fortuna": {
+      "lema": "fortuna",
+      "classe": "substantivo feminino",
+      "forma": "nominativo singular",
+      "def": [
+        "A sorte; a fortuna."
+      ],
+      "nota": "Sujeito de tribuit e de abstulit: a Fortuna."
+    },
+    "tribuit": {
+      "lema": "tribuo",
+      "classe": "verbo",
+      "forma": "perfeito do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Conceder; atribuir."
+      ],
+      "nota": "Concedeu, deu."
+    },
+    "sensum": {
+      "lema": "sensus",
+      "classe": "substantivo masculino",
+      "forma": "acusativo singular",
+      "def": [
+        "O sentido; o sentimento."
+      ],
+      "nota": "Objeto de abstulit: o senso."
+    },
+    "communem": {
+      "lema": "communis",
+      "classe": "adjetivo",
+      "forma": "acusativo masculino singular",
+      "def": [
+        "Comum; de todos."
+      ],
+      "nota": "Concorda com sensum: comum."
+    },
+    "abstulit": {
+      "lema": "aufero",
+      "classe": "verbo",
+      "forma": "perfeito do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Levar embora; tirar."
+      ],
+      "nota": "Tirou."
+    },
+    "ad": {
+      "lema": "ad",
+      "classe": "preposição",
+      "forma": "preposição com acusativo",
+      "def": [
+        "A; para; junto de; diante de."
+      ],
+      "nota": "No título: diante de."
+    }
+  },
+  "ocorrencias": {}
+}

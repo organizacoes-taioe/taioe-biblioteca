@@ -1020,7 +1020,7 @@ BIBLIOTECA.autor({
   nomeCompleto: 'Teresa de Jesus (Teresa de Cepeda y Ahumada)',
   vida: '1515–1582',
   ordem: 'Teresa de Jesus, Santa',
-  nota: 'Carmelita de Ávila, reformadora do Carmelo e fundadora das carmelitas descalças, doutora da Igreja. Em tradução do castelhano, com o original ao lado.'
+  nota: 'Carmelita de Ávila, reformadora do Carmelo e fundadora das carmelitas descalças, doutora da Igreja. A prosa está em tradução do castelhano, com o original ao lado; os versos, no original, com glossário.'
 });
 
 BIBLIOTECA.autor({

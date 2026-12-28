@@ -1293,6 +1293,102 @@
         { "nome": "Fábulas literarias (Barcelona, Piferrer, 1782), no Internet Archive", "url": "https://archive.org/details/fabulasliterari00iria", "nota": "ortografia atualizada («hay», «dejó», «dijo», «se hubo de colar»)" },
         { "nome": "Fábulas literarias (Madri, Imprenta Real, 1782), no Wikisource", "url": "https://es.wikisource.org/wiki/El_Burro_Flautista" }
       ]
+    },
+    {
+      "pasta": "cum-te-non-nossem", "autor": "marcial", "lingua": "la", "forma": "outras",
+      "titulo": "Cum te non nossem", "ano": 86,
+      "livro": { "titulo": "Epigrammata", "ano": 86 },
+      "fontes": [
+        { "nome": "M. Val. Martialis Epigrammata, ed. W. M. Lindsay (Oxford, 1902), no Internet Archive", "url": "https://archive.org/details/epigrammatarecog00martuoft", "nota": "livro I, epigrama 112, a Prisco; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "esse-nihil-dicis", "autor": "marcial", "lingua": "la", "forma": "outras",
+      "titulo": "Esse nihil dicis", "ano": 88,
+      "livro": { "titulo": "Epigrammata", "ano": 88 },
+      "fontes": [
+        { "nome": "M. Val. Martialis Epigrammata, ed. W. M. Lindsay (Oxford, 1902), no Internet Archive", "url": "https://archive.org/details/epigrammatarecog00martuoft", "nota": "livro III, epigrama 61, a Cina; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "cum-voco-te-dominum", "autor": "marcial", "lingua": "la", "forma": "outras",
+      "titulo": "Cum voco te dominum", "ano": 89,
+      "livro": { "titulo": "Epigrammata", "ano": 89 },
+      "fontes": [
+        { "nome": "M. Val. Martialis Epigrammata, ed. W. M. Lindsay (Oxford, 1902), no Internet Archive", "url": "https://archive.org/details/epigrammatarecog00martuoft", "nota": "livro V, epigrama 57, a Cina; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "di-tibi-dent", "autor": "marcial", "lingua": "la", "forma": "outras",
+      "titulo": "Di tibi dent", "ano": 91,
+      "livro": { "titulo": "Epigrammata", "ano": 91 },
+      "fontes": [
+        { "nome": "M. Val. Martialis Epigrammata, ed. W. M. Lindsay (Oxford, 1902), no Internet Archive", "url": "https://archive.org/details/epigrammatarecog00martuoft", "nota": "livro VI, epigrama 87, ao imperador Domiciano; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "oplomachus-nunc-es", "autor": "marcial", "lingua": "la", "forma": "outras",
+      "titulo": "Oplomachus nunc es", "ano": 94,
+      "livro": { "titulo": "Epigrammata", "ano": 94 },
+      "fontes": [
+        { "nome": "M. Val. Martialis Epigrammata, ed. W. M. Lindsay (Oxford, 1902), no Internet Archive", "url": "https://archive.org/details/epigrammatarecog00martuoft", "nota": "livro VIII, epigrama 74, ao oculista que virou gladiador; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "nescio-tam-multis", "autor": "marcial", "lingua": "la", "forma": "outras",
+      "titulo": "Nescio tam multis", "ano": 96,
+      "livro": { "titulo": "Epigrammata", "ano": 96 },
+      "fontes": [
+        { "nome": "M. Val. Martialis Epigrammata, ed. W. M. Lindsay (Oxford, 1902), no Internet Archive", "url": "https://archive.org/details/epigrammatarecog00martuoft", "nota": "livro XI, epigrama 64, a Fausto; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "omnia-promittis", "autor": "marcial", "lingua": "la", "forma": "outras",
+      "titulo": "Omnia promittis", "ano": 102,
+      "livro": { "titulo": "Epigrammata", "ano": 102 },
+      "fontes": [
+        { "nome": "M. Val. Martialis Epigrammata, ed. W. M. Lindsay (Oxford, 1902), no Internet Archive", "url": "https://archive.org/details/epigrammatarecog00martuoft", "nota": "livro XII, epigrama 12, a Polião; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "ne-laudet-dignos", "autor": "marcial", "lingua": "la", "forma": "outras",
+      "titulo": "Ne laudet dignos", "ano": 102,
+      "livro": { "titulo": "Epigrammata", "ano": 102 },
+      "fontes": [
+        { "nome": "M. Val. Martialis Epigrammata, ed. W. M. Lindsay (Oxford, 1902), no Internet Archive", "url": "https://archive.org/details/epigrammatarecog00martuoft", "nota": "livro XII, epigrama 80, sobre Calístrato; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "iucundum-mea-vita", "autor": "catulo", "lingua": "la", "forma": "outras",
+      "titulo": "Iucundum, mea vita", "ano": null,
+      "livro": { "titulo": "Carmina", "ano": null },
+      "fontes": [
+        { "nome": "Catullus, ed. Elmer Truesdell Merrill (Boston, Ginn and Company, 1893), no Perseus Digital Library", "url": "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0472.phi001.perseus-lat2:109/", "nota": "poema 109, a Lésbia; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "quinti-si-tibi-vis", "autor": "catulo", "lingua": "la", "forma": "outras",
+      "titulo": "Quinti, si tibi vis", "ano": null,
+      "livro": { "titulo": "Carmina", "ano": null },
+      "fontes": [
+        { "nome": "Catullus, ed. Elmer Truesdell Merrill (Boston, Ginn and Company, 1893), no Perseus Digital Library", "url": "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0472.phi001.perseus-lat2:82/", "nota": "poema 82, a Quíntio; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "huc-est-mens-deducta", "autor": "catulo", "lingua": "la", "forma": "outras",
+      "titulo": "Huc est mens deducta", "ano": null,
+      "livro": { "titulo": "Carmina", "ano": null },
+      "fontes": [
+        { "nome": "Catullus, ed. Elmer Truesdell Merrill (Boston, Ginn and Company, 1893), no Perseus Digital Library", "url": "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0472.phi001.perseus-lat2:75/", "nota": "poema 75, a Lésbia; palavras desta edição, com maiúscula depois do ponto e pontuação de hoje" }
+      ]
+    },
+    {
+      "pasta": "vulpes-ad-personam-tragicam", "autor": "fedro", "lingua": "la", "forma": "outras",
+      "titulo": "Vulpes ad personam tragicam", "ano": null,
+      "livro": { "titulo": "Fabulae Aesopiae", "ano": null },
+      "fontes": [
+        { "nome": "Phaedri Augusti liberti Fabulae Aesopiae, ed. Lucian Müller (Leipzig, Teubner, 1876), no Perseus Digital Library", "url": "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0975.phi001.perseus-lat2:1.7/", "nota": "livro I, fábula 7" }
+      ]
     }
   ]
 }

@@ -149,18 +149,47 @@ BIBLIOTECA.poemas({
 BIBLIOTECA.poemas({
   autor: "gustavo-adolfo-becquer",
   arquivo: "conteudo/gustavo-adolfo-becquer/lingua-original.js",
-  livros: [{"id": "rimas", "titulo": "Rimas", "ano": 1871}],
+  livros: [{"id": "rimas", "titulo": "Rimas", "ano": 1871}, {"id": "rimas", "titulo": "Rimas", "ano": 1871}, {"id": "rimas", "titulo": "Rimas", "ano": 1871}, {"id": "rimas", "titulo": "Rimas", "ano": 1871}, {"id": "rimas", "titulo": "Rimas", "ano": 1871}, {"id": "rimas", "titulo": "Rimas", "ano": 1871}],
   poemas: [
-    {"id":"gustavo-adolfo-becquer-rima-xxi","titulo":"Rima XXI","forma":"outras","livro":0,"ordem":0,"versos":4,"lingua":"es","ano":1871,"glossario":true}
+    {"id":"gustavo-adolfo-becquer-rima-xxi","titulo":"Rima XXI","forma":"outras","livro":0,"ordem":0,"versos":4,"lingua":"es","ano":1871,"glossario":true},
+    {"id":"gustavo-adolfo-becquer-rima-xvii","titulo":"Rima XVII","forma":"outras","livro":1,"ordem":1,"versos":4,"lingua":"es","ano":1871,"glossario":true},
+    {"id":"gustavo-adolfo-becquer-rima-xx","titulo":"Rima XX","forma":"outras","livro":2,"ordem":2,"versos":4,"lingua":"es","ano":1871,"glossario":true},
+    {"id":"gustavo-adolfo-becquer-rima-xxiii","titulo":"Rima XXIII","forma":"outras","livro":3,"ordem":3,"versos":4,"lingua":"es","ano":1871,"glossario":true},
+    {"id":"gustavo-adolfo-becquer-rima-xxxviii","titulo":"Rima XXXVIII","forma":"outras","livro":4,"ordem":4,"versos":4,"lingua":"es","ano":1871,"glossario":true},
+    {"id":"gustavo-adolfo-becquer-rima-lx","titulo":"Rima LX","forma":"outras","livro":5,"ordem":5,"versos":5,"lingua":"es","ano":1871,"glossario":true}
   ]
 });
 
 BIBLIOTECA.poemas({
   autor: "antonio-machado",
   arquivo: "conteudo/antonio-machado/lingua-original.js",
-  livros: [{"id": "campos-de-castilla", "titulo": "Campos de Castilla", "ano": 1912}],
+  livros: [{"id": "campos-de-castilla", "titulo": "Campos de Castilla", "ano": 1912}, {"id": "campos-de-castilla", "titulo": "Campos de Castilla", "ano": 1912}, {"id": "campos-de-castilla", "titulo": "Campos de Castilla", "ano": 1912}, {"id": "campos-de-castilla", "titulo": "Campos de Castilla", "ano": 1912}, {"id": "campos-de-castilla", "titulo": "Campos de Castilla", "ano": 1912}, {"id": "campos-de-castilla", "titulo": "Campos de Castilla", "ano": 1912}, {"id": "campos-de-castilla", "titulo": "Campos de Castilla", "ano": 1912}, {"id": "campos-de-castilla", "titulo": "Campos de Castilla", "ano": 1912}, {"id": "campos-de-castilla", "titulo": "Campos de Castilla", "ano": 1912}, {"id": "campos-de-castilla", "titulo": "Campos de Castilla", "ano": 1912}, {"id": "campos-de-castilla", "titulo": "Campos de Castilla", "ano": 1912}, {"id": "campos-de-castilla", "titulo": "Campos de Castilla", "ano": 1912}, {"id": "campos-de-castilla", "titulo": "Campos de Castilla", "ano": 1912}, {"id": "nuevas-canciones", "titulo": "Nuevas canciones", "ano": 1924}, {"id": "nuevas-canciones", "titulo": "Nuevas canciones", "ano": 1924}, {"id": "nuevas-canciones", "titulo": "Nuevas canciones", "ano": 1924}, {"id": "nuevas-canciones", "titulo": "Nuevas canciones", "ano": 1924}, {"id": "nuevas-canciones", "titulo": "Nuevas canciones", "ano": 1924}, {"id": "nuevas-canciones", "titulo": "Nuevas canciones", "ano": 1924}, {"id": "nuevas-canciones", "titulo": "Nuevas canciones", "ano": 1924}, {"id": "nuevas-canciones", "titulo": "Nuevas canciones", "ano": 1924}, {"id": "nuevas-canciones", "titulo": "Nuevas canciones", "ano": 1924}, {"id": "nuevas-canciones", "titulo": "Nuevas canciones", "ano": 1924}, {"id": "nuevas-canciones", "titulo": "Nuevas canciones", "ano": 1924}, {"id": "nuevas-canciones", "titulo": "Nuevas canciones", "ano": 1924}],
   poemas: [
-    {"id":"antonio-machado-proverbios-y-cantares-xxix","titulo":"Proverbios y cantares, XXIX","forma":"outras","livro":0,"ordem":0,"versos":10,"lingua":"es","ano":1912,"glossario":true}
+    {"id":"antonio-machado-proverbios-y-cantares-xxix","titulo":"Proverbios y cantares, XXIX","forma":"outras","livro":0,"ordem":0,"versos":10,"lingua":"es","ano":1917,"glossario":true},
+    {"id":"antonio-machado-nuestras-horas-son-minutos","titulo":"Nuestras horas son minutos","forma":"outras","livro":1,"ordem":1,"versos":4,"lingua":"es","ano":1912,"glossario":true,"n":"IV"},
+    {"id":"antonio-machado-ni-vale-nada-el-fruto","titulo":"Ni vale nada el fruto","forma":"outras","livro":2,"ordem":2,"versos":4,"lingua":"es","ano":1912,"glossario":true,"n":"V"},
+    {"id":"antonio-machado-en-preguntar-lo-que-sabes","titulo":"En preguntar lo que sabes","forma":"outras","livro":3,"ordem":3,"versos":4,"lingua":"es","ano":1912,"glossario":true,"n":"VIII"},
+    {"id":"antonio-machado-ojos-que-a-la-luz-se-abrieron","titulo":"Ojos que a la luz se abrieron","forma":"outras","livro":4,"ordem":4,"versos":4,"lingua":"es","ano":1912,"glossario":true,"n":"XII"},
+    {"id":"antonio-machado-ayer-sone-que-veia","titulo":"Ayer soñé que veía","forma":"outras","livro":5,"ordem":5,"versos":4,"lingua":"es","ano":1912,"glossario":true,"n":"XXI"},
+    {"id":"antonio-machado-cosas-de-hombres-y-mujeres","titulo":"Cosas de hombres y mujeres","forma":"outras","livro":6,"ordem":6,"versos":4,"lingua":"es","ano":1912,"glossario":true,"n":"XXII"},
+    {"id":"antonio-machado-todo-hombre-tiene-dos","titulo":"Todo hombre tiene dos","forma":"outras","livro":7,"ordem":7,"versos":4,"lingua":"es","ano":1917,"glossario":true,"n":"XXVIII"},
+    {"id":"antonio-machado-dices-que-nada-se-crea","titulo":"¿Dices que nada se crea?","forma":"outras","livro":8,"ordem":8,"versos":4,"lingua":"es","ano":1917,"glossario":true,"n":"XXXVII"},
+    {"id":"antonio-machado-bueno-es-saber-que-los-vasos","titulo":"Bueno es saber que los vasos","forma":"outras","livro":9,"ordem":9,"versos":4,"lingua":"es","ano":1917,"glossario":true,"n":"XLI"},
+    {"id":"antonio-machado-dices-que-nada-se-pierde","titulo":"¿Dices que nada se pierde?","forma":"outras","livro":10,"ordem":10,"versos":4,"lingua":"es","ano":1917,"glossario":true,"n":"XLII"},
+    {"id":"antonio-machado-dices-que-nada-se-pierde-acaso","titulo":"Dices que nada se pierde","forma":"outras","livro":11,"ordem":11,"versos":4,"lingua":"es","ano":1917,"glossario":true,"n":"XLIII"},
+    {"id":"antonio-machado-todo-pasa-y-todo-queda","titulo":"Todo pasa y todo queda","forma":"outras","livro":12,"ordem":12,"versos":4,"lingua":"es","ano":1917,"glossario":true,"n":"XLIV"},
+    {"id":"antonio-machado-el-ojo-que-ves-no-es","titulo":"El ojo que ves no es","forma":"outras","livro":13,"ordem":13,"versos":3,"lingua":"es","ano":1924,"glossario":true,"n":"I"},
+    {"id":"antonio-machado-mas-busca-en-tu-espejo-al-otro","titulo":"Mas busca en tu espejo al otro","forma":"outras","livro":14,"ordem":14,"versos":2,"lingua":"es","ano":1924,"glossario":true,"n":"IV"},
+    {"id":"antonio-machado-busca-a-tu-complementario","titulo":"Busca a tu complementario","forma":"outras","livro":15,"ordem":15,"versos":3,"lingua":"es","ano":1924,"glossario":true,"n":"XV"},
+    {"id":"antonio-machado-en-mi-soledad","titulo":"En mi soledad","forma":"outras","livro":16,"ordem":16,"versos":3,"lingua":"es","ano":1924,"glossario":true,"n":"XVII"},
+    {"id":"antonio-machado-despacito-y-buena-letra","titulo":"Despacito y buena letra","forma":"outras","livro":17,"ordem":17,"versos":3,"lingua":"es","ano":1924,"glossario":true,"n":"XXIV"},
+    {"id":"antonio-machado-tras-el-vivir-y-el-sonar","titulo":"Tras el vivir y el soñar","forma":"outras","livro":18,"ordem":18,"versos":3,"lingua":"es","ano":1924,"glossario":true,"n":"LIII"},
+    {"id":"antonio-machado-poned-atencion","titulo":"Poned atención","forma":"outras","livro":19,"ordem":19,"versos":3,"lingua":"es","ano":1924,"glossario":true,"n":"LXVI"},
+    {"id":"antonio-machado-de-un-arte-de-bien-comer","titulo":"De un «Arte de Bien Comer»","forma":"outras","livro":20,"ordem":20,"versos":4,"lingua":"es","ano":1924,"glossario":true,"n":"LXXIII"},
+    {"id":"antonio-machado-si-vivir-es-bueno","titulo":"Si vivir es bueno","forma":"outras","livro":21,"ordem":21,"versos":4,"lingua":"es","ano":1924,"glossario":true,"n":"LXXXI"},
+    {"id":"antonio-machado-no-el-sol-sino-la-campana","titulo":"No el sol, sino la campana","forma":"outras","livro":22,"ordem":22,"versos":3,"lingua":"es","ano":1924,"glossario":true,"n":"LXXXII"},
+    {"id":"antonio-machado-tu-verdad-no-la-verdad","titulo":"¿Tu verdad? No, la Verdad","forma":"outras","livro":23,"ordem":23,"versos":3,"lingua":"es","ano":1924,"glossario":true,"n":"LXXXV"},
+    {"id":"antonio-machado-tengo-a-mis-amigos","titulo":"Tengo a mis amigos","forma":"outras","livro":24,"ordem":24,"versos":4,"lingua":"es","ano":1924,"glossario":true,"n":"LXXXVI"}
   ]
 });
 
@@ -228,7 +257,7 @@ BIBLIOTECA.poemas({
 BIBLIOTECA.poemas({
   autor: "marcial",
   arquivo: "conteudo/marcial/lingua-original.js",
-  livros: [{"id": "epigrammata", "titulo": "Epigrammata", "ano": 86}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 86}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 86}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 86}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 86}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 88}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 89}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 89}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 94}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 102}],
+  livros: [{"id": "epigrammata", "titulo": "Epigrammata", "ano": 86}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 86}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 86}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 86}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 86}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 88}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 89}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 89}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 94}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 102}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 86}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 88}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 89}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 91}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 94}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 96}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 102}, {"id": "epigrammata", "titulo": "Epigrammata", "ano": 102}],
   poemas: [
     {"id":"marcial-non-amo-te","titulo":"Non amo te","forma":"outras","livro":0,"ordem":0,"versos":2,"lingua":"la","ano":86,"glossario":true},
     {"id":"marcial-sunt-bona","titulo":"Sunt bona","forma":"outras","livro":1,"ordem":1,"versos":2,"lingua":"la","ano":86,"glossario":true},
@@ -239,32 +268,44 @@ BIBLIOTECA.poemas({
     {"id":"marcial-thais-habet","titulo":"Thais habet","forma":"outras","livro":6,"ordem":6,"versos":2,"lingua":"la","ano":89,"glossario":true},
     {"id":"marcial-semper-pauper-eris","titulo":"Semper pauper eris","forma":"outras","livro":7,"ordem":7,"versos":2,"lingua":"la","ano":89,"glossario":true},
     {"id":"marcial-miraris-veteres","titulo":"Miraris veteres","forma":"outras","livro":8,"ordem":8,"versos":4,"lingua":"la","ano":94,"glossario":true},
-    {"id":"marcial-difficilis-facilis","titulo":"Difficilis facilis","forma":"outras","livro":9,"ordem":9,"versos":2,"lingua":"la","ano":102,"glossario":true}
+    {"id":"marcial-difficilis-facilis","titulo":"Difficilis facilis","forma":"outras","livro":9,"ordem":9,"versos":2,"lingua":"la","ano":102,"glossario":true},
+    {"id":"marcial-cum-te-non-nossem","titulo":"Cum te non nossem","forma":"outras","livro":10,"ordem":10,"versos":2,"lingua":"la","ano":86,"glossario":true},
+    {"id":"marcial-esse-nihil-dicis","titulo":"Esse nihil dicis","forma":"outras","livro":11,"ordem":11,"versos":2,"lingua":"la","ano":88,"glossario":true},
+    {"id":"marcial-cum-voco-te-dominum","titulo":"Cum voco te dominum","forma":"outras","livro":12,"ordem":12,"versos":2,"lingua":"la","ano":89,"glossario":true},
+    {"id":"marcial-di-tibi-dent","titulo":"Di tibi dent","forma":"outras","livro":13,"ordem":13,"versos":2,"lingua":"la","ano":91,"glossario":true},
+    {"id":"marcial-oplomachus-nunc-es","titulo":"Oplomachus nunc es","forma":"outras","livro":14,"ordem":14,"versos":2,"lingua":"la","ano":94,"glossario":true},
+    {"id":"marcial-nescio-tam-multis","titulo":"Nescio tam multis","forma":"outras","livro":15,"ordem":15,"versos":2,"lingua":"la","ano":96,"glossario":true},
+    {"id":"marcial-omnia-promittis","titulo":"Omnia promittis","forma":"outras","livro":16,"ordem":16,"versos":2,"lingua":"la","ano":102,"glossario":true},
+    {"id":"marcial-ne-laudet-dignos","titulo":"Ne laudet dignos","forma":"outras","livro":17,"ordem":17,"versos":2,"lingua":"la","ano":102,"glossario":true}
   ]
 });
 
 BIBLIOTECA.poemas({
   autor: "catulo",
   arquivo: "conteudo/catulo/lingua-original.js",
-  livros: [{"id": "carmina", "titulo": "Carmina", "ano": null}, {"id": "carmina", "titulo": "Carmina", "ano": null}, {"id": "carmina", "titulo": "Carmina", "ano": null}, {"id": "carmina", "titulo": "Carmina", "ano": null}],
+  livros: [{"id": "carmina", "titulo": "Carmina", "ano": null}, {"id": "carmina", "titulo": "Carmina", "ano": null}, {"id": "carmina", "titulo": "Carmina", "ano": null}, {"id": "carmina", "titulo": "Carmina", "ano": null}, {"id": "carmina", "titulo": "Carmina", "ano": null}, {"id": "carmina", "titulo": "Carmina", "ano": null}, {"id": "carmina", "titulo": "Carmina", "ano": null}],
   poemas: [
     {"id":"catulo-odi-et-amo","titulo":"Odi et amo","forma":"outras","livro":0,"ordem":0,"versos":2,"lingua":"la","ano":null,"glossario":true,"pt":{"tradutor":"José Feliciano de Castilho","titulo":"O amor e o ódio","ano":1858}},
     {"id":"catulo-vivamus-mea-lesbia","titulo":"Vivamus, mea Lesbia","forma":"outras","livro":1,"ordem":1,"versos":13,"lingua":"la","ano":null,"glossario":true},
     {"id":"catulo-multas-per-gentes","titulo":"Multas per gentes","forma":"outras","livro":2,"ordem":2,"versos":10,"lingua":"la","ano":null,"glossario":true},
-    {"id":"catulo-nulli-se-dicit","titulo":"Nulli se dicit","forma":"outras","livro":3,"ordem":3,"versos":4,"lingua":"la","ano":null,"glossario":true}
+    {"id":"catulo-nulli-se-dicit","titulo":"Nulli se dicit","forma":"outras","livro":3,"ordem":3,"versos":4,"lingua":"la","ano":null,"glossario":true},
+    {"id":"catulo-iucundum-mea-vita","titulo":"Iucundum, mea vita","forma":"outras","livro":4,"ordem":4,"versos":6,"lingua":"la","ano":null,"glossario":true},
+    {"id":"catulo-quinti-si-tibi-vis","titulo":"Quinti, si tibi vis","forma":"outras","livro":5,"ordem":5,"versos":4,"lingua":"la","ano":null,"glossario":true},
+    {"id":"catulo-huc-est-mens-deducta","titulo":"Huc est mens deducta","forma":"outras","livro":6,"ordem":6,"versos":4,"lingua":"la","ano":null,"glossario":true}
   ]
 });
 
 BIBLIOTECA.poemas({
   autor: "fedro",
   arquivo: "conteudo/fedro/lingua-original.js",
-  livros: [{"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}],
+  livros: [{"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}],
   poemas: [
     {"id":"fedro-lupus-et-agnus","titulo":"Lupus et agnus","forma":"outras","livro":0,"ordem":0,"versos":15,"lingua":"la","ano":null,"glossario":true},
     {"id":"fedro-vulpes-et-uva","titulo":"Vulpes et uva","forma":"outras","livro":1,"ordem":1,"versos":6,"lingua":"la","ano":null,"glossario":true},
     {"id":"fedro-canis-per-fluvium","titulo":"Canis per fluvium","forma":"outras","livro":2,"ordem":2,"versos":7,"lingua":"la","ano":null,"glossario":true},
     {"id":"fedro-vulpes-et-corvus","titulo":"Vulpes et corvus","forma":"outras","livro":3,"ordem":3,"versos":14,"lingua":"la","ano":null,"glossario":true},
-    {"id":"fedro-rana-rupta-et-bos","titulo":"Rana rupta et bos","forma":"outras","livro":4,"ordem":4,"versos":10,"lingua":"la","ano":null,"glossario":true}
+    {"id":"fedro-rana-rupta-et-bos","titulo":"Rana rupta et bos","forma":"outras","livro":4,"ordem":4,"versos":10,"lingua":"la","ano":null,"glossario":true},
+    {"id":"fedro-vulpes-ad-personam-tragicam","titulo":"Vulpes ad personam tragicam","forma":"outras","livro":5,"ordem":5,"versos":4,"lingua":"la","ano":null,"glossario":true}
   ]
 });
 
@@ -547,9 +588,10 @@ BIBLIOTECA.poemas({
 BIBLIOTECA.poemas({
   autor: "alfonsina-storni",
   arquivo: "conteudo/alfonsina-storni/lingua-original.js",
-  livros: [{"id": "irremediablemente", "titulo": "Irremediablemente...", "ano": 1919}],
+  livros: [{"id": "irremediablemente", "titulo": "Irremediablemente...", "ano": 1919}, {"id": "el-dulce-da-o", "titulo": "El dulce daño", "ano": 1918}],
   poemas: [
-    {"id":"alfonsina-storni-peso-ancestral","titulo":"Peso ancestral","forma":"outras","livro":0,"ordem":0,"versos":12,"lingua":"es","ano":1919,"glossario":true}
+    {"id":"alfonsina-storni-peso-ancestral","titulo":"Peso ancestral","forma":"outras","livro":0,"ordem":0,"versos":12,"lingua":"es","ano":1919,"glossario":true},
+    {"id":"alfonsina-storni-cuadrados-y-angulos","titulo":"Cuadrados y ángulos","forma":"outras","livro":1,"ordem":1,"versos":9,"lingua":"es","ano":1918,"glossario":true}
   ]
 });
 
@@ -577,5 +619,23 @@ BIBLIOTECA.poemas({
   livros: [{"id": "cuentos-de-la-selva-para-los-ni-os", "titulo": "Cuentos de la selva (para los niños)", "ano": 1918}],
   poemas: [
     {"id":"horacio-quiroga-la-tortuga-gigante","titulo":"La tortuga gigante","forma":"outras","livro":0,"ordem":0,"versos":27,"lingua":"es","ano":1918,"glossario":true,"genero":"Contos","prosa":true}
+  ]
+});
+
+BIBLIOTECA.poemas({
+  autor: "santa-teresa-de-jesus",
+  arquivo: "conteudo/santa-teresa-de-jesus/lingua-original.js",
+  livros: [],
+  poemas: [
+    {"id":"santa-teresa-de-jesus-nada-te-turbe","titulo":"Nada te turbe","forma":"outras","livro":-1,"ordem":0,"versos":9,"lingua":"es","ano":null,"glossario":true}
+  ]
+});
+
+BIBLIOTECA.poemas({
+  autor: "tomas-de-iriarte",
+  arquivo: "conteudo/tomas-de-iriarte/lingua-original.js",
+  livros: [{"id": "f-bulas-literarias", "titulo": "Fábulas literarias", "ano": 1782}],
+  poemas: [
+    {"id":"tomas-de-iriarte-el-burro-flautista","titulo":"El burro flautista","forma":"apologos","livro":0,"ordem":0,"versos":28,"lingua":"es","ano":1782,"glossario":true}
   ]
 });

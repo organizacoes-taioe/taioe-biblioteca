@@ -14,7 +14,7 @@
     "un": {"lema": "un", "classe": "artigo indefinido", "forma": "masculino singular", "def": ["Artigo indefinido masculino singular."]},
     "bruto": {"lema": "bruto", "classe": "substantivo masculino", "def": ["Que carece de racionalidade, de cultura ou de instrução."], "nota": "Aqui, substantivado: um ignorante."},
     "ha": {"lema": "haber", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Usa-se com o infinitivo para expressar uma ação futura ou a necessidade, obrigação ou conveniência de fazer algo."], "nota": "«Ha de tener razón» é «há de ter razão»: o elogio do bruto não torna certo o que é verde."},
-    "de": {"lema": "de", "classe": "preposição", "def": ["Indica a forma de fazer."], "nota": "Aqui não tem sentido próprio: faz parte da perífrase «haber de» + infinitivo, que indica obrigação ou futuro."},
+    "de": {"lema": "de", "classe": "preposição", "def": ["Liga certos verbos ao infinitivo que vem depois."], "nota": "Não tem sentido próprio: faz parte da perífrase «haber de» + infinitivo, que indica obrigação ou futuro."},
     "tener": {"lema": "tener", "classe": "verbo", "forma": "infinitivo", "def": ["Possuir, ser dono de algo."]},
     "razón": {"lema": "razón", "classe": "substantivo feminino", "def": ["Aquilo que se oferece ou se aceita como explicação."]}
   }

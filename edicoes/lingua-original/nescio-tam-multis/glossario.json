@@ -1,0 +1,128 @@
+{
+  "verbetes": {
+    "nescio": {
+      "lema": "nescio",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Não saber."
+      ],
+      "nota": "Não sei."
+    },
+    "tam": {
+      "lema": "tam",
+      "classe": "advérbio",
+      "def": [
+        "Tão."
+      ]
+    },
+    "multis": {
+      "lema": "multus",
+      "classe": "adjetivo",
+      "forma": "dativo feminino plural",
+      "def": [
+        "Muito."
+      ],
+      "nota": "Concorda com puellis: tantas (com tam)."
+    },
+    "quid": {
+      "lema": "quis",
+      "classe": "pronome",
+      "forma": "acusativo neutro singular",
+      "def": [
+        "Quem?; o quê?"
+      ],
+      "nota": "Interrogativo, objeto de scribas: o que."
+    },
+    "scribas": {
+      "lema": "scribo",
+      "classe": "verbo",
+      "forma": "presente do subjuntivo, 2ª pessoa do singular",
+      "def": [
+        "Escrever; redigir."
+      ],
+      "nota": "Pergunta indireta: escreves."
+    },
+    "fauste": {
+      "lema": "Faustus",
+      "classe": "nome próprio",
+      "forma": "vocativo singular",
+      "def": [
+        "Fausto, o homem que se gaba das cartas às moças, no epigrama."
+      ],
+      "nota": "Nome próprio, Fausto: a quem se fala."
+    },
+    "puellis": {
+      "lema": "puella",
+      "classe": "substantivo feminino",
+      "forma": "dativo plural",
+      "def": [
+        "A menina; a moça."
+      ],
+      "nota": "A quem: às moças."
+    },
+    "hoc": {
+      "lema": "hic",
+      "classe": "pronome",
+      "forma": "acusativo neutro singular",
+      "def": [
+        "Este."
+      ],
+      "nota": "Objeto de scio: isto."
+    },
+    "scio": {
+      "lema": "scio",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Saber; conhecer."
+      ],
+      "nota": "Sei."
+    },
+    "quod": {
+      "lema": "quod",
+      "classe": "conjunção",
+      "def": [
+        "Visto que; já que."
+      ],
+      "nota": "Conjunção: que."
+    },
+    "scribit": {
+      "lema": "scribo",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Escrever; redigir."
+      ],
+      "nota": "Escreve."
+    },
+    "nulla": {
+      "lema": "nullus",
+      "classe": "adjetivo",
+      "forma": "nominativo feminino singular",
+      "def": [
+        "Nenhum; nulo."
+      ],
+      "nota": "Concorda com puella: nenhuma."
+    },
+    "puella": {
+      "lema": "puella",
+      "classe": "substantivo feminino",
+      "forma": "nominativo singular",
+      "def": [
+        "A menina; a moça."
+      ],
+      "nota": "Sujeito de scribit: a moça."
+    },
+    "tibi": {
+      "lema": "tu",
+      "classe": "pronome",
+      "forma": "dativo singular",
+      "def": [
+        "Tu."
+      ],
+      "nota": "A quem: a ti."
+    }
+  },
+  "ocorrencias": {}
+}

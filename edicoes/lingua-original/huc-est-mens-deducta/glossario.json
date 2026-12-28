@@ -1,0 +1,254 @@
+{
+  "verbetes": {
+    "huc": {
+      "lema": "huc",
+      "classe": "advérbio",
+      "def": [
+        "Para cá; a este ponto."
+      ],
+      "nota": "Para cá, a este ponto."
+    },
+    "est": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Ser."
+      ],
+      "nota": "Com deducta: foi levada."
+    },
+    "mens": {
+      "lema": "mens",
+      "classe": "substantivo feminino",
+      "forma": "nominativo singular",
+      "def": [
+        "A mente."
+      ],
+      "nota": "Sujeito de deducta est: a mente."
+    },
+    "deducta": {
+      "lema": "deduco",
+      "classe": "verbo",
+      "forma": "particípio perfeito, nominativo feminino singular",
+      "def": [
+        "Conduzir; escoltar."
+      ],
+      "nota": "Com est: foi levada (perfeito passivo)."
+    },
+    "tua": {
+      "lema": "tuus",
+      "classe": "adjetivo",
+      "forma": "ablativo feminino singular",
+      "def": [
+        "Teu."
+      ],
+      "nota": "Concorda com culpa: tua."
+    },
+    "mea": {
+      "lema": "meus",
+      "classe": "adjetivo",
+      "forma": "vocativo feminino singular",
+      "def": [
+        "Meu."
+      ],
+      "nota": "Concorda com Lesbia: minha."
+    },
+    "lesbia": {
+      "lema": "Lesbia",
+      "classe": "nome próprio",
+      "forma": "vocativo singular",
+      "def": [
+        "Lésbia, a amada dos poemas de Catulo."
+      ],
+      "nota": "Nome próprio, Lésbia: a quem se fala."
+    },
+    "culpa": {
+      "lema": "culpa",
+      "classe": "substantivo feminino",
+      "forma": "ablativo singular",
+      "def": [
+        "A culpa; a falta."
+      ],
+      "nota": "Causa: por culpa."
+    },
+    "atque": {
+      "lema": "atque",
+      "classe": "conjunção",
+      "def": [
+        "E; e também."
+      ]
+    },
+    "ita": {
+      "lema": "ita",
+      "classe": "advérbio",
+      "def": [
+        "De tal modo; tão."
+      ],
+      "nota": "De tal modo."
+    },
+    "se": {
+      "lema": "sui",
+      "classe": "pronome",
+      "forma": "acusativo singular",
+      "def": [
+        "Se; a si mesmo."
+      ],
+      "nota": "Objeto de perdidit: a si mesma."
+    },
+    "officio": {
+      "lema": "officium",
+      "classe": "substantivo neutro",
+      "forma": "ablativo singular",
+      "def": [
+        "O dever; o serviço."
+      ],
+      "nota": "Meio: com a dedicação."
+    },
+    "perdidit": {
+      "lema": "perdo",
+      "classe": "verbo",
+      "forma": "perfeito do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Arruinar; perder."
+      ],
+      "nota": "Perdeu, arruinou."
+    },
+    "ipsa": {
+      "lema": "ipse",
+      "classe": "pronome",
+      "forma": "nominativo feminino singular",
+      "def": [
+        "Mesmo; próprio."
+      ],
+      "nota": "Retoma mens, sujeito de perdidit: ela mesma."
+    },
+    "suo": {
+      "lema": "suus",
+      "classe": "adjetivo",
+      "forma": "ablativo neutro singular",
+      "def": [
+        "Seu; dele."
+      ],
+      "nota": "Concorda com officio: sua."
+    },
+    "ut": {
+      "lema": "ut",
+      "classe": "conjunção",
+      "def": [
+        "Como; para que."
+      ],
+      "nota": "Com subjuntivo, consequência: que."
+    },
+    "iam": {
+      "lema": "iam",
+      "classe": "advérbio",
+      "def": [
+        "Já."
+      ],
+      "nota": "Com nec: já não."
+    },
+    "nec": {
+      "lema": "nec",
+      "classe": "conjunção",
+      "def": [
+        "Nem; e não."
+      ]
+    },
+    "bene": {
+      "lema": "bene",
+      "classe": "advérbio",
+      "def": [
+        "Bem."
+      ]
+    },
+    "velle": {
+      "lema": "volo",
+      "classe": "verbo",
+      "forma": "infinitivo presente",
+      "def": [
+        "Querer."
+      ],
+      "nota": "Com bene, depende de queat: querer."
+    },
+    "queat": {
+      "lema": "queo",
+      "classe": "verbo",
+      "forma": "presente do subjuntivo, 3ª pessoa do singular",
+      "def": [
+        "Poder."
+      ],
+      "nota": "Depois de ita ut, consequência: possa."
+    },
+    "tibi": {
+      "lema": "tu",
+      "classe": "pronome",
+      "forma": "dativo singular",
+      "def": [
+        "Tu."
+      ],
+      "nota": "Com bene velle, a quem: a ti."
+    },
+    "si": {
+      "lema": "si",
+      "classe": "conjunção",
+      "def": [
+        "Se; condição."
+      ]
+    },
+    "optuma": {
+      "lema": "bonus",
+      "classe": "adjetivo",
+      "forma": "superlativo, nominativo feminino singular",
+      "def": [
+        "Bom."
+      ],
+      "nota": "Predicativo de fias: a melhor."
+    },
+    "fias": {
+      "lema": "fio",
+      "classe": "verbo",
+      "forma": "presente do subjuntivo, 2ª pessoa do singular",
+      "def": [
+        "Ser feito; acontecer."
+      ],
+      "nota": "Depois de si: te tornes."
+    },
+    "desistere": {
+      "lema": "desisto",
+      "classe": "verbo",
+      "forma": "infinitivo presente",
+      "def": [
+        "Desistir; deixar de."
+      ],
+      "nota": "Depende de queat: deixar de."
+    },
+    "amare": {
+      "lema": "amo",
+      "classe": "verbo",
+      "forma": "infinitivo presente",
+      "def": [
+        "Amar."
+      ],
+      "nota": "Depende de desistere: amar."
+    },
+    "omnia": {
+      "lema": "omnis",
+      "classe": "adjetivo",
+      "forma": "acusativo neutro plural",
+      "def": [
+        "Todo."
+      ],
+      "nota": "Substantivado, objeto de facias: tudo."
+    },
+    "facias": {
+      "lema": "facio",
+      "classe": "verbo",
+      "forma": "presente do subjuntivo, 2ª pessoa do singular",
+      "def": [
+        "Fazer."
+      ],
+      "nota": "Depois de si: faças."
+    }
+  },
+  "ocorrencias": {}
+}

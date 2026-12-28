@@ -1,0 +1,342 @@
+{
+  "verbetes": {
+    "iucundum": {
+      "lema": "iucundus",
+      "classe": "adjetivo",
+      "forma": "acusativo masculino singular",
+      "def": [
+        "Agradável; aprazível."
+      ],
+      "nota": "Concorda com amorem, predicativo de fore: agradável."
+    },
+    "mea": {
+      "lema": "meus",
+      "classe": "adjetivo",
+      "forma": "vocativo feminino singular",
+      "def": [
+        "Meu."
+      ],
+      "nota": "Concorda com vita: minha."
+    },
+    "vita": {
+      "lema": "vita",
+      "classe": "substantivo feminino",
+      "forma": "vocativo singular",
+      "def": [
+        "A vida."
+      ],
+      "nota": "A quem se fala: vida."
+    },
+    "mihi": {
+      "lema": "ego",
+      "classe": "pronome",
+      "forma": "dativo singular",
+      "def": [
+        "Eu."
+      ],
+      "nota": "Com proponis, a quem: a mim."
+    },
+    "proponis": {
+      "lema": "propono",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 2ª pessoa do singular",
+      "def": [
+        "Propor; pôr diante."
+      ],
+      "nota": "Prometes, declaras."
+    },
+    "amorem": {
+      "lema": "amor",
+      "classe": "substantivo masculino",
+      "forma": "acusativo singular",
+      "def": [
+        "O amor."
+      ],
+      "nota": "Sujeito de fore: o amor."
+    },
+    "hunc": {
+      "lema": "hic",
+      "classe": "pronome",
+      "forma": "acusativo masculino singular",
+      "def": [
+        "Este."
+      ],
+      "nota": "Concorda com amorem: este."
+    },
+    "nostrum": {
+      "lema": "noster",
+      "classe": "adjetivo",
+      "forma": "acusativo masculino singular",
+      "def": [
+        "Nosso."
+      ],
+      "nota": "Concorda com amorem: nosso."
+    },
+    "inter": {
+      "lema": "inter",
+      "classe": "preposição",
+      "forma": "preposição com acusativo",
+      "def": [
+        "Entre; no meio de."
+      ]
+    },
+    "nos": {
+      "lema": "nos",
+      "classe": "pronome",
+      "forma": "acusativo plural",
+      "def": [
+        "Nós."
+      ],
+      "nota": "Depois de inter: entre nós."
+    },
+    "perpetuumque": {
+      "partes": [
+        {
+          "lema": "perpetuus",
+          "classe": "adjetivo",
+          "forma": "acusativo masculino singular",
+          "def": [
+            "Perpétuo; contínuo."
+          ]
+        },
+        {
+          "lema": "-que",
+          "classe": "conjunção",
+          "def": [
+            "E."
+          ]
+        }
+      ],
+      "nota": "Concorda com amorem, predicativo de fore: perpétuo."
+    },
+    "fore": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "infinitivo futuro",
+      "def": [
+        "Ser."
+      ],
+      "nota": "Oração infinitiva: que há de ser."
+    },
+    "di": {
+      "lema": "deus",
+      "classe": "substantivo masculino",
+      "forma": "vocativo plural",
+      "def": [
+        "O deus."
+      ],
+      "nota": "A quem se fala: deuses."
+    },
+    "magni": {
+      "lema": "magnus",
+      "classe": "adjetivo",
+      "forma": "vocativo masculino plural",
+      "def": [
+        "Grande."
+      ],
+      "nota": "Concorda com Di: grandes."
+    },
+    "facite": {
+      "lema": "facio",
+      "classe": "verbo",
+      "forma": "imperativo presente, 2ª pessoa do plural",
+      "def": [
+        "Fazer."
+      ],
+      "nota": "Fazei."
+    },
+    "ut": {
+      "lema": "ut",
+      "classe": "conjunção",
+      "def": [
+        "Como; para que."
+      ],
+      "nota": "Com subjuntivo: que."
+    },
+    "vere": {
+      "lema": "vere",
+      "classe": "advérbio",
+      "def": [
+        "Verdadeiramente."
+      ]
+    },
+    "promittere": {
+      "lema": "promitto",
+      "classe": "verbo",
+      "forma": "infinitivo presente",
+      "def": [
+        "Prometer."
+      ],
+      "nota": "Depende de possit: prometer."
+    },
+    "possit": {
+      "lema": "possum",
+      "classe": "verbo",
+      "forma": "presente do subjuntivo, 3ª pessoa do singular",
+      "def": [
+        "Poder."
+      ],
+      "nota": "Depois de ut: possa."
+    },
+    "atque": {
+      "lema": "atque",
+      "classe": "conjunção",
+      "def": [
+        "E; e também."
+      ]
+    },
+    "id": {
+      "lema": "is",
+      "classe": "pronome",
+      "forma": "acusativo neutro singular",
+      "def": [
+        "Ele; este, isso."
+      ],
+      "nota": "Objeto de dicat: isso."
+    },
+    "sincere": {
+      "lema": "sincerus",
+      "classe": "adjetivo",
+      "forma": "advérbio",
+      "def": [
+        "Sincero; puro."
+      ],
+      "nota": "De sincerus: sinceramente."
+    },
+    "dicat": {
+      "lema": "dico",
+      "classe": "verbo",
+      "forma": "presente do subjuntivo, 3ª pessoa do singular",
+      "def": [
+        "Dizer."
+      ],
+      "nota": "Depois de ut: diga."
+    },
+    "et": {
+      "lema": "et",
+      "classe": "conjunção",
+      "def": [
+        "E."
+      ]
+    },
+    "ex": {
+      "lema": "ex",
+      "classe": "preposição",
+      "forma": "preposição com ablativo",
+      "def": [
+        "De; para fora de."
+      ]
+    },
+    "animo": {
+      "lema": "animus",
+      "classe": "substantivo masculino",
+      "forma": "ablativo singular",
+      "def": [
+        "O ânimo; a alma."
+      ],
+      "nota": "Depois de ex: do fundo da alma."
+    },
+    "ut#2": {
+      "lema": "ut",
+      "classe": "conjunção",
+      "def": [
+        "Como; para que."
+      ],
+      "nota": "Com subjuntivo: para que."
+    },
+    "liceat": {
+      "lema": "licet",
+      "classe": "verbo",
+      "forma": "presente do subjuntivo, 3ª pessoa do singular",
+      "def": [
+        "Ser permitido; ser lícito."
+      ],
+      "nota": "Impessoal, depois de ut: seja permitido."
+    },
+    "nobis": {
+      "lema": "nos",
+      "classe": "pronome",
+      "forma": "dativo plural",
+      "def": [
+        "Nós."
+      ],
+      "nota": "Com liceat, a quem: a nós."
+    },
+    "tota": {
+      "lema": "totus",
+      "classe": "adjetivo",
+      "forma": "ablativo feminino singular",
+      "def": [
+        "Inteiro; todo."
+      ],
+      "nota": "Concorda com vita: toda."
+    },
+    "perducere": {
+      "lema": "perduco",
+      "classe": "verbo",
+      "forma": "infinitivo presente",
+      "def": [
+        "Conduzir; levar até."
+      ],
+      "nota": "Depende de liceat: levar até o fim."
+    },
+    "vita#2": {
+      "lema": "vita",
+      "classe": "substantivo feminino",
+      "forma": "ablativo singular",
+      "def": [
+        "A vida."
+      ],
+      "nota": "Tempo: pela vida inteira."
+    },
+    "aeternum": {
+      "lema": "aeternus",
+      "classe": "adjetivo",
+      "forma": "acusativo neutro singular",
+      "def": [
+        "Eterno."
+      ],
+      "nota": "Concorda com foedus: eterno."
+    },
+    "hoc": {
+      "lema": "hic",
+      "classe": "pronome",
+      "forma": "acusativo neutro singular",
+      "def": [
+        "Este."
+      ],
+      "nota": "Concorda com foedus: este."
+    },
+    "sanctae": {
+      "lema": "sanctus",
+      "classe": "adjetivo",
+      "forma": "genitivo feminino singular",
+      "def": [
+        "Santo."
+      ],
+      "nota": "Concorda com amicitiae: santa."
+    },
+    "foedus": {
+      "lema": "foedus",
+      "classe": "substantivo neutro",
+      "forma": "acusativo singular",
+      "def": [
+        "A aliança; o pacto."
+      ],
+      "nota": "Objeto de perducere: o pacto."
+    },
+    "amicitiae": {
+      "lema": "amicitia",
+      "classe": "substantivo feminino",
+      "forma": "genitivo singular",
+      "def": [
+        "A amizade."
+      ],
+      "nota": "De quê: da amizade."
+    }
+  },
+  "ocorrencias": {
+    "5.1": "ut#2",
+    "5.6": "vita#2"
+  }
+}

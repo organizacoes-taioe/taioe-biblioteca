@@ -2143,6 +2143,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-inocenc
 | Summis Desiderantes Affectibus | Inocêncio VIII | 1484 | latim | 1106 | publicada |
 | Romanus Pontifex (1455) | Nicolau V | 1455 | latim | 3078 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L149)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-vaur-1368`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L149/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Concílio de Vaur (1368) | Concílio de Vaur | 1368 | latim | 6340 | publicada |
+| Concílio de Béziers (1351) | Concílio de Béziers | 1351 | latim | 5495 | publicada |
+| Sínodo provincial de Praga (1355) | Ernesto de Pardubice | 1355 | latim | 4967 | publicada |
+| Concílio de Londres (1382) | Guilherme Courtenay | 1382 | latim | 4189 | publicada |
+| Constituições provinciais de Oxford (1408) | Tomás Arundel | 1408 | latim | 7852 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

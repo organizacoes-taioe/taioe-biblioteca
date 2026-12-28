@@ -2250,6 +2250,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-ma
 | Pervenit ad Aures Nostras | Nicolau V | 1448 | latim | 252 | publicada |
 | Ex Supernae Dispositionis Arbitrio | Leão X | 1521 | latim | 1116 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L157)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-paulo-iii-etsi-cunctis-1543`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L157/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Etsi Cunctis | Paulo III | 1543 | latim | 2070 | publicada |
+| Eius Qui Immobilis Permanens | Paulo III | 1535 | latim | 4965 | publicada |
+| Initio Nostri Huius Pontificatus | Paulo III | 1542 | latim | 3678 | publicada |
+| Concílio de Constança, Sessão XLIII | Concílio de Constança | 1418 | latim | 9067 | publicada |
+| Concílio de Basileia, Sessão XXIII | Concílio de Basileia | 1436 | latim | 5874 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

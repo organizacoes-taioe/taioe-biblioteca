@@ -2179,6 +2179,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-ma
 | Cum ad Tollenda | Júlio III | 1550 | latim | 626 | publicada |
 | Cum Sicut Nuper (1554) | Júlio III | 1554 | latim | 624 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L152)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-pio-iv-benedictus-deus-1564`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L152/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Benedictus Deus (1564) | Pio IV | 1564 | latim | 1407 | publicada |
+| Dominici Gregis Custodiae | Pio IV | 1564 | latim | 881 | publicada |
+| Concílio de Basileia, Sessão II | Concílio de Basileia | 1432 | latim | 1045 | publicada |
+| Concílio de Basileia, Sessão XIX | Concílio de Basileia | 1434 | latim | 1457 | publicada |
+| Concílio de Basileia, Sessão XXXIII | Concílio de Basileia | 1439 | latim | 555 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

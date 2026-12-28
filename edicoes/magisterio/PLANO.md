@@ -2226,6 +2226,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-ma
 | Sacrosanctae Romanae Ecclesiae | Júlio II | 1511 | latim | 5409 | publicada |
 | Ad Dominici Gregis Curam | Paulo III | 1536 | latim | 1430 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L156)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-julio-iii-exposcit-debitum`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L156/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Exposcit Debitum | Júlio III | 1550 | latim | 2658 | publicada |
+| Circa Pastoralis Officii | Pio V | 1566 | latim | 2438 | publicada |
+| Concílio de Constança, Sessão XII | Concílio de Constança | 1415 | latim | 5164 | publicada |
+| Concílio de Constança, Sessão XXXVII | Concílio de Constança | 1417 | latim | 2864 | publicada |
+| Concílio de Constança, Sessões XL e XLI | Concílio de Constança | 1417 | latim | 4599 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

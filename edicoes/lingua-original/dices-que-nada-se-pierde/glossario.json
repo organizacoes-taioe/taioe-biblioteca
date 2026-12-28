@@ -5,12 +5,12 @@
     "nada": {"lema": "nada", "classe": "pronome indefinido", "def": ["Nenhuma coisa."]},
     "se": {"lema": "se", "classe": "pronome pessoal", "def": ["Usado para formar a voz passiva."], "nota": "«Nada se pierde» é «nada se perde»."},
     "pierde": {"lema": "perder", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Deixar de ter algo que se possuía."]},
-    "se#2": {"lema": "se", "classe": "pronome pessoal", "def": ["Pronome reflexivo anafórico que estabelece correferência com o sujeito da oração em terceira pessoa."], "nota": "Verbo pronominal: o «se» acompanha o verbo sem indicar que alguém de fora faz a ação. «Se me rompe» é «quebra-se-me»."},
     "si": {"lema": "si", "classe": "conjunção", "def": ["Introduz uma condição ou uma hipótese."]},
     "esta": {"lema": "este", "classe": "adjetivo demonstrativo", "forma": "feminino singular", "def": ["Emprega-se para indicar ou assinalar algo ou alguém próximo do falante."]},
     "copa": {"lema": "copa", "classe": "substantivo feminino", "def": ["Copo que se prolonga num pé fino com base larga, para beber. Costuma ser de vidro."]},
     "de": {"lema": "de", "classe": "preposição", "def": ["Indica o material com que algo é feito."]},
     "cristal": {"lema": "cristal", "classe": "substantivo masculino", "def": ["Vidro de alta qualidade; mineral transparente."]},
+    "se#2": {"lema": "se", "classe": "pronome pessoal", "def": ["Pronome reflexivo anafórico que estabelece correferência com o sujeito da oração em terceira pessoa."], "nota": "Verbo pronominal: o «se» acompanha o verbo sem indicar que alguém de fora faz a ação. «Se me rompe» é «quebra-se-me»."},
     "me": {"lema": "me", "classe": "pronome pessoal", "def": ["Pronome pessoal da primeira pessoa do singular, para os objetos direto e indireto."], "nota": "«Se me rompe» é «se me quebra»: a taça quebra, e quem sofre a perda sou eu."},
     "rompe": {"lema": "romper", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Separar em partes ou pedaços, geralmente com violência."]},
     "nunca": {"lema": "nunca", "classe": "advérbio", "def": ["Em nenhum momento ou circunstância possível."]},
@@ -19,5 +19,5 @@
     "beberé": {"lema": "beber", "classe": "verbo", "forma": "futuro do indicativo, 1ª pessoa do singular", "def": ["Ingerir líquidos."]},
     "jamás": {"lema": "jamás", "classe": "advérbio", "def": ["Em nenhuma ocasião, momento ou oportunidade."], "nota": "«Nunca jamás» reforça: nunca mais, de modo nenhum."}
   },
-  "ocorrencias": {"1.4": "se#2"}
+  "ocorrencias": {"3.1": "se#2"}
 }

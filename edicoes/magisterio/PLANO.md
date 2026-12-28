@@ -2048,6 +2048,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-hormisd
 | Carta aos bispos da província da Bética | Hormisdas | 521 | latim | 368 | publicada |
 | Decretal aos bispos da Hispânia | Hormisdas | 517 | latim | 1323 | publicada |
 
+## Pedidos de 2026-12-27 (contínuo, L141)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-magno-ep-7-italia-maniqueus`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L141/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta ao bispo de Aquileia (ep. 1) | Leão Magno | c. 442 | latim | 902 | publicada |
+| Carta aos metropolitas do Ilírico (ep. 5) | Leão Magno | 444 | latim | 763 | publicada |
+| Carta a Anastásio de Tessalônica (ep. 6) | Leão Magno | 444 | latim | 1227 | publicada |
+| Carta aos bispos de toda a Itália (ep. 7) | Leão Magno | 444 | latim | 562 | publicada |
+| Carta a Januário de Aquileia (ep. 18) | Leão Magno | 447 | latim | 441 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

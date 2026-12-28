@@ -1,0 +1,22 @@
+# Notas do tradutor: carta de São Leão Magno e do sínodo romano ao imperador Teodósio II (ep. 44, 13/10/449)
+
+## Fonte
+- O site da Santa Sé não tem o texto. Base: a edição dos irmãos Pedro e Jerônimo Ballerini (*S. Leonis Magni opera*, Veneza, 1753-1757), reproduzida por Migne, *Patrologia Latina* 54 (Paris, Garnier, 1881), ep. 44, col. 827-831; fac-símile no archive.org (`patrologiaecursu0054mign`, imagens n419 a n421), lido nas imagens. Conferido por script com o OCR do mesmo volume só em parte (o OCR mistura as colunas latina e grega); a conferência é a leitura das imagens. Segundo exemplar (`sanctileonismagn01leoi`) não consultado.
+- A edição imprime o latim na coluna da esquerda e, em paralelo, na da direita, a versão grega antiga das atas de Calcedônia. Traduzimos só o latim; o grego fica de fora, e só serviu para decidir o sentido de dois pontos dúbios (abaixo). Seguimos o texto que os Ballerini imprimem, salvo onde se diz.
+- Recorte: a carta inteira, do endereço à data; a sinopse e as notas ficam de fora. 7 blocos; original ~680 palavras; tradução ~950; 3 marcas {§}. Sem notas próprias. É carta do Papa «e do santo Sínodo que se reúne em Roma» (o endereço o diz), escrita depois do segundo Sínodo de Éfeso (agosto de 449), que Leão chamará «latrocínio» (ep. 95); a carta não usa a palavra.
+
+## Correções no original
+- Cap. I: «fuerint potestati» (impresso) → «fuerint protestati» (letra caída: «protestari», declarar em público). «potestati» não dá sentido (nenhum verbo, nenhum complemento), e o grego da edição lê *diemartyranto* («protestaram»). Traduzido «declararam com firmeza».  A emenda fica, sem alternativa.
+- Cap. II: «vim non infera humana præsumptio» → «vim non inferat humana præsumptio» («inferat», subjuntivo de *inferre*; o «t» caiu no fim da linha: o exemplar tem «infera» no fim da linha, seguido de «humana» na linha de baixo).
+- Nenhuma outra emenda. As variantes dos manuscritos, registradas pelos Ballerini nas notas (por ex. «ne si hæc religio dissipetur, in vos indignatio provocetur», Cap. II), ficam fora do texto: segue-se o impresso («a indignação daquele cuja religião se dissipa»), que o grego da edição também apoia (resolvido, não é decisão).
+
+## Termos e passagens
+- *episcopale concilium* (Cap. I): «concílio episcopal»; *antistes Alexandrinus*: «o prelado de Alexandria» (Dióscoro; a carta não o nomeia); *is qui sibi locum principem vindicabat*: «aquele que reivindicava para si o primeiro lugar»; *supradictus sacerdos*: «o sacerdote acima mencionado» (idem). Sem acrescentar nomes ao texto.
+- *Hilaro diacono nostro*: «Hilário, nosso diácono», o legado que escapou de Éfeso; *qui vix, ne subscribere per vim conaretur, effugit*: «a custo escapou, para não ser forçado a subscrever» (o grego diz «para não ser forçado», e o latim *conaretur*, deponente, só se entende assim).
+- *impetitur … in omnem Ecclesiam sæviretur* (Cap. I): «ao atacar-se um só homem, se investia contra toda a Igreja» (consecutiva: a sentença era tal que...); homem = Flaviano, sem nomeá-lo.
+- *sacramentum* (Cap. I e III): «mistério» (CONVENCOES); aqui, o mistério da Encarnação, «a verdadeira divindade e a verdadeira humanidade em Cristo».
+- *scelestissimum facinus*: «crime celeradíssimo»; *Christianissime et venerabilis imperator*: «cristianíssimo e venerável imperador»; *consacerdotibus*: «co-sacerdotes»; *mansuetudo vestra*, *clementia vestra*, *pietas vestra*: «vossa mansidão», «vossa clemência», «vossa piedade» (tratamento do imperador, na 2.ª pessoa do plural, como em «misistis»: «enviastes»).
+- A carta passa do plural («obsecramus») ao singular («Ecce ego») e volta ao plural: o Papa fala em nome do sínodo. Traduzido como o latim: «Eis que eu… vos pedimos».
+- *ut communes cum ipso omnium apostolorum coronas, cunctorumque martyrum palmas* (Cap. II): o «ut» fica sem verbo no latim; lido como dependente de «aspicite» («contemplai… as coroas… comuns com ele»).
+- *quæ subter annexa sunt* (Cap. III): os decretos dos cânones de Niceia «abaixo anexados». O impresso não traz os cânones depois da carta (a versão grega diz o mesmo: «como anexamos»); a tradução diz como o latim, sem acrescentar o texto. Fica nas notas.
+- *Datum III idus Octobris, Asturio et Protogene viris clarissimis consulibus*: 13 de outubro de 449 (os Ballerini dão 13 de outubro); a tradução diz «no terceiro dia antes dos idos de outubro»; os cônsules, como nas outras cartas: «Astúrio e Protógenes».

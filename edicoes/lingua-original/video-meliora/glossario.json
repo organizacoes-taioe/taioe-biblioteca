@@ -1,0 +1,61 @@
+{
+  "verbetes": {
+    "video": {
+      "lema": "video",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Ver."
+      ],
+      "nota": "Vejo."
+    },
+    "meliora": {
+      "lema": "melior",
+      "classe": "adjetivo",
+      "forma": "acusativo neutro plural",
+      "def": [
+        "Melhor."
+      ],
+      "nota": "Substantivado, objeto de video e de probo: as coisas melhores."
+    },
+    "proboque": {
+      "partes": [
+        {
+          "lema": "probo",
+          "classe": "verbo",
+          "forma": "presente do indicativo, 1ª pessoa do singular",
+          "def": [
+            "Provar; aprovar."
+          ]
+        },
+        {
+          "lema": "-que",
+          "classe": "conjunção",
+          "def": [
+            "E."
+          ]
+        }
+      ],
+      "nota": "Aprovo."
+    },
+    "deteriora": {
+      "lema": "deterior",
+      "classe": "adjetivo",
+      "forma": "acusativo neutro plural",
+      "def": [
+        "Pior; menos bom."
+      ],
+      "nota": "Substantivado, objeto de sequor: as coisas piores."
+    },
+    "sequor": {
+      "lema": "sequor",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Seguir."
+      ],
+      "nota": "Sigo."
+    }
+  },
+  "ocorrencias": {}
+}

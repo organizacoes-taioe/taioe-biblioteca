@@ -1,0 +1,65 @@
+{
+  "verbetes": {
+    "qui": {
+      "lema": "qui",
+      "classe": "pronome",
+      "forma": "nominativo masculino singular",
+      "def": [
+        "Que; o qual."
+      ],
+      "nota": "Relativo, sujeito de dicit: quem."
+    },
+    "nimium": {
+      "lema": "nimium",
+      "classe": "advérbio",
+      "def": [
+        "Demais; em excesso."
+      ],
+      "nota": "Com multis: demais."
+    },
+    "multis": {
+      "lema": "multus",
+      "classe": "adjetivo",
+      "forma": "dativo masculino plural",
+      "def": [
+        "Muito."
+      ],
+      "nota": "Substantivado, a quem: a muitos."
+    },
+    "non": {
+      "lema": "non",
+      "classe": "advérbio",
+      "def": [
+        "Não."
+      ]
+    },
+    "amo": {
+      "lema": "amo",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Amar."
+      ],
+      "nota": "A fala: amo."
+    },
+    "dicit": {
+      "lema": "dico",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Dizer."
+      ],
+      "nota": "Diz."
+    },
+    "amat": {
+      "lema": "amo",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Amar."
+      ],
+      "nota": "Ama."
+    }
+  },
+  "ocorrencias": {}
+}

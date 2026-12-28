@@ -1,0 +1,38 @@
+{
+  "verbetes": {
+    "sed": {
+      "lema": "sed",
+      "classe": "conjunção",
+      "def": [
+        "Mas."
+      ]
+    },
+    "ubi": {
+      "lema": "ubi",
+      "classe": "advérbio",
+      "def": [
+        "Onde."
+      ],
+      "nota": "Onde."
+    },
+    "est": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Ser."
+      ],
+      "nota": "Está."
+    },
+    "veritas": {
+      "lema": "veritas",
+      "classe": "substantivo feminino",
+      "forma": "nominativo singular",
+      "def": [
+        "A verdade."
+      ],
+      "nota": "Sujeito de est: a verdade."
+    }
+  },
+  "ocorrencias": {}
+}

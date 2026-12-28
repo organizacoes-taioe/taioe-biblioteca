@@ -1,0 +1,50 @@
+{
+  "verbetes": {
+    "ducunt": {
+      "lema": "duco",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do plural",
+      "def": [
+        "Conduzir; guiar."
+      ],
+      "nota": "Conduzem."
+    },
+    "volentem": {
+      "lema": "volo",
+      "classe": "verbo",
+      "forma": "particípio presente, acusativo masculino singular",
+      "def": [
+        "Querer."
+      ],
+      "nota": "Substantivado, objeto de ducunt: quem quer."
+    },
+    "fata": {
+      "lema": "fatum",
+      "classe": "substantivo neutro",
+      "forma": "nominativo plural",
+      "def": [
+        "O destino; o fado."
+      ],
+      "nota": "Sujeito de ducunt e de trahunt: os fados."
+    },
+    "nolentem": {
+      "lema": "nolo",
+      "classe": "verbo",
+      "forma": "particípio presente, acusativo masculino singular",
+      "def": [
+        "Não querer."
+      ],
+      "nota": "Substantivado, objeto de trahunt: quem não quer."
+    },
+    "trahunt": {
+      "lema": "traho",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do plural",
+      "def": [
+        "Arrastar; puxar."
+      ],
+      "nota": "Arrastam."
+    }
+  },
+  "ocorrencias": {}
+}

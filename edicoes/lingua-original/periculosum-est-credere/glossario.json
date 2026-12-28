@@ -1,0 +1,46 @@
+{
+  "verbetes": {
+    "periculosum": {
+      "lema": "periculosus",
+      "classe": "adjetivo",
+      "forma": "nominativo neutro singular",
+      "def": [
+        "Perigoso; arriscado."
+      ],
+      "nota": "Predicativo de credere: perigoso."
+    },
+    "est": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Ser."
+      ]
+    },
+    "credere": {
+      "lema": "credo",
+      "classe": "verbo",
+      "forma": "infinitivo presente",
+      "def": [
+        "Crer."
+      ],
+      "nota": "Sujeito de est: crer."
+    },
+    "et": {
+      "lema": "et",
+      "classe": "conjunção",
+      "def": [
+        "E."
+      ],
+      "nota": "E."
+    },
+    "non": {
+      "lema": "non",
+      "classe": "advérbio",
+      "def": [
+        "Não."
+      ]
+    }
+  },
+  "ocorrencias": {}
+}

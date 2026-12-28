@@ -1,0 +1,39 @@
+{
+  "verbetes": {
+    "nusquam": {
+      "lema": "nusquam",
+      "classe": "advérbio",
+      "def": [
+        "Em lugar nenhum."
+      ],
+      "nota": "Em lugar nenhum."
+    },
+    "est": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Ser."
+      ],
+      "nota": "Está."
+    },
+    "qui": {
+      "lema": "qui",
+      "classe": "pronome",
+      "forma": "nominativo masculino singular",
+      "def": [
+        "Que; o qual."
+      ],
+      "nota": "Relativo, sujeito do segundo est: quem."
+    },
+    "ubique": {
+      "lema": "ubique",
+      "classe": "advérbio",
+      "def": [
+        "Em toda parte."
+      ],
+      "nota": "Em toda parte."
+    }
+  },
+  "ocorrencias": {}
+}

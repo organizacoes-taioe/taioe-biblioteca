@@ -1,0 +1,78 @@
+{
+  "verbetes": {
+    "prope": {
+      "lema": "prope",
+      "classe": "advérbio",
+      "def": [
+        "Perto; perto de."
+      ],
+      "nota": "Com a: perto de."
+    },
+    "est": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Ser."
+      ],
+      "nota": "Está."
+    },
+    "a": {
+      "lema": "ab",
+      "classe": "preposição",
+      "forma": "preposição com ablativo",
+      "def": [
+        "De; desde."
+      ],
+      "nota": "Com prope: de."
+    },
+    "te": {
+      "lema": "tu",
+      "classe": "pronome",
+      "forma": "ablativo singular",
+      "def": [
+        "Tu."
+      ],
+      "nota": "Depois de a: ti."
+    },
+    "deus": {
+      "lema": "deus",
+      "classe": "substantivo masculino",
+      "forma": "nominativo singular",
+      "def": [
+        "O deus."
+      ],
+      "nota": "Sujeito de est: o deus."
+    },
+    "tecum": {
+      "partes": [
+        {
+          "lema": "tu",
+          "classe": "pronome",
+          "forma": "ablativo singular",
+          "def": [
+            "Tu."
+          ]
+        },
+        {
+          "lema": "cum",
+          "classe": "preposição",
+          "forma": "preposição com ablativo",
+          "def": [
+            "Com."
+          ]
+        }
+      ],
+      "nota": "Depois de cum."
+    },
+    "intus": {
+      "lema": "intus",
+      "classe": "advérbio",
+      "def": [
+        "Dentro; no interior."
+      ],
+      "nota": "Dentro."
+    }
+  },
+  "ocorrencias": {}
+}

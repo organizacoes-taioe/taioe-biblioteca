@@ -1,0 +1,74 @@
+{
+  "verbetes": {
+    "non": {
+      "lema": "non",
+      "classe": "advérbio",
+      "def": [
+        "Não."
+      ]
+    },
+    "qui": {
+      "lema": "qui",
+      "classe": "pronome",
+      "forma": "nominativo masculino plural",
+      "def": [
+        "Que; o qual."
+      ],
+      "nota": "Interrogativo indireto, predicativo de fuerimus: quem."
+    },
+    "fuerimus": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "perfeito do subjuntivo, 1ª pessoa do plural",
+      "def": [
+        "Ser."
+      ],
+      "nota": "Tenhamos sido, fomos."
+    },
+    "sed": {
+      "lema": "sed",
+      "classe": "conjunção",
+      "def": [
+        "Mas."
+      ]
+    },
+    "qui#2": {
+      "lema": "qui",
+      "classe": "pronome",
+      "forma": "nominativo masculino plural",
+      "def": [
+        "Que; o qual."
+      ],
+      "nota": "Interrogativo indireto, predicativo de simus: quem."
+    },
+    "nunc": {
+      "lema": "nunc",
+      "classe": "advérbio",
+      "def": [
+        "Agora."
+      ],
+      "nota": "Agora."
+    },
+    "simus": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do subjuntivo, 1ª pessoa do plural",
+      "def": [
+        "Ser."
+      ],
+      "nota": "Sejamos, somos."
+    },
+    "vide": {
+      "lema": "video",
+      "classe": "verbo",
+      "forma": "imperativo presente, 2ª pessoa do singular",
+      "def": [
+        "Ver."
+      ],
+      "nota": "Vê."
+    }
+  },
+  "ocorrencias": {
+    "1.5": "qui#2"
+  }
+}

@@ -298,14 +298,18 @@ BIBLIOTECA.poemas({
 BIBLIOTECA.poemas({
   autor: "fedro",
   arquivo: "conteudo/fedro/lingua-original.js",
-  livros: [{"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}],
+  livros: [{"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}, {"id": "fabulae-aesopiae", "titulo": "Fabulae Aesopiae", "ano": null}],
   poemas: [
     {"id":"fedro-lupus-et-agnus","titulo":"Lupus et agnus","forma":"outras","livro":0,"ordem":0,"versos":15,"lingua":"la","ano":null,"glossario":true},
     {"id":"fedro-vulpes-et-uva","titulo":"Vulpes et uva","forma":"outras","livro":1,"ordem":1,"versos":6,"lingua":"la","ano":null,"glossario":true},
     {"id":"fedro-canis-per-fluvium","titulo":"Canis per fluvium","forma":"outras","livro":2,"ordem":2,"versos":7,"lingua":"la","ano":null,"glossario":true},
     {"id":"fedro-vulpes-et-corvus","titulo":"Vulpes et corvus","forma":"outras","livro":3,"ordem":3,"versos":14,"lingua":"la","ano":null,"glossario":true},
     {"id":"fedro-rana-rupta-et-bos","titulo":"Rana rupta et bos","forma":"outras","livro":4,"ordem":4,"versos":10,"lingua":"la","ano":null,"glossario":true},
-    {"id":"fedro-vulpes-ad-personam-tragicam","titulo":"Vulpes ad personam tragicam","forma":"outras","livro":5,"ordem":5,"versos":4,"lingua":"la","ano":null,"glossario":true}
+    {"id":"fedro-vulpes-ad-personam-tragicam","titulo":"Vulpes ad personam tragicam","forma":"outras","livro":5,"ordem":5,"versos":4,"lingua":"la","ano":null,"glossario":true},
+    {"id":"fedro-non-qui-fuerimus","titulo":"Non qui fuerimus","forma":"outras","livro":6,"ordem":6,"versos":1,"lingua":"la","ano":null,"glossario":true},
+    {"id":"fedro-periculosum-est-credere","titulo":"Periculosum est credere","forma":"outras","livro":7,"ordem":7,"versos":1,"lingua":"la","ano":null,"glossario":true},
+    {"id":"fedro-non-semper-ea-sunt","titulo":"Non semper ea sunt","forma":"outras","livro":8,"ordem":8,"versos":1,"lingua":"la","ano":null,"glossario":true},
+    {"id":"fedro-numquam-est-fidelis","titulo":"Numquam est fidelis","forma":"outras","livro":9,"ordem":9,"versos":1,"lingua":"la","ano":null,"glossario":true}
   ]
 });
 
@@ -322,9 +326,14 @@ BIBLIOTECA.poemas({
 BIBLIOTECA.poemas({
   autor: "ovidio",
   arquivo: "conteudo/ovidio/lingua-original.js",
-  livros: [{"id": "metamorphoses", "titulo": "Metamorphoses", "ano": null}],
+  livros: [{"id": "metamorphoses", "titulo": "Metamorphoses", "ano": null}, {"id": "remedia-amoris", "titulo": "Remedia amoris", "ano": null}, {"id": "heroides", "titulo": "Heroides", "ano": null}, {"id": "amores", "titulo": "Amores", "ano": null}, {"id": "metamorphoses", "titulo": "Metamorphoses", "ano": null}, {"id": "fasti", "titulo": "Fasti", "ano": null}],
   poemas: [
-    {"id":"ovidio-metamorfoses-i","titulo":"Liber I","forma":"outras","livro":0,"ordem":0,"versos":88,"lingua":"la","ano":null,"glossario":true,"subtitulo":"Mundi origo","pt":{"tradutor":"António Feliciano de Castilho","titulo":"As Metamorfoses, Livro I","ano":1841}}
+    {"id":"ovidio-metamorfoses-i","titulo":"Liber I","forma":"outras","livro":0,"ordem":0,"versos":88,"lingua":"la","ano":null,"glossario":true,"subtitulo":"Mundi origo","pt":{"tradutor":"António Feliciano de Castilho","titulo":"As Metamorfoses, Livro I","ano":1841}},
+    {"id":"ovidio-qui-nimium-multis","titulo":"Qui nimium multis","forma":"outras","livro":1,"ordem":1,"versos":1,"lingua":"la","ano":null,"glossario":true},
+    {"id":"ovidio-quidquid-id-est","titulo":"Quidquid id est, timeo","forma":"outras","livro":2,"ordem":2,"versos":1,"lingua":"la","ano":null,"glossario":true},
+    {"id":"ovidio-dum-loquor","titulo":"Dum loquor, hora fugit","forma":"outras","livro":3,"ordem":3,"versos":1,"lingua":"la","ano":null,"glossario":true},
+    {"id":"ovidio-video-meliora","titulo":"Video meliora proboque","forma":"outras","livro":4,"ordem":4,"versos":1,"lingua":"la","ano":null,"glossario":true},
+    {"id":"ovidio-est-deus-in-nobis","titulo":"Est deus in nobis","forma":"outras","livro":5,"ordem":5,"versos":1,"lingua":"la","ano":null,"glossario":true}
   ]
 });
 
@@ -561,18 +570,29 @@ BIBLIOTECA.poemas({
 BIBLIOTECA.poemas({
   autor: "cicero",
   arquivo: "conteudo/cicero/lingua-original.js",
-  livros: [{"id": "in-catilinam", "titulo": "In Catilinam", "ano": null}],
+  livros: [{"id": "in-catilinam", "titulo": "In Catilinam", "ano": null}, {"id": "de-natura-deorum", "titulo": "De natura deorum", "ano": null}, {"id": "tusculanae-disputationes", "titulo": "Tusculanae disputationes", "ano": null}, {"id": "tusculanae-disputationes", "titulo": "Tusculanae disputationes", "ano": null}, {"id": "laelius-de-amicitia", "titulo": "Laelius de amicitia", "ano": null}],
   poemas: [
-    {"id":"cicero-quo-usque-tandem","titulo":"Quo usque tandem","forma":"outras","livro":0,"ordem":0,"versos":6,"lingua":"la","ano":null,"glossario":true,"genero":"Discursos","prosa":true}
+    {"id":"cicero-quo-usque-tandem","titulo":"Quo usque tandem","forma":"outras","livro":0,"ordem":0,"versos":6,"lingua":"la","ano":null,"glossario":true,"genero":"Discursos","prosa":true},
+    {"id":"cicero-ubi-est-veritas","titulo":"Sed ubi est veritas?","forma":"outras","livro":1,"ordem":1,"versos":1,"lingua":"la","ano":null,"glossario":true,"genero":"Diálogos","prosa":true},
+    {"id":"cicero-patria-est","titulo":"Patria est, ubicumque est bene","forma":"outras","livro":2,"ordem":2,"versos":1,"lingua":"la","ano":null,"glossario":true},
+    {"id":"cicero-plena-errorum","titulo":"Plena errorum omnia","forma":"outras","livro":3,"ordem":3,"versos":1,"lingua":"la","ano":null,"glossario":true,"genero":"Diálogos","prosa":true},
+    {"id":"cicero-alter-idem","titulo":"Tamquam alter idem","forma":"outras","livro":4,"ordem":4,"versos":1,"lingua":"la","ano":null,"glossario":true,"genero":"Diálogos","prosa":true}
   ]
 });
 
 BIBLIOTECA.poemas({
   autor: "seneca",
   arquivo: "conteudo/seneca/lingua-original.js",
-  livros: [{"id": "epistulae-morales-ad-lucilium", "titulo": "Epistulae morales ad Lucilium", "ano": null}],
+  livros: [{"id": "epistulae-morales-ad-lucilium", "titulo": "Epistulae morales ad Lucilium", "ano": null}, {"id": "epistulae-morales-ad-lucilium", "titulo": "Epistulae morales ad Lucilium", "ano": null}, {"id": "epistulae-morales-ad-lucilium", "titulo": "Epistulae morales ad Lucilium", "ano": null}, {"id": "epistulae-morales-ad-lucilium", "titulo": "Epistulae morales ad Lucilium", "ano": null}, {"id": "epistulae-morales-ad-lucilium", "titulo": "Epistulae morales ad Lucilium", "ano": null}, {"id": "epistulae-morales-ad-lucilium", "titulo": "Epistulae morales ad Lucilium", "ano": null}, {"id": "epistulae-morales-ad-lucilium", "titulo": "Epistulae morales ad Lucilium", "ano": null}, {"id": "epistulae-morales-ad-lucilium", "titulo": "Epistulae morales ad Lucilium", "ano": null}],
   poemas: [
-    {"id":"seneca-ita-fac-mi-lucili","titulo":"Ita fac, mi Lucili","forma":"outras","livro":0,"ordem":0,"versos":6,"lingua":"la","ano":null,"glossario":true,"genero":"Cartas","prosa":true}
+    {"id":"seneca-ita-fac-mi-lucili","titulo":"Ita fac, mi Lucili","forma":"outras","livro":0,"ordem":0,"versos":6,"lingua":"la","ano":null,"glossario":true,"genero":"Cartas","prosa":true},
+    {"id":"seneca-bene-vivere","titulo":"Non enim vivere bonum est","forma":"outras","livro":1,"ordem":1,"versos":1,"lingua":"la","ano":null,"glossario":true,"genero":"Cartas","prosa":true},
+    {"id":"seneca-nusquam-est","titulo":"Nusquam est, qui ubique est","forma":"outras","livro":2,"ordem":2,"versos":1,"lingua":"la","ano":null,"glossario":true,"genero":"Cartas","prosa":true},
+    {"id":"seneca-non-quia-difficilia-sunt","titulo":"Non quia difficilia sunt","forma":"outras","livro":3,"ordem":3,"versos":1,"lingua":"la","ano":null,"glossario":true,"genero":"Cartas","prosa":true},
+    {"id":"seneca-non-potest-amor","titulo":"Non potest amor cum timore misceri","forma":"outras","livro":4,"ordem":4,"versos":1,"lingua":"la","ano":null,"glossario":true,"genero":"Cartas","prosa":true},
+    {"id":"seneca-omnia-aliena-sunt","titulo":"Omnia aliena sunt","forma":"outras","livro":5,"ordem":5,"versos":1,"lingua":"la","ano":null,"glossario":true,"genero":"Cartas","prosa":true},
+    {"id":"seneca-prope-est-a-te-deus","titulo":"Prope est a te deus","forma":"outras","livro":6,"ordem":6,"versos":1,"lingua":"la","ano":null,"glossario":true,"genero":"Cartas","prosa":true},
+    {"id":"seneca-ducunt-volentem-fata","titulo":"Ducunt volentem fata","forma":"outras","livro":7,"ordem":7,"versos":1,"lingua":"la","ano":null,"glossario":true}
   ]
 });
 

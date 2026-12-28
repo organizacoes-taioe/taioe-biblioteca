@@ -1,0 +1,56 @@
+{
+  "verbetes": {
+    "non": {
+      "lema": "non",
+      "classe": "advérbio",
+      "def": [
+        "Não."
+      ]
+    },
+    "potest": {
+      "lema": "possum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Poder."
+      ],
+      "nota": "Pode."
+    },
+    "amor": {
+      "lema": "amor",
+      "classe": "substantivo masculino",
+      "forma": "nominativo singular",
+      "def": [
+        "O amor."
+      ],
+      "nota": "Sujeito de potest: o amor."
+    },
+    "cum": {
+      "lema": "cum",
+      "classe": "preposição",
+      "forma": "preposição com ablativo",
+      "def": [
+        "Com."
+      ]
+    },
+    "timore": {
+      "lema": "timor",
+      "classe": "substantivo masculino",
+      "forma": "ablativo singular",
+      "def": [
+        "O temor; medo."
+      ],
+      "nota": "Depois de cum: o temor."
+    },
+    "misceri": {
+      "lema": "misceo",
+      "classe": "verbo",
+      "forma": "infinitivo presente, voz passiva",
+      "def": [
+        "Misturar; mesclar."
+      ],
+      "nota": "Depois de potest: ser misturado."
+    }
+  },
+  "ocorrencias": {}
+}

@@ -3450,6 +3450,82 @@ DOCS = {
  'Mansi, Sacrorum conciliorum collectio, t. XXIV (Veneza, 1780), col. 615-626',
  None,
  'https://archive.org/details/sacrorumconcilio0024joan'),
+    'alexandre-iii-cum-christus': ('Cum Christus',
+        'Carta de Alexandre III ao arcebispo de Reims', 'Carta (decretal)', 'Alexandre III',
+        '20 de abril de 1177', 1177, 'latim', 'la',
+        'Friedberg, Corpus iuris canonici II (Leipzig, 1881), X 5,7,7', None,
+        'https://archive.org/details/BD1141952'),
+    'inocencio-iii-in-quadam-nostra': ('In Quadam Nostra',
+        'Carta de Inocêncio III ao bispo de Ferrara', 'Carta (decretal)', 'Inocêncio III',
+        '5 de março de 1209', 1209, 'latim', 'la',
+        'Friedberg, Corpus iuris canonici II (Leipzig, 1881), X 3,41,8', None,
+        'https://archive.org/details/BD1141952'),
+    'honorio-iii-perniciosus-valde': ('Perniciosus Valde',
+        'Carta de Honório III ao arcebispo de Upsala', 'Carta (decretal)', 'Honório III',
+        '13 de dezembro de 1220', 1220, 'latim', 'la',
+        'Friedberg, Corpus iuris canonici II (Leipzig, 1881), X 3,41,13', None,
+        'https://archive.org/details/BD1141952'),
+    'gregorio-magno-a-leandro': ('Carta a Leandro, bispo de Sevilha',
+                              'A conversão de Recaredo e a imersão única ou tríplice no batismo',
+                              'Carta',
+                              'São Gregório Magno',
+                              'maio de 591',
+                              591,
+                              'latim',
+                              'la',
+                              'Migne, Patrologia Latina 77, Registro, livro I, ep. XLIII (al. 41), col. '
+                              '497-498',
+                              None,
+                              'https://archive.org/details/patrologiaecur77mign'),
+    'gregorio-magno-a-virgilio-e-teodoro': ('Carta a Virgílio de Arles e a Teodoro de Marselha',
+                                         'Os judeus não devem ser forçados ao batismo',
+                                         'Carta',
+                                         'São Gregório Magno',
+                                         '591',
+                                         591,
+                                         'latim',
+                                         'la',
+                                         'Migne, Patrologia Latina 77, Registro, livro I, ep. XLVII (al. '
+                                         '45), col. 509-511',
+                                         None,
+                                         'https://archive.org/details/patrologiaecur77mign'),
+    'gregorio-magno-a-domingos-de-cartago': ('Carta a Domingos, bispo de Cartago',
+                                          'Os donatistas e a sentença do concílio africano',
+                                          'Carta',
+                                          'São Gregório Magno',
+                                          'setembro de 594',
+                                          594,
+                                          'latim',
+                                          'la',
+                                          'Migne, Patrologia Latina 77, Registro, livro V, ep. V (al. 3), '
+                                          'col. 726-727',
+                                          None,
+                                          'https://archive.org/details/patrologiaecur77mign'),
+    'gregorio-magno-a-brunilda-simonia': ('Carta à rainha Brunilda',
+                                       'A ordenação de leigos e a simonia, o sínodo e os escravos cristãos '
+                                       'dos judeus',
+                                       'Carta',
+                                       'São Gregório Magno',
+                                       '599',
+                                       599,
+                                       'latim',
+                                       'la',
+                                       'Migne, Patrologia Latina 77, Registro, livro IX, ep. CIX (al. 114), '
+                                       'col. 1013-1016',
+                                       None,
+                                       'https://archive.org/details/patrologiaecur77mign'),
+    'gregorio-magno-a-agostinho-de-cantuaria-palio': ('Carta a Agostinho, bispo dos ingleses',
+                                                   'O pálio e a organização da Igreja da Inglaterra',
+                                                   'Carta',
+                                                   'São Gregório Magno',
+                                                   '22 de junho de 601',
+                                                   601,
+                                                   'latim',
+                                                   'la',
+                                                   'Migne, Patrologia Latina 77, Registro, livro XI, ep. '
+                                                   'LXV, col. 1200-1201',
+                                                   None,
+                                                   'https://archive.org/details/patrologiaecur77mign'),
 }
 TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'profissao-de-fe-tridentina': 'Iniunctum Nobis',
@@ -3748,6 +3824,15 @@ TITULO_ORIGINAL = {  # id: o título do original, quando não é o de DOCS
     'tours-1282': 'Concilium Turonense',
     'tarragona-1282': 'Concilium Tarraconense',
     'ravena-1286': 'Concilium Ravennate',
+    'alexandre-iii-cum-christus': 'Epistola ad archiepiscopum Remensem (Quum Christus perfectus)',
+    'inocencio-iii-in-quadam-nostra': 'Epistola ad Ferrariensem episcopum (In quadam nostra decretali epistola)',
+    'honorio-iii-perniciosus-valde': 'Epistola ad archiepiscopum Ablasensem [Upsalensem] (Perniciosus valde)',
+    'gregorio-magno-a-leandro': 'Epistola ad Leandrum episcopum Hispalensem',
+    'gregorio-magno-a-virgilio-e-teodoro': 'Epistola ad Virgilium Arelatensem et Theodorum Massiliensem '
+                                        'episcopos',
+    'gregorio-magno-a-domingos-de-cartago': 'Epistola ad Dominicum Carthaginensem episcopum',
+    'gregorio-magno-a-brunilda-simonia': 'Epistola ad Brunichildem reginam Francorum',
+    'gregorio-magno-a-agostinho-de-cantuaria-palio': 'Epistola ad Augustinum episcopum Anglorum',
 }
 DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolos sem autor conhecido)
     'simbolo-quicumque': 'c. 500, autor anônimo',
@@ -3913,6 +3998,14 @@ DATAS = {  # id: a linha de datas, quando «<papa>, <ano>» não serve (símbolo
     'tours-1282': '1282',
     'tarragona-1282': '22 de março de 1282',
     'ravena-1286': '8 de julho de 1286',
+    'alexandre-iii-cum-christus': 'Alexandre III, 1177',
+    'inocencio-iii-in-quadam-nostra': 'Inocêncio III, 1209',
+    'honorio-iii-perniciosus-valde': 'Honório III, 1220',
+    'gregorio-magno-a-leandro': 'São Gregório Magno, 591',
+    'gregorio-magno-a-virgilio-e-teodoro': 'São Gregório Magno, 591',
+    'gregorio-magno-a-domingos-de-cartago': 'São Gregório Magno, 594',
+    'gregorio-magno-a-brunilda-simonia': 'São Gregório Magno, 599',
+    'gregorio-magno-a-agostinho-de-cantuaria-palio': 'São Gregório Magno, 601',
 }
 ADJETIVO = {'la': 'latino', 'it': 'italiano', 'de': 'alemão', 'grc': 'grego', 'fr': 'francês'}
 ACTA = {'AAS': '_Acta Apostolicae Sedis_', 'ASS': '_Acta Sanctae Sedis_'}
@@ -8674,6 +8767,68 @@ BASE = {  # id: (frase sobre o texto de base, fontes), para os documentos que n�
     'tours-1282': ('O texto de base é o latim dos capítulos do concílio de Tours, celebrado pelo arcebispo João e seus sufragâneos, no «Concilium Turonense» de Mansi, _Sacrorum conciliorum nova et amplissima collectio_ (t. XXIV, Veneza, 1780; reprodução fac-similar, col. 467-474), transcrito do volume (o site da Santa Sé não tem o texto), com o «Additio» que Mansi lhe junta: a carta de Martinho IV ao cardeal legado na França, que manda corrigir alguns capítulos. Ficaram de fora a lista dos títulos, a indicação dos manuscritos, as notas marginais, as variantes e as notas dos editores. ', [{'nome': 'Mansi, Sacrorum conciliorum collectio, t. XXIV (Veneza, 1780), col. 467-474', 'url': 'https://archive.org/details/sacrorumconcilio0024joan', 'nota': 'o texto de base, em fac-símile'}]),
     'tarragona-1282': ('O texto de base é o latim dos cânones do concílio de Tarragona de 1282 (arcebispo Bernardo), no «Concilium Tarraconense» de Mansi, _Sacrorum conciliorum nova et amplissima collectio_ (t. XXIV, Veneza, 1780; reprodução fac-similar, col. 489-494), transcrito do volume (o site da Santa Sé não tem o texto). Ficaram de fora as *actiones* do processo contra Pedro de Aragão que o precedem nesse volume, a «Admonitio» de Mansi, as notas marginais, as variantes e as notas dos editores. ', [{'nome': 'Mansi, Sacrorum conciliorum collectio, t. XXIV (Veneza, 1780), col. 489-494', 'url': 'https://archive.org/details/sacrorumconcilio0024joan', 'nota': 'o texto de base, em fac-símile'}]),
     'ravena-1286': ('O texto de base é o latim das constituições do concílio de Ravena de 1286 (arcebispo Bonifácio), no «Concilium Ravennate I.» de Mansi, _Sacrorum conciliorum nova et amplissima collectio_ (t. XXIV, Veneza, 1780; reprodução fac-similar, col. 615-626), transcrito do volume (o site da Santa Sé não tem o texto). Ficaram de fora o fim do concílio anterior (Lyon), que o precede na mesma folha, a palavra «Capitula», as notas marginais, as variantes e as notas dos editores. ', [{'nome': 'Mansi, Sacrorum conciliorum collectio, t. XXIV (Veneza, 1780), col. 615-626', 'url': 'https://archive.org/details/sacrorumconcilio0024joan', 'nota': 'o texto de base, em fac-símile'}]),
+    'alexandre-iii-cum-christus': (
+        'O texto de base é o latim da edição crítica de Emil Friedberg, _Corpus iuris canonici_, parte II (_Decretalium '
+        'collectiones_, Leipzig, 1881), _Decretais de Gregório IX_ (_Liber Extra_), livro V, título 7, cap. 7 '
+        '(col. 779-780), transcrito da imagem do volume e conferido com o seu texto digitalizado. ',
+        [{'nome': 'E. Friedberg, Corpus iuris canonici, pars II: Decretalium collectiones (Leipzig, 1881), col. 779-780',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'}]),
+    'inocencio-iii-in-quadam-nostra': (
+        'O texto de base é o latim da edição crítica de Emil Friedberg, _Corpus iuris canonici_, parte II (_Decretalium '
+        'collectiones_, Leipzig, 1881), _Decretais de Gregório IX_ (_Liber Extra_), livro III, título 41, cap. 8 '
+        '(col. 640-641), transcrito das imagens do volume e conferido com o texto romano das _Decretais_ (edição de 1747). ',
+        [{'nome': 'E. Friedberg, Corpus iuris canonici, pars II: Decretalium collectiones (Leipzig, 1881), col. 640-641',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Corpus iuris canonici, ed. Gregório XIII, t. II: Decretales (Roma, 1747)',
+          'url': 'https://archive.org/details/gri_corpusiurisc01cath', 'nota': 'a edição romana, usada na conferência'}]),
+    'honorio-iii-perniciosus-valde': (
+        'O texto de base é o latim da edição crítica de Emil Friedberg, _Corpus iuris canonici_, parte II (_Decretalium '
+        'collectiones_, Leipzig, 1881), _Decretais de Gregório IX_ (_Liber Extra_), livro III, título 41, cap. 13 '
+        '(col. 643), transcrito da imagem do volume e conferido com o texto romano das _Decretais_ (edição de 1747). ',
+        [{'nome': 'E. Friedberg, Corpus iuris canonici, pars II: Decretalium collectiones (Leipzig, 1881), col. 643',
+          'url': 'https://archive.org/details/BD1141952', 'nota': 'o texto de base, em fac-símile'},
+         {'nome': 'Corpus iuris canonici, ed. Gregório XIII, t. II: Decretales (Roma, 1747)',
+          'url': 'https://archive.org/details/gri_corpusiurisc01cath', 'nota': 'a edição romana, usada na conferência'}]),
+    'gregorio-magno-a-leandro': ('O texto de base é o latim da edição dos beneditinos de São Mauro, reproduzida '
+                              'em Migne, _Patrologia Latina_, t. 77 (Paris, 1849), no fac-símile do volume '
+                              '(o site da Santa Sé não tem o texto). A numeração é a de Migne. ',
+                              [{'nome': 'Migne, Patrologia Latina 77 (Paris, 1849), Registro, livro I, ep. '
+                                        'XLIII (al. 41), col. 497-498',
+                                'url': 'https://archive.org/details/patrologiaecur77mign',
+                                'nota': 'o texto de base, em fac-símile'}]),
+    'gregorio-magno-a-virgilio-e-teodoro': ('O texto de base é o latim da edição dos beneditinos de São Mauro, '
+                                         'reproduzida em Migne, _Patrologia Latina_, t. 77 (Paris, 1849), no '
+                                         'fac-símile do volume (o site da Santa Sé não tem o texto). A '
+                                         'numeração é a de Migne. ',
+                                         [{'nome': 'Migne, Patrologia Latina 77 (Paris, 1849), Registro, '
+                                                   'livro I, ep. XLVII (al. 45), col. 509-511',
+                                           'url': 'https://archive.org/details/patrologiaecur77mign',
+                                           'nota': 'o texto de base, em fac-símile'}]),
+    'gregorio-magno-a-domingos-de-cartago': ('O texto de base é o latim da edição dos beneditinos de São Mauro, '
+                                          'reproduzida em Migne, _Patrologia Latina_, t. 77 (Paris, 1849), '
+                                          'no fac-símile do volume (o site da Santa Sé não tem o texto). A '
+                                          'numeração é a de Migne. ',
+                                          [{'nome': 'Migne, Patrologia Latina 77 (Paris, 1849), Registro, '
+                                                    'livro V, ep. V (al. 3), col. 726-727',
+                                            'url': 'https://archive.org/details/patrologiaecur77mign',
+                                            'nota': 'o texto de base, em fac-símile'}]),
+    'gregorio-magno-a-brunilda-simonia': ('O texto de base é o latim da edição dos beneditinos de São Mauro, '
+                                       'reproduzida em Migne, _Patrologia Latina_, t. 77 (Paris, 1849), no '
+                                       'fac-símile do volume (o site da Santa Sé não tem o texto). A '
+                                       'numeração é a de Migne. ',
+                                       [{'nome': 'Migne, Patrologia Latina 77 (Paris, 1849), Registro, livro '
+                                                 'IX, ep. CIX (al. 114), col. 1013-1016',
+                                         'url': 'https://archive.org/details/patrologiaecur77mign',
+                                         'nota': 'o texto de base, em fac-símile'}]),
+    'gregorio-magno-a-agostinho-de-cantuaria-palio': ('O texto de base é o latim da edição dos beneditinos de '
+                                                   'São Mauro, reproduzida em Migne, _Patrologia Latina_, t. '
+                                                   '77 (Paris, 1849), no fac-símile do volume (o site da '
+                                                   'Santa Sé não tem o texto). A numeração é a de Migne. A '
+                                                   'carta não está dentro do _Libellus responsionum_. ',
+                                                   [{'nome': 'Migne, Patrologia Latina 77 (Paris, 1849), '
+                                                             'Registro, livro XI, ep. LXV, col. 1200-1201',
+                                                     'url': 'https://archive.org/details/patrologiaecur77mign',
+                                                     'nota': 'o texto de base, em fac-símile'}]),
 }
 NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'quam-singulari': ('O decreto não numera a exposição, e o site do Vaticano não o tem em outra língua; por isso não há '
@@ -10008,6 +10163,20 @@ NUMERACAO = {   # de onde vem a numeração dos parágrafos (a marca à margem)
     'tours-1282': 'O prefácio e os capítulos (I a XIII) têm a numeração e os títulos da edição de Mansi, e é por ela que se citam; não há marca à margem. A lista dos títulos que Mansi põe antes do texto ficou de fora. ',
     'tarragona-1282': 'Os cânones (I a VII) têm a numeração e os títulos da edição de Mansi, e é por ela que se citam; o cânon I não tem título; não há marca à margem. ',
     'ravena-1286': 'O proêmio e as rubricas (I a IX) têm a numeração e os títulos da edição de Mansi, e é por ela que se citam; não há marca à margem. ',
+    'alexandre-iii-cum-christus': 'O texto não tem numeração própria: o endereço e a decretal são os dois blocos.',
+    'inocencio-iii-in-quadam-nostra': 'O texto não tem numeração própria: o impresso o dá em um só parágrafo, e a divisão em três blocos é nossa, nos pontos em que o assunto muda.',
+    'honorio-iii-perniciosus-valde': 'O texto não tem numeração própria: o endereço e a decretal são os dois blocos.',
+    'gregorio-magno-a-leandro': 'A carta não tem numeração própria, e o site do Vaticano não a tem; por isso '
+                             'não há marca à margem. Os parágrafos são os do impresso.',
+    'gregorio-magno-a-virgilio-e-teodoro': 'A carta não tem numeração própria, e o site do Vaticano não a tem; '
+                                        'por isso não há marca à margem. É um só parágrafo.',
+    'gregorio-magno-a-domingos-de-cartago': 'A carta não tem numeração própria, e o site do Vaticano não a tem; '
+                                         'por isso não há marca à margem. É um só parágrafo.',
+    'gregorio-magno-a-brunilda-simonia': 'A carta não tem numeração própria, e o site do Vaticano não a tem; '
+                                      'por isso não há marca à margem. Os parágrafos são os do impresso.',
+    'gregorio-magno-a-agostinho-de-cantuaria-palio': 'A carta não tem numeração própria, e o site do Vaticano '
+                                                  'não a tem; por isso não há marca à margem. Os parágrafos '
+                                                  'são os do impresso.',
 }
 ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <data>.» não serve
     'ad-diem-illum': ('Carta encíclica de São Pio X, de 2 de fevereiro de 1904, no cinquentenário da definição da '
@@ -14149,6 +14318,46 @@ ABERTURA = {  # id: o começo da apresentação, quando «<tipo> de <papa>, de <
     'tours-1282': 'Capítulos do concílio da província de Tours, reunido em 1282 pelo arcebispo João e seus sufragâneos, no pontificado de Martinho IV. Contra os que vexam os outros com citações fraudulentas (I, II), os clérigos nas tabernas, os que furtam livros e ornamentos (III, IV), as procissões, os usurários (VI), os poderes seculares que oprimem as pessoas e a jurisdição da Igreja, com as fianças e os comensais impostos (VII a X), os que proíbem o trato com os eclesiásticos (XI) e os que impedem a colheita dos dízimos (XII). No fim, a carta de Martinho IV, de 1283, ao cardeal legado na França, que lhe manda corrigir os capítulos de maior generalidade. Concílio local, sem confirmação romana. ',
     'tarragona-1282': 'Cânones do concílio da província de Tarragona, celebrado em Tarragona pelo arcebispo Bernardo, com os seus sufragâneos e os mestres do Templo e do Hospital, em março de 1282, sob Martinho IV. Confirmam as constituições anteriores; proíbem aos clérigos as vestes vistosas (II); declaram o interdito contra os lugares onde se agridem clérigos e se roubam bens eclesiásticos (III); punem os que desafiam religiosos (IV); proíbem às cristãs morar com judeus ou criar os filhos deles (V); e privam de feudos e benefícios, até a quarta geração dos descendentes, quem matar, ferir ou prender um bispo (VII). Concílio local, sem confirmação romana. ',
     'ravena-1286': 'Constituições do concílio provincial de Ravena, reunido em Forlì, em 8 de julho de 1286, pelo arcebispo Bonifácio e seus sufragâneos, no pontificado de Honório IV, para reformar a disciplina eclesiástica. Proíbem aos clérigos receber jograis e histriões enviados pelos leigos (I); exortam a alimentar e vestir os pobres, com indulgências (II); castigam os clérigos que trazem armas e hábito inconveniente (III); mandam os párocos ordenar-se presbíteros (IV); regulam as distribuições quotidianas aos cônegos pela assistência às horas canônicas (V); tratam do testamento dos usurários (VI), dos dízimos (VII), dos casos reservados aos bispos (VIII) e dos estatutos laicos contra a imunidade das igrejas (IX). Concílio local, sem confirmação romana. ',
+    'alexandre-iii-cum-christus': 'Decretal de Alexandre III ao arcebispo de Reims, de 1177, que as _Decretais de Gregório IX_ conservam '
+        '(X 5,7,7): contra a proposição, atribuída aos mestres de Paris, de que Cristo, enquanto homem, não é algo, o papa '
+        'manda que se proíba, sob pena de anátema, dizê-lo, porque Cristo é verdadeiro Deus e verdadeiro homem.',
+    'inocencio-iii-in-quadam-nostra': 'Decretal de Inocêncio III ao bispo de Ferrara, de 1209 (X 3,41,8), em resposta a quem pensava que a água '
+        'do lado de Cristo era só um humor do corpo e que a água do cálice se muda em fleuma: o papa mostra que a água foi verdadeira, '
+        'prova por ela e pelo sangue que Cristo teve corpo e alma verdadeiros, e vê nos dois o sinal da regeneração e da redenção.',
+    'honorio-iii-perniciosus-valde': 'Decretal de Honório III ao arcebispo de Upsala, de 13 de dezembro de 1220 (X 3,41,13): o papa condena '
+        'o abuso, corrente nas terras do arcebispo, de pôr no sacrifício da missa mais água do que vinho, e manda que se ponha mais vinho do que água.',
+    'gregorio-magno-a-leandro': 'Carta de São Gregório Magno a Leandro, bispo de Sevilha, de maio de 591. O '
+                             'Papa lamenta o peso do cuidado pastoral, alegra-se com a conversão do rei '
+                             'visigodo Recaredo à fé católica, recomenda que Leandro o vigie e responde que, '
+                             'na Igreja, a imersão batismal única ou tríplice é indiferente, pois a fé é a '
+                             'mesma; aconselha a imersão única na Espanha, para que os arianos, que '
+                             'mergulhavam três vezes, não se gloriem de ter vencido o costume católico.',
+    'gregorio-magno-a-virgilio-e-teodoro': 'Carta de São Gregório Magno a Virgílio, bispo de Arles, e a '
+                                        'Teodoro, bispo de Marselha, de 591. Informado de que muitos judeus '
+                                        'de Marselha tinham sido levados ao batismo mais pela força do que '
+                                        'pela pregação, o Papa louva a intenção, mas adverte que a coação '
+                                        'leva ao retorno à antiga superstição; pede que os bispos chamem os '
+                                        'judeus com pregação frequente e suave.',
+    'gregorio-magno-a-domingos-de-cartago': 'Carta de São Gregório Magno a Domingos, bispo de Cartago, de '
+                                         'setembro de 594. O Papa se alegra com o zelo pastoral de Domingos '
+                                         'contra os donatistas, mas não aprova que o sínodo africano tenha '
+                                         'ameaçado de perda de bens e de dignidades os bispos negligentes, '
+                                         'por temer escândalo entre os primazes de outras províncias, e pede '
+                                         'que se guarde antes a concórdia interior.',
+    'gregorio-magno-a-brunilda-simonia': 'Carta de São Gregório Magno a Brunilda, rainha dos francos, de 599. O '
+                                      'Papa condena a ordenação repentina de leigos como bispos e a simonia, '
+                                      'pede à rainha que mande reunir um sínodo, com o abade Ciríaco e o '
+                                      'bispo Siágrio, para proibi-las sob pena de anátema, envia o pálio a '
+                                      'Siágrio e censura que os judeus possuam escravos cristãos no reino.',
+    'gregorio-magno-a-agostinho-de-cantuaria-palio': 'Carta de São Gregório Magno a Santo Agostinho de '
+                                                  'Cantuária, de 22 de junho de 601. O Papa lhe concede o '
+                                                  'uso do pálio nas solenidades da missa e organiza a Igreja '
+                                                  'dos ingleses: doze bispos sufragâneos, Londres e York '
+                                                  'como sés metropolitanas, com precedência de honra pela '
+                                                  'antiguidade da ordenação, e todos os sacerdotes da '
+                                                  'Britânia sujeitos a Agostinho. Beda a copia na _História '
+                                                  'eclesiástica_ (I, 29). Não faz parte do _Libellus '
+                                                  'responsionum_ (a ep. LXIV), que a precede no Registro.',
 }
 SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vix-pervenit',
              'immensa-pastorum', 'unigenitus', 'profissao-de-fe-tridentina', 'trento-sessao-22', 'trento-sessao-13',
@@ -14156,7 +14365,7 @@ SEM_NOTAS = {'lamentabili', 'lacrimabili-statu', 'sacra-tridentina-synodus', 'vi
              'cantate-domino', 'laetentur-caeli', 'benedictus-deus', 'unam-sanctam',
              'latrao-iv', 'niceia-ii', 'orange-ii',
              'simbolo-quicumque', 'gelasio-famuli-vestrae-pietatis', 'calcedonia',
-             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte', 'saepe-venerabiles-fratres', 'beneficia-dei', 'levate', 'maximae-quidem', 'nullis-certe-verbis', 'exortae-in-ista', 'qui-nuper', 'cum-sancta-mater-ecclesia', 'optime-noscitis-1855', 'probe-noscitis-venerabiles', 'ex-aliis-nostris', 'inter-ea', 'quas-vestro', 'quo-graviora-1833', 'cum-primum-1832', 'le-armi-valorose', 'quel-dio', 'charitate-christi', 'ad-plurimas', 'quod-hoc-ineunte', 'il-trionfo', 'in-gravissimis', 'charitas', 'salutis-nostrae', 'cum-summi-apostolatus', 'quam-graviter', 'quanta-auxilii', 'ubi-primum-accepimus', 'quanto-in-dolore', 'inscrutabili-divinae-sapientiae', 'decet-quam-maxime', 'accedamus-cum-fiducia', 'summa-quae', 'christianae-reipublicae', 'appetente-sacro', 'cum-primum-1759', 'pastoralis-officii-1759', 'venimus-in-altitudinem', 'quod-provinciale', 'cum-religiosi-aeque', 'a-quo-primum', 'magno-cum-animi', 'elapso-proxime-anno', 'quam-grave', 'ex-omnibus-christiani', 'ex-quo-primum', 'allatae-sunt', 'peregrinantes', 'prodiit-jamdudum', 'celebrationem-magni', 'inter-praeteritos', 'gravissimo-animi', 'apostolica-constitutio', 'annus-qui-hunc', 'magnae-nobis', 'inter-caetera', 'accepimus-praestantium', 'gravissimum-supremi', 'libentissime-quidem', 'cum-semper-oblatas', 'inter-omnigenas', 'nimiam-licentiam', 'quemadmodum-preces', 'cum-illud-semper', 'certiores-effecti', 'etsi-minime', 'satis-vobis-compertum', 'quamvis-paternae', 'ubi-primum-1740', 'quanta-cura-1741', 'pro-eximia-tua', 'etsi-longissimo-terrarum', 'vineam-quam-plantavit', 'comissao-biblica-1913-1914', 'comissao-biblica-1915', 'ne-temere', 'alexandre-viii-pecado-filosofico-1690', 'alexandre-vii-atricao-1667', 'comissao-biblica-1910', 'clemente-viii-confissao-ausente-1602', 'inocencio-xi-probabiliorismo-1680', 'inocencio-xi-ciencia-confessionario-1682', 'regis-pacifici', 'cum-inter-nonnullos', 'nequaquam-sine-dolore', 'ad-conditorem-canonum', 'consultationi-tuae', 'si-condiciones', 'apostolicae-sedis-primatus', 'alexandre-iii-ex-litteris-tuis', 'alexandre-iii-ex-publico-instrumento', 'alexandre-iii-poncio-de-clermont', 'leao-ii-espanha-683', 'deus-qui-dixit', 'honorio-i-sergio', 'dominus-qui-dixit', 'quia-caritati-nihil', 'gregorio-magno-sereno', 'vas-electionis', 'dum-in-sanctae', 'vigilio-eutiquio-553', 'pelagio-ii-istria', 'ad-augustae-memoriae', 'bonum-atque-iucundum', 'quamvis-patrum', 'apostolici-verba', 'celestino-i-efeso-ep18', 'omnem-quidem', 'frequenter-quidem', 'accepi-litteras-vestras', 'julio-i-antioquenos', 'estevao-i-256', 'cornelio-fabio-251', 'liberio-357', 'niceia-carta-aos-egipcios', 'sardica-343', 'constantinopla-382-carta', 'arles-314', 'cartago-397', 'leao-iii-798', 'pavia-850', 'haec-sancta-frequens', 'basileia-36', 'gregorio-vii-dictatus-papae', 'gregorio-vii-ad-hermannum', 'bonifacio-viii-clericis-laicos', 'bonifacio-viii-ausculta-fili', 'inocencio-iii-venerabilem', 'gregorio-ix-parens-scientiarum', 'eugenio-iv-sicut-dudum', 'alexandre-vi-inter-caetera-1493', 'paulo-iv-cum-ex-apostolatus', 'sixto-v-effraenatam', 'toledo-iii-589', 'toledo-xv-688', 'frankfurt-794', 'pio-v-consueverunt', 'urbano-viii-commissum-nobis', 'clemente-xi-ex-illa-die', 'bento-xiii-demissas-preces', 'paulo-iii-licet-ab-initio', 'nicolau-i-ad-consulta-vestra', 'clemente-xiii-apostolicum-pascendi-munus', 'clemente-xiv-dominus-ac-redemptor', 'pio-vi-quare-lacrymae', 'pio-vii-ecclesia-christi-1801', 'pio-vii-qui-christi-domini', 'pio-vii-sollicitudo-omnium-ecclesiarum-1814', 'pio-viii-litteris-altero-abhinc', 'bento-xiv-matrimonia-quae-in-locis', 'omnium-sollicitudinum', 'bento-xiv-probe-te-meminisse', 'bento-xiv-beatus-andreas', 'leao-xii-quod-divina-sapientia', 'bento-xiv-postremo-mense', 'pio-ix-quibus-luctuosissimis', 'pio-ix-multiplices-inter', 'leao-xiii-etsi-cunctas', 'leao-xiii-superiore-anno', 'leao-xiii-notre-consolation', 'pio-x-quantavis-diligentia', 'bento-xv-cum-iuris-canonici', 'bento-xv-ubi-primum-1914', 'pio-x-vinea-electa', 'pio-vii-concordata-1801', 'pio-xi-umbratilem', 'gregorio-magno-libellus-responsionum', 'nicolau-iii-exiit-qui-seminat', 'pio-ix-apostolicae-sedis-moderationi', 'bento-xiv-sollicita-ac-provida', 'pio-x-sapienti-consilio', 'pio-ix-multiplices-inter-1851', 'pio-ix-carta-ao-rei-da-sardenha-1852', 'latrao-ii-1139', 'usura-decretais-1139-1236', 'sacramentum-poenitentiae', 'esquema-supremi-pastoris', 'pio-ix-nemo-vestrum', 'pio-ix-dolore-haud-mediocri', 'pio-ix-cum-non-sine', 'inocencio-i-in-requirendis', 'hormisdas-ad-possessorem', 'latrao-v-inter-sollicitudines', 'vienne-cum-de-quibusdam-mulieribus', 'vienne-multorum-querela', 'pio-ix-singularis-nobisque', 'lyon-i-ad-apostolicae-dignitatis', 'vienne-ad-providam', 'hormisdas-ad-iustinum', 'gregorio-magno-synodica', 'gregorio-magno-a-joao-jejuador', 'gregorio-magno-a-eulogio', 'gregorio-magno-a-etelberto', 'bonifacio-viii-periculoso', 'bonifacio-viii-salvator-mundi', 'bonifacio-viii-rem-non-novam', 'clemente-vi-molesta-nobis', 'inocencio-iii-vergentis-in-senium', 'bonifacio-viii-detestanda', 'inocencio-iii-post-miserabile', 'inocencio-iii-licet-perfidia', 'leao-ix-ao-imperador-constantino-monomaco', 'leao-magno-remeantibus', 'gelasio-i-ep-26-dardania', 'pio-ix-in-consistoriali-1850', 'pio-ix-nunquam-fore', 'pio-ix-novos-et-ante', 'pio-ix-multis-gravibusque', 'latrao-i-1123', 'latrao-iii-1179', 'lyon-i-constituicoes-1245', 'gregorio-x-ubi-periculum', 'latrao-v-supernae-dispositionis', 'inocencio-iii-per-venerabilem', 'inocencio-iii-quia-maior', 'bonifacio-viii-super-cathedram', 'lyon-ii-constituicoes-1274', 'vienne-exivi-de-paradiso', 'gelasio-i-ep-14-lucania', 'inocencio-i-etsi-tibi-frater', 'gregorio-magno-ao-imperador-mauricio', 'gregorio-magno-a-joao-de-siracusa', 'leao-ix-a-cerulario-1054', 'latrao-v-pastor-aeternus-1516', 'latrao-v-dum-intra-mentis-arcana', 'leao-magno-divinae-cultum', 'leao-magno-ep-167-rustico', 'gelasio-i-tractatus-anathematis-vinculo', 'leao-xiii-ao-cardeal-richard-ordenacoes-anglicanas-1896', 'leao-xiii-ao-bispo-de-marselha-crisma-1897', 'leao-xiii-aos-bispos-do-peru-matrimonio-1898', 'leao-xiii-ao-bispo-de-anglona-batismo-1899', 'leao-xiii-ao-bispo-de-coll-jansenismo-1899', 'leao-xiii-magni-discriminis', 'leao-xiii-ao-bispo-de-saint-flour-1890', 'leao-xiii-fe-catolica-nas-escolas-da-italia-1891', 'leao-xiii-ao-cardeal-parocchi-eleicoes-1895', 'pio-ix-quemadmodum-deus', 'pio-ix-luctuosis-exagitati', 'pio-x-maxima-cura', 'pio-x-cum-omnes-catholicos', 'bento-xv-dei-providentis', 'bento-xv-des-le-debut', 'pio-x-illibatae-custodiendae', 'santo-oficio-amici-israel-1928', 'pio-xi-pactos-de-latrao-1929', 'leao-x-decet-romanum-pontificem', 'paulo-iv-cum-nimis-absurdum', 'pio-v-cum-primum-apostolatus', 'pio-v-de-salute-gregis-dominici', 'pio-v-quod-a-nobis', 'paulo-iii-regimini-militantis-ecclesiae', 'gregorio-xiii-inter-gravissimas', 'sisto-v-immensa-aeterni-dei', 'inocencio-x-zelo-domus-dei', 'santo-oficio-magnetismo-1856', 'sisto-v-coeli-et-terrae', 'clemente-viii-caeca-et-obdurata', 'clemente-viii-cum-hebraeorum-malitia', 'urbano-viii-universa-per-orbem', 'inocencio-xii-romanum-decet-pontificem', 'santo-oficio-divorcio-civil-1886', 'santo-oficio-vinho-da-missa-1887-1890', 'santo-oficio-batismo-com-sublimado-1901', 'santo-oficio-apuc-bispos-da-inglaterra-1864', 'santo-oficio-transubstanciacao-1875', 'santo-oficio-batismo-de-convertidos-1878', 'santo-oficio-instrucao-macons-1884', 'santo-oficio-medico-em-duelo-1884', 'santo-oficio-uncao-forma-breve-1906', 'latrao-v-supernae-maiestatis-praesidio', 'simplicio-cuperem-quidem', 'anastasio-ii-a-clovis-497', 'hormisdas-iustum-est-a-cesario', 'felix-iii-multarum-transgressionum', 'gelasio-licet-inter-varias', 'gelasio-post-quingentos', 'simaco-sinodo-palmar-502', 'milevi-416-carta-a-inocencio-i', 'roma-993-canonizacao-de-ulrico', 'nicolau-i-a-miguel-iii-865', 'orange-i-441', 'vaison-i-442', 'agde-506', 'orleans-i-511', 'sevilha-ii-619', 'elvira-306', 'gangra-340', 'toledo-viii-653', 'toledo-x-656', 'toledo-xii-681', 'clermont-1095', 'latrao-1102-pascoal-ii', 'guastalla-1106', 'reims-1119', 'tours-1163-alexandre-iii', 'cartago-256-sentencias-dos-bispos', 'antioquia-341', 'laodiceia-363', 'roma-1059-nicolau-ii', 'benevento-1091', 'trento-sessao-3', 'trento-sessao-18', 'inocencio-iii-cum-apud-sedem', 'inocencio-iii-non-ut-apponeres', 'inocencio-iii-ex-parte-tua', 'inocencio-x-duplex-caput-1647', 'clemente-viii-instrucao-italo-gregos-1595', 'pio-ix-postquam-dei-munere', 'pio-xi-infinita-dei-misericordia', 'pio-xi-providentissimus-deus-bellarmino', 'tarragona-516', 'girona-517', 'valencia-546', 'carpentras-527', 'vaison-ii-529', 'arles-iv-524', 'toledo-ii-527', 'lerida-546', 'epaone-517', 'orleans-ii-533', 'clermont-535', 'sevilha-i-590', 'reims-625', 'toledo-v-636', 'paris-614', 'toledo-vii-646', 'toledo-ix-655', 'merida-666', 'braga-iii-675', 'autun-670', 'hertford-673', 'toledo-xiii-683', 'toledo-xiv-684', 'trulo-692', 'roma-1075', 'roma-1076-excomunhao-de-henrique-iv', 'roma-1080-segunda-excomunhao', 'piacenza-1095', 'braga-ii-572', 'pavia-876', 'troyes-878', 'mantaille-879', 'roma-898', 'bari-1098', 'latrao-1112', 'worms-1122-concordata', 'clermont-1130', 'reims-1131', 'pisa-1135', 'westminster-1175', 'gregorio-vii-a-anselmo-de-luca', 'gregorio-vii-a-henrique-iv-1074', 'gregorio-vii-aos-reis-da-hispania', 'gregorio-vii-a-lanfranco', 'gregorio-vii-a-guilherme-o-conquistador', 'gregorio-vii-aos-armenios-sinada', 'gregorio-vii-aos-fieis-sobre-a-injuria-a-sede-apostolica', 'gregorio-vii-a-henrique-iv-1075', 'gregorio-vii-aos-alemaes-arbitragem-1077', 'gregorio-vii-aos-alemaes-canossa', 'oxford-1222', 'lambeth-1281', 'hilario-movemur-ratione', 'hilario-sinodo-romano-465', 'gregorio-vii-aos-alemaes-henrique-e-rodolfo-1080', 'urbano-ii-a-anselmo-de-milao', 'urbano-ii-a-hugo-de-lyon', 'urbano-ii-a-hugo-de-cluny-primaz-de-toledo', 'roma-1089-urbano-ii', 'melfi-1089', 'nimes-1096', 'pascoal-ii-a-henrique-v-1111', 'pascoal-ii-a-anselmo-de-cantuaria', 'pascoal-ii-a-henrique-i-da-inglaterra-xcvi', 'pascoal-ii-a-henrique-i-da-inglaterra-xcvii', 'troyes-1128-regra-do-templo', 'alexandre-iii-a-guilherme-de-sens-pedro-lombardo', 'sens-1198-contra-os-poplicanos', 'paris-1209-amalrico-e-aristoteles', 'rouen-1214-roberto-de-courcon', 'paris-odon-constituicoes-sinodais', 'montpellier-1215', 'salzburgo-1281', 'avinhao-1282', 'aquileia-1282', 'tours-1282', 'tarragona-1282', 'ravena-1286'}  # documentos sem notas próprias
+             'tomus-ad-flavianum', 'niceia-i', 'simbolo-niceno-constantinopolitano', 'simbolo-dos-apostolos', 'comissao-biblica-genesis', 'constantinopla-i', 'efeso', 'officiorum-ac-munerum', 'quarto-abeunte-saeculo', 'quamquam-pluries', 'supremi-apostolatus-officio', 'tuas-libenter', 'singulari-nos', 'providas-romanorum', 'trento-sessao-14', 'trento-sessao-21', 'trento-sessao-23', 'trento-sessao-24', 'trento-sessao-25', 'in-eminenti', 'cum-occasione', 'quo-primum', 'regnans-in-excelsis', 'ex-quo-singulari', 'profissao-de-miguel-paleologo', 'eius-exemplo', 'apostolici-regiminis', 'fidei-catholicae', 'formula-de-hormisdas', 'constantinopla-ii', 'constantinopla-iii', 'exultate-deo', 'cum-praeexcelsa', 'clemente-romano-aos-corintios', 'erros-de-abelardo', 'ad-abolendam', 'ad-nostrum-qui', 'in-agro-dominico', 'cartago-418', 'indiculus', 'latrao-649', 'pelagio-humani-generis', 'tomus-damasi', 'toledo-xi', 'toledo-i', 'constantinopla-543', 'quiercy-853', 'valence-855', 'constantinopla-iv', 'post-obitum', 'arles-473', 'friuli-796', 'commissum-divinitus', 'consulenti-tibi', 'braga-i', 'zacarias-745', 'reims-1148', 'ne-super-his', 'autrecourt', 'proposicoes-laxistas-1679', 'caelestis-pastor', 'proposicoes-jansenistas-1690', 'cum-alias', 'toledo-iv-633', 'toledo-vi-638', 'dionisio-262', 'comissao-biblica-1905', 'constanca-wyclif-hus', 'bautain-1840', 'bonnetty-1855', 'ontologismo-1861', 'ciencia-alma-cristo-1918', 'berengario', 'maiores-ecclesiae', 'cum-marthae', 'unigenitus-1343', 'execrabilis', 'ex-omnibus-afflictionibus', 'ad-sanctam-beati-petri', 'regiminis-apostolici', 'comissao-biblica-1906', 'comissao-biblica-1907', 'comissao-biblica-1908', 'comissao-biblica-1911', 'espiritismo-1917', 'teosofismo-1919', 'inter-praecipuas', 'nuper-ad-nos', 'comma-joanino-1897', 'flaviano-448', 'super-soliditate', 'trento-sessao-5', 'trento-sessao-7', 'cum-dudum', 'agatao-680', 'fideli-ac-devota', 'super-quibusdam', 'grave-nimis', 'cum-postquam', 'summo-iugiter', 'grande-munus', 'teses-tomistas-1914', 'pastoralis-officii', 'gravissimo-officii', 'dum-acerbissimas', 'inter-sodalicia', 'cum-quorumdam', 'cum-sicut-accepimus', 'licet-ea-quae', 'formula-de-auxiliis', 'pastorale-officium', 'regimini-universalis', 'cum-ad-aures', 'inter-multiplices-1690', 'detestabilem', 'deessemus-nobis', 'etsi-fraternitatis', 'singulari-nobis', 'acerbissimum-vobiscum', 'mirabilis-illa-constantia', 'ab-aegyptiis', 'transiturus', 'gloriosam-ecclesiam', 'licet-iuxta-doctrinam', 'antiquorum-habet', 'ex-gravi-ad-nos', 'constanca-sessao-13', 'quilibet-tyrannus', 'inter-multiplices-1515', 'in-eam-pro-nostro', 'gaudemus-in-domino', 'debitum-officii', 'apostolicam-sedem', 'sicut-universitatis-conditor', 'quanto-te-magis', 'cum-venisset', 'regi-regum', 'sicut-aqua', 'dilectionis-vestrae', 'si-tamen-licet', 'institutio-universalis', 'per-filium-nostrum', 'olim-quidem', 'inter-ea-quae', 'sicut-rationi', 'quantum-presbyterorum', 'manet-beatum', 'confidimus-quidem', 'ut-nobis-gratulationem', 'quanta-fraternitati', 'sollicitudinis-quidem', 'regressus-ad-nos', 'magna-indignatione', 'si-instituta', 'inter-ceteras', 'directa-ad-decessorem', 'optarem-semper', 'licet-per-nostros', 'quam-laudabiliter', 'promisisse-me', 'constitutum-vigilii', 'moyses-vir-dei', 'etsi-pastoralis', 'in-terra-pax', 'de-duabus-naturis', 'omnium-bonorum-spes', 'quod-iam-diu', 'nobilissima-gallorum-gens', 'pergrata-nobis', 'pastoralis-vigilantiae', 'iamdudum', 'paterno-iam-diu', 'spectata-fides', 'saepe-nos', 'christi-nomen', 'licet-multa', 'quam-aerumnosa', 'annus-iam-plenus', 'inimica-vis', 'vi-e-ben-noto', 'catholicae-ecclesiae', 'ad-extremas-orientis', 'in-ipso', 'affari-vos', 'quod-anniversarius', 'magni-nobis', 'une-fois-encore', 'custodi-di-quella-fede', 'quod-votis', 'quae-ad-nos', 'quum-diuturnum', 'dum-multa', 'in-amplissimo', 'quam-religiosa', 'omnibus-compertum', 'urbanitatis-veteris', 'permoti-nos', 'quod-multum', 'spesse-volte', 'saepe-venerabiles-fratres', 'beneficia-dei', 'levate', 'maximae-quidem', 'nullis-certe-verbis', 'exortae-in-ista', 'qui-nuper', 'cum-sancta-mater-ecclesia', 'optime-noscitis-1855', 'probe-noscitis-venerabiles', 'ex-aliis-nostris', 'inter-ea', 'quas-vestro', 'quo-graviora-1833', 'cum-primum-1832', 'le-armi-valorose', 'quel-dio', 'charitate-christi', 'ad-plurimas', 'quod-hoc-ineunte', 'il-trionfo', 'in-gravissimis', 'charitas', 'salutis-nostrae', 'cum-summi-apostolatus', 'quam-graviter', 'quanta-auxilii', 'ubi-primum-accepimus', 'quanto-in-dolore', 'inscrutabili-divinae-sapientiae', 'decet-quam-maxime', 'accedamus-cum-fiducia', 'summa-quae', 'christianae-reipublicae', 'appetente-sacro', 'cum-primum-1759', 'pastoralis-officii-1759', 'venimus-in-altitudinem', 'quod-provinciale', 'cum-religiosi-aeque', 'a-quo-primum', 'magno-cum-animi', 'elapso-proxime-anno', 'quam-grave', 'ex-omnibus-christiani', 'ex-quo-primum', 'allatae-sunt', 'peregrinantes', 'prodiit-jamdudum', 'celebrationem-magni', 'inter-praeteritos', 'gravissimo-animi', 'apostolica-constitutio', 'annus-qui-hunc', 'magnae-nobis', 'inter-caetera', 'accepimus-praestantium', 'gravissimum-supremi', 'libentissime-quidem', 'cum-semper-oblatas', 'inter-omnigenas', 'nimiam-licentiam', 'quemadmodum-preces', 'cum-illud-semper', 'certiores-effecti', 'etsi-minime', 'satis-vobis-compertum', 'quamvis-paternae', 'ubi-primum-1740', 'quanta-cura-1741', 'pro-eximia-tua', 'etsi-longissimo-terrarum', 'vineam-quam-plantavit', 'comissao-biblica-1913-1914', 'comissao-biblica-1915', 'ne-temere', 'alexandre-viii-pecado-filosofico-1690', 'alexandre-vii-atricao-1667', 'comissao-biblica-1910', 'clemente-viii-confissao-ausente-1602', 'inocencio-xi-probabiliorismo-1680', 'inocencio-xi-ciencia-confessionario-1682', 'regis-pacifici', 'cum-inter-nonnullos', 'nequaquam-sine-dolore', 'ad-conditorem-canonum', 'consultationi-tuae', 'si-condiciones', 'apostolicae-sedis-primatus', 'alexandre-iii-ex-litteris-tuis', 'alexandre-iii-ex-publico-instrumento', 'alexandre-iii-poncio-de-clermont', 'leao-ii-espanha-683', 'deus-qui-dixit', 'honorio-i-sergio', 'dominus-qui-dixit', 'quia-caritati-nihil', 'gregorio-magno-sereno', 'vas-electionis', 'dum-in-sanctae', 'vigilio-eutiquio-553', 'pelagio-ii-istria', 'ad-augustae-memoriae', 'bonum-atque-iucundum', 'quamvis-patrum', 'apostolici-verba', 'celestino-i-efeso-ep18', 'omnem-quidem', 'frequenter-quidem', 'accepi-litteras-vestras', 'julio-i-antioquenos', 'estevao-i-256', 'cornelio-fabio-251', 'liberio-357', 'niceia-carta-aos-egipcios', 'sardica-343', 'constantinopla-382-carta', 'arles-314', 'cartago-397', 'leao-iii-798', 'pavia-850', 'haec-sancta-frequens', 'basileia-36', 'gregorio-vii-dictatus-papae', 'gregorio-vii-ad-hermannum', 'bonifacio-viii-clericis-laicos', 'bonifacio-viii-ausculta-fili', 'inocencio-iii-venerabilem', 'gregorio-ix-parens-scientiarum', 'eugenio-iv-sicut-dudum', 'alexandre-vi-inter-caetera-1493', 'paulo-iv-cum-ex-apostolatus', 'sixto-v-effraenatam', 'toledo-iii-589', 'toledo-xv-688', 'frankfurt-794', 'pio-v-consueverunt', 'urbano-viii-commissum-nobis', 'clemente-xi-ex-illa-die', 'bento-xiii-demissas-preces', 'paulo-iii-licet-ab-initio', 'nicolau-i-ad-consulta-vestra', 'clemente-xiii-apostolicum-pascendi-munus', 'clemente-xiv-dominus-ac-redemptor', 'pio-vi-quare-lacrymae', 'pio-vii-ecclesia-christi-1801', 'pio-vii-qui-christi-domini', 'pio-vii-sollicitudo-omnium-ecclesiarum-1814', 'pio-viii-litteris-altero-abhinc', 'bento-xiv-matrimonia-quae-in-locis', 'omnium-sollicitudinum', 'bento-xiv-probe-te-meminisse', 'bento-xiv-beatus-andreas', 'leao-xii-quod-divina-sapientia', 'bento-xiv-postremo-mense', 'pio-ix-quibus-luctuosissimis', 'pio-ix-multiplices-inter', 'leao-xiii-etsi-cunctas', 'leao-xiii-superiore-anno', 'leao-xiii-notre-consolation', 'pio-x-quantavis-diligentia', 'bento-xv-cum-iuris-canonici', 'bento-xv-ubi-primum-1914', 'pio-x-vinea-electa', 'pio-vii-concordata-1801', 'pio-xi-umbratilem', 'gregorio-magno-libellus-responsionum', 'nicolau-iii-exiit-qui-seminat', 'pio-ix-apostolicae-sedis-moderationi', 'bento-xiv-sollicita-ac-provida', 'pio-x-sapienti-consilio', 'pio-ix-multiplices-inter-1851', 'pio-ix-carta-ao-rei-da-sardenha-1852', 'latrao-ii-1139', 'usura-decretais-1139-1236', 'sacramentum-poenitentiae', 'esquema-supremi-pastoris', 'pio-ix-nemo-vestrum', 'pio-ix-dolore-haud-mediocri', 'pio-ix-cum-non-sine', 'inocencio-i-in-requirendis', 'hormisdas-ad-possessorem', 'latrao-v-inter-sollicitudines', 'vienne-cum-de-quibusdam-mulieribus', 'vienne-multorum-querela', 'pio-ix-singularis-nobisque', 'lyon-i-ad-apostolicae-dignitatis', 'vienne-ad-providam', 'hormisdas-ad-iustinum', 'gregorio-magno-synodica', 'gregorio-magno-a-joao-jejuador', 'gregorio-magno-a-eulogio', 'gregorio-magno-a-etelberto', 'bonifacio-viii-periculoso', 'bonifacio-viii-salvator-mundi', 'bonifacio-viii-rem-non-novam', 'clemente-vi-molesta-nobis', 'inocencio-iii-vergentis-in-senium', 'bonifacio-viii-detestanda', 'inocencio-iii-post-miserabile', 'inocencio-iii-licet-perfidia', 'leao-ix-ao-imperador-constantino-monomaco', 'leao-magno-remeantibus', 'gelasio-i-ep-26-dardania', 'pio-ix-in-consistoriali-1850', 'pio-ix-nunquam-fore', 'pio-ix-novos-et-ante', 'pio-ix-multis-gravibusque', 'latrao-i-1123', 'latrao-iii-1179', 'lyon-i-constituicoes-1245', 'gregorio-x-ubi-periculum', 'latrao-v-supernae-dispositionis', 'inocencio-iii-per-venerabilem', 'inocencio-iii-quia-maior', 'bonifacio-viii-super-cathedram', 'lyon-ii-constituicoes-1274', 'vienne-exivi-de-paradiso', 'gelasio-i-ep-14-lucania', 'inocencio-i-etsi-tibi-frater', 'gregorio-magno-ao-imperador-mauricio', 'gregorio-magno-a-joao-de-siracusa', 'leao-ix-a-cerulario-1054', 'latrao-v-pastor-aeternus-1516', 'latrao-v-dum-intra-mentis-arcana', 'leao-magno-divinae-cultum', 'leao-magno-ep-167-rustico', 'gelasio-i-tractatus-anathematis-vinculo', 'leao-xiii-ao-cardeal-richard-ordenacoes-anglicanas-1896', 'leao-xiii-ao-bispo-de-marselha-crisma-1897', 'leao-xiii-aos-bispos-do-peru-matrimonio-1898', 'leao-xiii-ao-bispo-de-anglona-batismo-1899', 'leao-xiii-ao-bispo-de-coll-jansenismo-1899', 'leao-xiii-magni-discriminis', 'leao-xiii-ao-bispo-de-saint-flour-1890', 'leao-xiii-fe-catolica-nas-escolas-da-italia-1891', 'leao-xiii-ao-cardeal-parocchi-eleicoes-1895', 'pio-ix-quemadmodum-deus', 'pio-ix-luctuosis-exagitati', 'pio-x-maxima-cura', 'pio-x-cum-omnes-catholicos', 'bento-xv-dei-providentis', 'bento-xv-des-le-debut', 'pio-x-illibatae-custodiendae', 'santo-oficio-amici-israel-1928', 'pio-xi-pactos-de-latrao-1929', 'leao-x-decet-romanum-pontificem', 'paulo-iv-cum-nimis-absurdum', 'pio-v-cum-primum-apostolatus', 'pio-v-de-salute-gregis-dominici', 'pio-v-quod-a-nobis', 'paulo-iii-regimini-militantis-ecclesiae', 'gregorio-xiii-inter-gravissimas', 'sisto-v-immensa-aeterni-dei', 'inocencio-x-zelo-domus-dei', 'santo-oficio-magnetismo-1856', 'sisto-v-coeli-et-terrae', 'clemente-viii-caeca-et-obdurata', 'clemente-viii-cum-hebraeorum-malitia', 'urbano-viii-universa-per-orbem', 'inocencio-xii-romanum-decet-pontificem', 'santo-oficio-divorcio-civil-1886', 'santo-oficio-vinho-da-missa-1887-1890', 'santo-oficio-batismo-com-sublimado-1901', 'santo-oficio-apuc-bispos-da-inglaterra-1864', 'santo-oficio-transubstanciacao-1875', 'santo-oficio-batismo-de-convertidos-1878', 'santo-oficio-instrucao-macons-1884', 'santo-oficio-medico-em-duelo-1884', 'santo-oficio-uncao-forma-breve-1906', 'latrao-v-supernae-maiestatis-praesidio', 'simplicio-cuperem-quidem', 'anastasio-ii-a-clovis-497', 'hormisdas-iustum-est-a-cesario', 'felix-iii-multarum-transgressionum', 'gelasio-licet-inter-varias', 'gelasio-post-quingentos', 'simaco-sinodo-palmar-502', 'milevi-416-carta-a-inocencio-i', 'roma-993-canonizacao-de-ulrico', 'nicolau-i-a-miguel-iii-865', 'orange-i-441', 'vaison-i-442', 'agde-506', 'orleans-i-511', 'sevilha-ii-619', 'elvira-306', 'gangra-340', 'toledo-viii-653', 'toledo-x-656', 'toledo-xii-681', 'clermont-1095', 'latrao-1102-pascoal-ii', 'guastalla-1106', 'reims-1119', 'tours-1163-alexandre-iii', 'cartago-256-sentencias-dos-bispos', 'antioquia-341', 'laodiceia-363', 'roma-1059-nicolau-ii', 'benevento-1091', 'trento-sessao-3', 'trento-sessao-18', 'inocencio-iii-cum-apud-sedem', 'inocencio-iii-non-ut-apponeres', 'inocencio-iii-ex-parte-tua', 'inocencio-x-duplex-caput-1647', 'clemente-viii-instrucao-italo-gregos-1595', 'pio-ix-postquam-dei-munere', 'pio-xi-infinita-dei-misericordia', 'pio-xi-providentissimus-deus-bellarmino', 'tarragona-516', 'girona-517', 'valencia-546', 'carpentras-527', 'vaison-ii-529', 'arles-iv-524', 'toledo-ii-527', 'lerida-546', 'epaone-517', 'orleans-ii-533', 'clermont-535', 'sevilha-i-590', 'reims-625', 'toledo-v-636', 'paris-614', 'toledo-vii-646', 'toledo-ix-655', 'merida-666', 'braga-iii-675', 'autun-670', 'hertford-673', 'toledo-xiii-683', 'toledo-xiv-684', 'trulo-692', 'roma-1075', 'roma-1076-excomunhao-de-henrique-iv', 'roma-1080-segunda-excomunhao', 'piacenza-1095', 'braga-ii-572', 'pavia-876', 'troyes-878', 'mantaille-879', 'roma-898', 'bari-1098', 'latrao-1112', 'worms-1122-concordata', 'clermont-1130', 'reims-1131', 'pisa-1135', 'westminster-1175', 'gregorio-vii-a-anselmo-de-luca', 'gregorio-vii-a-henrique-iv-1074', 'gregorio-vii-aos-reis-da-hispania', 'gregorio-vii-a-lanfranco', 'gregorio-vii-a-guilherme-o-conquistador', 'gregorio-vii-aos-armenios-sinada', 'gregorio-vii-aos-fieis-sobre-a-injuria-a-sede-apostolica', 'gregorio-vii-a-henrique-iv-1075', 'gregorio-vii-aos-alemaes-arbitragem-1077', 'gregorio-vii-aos-alemaes-canossa', 'oxford-1222', 'lambeth-1281', 'hilario-movemur-ratione', 'hilario-sinodo-romano-465', 'gregorio-vii-aos-alemaes-henrique-e-rodolfo-1080', 'urbano-ii-a-anselmo-de-milao', 'urbano-ii-a-hugo-de-lyon', 'urbano-ii-a-hugo-de-cluny-primaz-de-toledo', 'roma-1089-urbano-ii', 'melfi-1089', 'nimes-1096', 'pascoal-ii-a-henrique-v-1111', 'pascoal-ii-a-anselmo-de-cantuaria', 'pascoal-ii-a-henrique-i-da-inglaterra-xcvi', 'pascoal-ii-a-henrique-i-da-inglaterra-xcvii', 'troyes-1128-regra-do-templo', 'alexandre-iii-a-guilherme-de-sens-pedro-lombardo', 'sens-1198-contra-os-poplicanos', 'paris-1209-amalrico-e-aristoteles', 'rouen-1214-roberto-de-courcon', 'paris-odon-constituicoes-sinodais', 'montpellier-1215', 'salzburgo-1281', 'avinhao-1282', 'aquileia-1282', 'tours-1282', 'tarragona-1282', 'ravena-1286', 'alexandre-iii-cum-christus', 'inocencio-iii-in-quadam-nostra', 'honorio-iii-perniciosus-valde', 'gregorio-magno-a-leandro', 'gregorio-magno-a-virgilio-e-teodoro', 'gregorio-magno-a-domingos-de-cartago', 'gregorio-magno-a-brunilda-simonia', 'gregorio-magno-a-agostinho-de-cantuaria-palio'}  # documentos sem notas próprias
 CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'ad-catholici-sacerdotii': ('Os erros de digitalização do site (uns cento e cinquenta no texto e trinta nas notas) foram '
                                 'corrigidos pelas _Acta_, e também seis referências bíblicas erradas das notas. A página 35 das '
@@ -16591,6 +16800,23 @@ CORRECOES = {  # id: frase sobre as correções feitas no texto de base
     'tours-1282': 'Nenhuma correção que mude o sentido: ficaram como no impresso a variante de IV («os que se dizem sacerdotes», com a variante «sobretudo os sacerdotes» à margem de Mansi) e a leitura «quas» de VII; as notas do tradutor os apontam. ',
     'tarragona-1282': 'Nenhuma correção que mude o sentido: ficaram como no impresso a palavra «fatica» (IV) e a oração sem verbo do cânon III; as notas do tradutor os apontam. ',
     'ravena-1286': 'Corrigidos, por erros evidentes do impresso, «licet» no lugar de «esse» (rubrica IX, onde a margem de Mansi propõe «licet») e «praeterire» no lugar de «praeterite» (VII); ficaram como no impresso «ipsum» (I) e a falta de palavras que Mansi aponta em IV; as notas do tradutor os apontam. ',
+    'alexandre-iii-cum-christus': 'Não houve correção no texto de Friedberg.',
+    'inocencio-iii-in-quadam-nostra': 'Uma correção de erro evidente do impresso: «sicut nos credimus et fatemur» onde Friedberg tem «sicut non '
+        'credimus…» (a edição romana de 1747 lê «nos»; com «non» a frase diria o contrário do que o papa sustenta).',
+    'honorio-iii-perniciosus-valde': 'Não houve correção no texto de Friedberg. O nome do arcebispado vem corrompido nos códices («Ablasensi»); '
+        'o original, publicado por Liljegren, e a edição romana trazem Upsala (_Ubsaliensi_, _Upsalensi_).',
+    'gregorio-magno-a-leandro': 'No texto de Migne não houve correção. Ficam de fora o sumário, as notas dos '
+                             'editores e a remissão a Graciano.',
+    'gregorio-magno-a-virgilio-e-teodoro': 'No texto de Migne não houve correção. Ficam de fora o sumário, as '
+                                        'notas dos editores e a remissão a João Diácono.',
+    'gregorio-magno-a-domingos-de-cartago': 'No texto de Migne não houve correção; o período «post alios… '
+                                         'porrexit» é obscuro no impresso e foi deixado como está. Ficam de '
+                                         'fora o sumário e as notas dos editores.',
+    'gregorio-magno-a-brunilda-simonia': 'No texto de Migne não houve correção. Ficam de fora o sumário, as '
+                                      'notas dos editores e as remissões a Graciano e a João Diácono.',
+    'gregorio-magno-a-agostinho-de-cantuaria-palio': 'No texto de Migne não houve correção. Ficam de fora o '
+                                                  'sumário, as notas dos editores e a variante da saudação '
+                                                  'de Beda.',
 }
 
 
@@ -17388,6 +17614,14 @@ FACSIMILE = {
     'tours-1282': 'https://archive.org/details/sacrorumconcilio0024joan',
     'tarragona-1282': 'https://archive.org/details/sacrorumconcilio0024joan',
     'ravena-1286': 'https://archive.org/details/sacrorumconcilio0024joan',
+    'alexandre-iii-cum-christus': 'https://archive.org/details/BD1141952',
+    'inocencio-iii-in-quadam-nostra': 'https://archive.org/details/BD1141952',
+    'honorio-iii-perniciosus-valde': 'https://archive.org/details/BD1141952',
+    'gregorio-magno-a-leandro': 'https://archive.org/details/patrologiaecur77mign',
+    'gregorio-magno-a-virgilio-e-teodoro': 'https://archive.org/details/patrologiaecur77mign',
+    'gregorio-magno-a-domingos-de-cartago': 'https://archive.org/details/patrologiaecur77mign',
+    'gregorio-magno-a-brunilda-simonia': 'https://archive.org/details/patrologiaecur77mign',
+    'gregorio-magno-a-agostinho-de-cantuaria-palio': 'https://archive.org/details/patrologiaecur77mign',
 }
 
 

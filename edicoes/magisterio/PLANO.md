@@ -2238,6 +2238,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-julio-i
 | Concílio de Constança, Sessão XXXVII | Concílio de Constança | 1417 | latim | 2864 | publicada |
 | Concílio de Constança, Sessões XL e XLI | Concílio de Constança | 1417 | latim | 4599 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L158)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-magno-ep-20-eutiques`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L158/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta a Eutiques (ep. 20) | Leão Magno | 448 | latim | 128 | publicada |
+| Exponi Nobis | Pio V | 1567 | latim | 1000 | publicada |
+| Horrendum Illud Scelus | Pio V | 1568 | latim | 291 | publicada |
+| Pervenit ad Aures Nostras | Nicolau V | 1448 | latim | 252 | publicada |
+| Ex Supernae Dispositionis Arbitrio | Leão X | 1521 | latim | 1116 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

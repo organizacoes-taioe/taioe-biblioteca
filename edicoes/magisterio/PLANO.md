@@ -2072,6 +2072,17 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-ma
 | Carta a Máximo de Antioquia (ep. 119) | Leão Magno | 453 | latim | 1275 | publicada |
 | Carta aos bispos da Mauritânia (ep. 12) | Leão Magno | 446 | latim | 2480 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L143)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gregorio-magno-a-joao-de-ravena-monges`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L143/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta a João, bispo de Ravena | Gregório Magno | 594 | latim | 144 | publicada |
+| Carta a Máximo, intruso em Salona | Gregório Magno | 594 | latim | 292 | publicada |
+| Carta à imperatriz Constantina | Gregório Magno | 594 | latim | 944 | publicada |
+| Carta aos bispos da Gália, sobre a simonia e os sínodos | Gregório Magno | 599 | latim | 2336 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

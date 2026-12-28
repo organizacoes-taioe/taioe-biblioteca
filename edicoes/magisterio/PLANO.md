@@ -2358,6 +2358,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-ma
 | Carta ao clero e ao povo de Constantinopla (ep. 59) | Leão Magno | 450 | latim | 1961 | publicada |
 | Carta a Cirilo de Alexandria (ep. 5) | Sisto III | 433 | latim | 1025 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L167)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gregorio-magno-a-narses-atanasio-e-joao`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L167/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta ao conde Narses | Gregório Magno | 596 | latim | 546 | publicada |
+| Fidei Digna Relatione | Eugênio IV | 1440 | latim | 454 | publicada |
+| Olim | Nicolau V | 1451 | latim | 608 | publicada |
+| Reddituri de Commisso | Calisto III | 1457 | latim | 1090 | publicada |
+| Ineffabilis Divinae Providentiae | Paulo IV | 1558 | latim | 614 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

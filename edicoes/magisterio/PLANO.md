@@ -2370,6 +2370,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-gregori
 | Reddituri de Commisso | Calisto III | 1457 | latim | 1090 | publicada |
 | Ineffabilis Divinae Providentiae | Paulo IV | 1558 | latim | 614 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L168)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-paulo-iv-ab-ea-ipsa-die-dispensas-matrimoniais`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L168/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Ab Ea Ipsa Die | Paulo IV | 1555 | latim | 447 | publicada |
+| Alias Piae Memoriae | Gregório XIII | 1581 | latim | 999 | publicada |
+| Cum Sacrorum Bibliorum | Clemente VIII | 1592 | latim | 570 | publicada |
+| Etsi Alias | Clemente VIII | 1601 | latim | 761 | publicada |
+| In Apostolici Culminis Specula | Paulo III | 1542 | latim | 883 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

@@ -2167,6 +2167,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-sisto-i
 | Carta a Doro de Benevento (ep. 19) | Leão Magno | 448 | latim | 762 | publicada |
 | Carta aos arquimandritas de Constantinopla (ep. 32) | Leão Magno | 449 | latim | 304 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L151)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-magno-ep-17-sicilia-bens-das-igrejas`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L151/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta aos bispos da Sicília (ep. 17) | Leão Magno | 447 | latim | 307 | publicada |
+| Cum Sicut Nuper (1561) | Pio IV | 1561 | latim | 485 | publicada |
+| Mirabilis Deus in Sanctis Suis | São Pio V | 1567 | latim | 882 | publicada |
+| Cum ad Tollenda | Júlio III | 1550 | latim | 626 | publicada |
+| Cum Sicut Nuper (1554) | Júlio III | 1554 | latim | 624 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

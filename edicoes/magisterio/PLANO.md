@@ -2119,6 +2119,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-celesti
 | Carta aos bispos da Gália sobre Arles | Zósimo | 417 | latim | 513 | publicada |
 | Carta ao clero e ao povo de Constantinopla (430) | Celestino I | 430 | latim | 2862 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L147)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-joao-xxii-super-illius-specula`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L147/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Super Illius Specula | João XXII | 1326 | latim | 572 | publicada |
+| Apostolicae Sedis (1426) | Martinho V | 1426 | latim | 1168 | publicada |
+| Redemptionem Misit | João XXII | 1323 | latim | 3696 | publicada |
+| Supra Montem | Nicolau IV | 1289 | latim | 2703 | publicada |
+| Fulgens Sicut Stella Matutina | Bento XII | 1335 | latim | 9489 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

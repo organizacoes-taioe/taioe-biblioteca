@@ -2060,6 +2060,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-ma
 | Carta aos bispos de toda a Itália (ep. 7) | Leão Magno | 444 | latim | 562 | publicada |
 | Carta a Januário de Aquileia (ep. 18) | Leão Magno | 447 | latim | 441 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L142)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-magno-ep-9-dioscoro`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L142/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta a Dióscoro (ep. 9) | Leão Magno | 445 | latim | 887 | publicada |
+| Carta aos bispos da Sicília (ep. 16) | Leão Magno | 447 | latim | 2455 | publicada |
+| Carta a Anatólio sobre o cânon 28 (ep. 106) | Leão Magno | 452 | latim | 1500 | publicada |
+| Carta a Máximo de Antioquia (ep. 119) | Leão Magno | 453 | latim | 1275 | publicada |
+| Carta aos bispos da Mauritânia (ep. 12) | Leão Magno | 446 | latim | 2480 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

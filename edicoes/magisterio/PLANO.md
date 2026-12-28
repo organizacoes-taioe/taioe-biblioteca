@@ -2286,6 +2286,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-eugenio
 | Carta a Pulquéria Augusta (ep. 30) | Leão Magno | 449 | latim | 588 | publicada |
 | Carta a Pulquéria Augusta (ep. 31) | Leão Magno | 449 | latim | 1396 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L161)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-eugenio-iv-non-mediocri-dolore`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L161/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Non Mediocri Dolore | Eugênio IV | 1439 | latim | 2764 | publicada |
+| Illud Reputantes | Calisto III | 1456 | latim | 1168 | publicada |
+| Dudum ad Nostram Audientiam | Eugênio IV | 1442 | latim | 1554 | publicada |
+| Hebraeorum Gens Sola | Pio V | 1569 | latim | 1461 | publicada |
+| Carta aos metropolitas do Ilírico (ep. 13) | Leão Magno | 446 | latim | 734 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

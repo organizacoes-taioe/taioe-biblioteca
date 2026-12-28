@@ -1,0 +1,20 @@
+# Notas do tradutor: *Super universas orbis ecclesias* (Paulo IV, 12 de maio de 1559)
+
+Bula que ergue Cambrai, Utrecht e Malinas em arquidioceses e cria treze novas dioceses nos Países Baixos (Arras e Tournai, antigas, passam a sufragâneas), a pedido de Filipe II. Latim; o site da Santa Sé não tem o texto. Base: o *Bullarium Romanum* de Turim, t. VI (1860), const. XXXI de Paulo IV, p. 559-565 (a bula começa no meio da p. 559, depois do fecho da const. XXX, e termina no alto da p. 565, antes da const. XXXII; archive.org `bullarumdiplomat06cath`; imagens n574 a n580, lidas inteiras). 24 blocos, 18 marcas {§}; sem notas do próprio texto nem títulos de seção; original ~2.650 palavras.
+
+**Data:** «quarto idus maii … pontificatus nostri anno IV» = 12 de maio de 1559 (o editor a confirma). **Fora do texto:** as rubricas à margem, a nota do editor («Ex Regest. in Archiv. Vatic.», a fonte), as notas de variantes de Raynaldus e da edição de Luxemburgo (que o editor pôs a pé de página, com chamadas no corpo) e a linha «Dat. die 12 maii 1559». Rubrica em maiúsculas sob o título = a do editor sob o número XXXI (o tema).
+
+## 1. Correções do texto de base
+Nenhuma. Duas passagens truncadas ficam como estão: § 5 e § 6, sem verbo (o impresso abrevia «metrop.»; o sentido, de desmembramento, vem do § 7); § 13, «Protensis», palavra solta que a edição de Luxemburgo omite. Ambas ficam como no impresso: nos § 5 e 6 não se supre verbo; «Protensis» se mantém, sem tradução segura. Grafia dos nomes como no impresso: *Harsemense* (§ 6) e *Harlemense* (§ 11), *Levvardiense* e *Lewardiense*, *Ermeiidem* e *Iseilstein* (§ 9).
+
+## 2. Nomes de lugar (forma portuguesa)
+*Cameracensis* = Cambrai; *Traiectensis* = Utrecht; *Mechliniensis* = Malinas; *Atrebatensis* = Arras; *Tornacensis* = Tournai; *Antuerpiensis* = Antuérpia; *Harlemensis* = Haarlem; *Daventriensis* = Deventer; *Lewardiensis* = Leeuwarden; *Gruningensis* = Groninga; *Middelburgensis* = Middelburg; *Buscoducensis* = Bolduque; *Ruremundensis* = Roermond; *Namurcensis* = Namur; *Audomarensis* = Saint-Omer; *Iprensis* = Ypres; *Gandavensis* = Gand (a forma portuguesa «Gante» também existe; fica «Gand», como se lê nos documentos da época); *Brugensis* = Bruges; *Morinensis* = Thérouanne (a diocese dos Mórinos, extinta em 1559); *Leodiensis* = Liège; *Rhemensis* = Reims; *Coloniensis* = Colônia; *Osnaburgensis* = Osnabrück; *Monasteriensis* = Münster; *Paderbornensis* = Paderborn; *Gheldria* = Gueldres; *Brabantia* = Brabante; *Zelandia* = Zelândia; *Transisellania* = Transisalânia (Overijssel); *Phrisia*, *Westphrisia* = Frísia, Frísia Ocidental; *Valcia flumen* = o rio Waal; *Hornensis comitatus* = condado de Horn; *Arthesia* = Artois; *Sancti Rumoldi* = São Rumoldo (Malinas). As vilas e aldeias que só se nomeiam uma vez (Roesbeke, Audenarde, Harderwijk, Arnhem, Wageningen, Buren, Culemborg, Vianen, Rolluge, Borchim) vão na forma corrente, e *Sherembergensem*, *Iseilstein* e *Ermeiidem* ficam como no impresso. *Gallica Brabantia* (§ 12) = «Brabante galicano» (a parte de língua francesa, o Brabante valão); *aqua Tornacensis* (§ 7) = «a grande água de Tournai», à letra, sem identificação segura.
+
+## 3. Termos e soluções
+- *Germania inferior* = «Germânia Inferior» (os Países Baixos); *Belgium* (rubrica) = «Bélgica».
+- *millia passuum italicorum* = «milhas italianas»; *ducati auri de Camera* = «ducados de ouro da Câmara» (a Câmara Apostólica).
+- *oppidum* = «vila», *civitas* = «cidade» (a elevação das vilas a cidades é o ato do § 11); *pagus* = «aldeia»; *castellum* = «castelo»; *dioecesani* = «diocesanos».
+- *metropolitica* = «metropolitana»; *provincialia* = «dos provinciais», ou seja, as igrejas da província.
+- *pallium et crucem* = «pálio e cruz»; *areae* (§ 11) = «áreas» (os recintos da igreja); *derogatoriarum derogatoriis* = «derrogatórias das derrogatórias» (cláusulas de cúria).
+- *ius nominandi* (§ 15) = «direito de nomear»: o rei apresenta, o Papa institui. *magistros in theologia, doctores seu licentiatos in decretis* = «mestres em teologia, doutores ou licenciados em decretos».
+- Plural do Papa: «Nós» e «Nosso» em maiúscula, como nas outras bulas.

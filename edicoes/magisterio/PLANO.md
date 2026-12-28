@@ -2346,6 +2346,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-ma
 | Carta a Pulquéria Augusta (ep. 112) | Leão Magno | 453 | latim | 496 | publicada |
 | Carta aos bispos da Itália | Gregório Magno | 590/591 | latim | 145 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L165)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-leao-magno-ep-59-clero-e-povo-de-constantinopla`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L165/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| In Sacrosancta Beati Petri | Pio IV | 1564 | latim | 2303 | publicada |
+| Super Universas Orbis Ecclesias | Paulo IV | 1559 | latim | 3317 | publicada |
+| Postquam Verus | Sisto V | 1586 | latim | 5088 | publicada |
+| Carta ao clero e ao povo de Constantinopla (ep. 59) | Leão Magno | 450 | latim | 1961 | publicada |
+| Carta a Cirilo de Alexandria (ep. 5) | Sisto III | 433 | latim | 1025 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

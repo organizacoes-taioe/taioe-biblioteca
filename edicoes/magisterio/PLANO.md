@@ -2155,6 +2155,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-vaur-13
 | Concílio de Londres (1382) | Guilherme Courtenay | 1382 | latim | 4189 | publicada |
 | Constituições provinciais de Oxford (1408) | Tomás Arundel | 1408 | latim | 7852 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L150)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-sisto-iii-ep-7-perigenes-de-corinto`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L150/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Carta a Perigenes de Corinto (ep. 7) | Sisto III | 435 | latim | 278 | publicada |
+| Carta ao sínodo de Tessalônica (ep. 8) | Sisto III | 435 | latim | 402 | publicada |
+| Carta aos bispos do Ilírico (ep. 10) | Sisto III | 437 | latim | 789 | publicada |
+| Carta a Doro de Benevento (ep. 19) | Leão Magno | 448 | latim | 762 | publicada |
+| Carta aos arquimandritas de Constantinopla (ep. 32) | Leão Magno | 449 | latim | 304 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

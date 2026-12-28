@@ -1,0 +1,25 @@
+{
+  "verbetes": {
+    "dices": {"lema": "decir", "classe": "verbo", "forma": "presente do indicativo, 2ª pessoa do singular", "def": ["Manifestar com palavras o pensamento."]},
+    "que": {"lema": "que", "classe": "conjunção", "def": ["Enlaça o verbo com outras partes da oração."]},
+    "nada": {"lema": "nada", "classe": "pronome indefinido", "def": ["Nenhuma coisa."]},
+    "se": {"lema": "se", "classe": "pronome pessoal", "def": ["Usado para formar a voz passiva."], "nota": "«Nada se crea» é «nada se cria»."},
+    "crea": {"lema": "crear", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Produzir algo que antes não existia; gerar a existência de algo ou de alguém."]},
+    "no": {"lema": "no", "classe": "advérbio", "def": ["Advérbio de negação, que nega a frase ou a expressão que segue."]},
+    "te": {"lema": "te", "classe": "pronome pessoal", "def": ["Pronome pessoal da segunda pessoa do singular, para os objetos direto e indireto."]},
+    "importe": {"lema": "importar", "classe": "verbo", "forma": "presente do subjuntivo, 3ª pessoa do singular", "def": ["Merecer atenção e valorização por sua entidade ou significatividade."], "nota": "«No te importe» é «não te importes», pouco te faça."},
+    "con": {"lema": "con", "classe": "preposição", "def": ["Em companhia de."]},
+    "el": {"lema": "el", "classe": "artigo definido", "def": ["Artigo definido masculino singular."]},
+    "barro": {"lema": "barro", "classe": "substantivo masculino", "def": ["Mistura de terra e água, em particular a de terra argilosa que se usa na olaria."]},
+    "de": {"lema": "de", "classe": "preposição", "def": ["Indica a origem."]},
+    "la": {"lema": "la", "classe": "artigo definido", "forma": "feminino singular", "def": ["Artigo definido feminino singular. Antecede substantivos femininos, indicando que devem ser tomados como informação conhecida."]},
+    "tierra": {"lema": "tierra", "classe": "substantivo feminino", "def": ["Material granuloso e escuro que compõe o solo."]},
+    "haz": {"lema": "hacer", "classe": "verbo", "forma": "imperativo, 2ª pessoa do singular", "def": ["Produzir ou criar algo."], "nota": "Imperativo de «hacer»: faze."},
+    "una": {"lema": "una", "classe": "artigo indefinido", "forma": "feminino singular", "def": ["Artigo indefinido feminino singular."]},
+    "copa": {"lema": "copa", "classe": "substantivo feminino", "def": ["Copo que se prolonga num pé fino com base larga, para beber. Costuma ser de vidro."]},
+    "para": {"lema": "para", "classe": "preposição", "def": ["Indica o objetivo ou finalidade da ação."], "nota": "«Para que beba» é «para que beba»: a taça é feita para o outro."},
+    "beba": {"lema": "beber", "classe": "verbo", "forma": "presente do subjuntivo, 3ª pessoa do singular", "def": ["Ingerir líquidos."]},
+    "tu": {"lema": "tu", "classe": "adjetivo possessivo", "def": ["Variante de «tuyo» (teu), usada antes do substantivo."]},
+    "hermano": {"lema": "hermano", "classe": "substantivo masculino", "def": ["Pessoa que tem os mesmos pais que outra."]}
+  }
+}

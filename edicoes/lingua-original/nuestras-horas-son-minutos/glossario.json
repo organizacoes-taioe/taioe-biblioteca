@@ -1,0 +1,19 @@
+{
+  "verbetes": {
+    "nuestras": {"lema": "nuestro", "classe": "adjetivo possessivo", "forma": "feminino plural", "def": ["Relativo à primeira pessoa do plural; o que nos pertence."]},
+    "horas": {"lema": "hora", "classe": "substantivo feminino", "forma": "plural", "def": ["Cada uma das vinte e quatro partes em que se divide o dia."]},
+    "son": {"lema": "ser", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do plural", "def": ["Ter algo uma determinada natureza, propriedade ou qualidade estável."]},
+    "minutos": {"lema": "minuto", "classe": "substantivo masculino", "forma": "plural", "def": ["Cada uma das sessenta partes em que se divide a hora."]},
+    "cuando": {"lema": "cuando", "classe": "conjunção", "def": ["Introduz uma oração que indica o momento em que ocorre algo."], "nota": "O poema contrapõe os dois momentos: esperar saber (poucos minutos) e saber (séculos de coisas a aprender)."},
+    "esperamos": {"lema": "esperar", "classe": "verbo", "forma": "presente do indicativo, 1ª pessoa do plural", "def": ["Ter esperança de que aconteça algo que se deseja; também, temer o que há de vir."]},
+    "saber": {"lema": "saber", "classe": "verbo", "forma": "infinitivo", "def": ["Ter conhecimento de algo; conhecer."]},
+    "y": {"lema": "y", "classe": "conjunção", "def": ["Conjunção copulativa que une palavras ou orações."]},
+    "siglos": {"lema": "siglo", "classe": "substantivo masculino", "forma": "plural", "def": ["Período de cem anos; século."]},
+    "sabemos": {"lema": "saber", "classe": "verbo", "forma": "presente do indicativo, 1ª pessoa do plural", "def": ["Ter conhecimento de algo."]},
+    "lo": {"lema": "lo", "classe": "artigo definido", "def": ["Artigo determinado de gênero neutro que se usa para substantivar adjetivos ou frases."], "forma": "neutro", "nota": "«Lo que se puede aprender» é «o que se pode aprender»."},
+    "que": {"lema": "que", "classe": "pronome relativo", "def": ["Palavra usada para fazer referência a uma palavra ou frase expressa antes, o antecedente, ligando-a a uma ideia que será expressa depois."]},
+    "se": {"lema": "se", "classe": "pronome pessoal", "def": ["Usado para formar a voz passiva."], "nota": "«Se puede aprender» é «pode ser aprendido»."},
+    "puede": {"lema": "poder", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Ter a capacidade ou a possibilidade de fazer algo."]},
+    "aprender": {"lema": "aprender", "classe": "verbo", "forma": "infinitivo", "def": ["Adquirir conhecimento ou experiência."]}
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "verbetes": {
+    "dices": {"lema": "decir", "classe": "verbo", "forma": "presente do indicativo, 2ª pessoa do singular", "def": ["Manifestar com palavras o pensamento."]},
+    "que": {"lema": "que", "classe": "conjunção", "def": ["Enlaça o verbo com outras partes da oração."]},
+    "nada": {"lema": "nada", "classe": "pronome indefinido", "def": ["Nenhuma coisa."]},
+    "se": {"lema": "se", "classe": "pronome pessoal", "def": ["Usado para formar a voz passiva."]},
+    "pierde": {"lema": "perder", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Deixar de ter algo que se possuía."]},
+    "y": {"lema": "y", "classe": "conjunção", "def": ["Conjunção copulativa que une palavras ou orações."]},
+    "acaso": {"lema": "acaso", "classe": "advérbio", "def": ["Talvez, quem sabe."], "nota": "«Y acaso dices verdad» é «e talvez digas a verdade»."},
+    "verdad": {"lema": "verdad", "classe": "substantivo feminino", "def": ["Conformidade das coisas com o conceito que a mente forma delas."]},
+    "pero": {"lema": "pero", "classe": "conjunção", "def": ["Usa-se para introduzir uma proposição que contradiz ou se contrapõe à anterior."]},
+    "todo": {"lema": "todo", "classe": "pronome indefinido", "def": ["Todas as coisas."]},
+    "lo": {"lema": "lo", "classe": "pronome pessoal", "def": ["Pronome pessoal de terceira pessoa, masculino ou neutro, no acusativo."]},
+    "perdemos": {"lema": "perder", "classe": "verbo", "forma": "presente do indicativo, 1ª pessoa do plural", "def": ["Deixar de ter algo que se possuía."]},
+    "nos": {"lema": "nos", "classe": "pronome pessoal", "def": ["Pronome átono de primeira pessoa do plural; «nos»."]},
+    "perderá": {"lema": "perder", "classe": "verbo", "forma": "futuro do indicativo, 3ª pessoa do singular", "def": ["Deixar de ter algo que se possuía."], "nota": "O sujeito é «todo»: tudo nos perderá, também a nós."}
+  }
+}

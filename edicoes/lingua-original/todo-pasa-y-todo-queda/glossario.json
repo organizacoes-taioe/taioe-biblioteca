@@ -1,0 +1,18 @@
+{
+  "verbetes": {
+    "todo": {"lema": "todo", "classe": "pronome indefinido", "def": ["Todas as coisas."]},
+    "pasa": {"lema": "pasar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Passar de um lugar a outro; transcorrer, no caso do tempo."]},
+    "y": {"lema": "y", "classe": "conjunção", "def": ["Conjunção copulativa que une palavras ou orações."]},
+    "queda": {"lema": "quedar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Situar-se ou deter-se num lugar."]},
+    "pero": {"lema": "pero", "classe": "conjunção", "def": ["Usa-se para introduzir uma proposição que contradiz ou se contrapõe à anterior."]},
+    "lo": {"lema": "lo", "classe": "artigo definido", "def": ["Artigo determinado de gênero neutro que se usa para substantivar adjetivos ou frases."], "forma": "neutro", "nota": "«Lo nuestro» é «o que é nosso», a nossa sorte."},
+    "nuestro": {"lema": "nuestro", "classe": "pronome possessivo", "def": ["Relativo à primeira pessoa do plural; o que nos pertence."]},
+    "es": {"lema": "ser", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Ter algo uma determinada natureza, propriedade ou qualidade estável."]},
+    "pasar": {"lema": "pasar", "classe": "verbo", "forma": "infinitivo", "def": ["Transcorrer, acabar-se, deixar de ser."], "nota": "Joga com «pasar»: passar o tempo, morrer, e passar andando."},
+    "haciendo": {"lema": "hacer", "classe": "verbo", "forma": "gerúndio", "def": ["Produzir ou criar algo."], "nota": "«Hacer camino» é abrir caminho andando."},
+    "caminos": {"lema": "camino", "classe": "substantivo masculino", "forma": "plural", "def": ["Terreno por onde se passa para ir de um lugar a outro; caminho, estrada."]},
+    "sobre": {"lema": "sobre", "classe": "preposição", "def": ["Por cima de."]},
+    "la": {"lema": "la", "classe": "artigo definido", "forma": "feminino singular", "def": ["Artigo definido feminino singular. Antecede substantivos femininos, indicando que devem ser tomados como informação conhecida."]},
+    "mar": {"lema": "mar", "classe": "substantivo ambíguo", "def": ["Corpo de água salgada que rodeia os continentes da Terra."], "nota": "«La mar»: no espanhol, «mar» pode ser de ambos os gêneros; o feminino é o do uso marinheiro e poético."}
+  }
+}

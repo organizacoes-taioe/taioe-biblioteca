@@ -1,0 +1,16 @@
+{
+  "verbetes": {
+    "ayer": {"lema": "ayer", "classe": "advérbio", "def": ["Dia imediatamente anterior ao de hoje; por extensão, época recentemente passada."]},
+    "soñé": {"lema": "soñar", "classe": "verbo", "forma": "pretérito perfeito do indicativo, 1ª pessoa do singular", "def": ["Ver ou experimentar acontecimentos imaginários, na mente e durante o sono."]},
+    "que": {"lema": "que", "classe": "conjunção", "def": ["Enlaça o verbo com outras partes da oração."]},
+    "veía": {"lema": "ver", "classe": "verbo", "forma": "pretérito imperfeito do indicativo, 1ª pessoa do singular", "def": ["Perceber algo com os olhos, através da luz refletida nos objetos."], "nota": "Sem sujeito expresso: «eu via»."},
+    "a": {"lema": "a", "classe": "preposição", "def": ["Indica complemento indireto."], "nota": "O «a» antes de «Dios» marca o complemento de pessoa e não se traduz em «ver a Deus» do mesmo modo em toda parte."},
+    "dios": {"lema": "Dios", "wiki": "en:Spanish", "classe": "nome próprio", "def": ["O ser supremo das religiões monoteístas; Deus."]},
+    "y": {"lema": "y", "classe": "conjunção", "def": ["Conjunção copulativa que une palavras ou orações."]},
+    "hablaba": {"lema": "hablar", "classe": "verbo", "forma": "pretérito imperfeito do indicativo, 1ª pessoa do singular", "def": ["Expressar algo usando palavras de viva voz."], "nota": "Aqui é «eu falava»."},
+    "me": {"lema": "me", "classe": "pronome pessoal", "def": ["Pronome pessoal da primeira pessoa do singular, para os objetos direto e indireto."]},
+    "oía": {"lema": "oír", "classe": "verbo", "forma": "pretérito imperfeito do indicativo, 3ª pessoa do singular", "def": ["Perceber sons com o ouvido.", "Escutar os pedidos ou avisos de outra pessoa."]},
+    "después": {"lema": "después", "classe": "advérbio", "def": ["Indica que ocorre posteriormente, mais tarde."]},
+    "soñaba": {"lema": "soñar", "classe": "verbo", "forma": "pretérito imperfeito do indicativo, 1ª pessoa do singular", "def": ["Ver ou experimentar acontecimentos imaginários, na mente e durante o sono."], "nota": "«Soñé que soñaba»: sonhei que estava sonhando."}
+  }
+}

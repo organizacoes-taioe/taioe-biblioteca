@@ -1250,3 +1250,12 @@ BIBLIOTECA.autor({
   ordem: 'Lobato, Monteiro',
   nota: 'Contista, editor e escritor paulista, de Taubaté; criou o Sítio do Picapau Amarelo e os seus livros para crianças.'
 });
+
+BIBLIOTECA.autor({
+  id: 'tomas-de-iriarte',
+  nome: 'Tomás de Iriarte',
+  nomeCompleto: 'Tomás de Iriarte y Nieves Ravelo',
+  vida: '1750–1791',
+  lingua: 'es',
+  nota: 'Escritor espanhol do século XVIII, autor das _Fábulas literarias_.'
+});

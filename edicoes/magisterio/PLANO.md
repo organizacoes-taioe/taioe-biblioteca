@@ -2095,6 +2095,18 @@ Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-inocenc
 | Carta a Rufo, sobre Perigenes | Bonifácio I | c. 419 | latim | 497 | publicada |
 | Carta a Cirilo de Alexandria | Celestino I | 430 | latim | 936 | publicada |
 
+## Pedidos de 2026-12-28 (contínuo, L146)
+
+Trabalho contínuo (`~/Geremias/continuo/magisterio.md`). Branch `pedido-clemente-iv-turbato-corde`, brief em `/mnt/arquivos/claude-tmp/mag-cont-L146/`.
+
+| documento | autor | data | língua | palavras | estado |
+|---|---|---|---|---|---|
+| Turbato Corde | Clemente IV | 1267 | latim | 248 | publicada |
+| Impia Iudaeorum Perfidia | Inocêncio IV | 1244 | latim | 642 | publicada |
+| Quo Elongati a Saeculo | Gregório IX | 1230 | latim | 1855 | publicada |
+| Romani Pontificis (1256) | Alexandre IV | 1256 | latim | 1364 | publicada |
+| Saepe Sanctam Ecclesiam | Bonifácio VIII | 1296 | latim | 700 | publicada |
+
 ## Depois
 
 Os próximos vêm da lista do Magistério em `/admin/sugestoes/`, quando o Gere pedir. O levantamento

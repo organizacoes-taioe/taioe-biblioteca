@@ -140,7 +140,7 @@
     "dignidade"
    ],
    "classe": "substantivo feminino",
-   "def": "aqui, cargo de destaque na Igreja, como o de decano ou arquidiácono",
+   "def": "aqui, cargo ou posto elevado na Igreja, como o de decano ou arquidiácono",
    "exemplo": "VII. Dos decanos e dos que estão em dignidade, e dos advogados que não são beneficiados. Proibimos",
    "capitulo": 1
   },
@@ -286,17 +286,6 @@
    "capitulo": 1
   },
   {
-   "lema": "capítulo",
-   "formas": [
-    "capítulos",
-    "capítulo"
-   ],
-   "classe": "substantivo masculino",
-   "def": "reunião dos cônegos ou monges de uma igreja ou mosteiro; cabido",
-   "exemplo": "arbítrio dos prelados. XVII. Que os capítulos das igrejas conventuais elejam um prelado",
-   "capitulo": 1
-  },
-  {
    "lema": "idôneo",
    "formas": [
     "idônea",
@@ -355,6 +344,455 @@
    "classe": "substantivo feminino",
    "def": "concessão oficial de um cargo ou benefício da Igreja",
    "exemplo": "excomunhão; e decretamos também que a segunda colação não vale. XXII. Nem se tenham juntos",
+   "capitulo": 1
+  },
+  {
+   "lema": "obséquio",
+   "formas": [
+    "obséquios"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, serviço e homenagem devidos a Deus",
+   "exemplo": "uais, quanto mais estreitamente se vincularam aos obséquios divinos, tanto mais zelosamente estão obrigados a ",
+   "capitulo": 1
+  },
+  {
+   "lema": "varão",
+   "formas": [
+    "varões"
+   ],
+   "classe": "substantivo masculino",
+   "def": "homem",
+   "exemplo": "resente Concílio e depois de ouvido o conselho de varões prudentes e religiosos, julgamos dever promulgar as c",
+   "capitulo": 1
+  },
+  {
+   "lema": "regular",
+   "formas": [
+    "regulares"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, membro de ordem religiosa, que vive sob uma regra",
+   "exemplo": "gunda parte dos estatutos do concílio. Às pessoas regulares.  Passemos agora aos varões regulares, ou às pesso",
+   "capitulo": 1
+  },
+  {
+   "lema": "religião",
+   "formas": [
+    "religião"
+   ],
+   "classe": "substantivo feminino",
+   "def": "aqui, a vida religiosa, o estado de monge ou de freira",
+   "exemplo": "ície deste mundo.     I. Do ingresso simoníaco na religião, e da propriedade.  Quanto ao ingresso simoníaco do",
+   "capitulo": 1
+  },
+  {
+   "lema": "simoníaco",
+   "formas": [
+    "simoníaco",
+    "simoníacos"
+   ],
+   "classe": "adjetivo",
+   "def": "que envolve simonia, a compra e venda de cargos e coisas sagradas",
+   "exemplo": "nciar à imundície deste mundo.     I. Do ingresso simoníaco na religião, e da propriedade.  Quanto ao ingresso",
+   "capitulo": 1
+  },
+  {
+   "lema": "claustral",
+   "formas": [
+    "claustral"
+   ],
+   "classe": "substantivo masculino",
+   "def": "monge que vive no claustro",
+   "exemplo": "a uso comum o que pertence à sua administração. O claustral também pode ter algo módico para seu uso, mas só s",
+   "capitulo": 1
+  },
+  {
+   "lema": "módico",
+   "formas": [
+    "módico"
+   ],
+   "classe": "adjetivo",
+   "def": "pequeno, de pouco valor",
+   "exemplo": "a administração. O claustral também pode ter algo módico para seu uso, mas só se o seu prelado lho tiver dado ",
+   "capitulo": 1
+  },
+  {
+   "lema": "postigo",
+   "formas": [
+    "postigos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "pequena porta ou janela, por onde se entra ou se vê sem abrir a principal",
+   "exemplo": " menos de dezoito anos.     III. Que se fechem os postigos e recantos suspeitos.  Quanto aos postigos e recant",
+   "capitulo": 1
+  },
+  {
+   "lema": "cenóbio",
+   "formas": [
+    "cenóbio",
+    "cenóbios"
+   ],
+   "classe": "substantivo masculino",
+   "def": "mosteiro",
+   "exemplo": "los bispos dos lugares.     IX. Que o ligado a um cenóbio não seja recebido como irmão em outros.  Visto que a",
+   "capitulo": 1
+  },
+  {
+   "lema": "século",
+   "formas": [
+    "século"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, a vida no mundo, fora do claustro",
+   "exemplo": "de suspensão do ofício.     XVI. Que quem vive no século, depois de abandonado o hábito da religião, seja exco",
+   "capitulo": 1
+  },
+  {
+   "lema": "polaina",
+   "formas": [
+    "polainas"
+   ],
+   "classe": "substantivo feminino",
+   "def": "proteção de couro ou pano para a perna, da altura do joelho ao pé",
+   "exemplo": "o como que sinal de lascívia; ou calçado secular, polainas, ou calçados muito apertados ou demasiado pontiagud",
+   "capitulo": 1
+  },
+  {
+   "lema": "montaria",
+   "formas": [
+    "montaria",
+    "montarias"
+   ],
+   "classe": "substantivo feminino",
+   "def": "animal de montar e de carga que acompanhava uma viagem",
+   "exemplo": " seu prelado lhes providencie competentemente, em montaria e despesas, o necessário para si e para o seu séqui",
+   "capitulo": 1
+  },
+  {
+   "lema": "séquito",
+   "formas": [
+    "séquito"
+   ],
+   "classe": "substantivo masculino",
+   "def": "grupo de acompanhantes de uma pessoa importante",
+   "exemplo": "ria e despesas, o necessário para si e para o seu séquito, para que não sejam obrigados a mendigar alhures, co",
+   "capitulo": 1
+  },
+  {
+   "lema": "opróbrio",
+   "formas": [
+    "opróbrio"
+   ],
+   "classe": "substantivo masculino",
+   "def": "desonra, vergonha pública",
+   "exemplo": "a que não sejam obrigados a mendigar alhures, com opróbrio da casa e da ordem.     XIII. Que os súditos obedeç",
+   "capitulo": 1
+  },
+  {
+   "lema": "alhures",
+   "formas": [
+    "alhures"
+   ],
+   "classe": "advérbio",
+   "def": "em outro lugar",
+   "exemplo": " séquito, para que não sejam obrigados a mendigar alhures, com opróbrio da casa e da ordem.     XIII. Que os s",
+   "capitulo": 1
+  },
+  {
+   "lema": "prior",
+   "formas": [
+    "priores",
+    "prior"
+   ],
+   "classe": "substantivo masculino",
+   "def": "religioso que governa um mosteiro menor ou ajuda o abade",
+   "exemplo": " regular ouse de modo algum ter coisa própria. Os priores, contudo, que têm administração, podem, com licença ",
+   "capitulo": 1
+  },
+  {
+   "lema": "priorado",
+   "formas": [
+    "priorados",
+    "priorado"
+   ],
+   "classe": "substantivo masculino",
+   "def": "mosteiro ou cargo de prior",
+   "exemplo": " e recantos suspeitos, quer nas abadias, quer nos priorados, quer em quaisquer lugares em que vivam religiosos",
+   "capitulo": 1
+  },
+  {
+   "lema": "prepositura",
+   "formas": [
+    "preposituras",
+    "prepositura"
+   ],
+   "classe": "substantivo feminino",
+   "def": "cargo ou domínio confiado a um prepósito, em geral a administração de bens de um mosteiro",
+   "exemplo": "s suas abadias.     XV. Que os abades não deem as preposituras aos monges em arrendamento.  Introduziu-se em a",
+   "capitulo": 1
+  },
+  {
+   "lema": "preposto",
+   "formas": [
+    "prepostos",
+    "preposto"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, religioso encarregado da administração de uma casa",
+   "exemplo": "zes, etc.  Estabelecemos que os abades, priores e prepostos de religiosos, se forem negligentes e manifestamen",
+   "capitulo": 1
+  },
+  {
+   "lema": "obediência",
+   "formas": [
+    "obediências"
+   ],
+   "classe": "substantivo feminino",
+   "def": "aqui, cargo ou propriedade de um mosteiro entregue a um monge para administrar",
+   "exemplo": "no.     XIX. Que ninguém usurpe dois priorados ou obediências.  Como convém que cada prelado dedique aos lugar",
+   "capitulo": 1
+  },
+  {
+   "lema": "obedienciário",
+   "formas": [
+    "obedienciários"
+   ],
+   "classe": "substantivo masculino",
+   "def": "monge encarregado de uma obediência, isto é, de um cargo ou propriedade do mosteiro",
+   "exemplo": "locar parentes.  Também não removam os priores os obedienciários para introduzir ali consanguíneos, a não ser ",
+   "capitulo": 1
+  },
+  {
+   "lema": "irregularidade",
+   "formas": [
+    "irregularidade"
+   ],
+   "classe": "substantivo feminino",
+   "def": "aqui, impedimento canônico que proíbe receber as ordens sacras ou exercê-las",
+   "exemplo": "omungados, ou interditos, ou impedidos por alguma irregularidade ou por alguma obrigação, o declarem primeiro ",
+   "capitulo": 1
+  },
+  {
+   "lema": "conjuração",
+   "formas": [
+    "conjuração",
+    "conjurações"
+   ],
+   "classe": "substantivo feminino",
+   "def": "conspiração, aliança secreta contra alguém",
+   "exemplo": "ça.     XX. Que os clérigos ou monges que fizerem conjuração caiam do seu grau.  Há longos tempos foi estabele",
+   "capitulo": 1
+  },
+  {
+   "lema": "faltoso",
+   "formas": [
+    "faltosos"
+   ],
+   "classe": "adjetivo",
+   "def": "que falha em seus deveres",
+   "exemplo": "arar remédios físicos, e por isso mesmo se tornam faltosos no interior, na medida em que julgam prover aos out",
+   "capitulo": 1
+  },
+  {
+   "lema": "cela",
+   "formas": [
+    "celas"
+   ],
+   "classe": "substantivo feminino",
+   "def": "aqui, pequena casa dependente de um mosteiro",
+   "exemplo": "e os que provocam sedições para serem enviados às celas permaneçam mais estreitamente no claustro.  Quanto aos",
+   "capitulo": 1
+  },
+  {
+   "lema": "granja",
+   "formas": [
+    "granjas"
+   ],
+   "classe": "substantivo feminino",
+   "def": "propriedade agrícola de um mosteiro, fora da casa principal",
+   "exemplo": "ão permitam que alguns vivam desordenadamente nas granjas ou celas.  Do mesmo modo, que os abades ou priores n",
+   "capitulo": 1
+  },
+  {
+   "lema": "acepção",
+   "formas": [
+    "acepção"
+   ],
+   "classe": "substantivo feminino",
+   "def": "preferência por alguém, por favoritismo",
+   "exemplo": "el, mandamos estritamente que, posta de lado toda acepção de pessoas, ninguém seja recusado no ingresso na rel",
+   "capitulo": 1
+  },
+  {
+   "lema": "mediania",
+   "formas": [
+    "mediania"
+   ],
+   "classe": "substantivo feminino",
+   "def": "situação intermediária, número moderado",
+   "exemplo": "scopal, o número das que ali servem a Deus àquela mediania em que as que ali ficarem possam viver em comum.   ",
+   "capitulo": 1
+  },
+  {
+   "lema": "atestação",
+   "formas": [
+    "atestação"
+   ],
+   "classe": "substantivo feminino",
+   "def": "testemunho, afirmação solene",
+   "exemplo": "ambos na cova. Por isso mandamos estritamente, em atestação do juízo divino, que os bispos diocesanos tenham d",
+   "capitulo": 1
+  },
+  {
+   "lema": "discreto",
+   "formas": [
+    "discretos"
+   ],
+   "classe": "adjetivo",
+   "def": "aqui, prudente, de bom juízo",
+   "exemplo": "cores ou ódios ou afeições carnais; mas sejam tão discretos e prudentes no mandar que, sob pretexto da obediên",
+   "capitulo": 1
+  },
+  {
+   "lema": "remisso",
+   "formas": [
+    "remissos"
+   ],
+   "classe": "adjetivo",
+   "def": "descuidado, pouco zeloso",
+   "exemplo": "s quanto à observância dessas coisas, e demasiado remissos, sejam punidos conforme o que acima se estabeleceu ",
+   "capitulo": 1
+  },
+  {
+   "lema": "solicitude",
+   "formas": [
+    "solicitude"
+   ],
+   "classe": "substantivo feminino",
+   "def": "cuidado atento, zelo",
+   "exemplo": " sido tentado, seja emendado o quanto antes, pela solicitude do bispo diocesano.     XIX. Que ninguém usurpe d",
+   "capitulo": 1
+  },
+  {
+   "lema": "incólume",
+   "formas": [
+    "incólumes"
+   ],
+   "classe": "adjetivo",
+   "def": "são, sem dano",
+   "exemplo": "tabelecemos também que, enquanto estiverem sãos e incólumes, não ouçam as matinas deitados nos leitos; e que, ",
+   "capitulo": 1
+  },
+  {
+   "lema": "matinas",
+   "formas": [
+    "matinas"
+   ],
+   "classe": "substantivo feminino plural",
+   "def": "a primeira oração do dia, rezada de madrugada",
+   "exemplo": "eforma a sua autoridade.     II. Que não ouçam as matinas deitados nos leitos, etc.  Estabelecemos também que,",
+   "capitulo": 1
+  },
+  {
+   "lema": "mímico",
+   "formas": [
+    "mímicos"
+   ],
+   "classe": "substantivo masculino",
+   "def": "ator que representa por gestos e farsas",
+   "exemplo": "ura sagrada; e que à mesa não ouçam histriões nem mímicos, nem os instrumentos deles.     VI. Que tenham esmol",
+   "capitulo": 1
+  },
+  {
+   "lema": "esmoler",
+   "formas": [
+    "esmoleres"
+   ],
+   "classe": "substantivo masculino",
+   "def": "encarregado de distribuir as esmolas",
+   "exemplo": "os, nem os instrumentos deles.     VI. Que tenham esmoleres providentes; sejam hospitaleiros; ouçam os pobres;",
+   "capitulo": 1
+  },
+  {
+   "lema": "camareiro",
+   "formas": [
+    "camareiros",
+    "camareiro"
+   ],
+   "classe": "substantivo masculino",
+   "def": "criado encarregado dos aposentos e da pessoa de um senhor",
+   "exemplo": "res na fé e instruídos em ciências competentes, e camareiros honestos, que sejam, segundo os cânones, testemun",
+   "capitulo": 1
+  },
+  {
+   "lema": "marechal",
+   "formas": [
+    "marechal"
+   ],
+   "classe": "substantivo masculino",
+   "def": "aqui, oficial encarregado dos cavalos e da estrebaria de uma casa",
+   "exemplo": "ficiais.  O camareiro, o padeiro, o cozinheiro, o marechal, o porteiro, o senescal, ou os seus servidores, não",
+   "capitulo": 1
+  },
+  {
+   "lema": "senescal",
+   "formas": [
+    "senescal"
+   ],
+   "classe": "substantivo masculino",
+   "def": "oficial que administra a casa e os bens de um senhor",
+   "exemplo": " padeiro, o cozinheiro, o marechal, o porteiro, o senescal, ou os seus servidores, não extorquam desonestament",
+   "capitulo": 1
+  },
+  {
+   "lema": "néscio",
+   "formas": [
+    "néscios"
+   ],
+   "classe": "substantivo masculino",
+   "def": "pessoa tola, ignorante",
+   "exemplo": "am receber como por costume; e não tenham consigo néscios ou tolos, que os movam ao riso ou à gargalhada, para",
+   "capitulo": 1
+  },
+  {
+   "lema": "simonia",
+   "formas": [
+    "simonia"
+   ],
+   "classe": "substantivo feminino",
+   "def": "compra e venda de cargos e coisas sagradas",
+   "exemplo": " se não é dada de graça, não é graça, proibimos a simonia em geral e uniformemente: a saber, na ordenação dos ",
+   "capitulo": 1
+  },
+  {
+   "lema": "transigir",
+   "formas": [
+    "transijam"
+   ],
+   "classe": "verbo",
+   "def": "aqui, fazer acordo e ceder em troca de dinheiro",
+   "exemplo": "is não apareceram sinais de penitência. E que não transijam por dinheiro com as concubinas dos sacerdotes ou c",
+   "capitulo": 1
+  },
+  {
+   "lema": "gravame",
+   "formas": [
+    "gravame"
+   ],
+   "classe": "substantivo masculino",
+   "def": "encargo, peso, prejuízo",
+   "exemplo": " recursos do mosteiro, de modo que não resulte em gravame da igreja; ainda assim, sejam advertidos de que não ",
+   "capitulo": 1
+  },
+  {
+   "lema": "esponsais",
+   "formas": [
+    "esponsais"
+   ],
+   "classe": "substantivo masculino plural",
+   "def": "noivado, promessa solene de casamento",
+   "exemplo": "que devem fazer-se em três dias solenes antes dos esponsais; e que ninguém seja instalado em benefício não vag",
    "capitulo": 1
   }
  ]

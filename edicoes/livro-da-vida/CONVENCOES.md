@@ -236,3 +236,17 @@ recusou («Foi demais»).
 
 O capítulo 1 inteiro já está revisado neste ponto (`traducao/01.txt`): é o modelo. O «depois» acima é
 o de 19/12; com a correção de 20/12, voltaram «parecia-me», «juntava-me» e «parece-me».
+
+## 9. Nova abordagem (2026-12-29), por ora só no capítulo 9
+
+O Gere: «O estilo do livro atrapalha a compreensão do texto, e não me parece intencional… tomar mais
+liberdades na tradução, em busca de maior clareza»; «o maior problema que eu vejo é na ordem que ela escreve
+as coisas, embolando as coisas desnecessariamente». O capítulo 9 (`traducao/09.txt`) está neste ponto; os
+outros seguem a § 8 até ele aprovar. Onde vale, a § 9 prevalece sobre a § 8 e sobre o «não corte as frases» da § 1.
+
+- Reordenar as ideias dentro do parágrafo: cada assunto junto e uma vez só. Conferir a emenda com o seguinte.
+- Frases curtas, ordem direta; saem os «digo», «como digo», «a meu parecer» repetidos e as voltas atrás.
+- Palavra de hoje no lugar do decalque («discurso do entendimento» → «raciocínio»; «condição» → «modo de ser»).
+- O «vós» ao leitor vira «nós» ou «quem»; a Deus, continua «Vós».
+- Nada que não esteja no original. Continua um bloco para cada bloco (o Buril mostra o original ao lado).
+- Ficam os termos dela: mercê, gostos, regalos, secura, compunção, oração de quietude, Sua Majestade.

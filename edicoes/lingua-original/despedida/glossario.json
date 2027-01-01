@@ -1,0 +1,22 @@
+{
+  "verbetes": {
+    "si": {"classe": "conjunção", "def": ["Introduz uma condição ou uma hipótese."], "lema": "si"},
+    "dejad": {"lema": "dejar", "classe": "verbo", "forma": "imperativo, 2ª pessoa do plural", "def": ["Fazer com que algo não seja tocado nem mude."]},
+    "el": {"classe": "artigo definido", "def": ["Artigo definido masculino singular."], "lema": "el"},
+    "desde": {"classe": "preposição", "def": ["Indica o ponto, no espaço ou no tempo, de onde algo parte ou começa."], "lema": "desde"},
+    "mi": {"classe": "adjetivo possessivo", "def": ["Adjetivo possessivo da primeira pessoa do singular; de mim."], "lema": "mi"},
+    "lo": {"lema": "lo", "classe": "pronome pessoal", "forma": "masculino singular", "def": ["Pronome átono de 3ª pessoa do singular, objeto direto: o."]},
+    "veo": {"classe": "verbo", "def": ["Perceber com os olhos."], "forma": "presente do indicativo, 1ª pessoa do singular", "lema": "ver"},
+    "despedida": {"lema": "despedida", "wiki": "en:Spanish", "classe": "substantivo feminino", "def": ["Despedida, adeus."]},
+    "muero": {"lema": "morir", "classe": "verbo", "forma": "presente do indicativo, 1ª pessoa do singular", "def": ["Chegar ao fim da vida."]},
+    "balcón": {"lema": "balcón", "classe": "substantivo masculino", "def": ["Vão aberto na parede de um edifício desde o chão do quarto, que se prolonga para fora e é protegido por grade ou mureta; sacada."]},
+    "abierto": {"lema": "abierto", "classe": "adjetivo", "def": ["Que permite o acesso ao seu interior ou a passagem através dele."]},
+    "niño": {"lema": "niño", "classe": "substantivo masculino", "def": ["Ser humano de pouca idade, em especial o que não chegou à puberdade."]},
+    "come": {"lema": "comer", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Ingerir ou tomar alimentos."]},
+    "naranjas": {"lema": "naranja", "classe": "substantivo feminino", "forma": "plural", "def": ["Laranja, o fruto cítrico da laranjeira."]},
+    "segador": {"lema": "segador", "wiki": "en:Spanish", "classe": "substantivo masculino", "def": ["Ceifeiro, aquele que faz a colheita."]},
+    "siega": {"lema": "segar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Cortar searas ou erva com a foice, a gadanha ou uma máquina própria."]},
+    "trigo": {"lema": "trigo", "classe": "substantivo masculino", "def": ["Planta da família das gramíneas, cultivada por seus grãos, com que se faz farinha."]},
+    "siento": {"lema": "sentir", "classe": "verbo", "forma": "presente do indicativo, 1ª pessoa do singular", "def": ["Perceber por meio do ouvido."], "nota": "Aqui, «ouço», em paralelo com «lo veo»."}
+  }
+}

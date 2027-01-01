@@ -106,6 +106,17 @@ BIBLIOTECA.autor({
 });
 
 BIBLIOTECA.autor({
+  id: 'santo-inacio-de-loyola',
+  area: 'catolicismo',
+  nome: 'Santo Inácio de Loyola',
+  nomeCompleto: 'Íñigo López de Oñaz y Loyola',
+  vida: '1491–1556',
+  ordem: 'Inácio de Loyola, Santo',
+  lingua: 'es',
+  nota: 'Fundador da Companhia de Jesus, autor dos _Exercícios espirituais_. Trechos na língua original.'
+});
+
+BIBLIOTECA.autor({
   id: 'santo-atanasio',
   area: 'catolicismo',
   nome: 'Santo Atanásio',
@@ -251,9 +262,9 @@ BIBLIOTECA.autor({
   id: 'anonimo',
   nome: 'Anônimo',
   area: 'catolicismo',
-  nomeCompleto: 'Escritos cristãos antigos de autor desconhecido',
+  nomeCompleto: 'Escritos cristãos de autor desconhecido',
   coletivo: true,   // não é uma pessoa: as páginas não o dão como autor (schema.org Person)
-  nota: 'Textos dos primeiros séculos cujo autor não se conhece. Em tradução do grego e do latim.'
+  nota: 'Textos cujo autor não se conhece: escritos dos primeiros séculos, em tradução do grego e do latim, e um soneto espanhol do século XVI, na língua original.'
 });
 
 /* Os documentos do Magistério (edicoes/magisterio/), em tradução nossa, com o original ao lado
@@ -1258,4 +1269,40 @@ BIBLIOTECA.autor({
   vida: '1750–1791',
   lingua: 'es',
   nota: 'Escritor espanhol do século XVIII, autor das _Fábulas literarias_.'
+});
+
+BIBLIOTECA.autor({
+  id: 'fray-luis-de-leon',
+  nome: 'Fray Luis de León',
+  nomeCompleto: 'Luis de León',
+  vida: '1527–1591',
+  lingua: 'es',
+  nota: 'Frade agostiniano, professor em Salamanca e um dos grandes poetas do Século de Ouro espanhol.'
+});
+
+BIBLIOTECA.autor({
+  id: 'miguel-de-unamuno',
+  nome: 'Miguel de Unamuno',
+  nomeCompleto: 'Miguel de Unamuno y Jugo',
+  vida: '1864–1936',
+  lingua: 'es',
+  nota: 'Escritor e filósofo basco da Geração de 98, reitor da Universidade de Salamanca.'
+});
+
+BIBLIOTECA.autor({
+  id: 'vicente-huidobro',
+  nome: 'Vicente Huidobro',
+  nomeCompleto: 'Vicente García-Huidobro Fernández',
+  vida: '1893–1948',
+  lingua: 'es',
+  nota: 'Poeta chileno de vanguarda, criador do criacionismo.'
+});
+
+BIBLIOTECA.autor({
+  id: 'miguel-hernandez',
+  nome: 'Miguel Hernández',
+  nomeCompleto: 'Miguel Hernández Gilabert',
+  vida: '1910–1942',
+  lingua: 'es',
+  nota: 'Poeta espanhol de Orihuela, pastor na juventude; morreu na prisão depois da guerra civil.'
 });

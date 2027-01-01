@@ -1,0 +1,24 @@
+{
+  "verbetes": {
+    "un": {"classe": "artigo indefinido", "def": ["Artigo indefinido masculino singular."], "forma": "masculino singular", "lema": "un"},
+    "solo": {"classe": "adjetivo", "def": ["Que não está acompanhado de mais nada; um único."], "lema": "solo", "nota": "«Um só pensamento»."},
+    "del": {"classe": "contração", "def": ["Contração da preposição «de» com o artigo «el»."], "lema": "del"},
+    "hombre": {"classe": "substantivo masculino", "def": ["Indivíduo da espécie humana."], "lema": "hombre", "nota": "O ser humano."},
+    "vale": {"classe": "verbo", "def": ["Ter valor, ser digno de apreço ou estima."], "forma": "presente do indicativo, 3ª pessoa do singular", "lema": "valer"},
+    "más": {"classe": "advérbio", "def": ["Em comparação implícita ou explícita, indica maior quantidade, excesso, aumento, superioridade, preferência."], "lema": "más"},
+    "que": {"classe": "conjunção", "def": ["Usa-se para construir frases comparativas."], "lema": "que"},
+    "todo": {"classe": "adjetivo indefinido", "def": ["Que se considera completo tanto em seus atributos como em número."], "lema": "todo"},
+    "el": {"classe": "artigo definido", "def": ["Artigo definido masculino singular."], "lema": "el"},
+    "mundo": {"classe": "substantivo masculino", "def": ["Conjunto de tudo o que existe."], "lema": "mundo"},
+    "por": {"classe": "preposição", "def": ["Indica o motivo ou a causa."], "lema": "por", "nota": "«Por tanto»: portanto."},
+    "tanto": {"classe": "pronome indefinido", "def": ["Tantas coisas."], "lema": "tanto", "nota": "«Por tanto»: por isso."},
+    "dios": {"classe": "nome próprio", "def": ["O ser supremo das religiões monoteístas; Deus."], "lema": "Dios", "wiki": "en:Spanish"},
+    "es": {"classe": "verbo", "def": ["Ter algo uma determinada natureza, propriedade ou qualidade estável."], "forma": "presente do indicativo, 3ª pessoa do singular", "lema": "ser"},
+    "de": {"classe": "preposição", "def": ["Indica o sujeito ou a causa do adjetivo."], "lema": "de", "wiki": "en:Spanish", "nota": "«Digno de él»: digno dele, do pensamento."},
+    "él": {"classe": "pronome pessoal", "def": ["Nominativo e preposicional do pronome pessoal da terceira pessoa do singular no gênero masculino."], "lema": "él", "nota": "Refere-se ao «pensamiento»."},
+    "solo#2": {"classe": "advérbio", "def": ["Sem outra coisa, de uma só maneira, nada mais."], "lema": "solo", "nota": "«Só Deus»."},
+    "pensamiento": {"classe": "substantivo masculino", "def": ["Ação e efeito de pensar."], "lema": "pensamiento"},
+    "digno": {"classe": "adjetivo", "def": ["A quem algo corresponde justamente."], "lema": "digno"}
+  },
+  "ocorrencias": {"3.3": "solo#2"}
+}

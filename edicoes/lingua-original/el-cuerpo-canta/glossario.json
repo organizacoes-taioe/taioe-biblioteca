@@ -1,0 +1,20 @@
+{
+  "verbetes": {
+    "el": {"classe": "artigo definido", "def": ["Artigo definido masculino singular."], "lema": "el"},
+    "cuerpo": {"classe": "substantivo masculino", "def": ["Parte material de um ser humano ou de um animal."], "lema": "cuerpo"},
+    "la": {"classe": "artigo definido", "def": ["Artigo definido feminino singular. Antecede substantivos femininos, indicando que devem ser tomados como informação conhecida."], "forma": "feminino singular", "lema": "la"},
+    "sangre": {"classe": "substantivo feminino", "def": ["Líquido vermelho que circula pelas veias e artérias dos animais vertebrados."], "lema": "sangre"},
+    "tierra": {"lema": "tierra", "classe": "substantivo feminino", "def": ["Superfície do planeta Terra que não está coberta por água."]},
+    "mar": {"lema": "mar", "classe": "substantivo ambíguo", "def": ["Corpo de água salgada que rodeia os continentes da Terra."], "nota": "«la mar», no feminino, é uso de marinheiros e poetas."},
+    "cielo": {"lema": "cielo", "classe": "substantivo masculino", "def": ["Parte da atmosfera e do espaço exterior visível da superfície de um corpo celeste."]},
+    "y": {"classe": "conjunção", "def": ["Conjunção copulativa que une palavras ou orações."], "lema": "y"},
+    "hombre": {"lema": "hombre", "classe": "substantivo masculino", "def": ["Ser humano; homem."]},
+    "canta": {"lema": "cantar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Usar a voz para emitir som melodioso, podendo pronunciar palavras."]},
+    "aúlla": {"lema": "aullar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Emitir uivos."]},
+    "charla": {"lema": "charlar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Falar várias pessoas entre si durante algum tempo."]},
+    "murmura": {"lema": "murmurar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Dito da água, do vento, das folhas etc.: produzir um som suave e sereno."]},
+    "calla": {"lema": "callar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Não emitir nenhum som."]},
+    "escucha": {"lema": "escuchar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Prestar atenção ao que se ouve."]}
+  },
+  "ocorrencias": {}
+}

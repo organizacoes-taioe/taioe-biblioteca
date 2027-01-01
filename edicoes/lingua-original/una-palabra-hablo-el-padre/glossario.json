@@ -1,0 +1,26 @@
+{
+  "verbetes": {
+    "una": {"classe": "artigo indefinido", "def": ["Artigo indefinido feminino singular."], "forma": "feminino singular", "lema": "una"},
+    "el": {"classe": "artigo definido", "def": ["Artigo definido masculino singular."], "lema": "el"},
+    "padre": {"lema": "Padre", "classe": "nome próprio", "def": ["Deus."], "nota": "Deus Pai."},
+    "que": {"classe": "pronome relativo", "def": ["Palavra usada para fazer referência a uma palavra ou frase expressa antes, o antecedente, ligando-a a uma ideia que será expressa depois."], "lema": "que"},
+    "fue": {"classe": "verbo", "def": ["Ter algo uma determinada natureza, propriedade ou qualidade."], "forma": "pretérito perfeito simples do indicativo, 3ª pessoa do singular", "lema": "ser"},
+    "su": {"classe": "adjetivo possessivo", "def": ["Adjetivo possessivo da terceira pessoa; dele, dela, deles, delas."], "lema": "su"},
+    "hijo": {"lema": "hijo", "classe": "substantivo masculino", "def": ["Pessoa, em relação a qualquer um de seus progenitores."], "nota": "O Filho, segunda pessoa da Trindade."},
+    "y": {"classe": "conjunção", "def": ["Conjunção copulativa que une palavras ou orações."], "lema": "y"},
+    "esta": {"lema": "este", "classe": "pronome demonstrativo", "forma": "feminino singular", "def": ["Emprega-se para indicar algo ou alguém próximo do falante; esta."], "nota": "«Esta» retoma «palabra» e é o objeto de «habla»: o Pai a diz sempre."},
+    "siempre": {"classe": "advérbio", "def": ["Em todo tempo; sempre."], "lema": "siempre"},
+    "en": {"classe": "preposição", "def": ["Indica o lugar onde ocorre o fato ou a ação."], "lema": "en"},
+    "eterno": {"classe": "adjetivo", "def": ["Que não tem princípio nem fim; eterno."], "lema": "eterno"},
+    "ha": {"lema": "haber", "classe": "verbo auxiliar", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Usa-se com o infinitivo para expressar uma ação futura ou a necessidade, obrigação ou conveniência de fazer algo."]},
+    "de": {"lema": "de", "classe": "preposição", "def": ["Liga o verbo ao infinitivo que o completa."], "nota": "«Ha de ser»: há de ser."},
+    "ser": {"lema": "ser", "classe": "verbo auxiliar", "forma": "infinitivo", "def": ["Usa-se para formar a voz passiva, junto com o particípio."]},
+    "del": {"lema": "del", "classe": "contração", "def": ["Contração da preposição «de» com o artigo «el»."], "nota": "Aqui marca o agente: «ouvida pela alma»."},
+    "alma": {"classe": "substantivo feminino", "def": ["Parte imaterial do ser humano, sede dos sentimentos; alma."], "lema": "alma"},
+    "palabra": {"lema": "palabra", "classe": "substantivo feminino", "def": ["Unidade mínima de significado de uma língua."], "nota": "É o Verbo, o Filho."},
+    "habló": {"lema": "hablar", "classe": "verbo", "forma": "pretérito perfeito simples do indicativo, 3ª pessoa do singular", "def": ["Dizer certas coisas."], "nota": "Usado com objeto direto: «falou uma palavra»."},
+    "habla": {"lema": "hablar", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do singular", "def": ["Dizer certas coisas."]},
+    "silencio": {"lema": "silencio", "classe": "substantivo masculino", "def": ["Ausência de som ou de ruído."]},
+    "oída": {"lema": "oír", "classe": "verbo", "forma": "particípio passado, feminino singular", "def": ["Perceber sons com o ouvido."]}
+  }
+}

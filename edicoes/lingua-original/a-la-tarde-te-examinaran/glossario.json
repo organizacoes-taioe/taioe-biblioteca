@@ -1,0 +1,25 @@
+{
+  "verbetes": {
+    "a": {"classe": "preposição", "def": ["Indica complemento circunstancial de lugar ou de tempo."], "lema": "a", "nota": "«A la tarde»: à tarde."},
+    "la": {"classe": "artigo definido", "def": ["Artigo definido feminino singular. Antecede substantivos femininos, indicando que devem ser tomados como informação conhecida."], "forma": "feminino singular", "lema": "la"},
+    "te": {"classe": "pronome pessoal", "def": ["Pronome pessoal da segunda pessoa do singular, para os objetos direto e indireto."], "lema": "te"},
+    "en": {"classe": "preposição", "def": ["Indica a atividade ou matéria em que alguém se destaca ou de que se ocupa."], "lema": "en", "nota": "A matéria do exame: o amor."},
+    "el": {"classe": "artigo definido", "def": ["Artigo definido masculino singular."], "lema": "el"},
+    "amor": {"classe": "substantivo masculino", "def": ["Sentimento afetivo de atração, união e afinidade que se experimenta por uma pessoa, animal ou coisa."], "lema": "amor"},
+    "como": {"classe": "advérbio relativo", "def": ["Que ocorre, se faz ou é da forma indicada."], "lema": "como"},
+    "dios": {"classe": "nome próprio", "def": ["O ser supremo das religiões monoteístas; Deus."], "lema": "Dios", "wiki": "en:Spanish"},
+    "quiere": {"classe": "verbo", "def": ["Ter o desejo de fazer algo; determinar."], "forma": "presente do indicativo, 3ª pessoa do singular", "lema": "querer"},
+    "ser": {"classe": "verbo auxiliar", "def": ["Usa-se para formar a voz passiva, junto com o particípio."], "forma": "infinitivo", "lema": "ser"},
+    "amado": {"classe": "verbo", "def": ["Querer, estimar, apreciar."], "forma": "particípio passado", "lema": "amar"},
+    "y": {"classe": "conjunção", "def": ["Conjunção copulativa que une palavras ou orações."], "lema": "y"},
+    "deja": {"classe": "verbo", "def": ["Abandonar um hábito, vício ou atividade."], "forma": "imperativo, 2ª pessoa do singular", "lema": "dejar"},
+    "tu": {"classe": "adjetivo possessivo", "def": ["Variante de «tuyo» (teu), usada antes do substantivo."], "lema": "tu"},
+    "condición": {"classe": "substantivo feminino", "lema": "condición", "wiki": null, "nota": "Sentido antigo: o gênio, o modo de ser e as inclinações de cada um."},
+    "a#2": {"classe": "preposição", "def": ["Precede um infinitivo cujo sentido implica começo, intento, conseguimento, manutenção, aprendizado ou finalidade da ação."], "lema": "a"},
+    "tarde": {"classe": "substantivo feminino", "def": ["Intervalo de tempo entre o meio-dia e o anoitecer."], "lema": "tarde", "nota": "A tarde da vida, o seu fim."},
+    "examinarán": {"classe": "verbo", "def": ["Provar ou avaliar a suficiência de quem quer exercer um ofício ou ser aprovado num curso."], "forma": "futuro do indicativo, 3ª pessoa do plural", "lema": "examinar", "nota": "Sem sujeito expresso: serás examinado. Alude ao juízo."},
+    "aprende": {"classe": "verbo", "def": ["Adquirir conhecimento ou experiência."], "forma": "imperativo, 2ª pessoa do singular", "lema": "aprender"},
+    "amar": {"classe": "verbo", "def": ["Querer, estimar, apreciar."], "forma": "infinitivo", "lema": "amar"}
+  },
+  "ocorrencias": {"2.2": "a#2"}
+}

@@ -1,0 +1,66 @@
+{
+  "verbetes": {
+    "pondus": {
+      "lema": "pondus",
+      "classe": "substantivo neutro",
+      "forma": "nominativo singular",
+      "def": [
+        "O peso."
+      ],
+      "nota": "Predicativo de amor, com est subentendido: o peso."
+    },
+    "meum": {
+      "lema": "meus",
+      "classe": "adjetivo",
+      "forma": "nominativo neutro singular",
+      "def": [
+        "Meu."
+      ],
+      "nota": "Concorda com pondus: meu."
+    },
+    "amor": {
+      "lema": "amor",
+      "classe": "substantivo masculino",
+      "forma": "nominativo singular",
+      "def": [
+        "O amor."
+      ],
+      "nota": "Sujeito de est, subentendido: o amor."
+    },
+    "meus": {
+      "lema": "meus",
+      "classe": "adjetivo",
+      "forma": "nominativo masculino singular",
+      "def": [
+        "Meu."
+      ],
+      "nota": "Concorda com amor: meu."
+    },
+    "eo": {
+      "lema": "eo",
+      "classe": "advérbio",
+      "def": [
+        "Para lá; para esse lugar."
+      ],
+      "nota": "Por ele, para lá."
+    },
+    "feror": {
+      "lema": "fero",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 1ª pessoa do singular, voz passiva",
+      "def": [
+        "Levar; carregar."
+      ],
+      "nota": "Sou levado."
+    },
+    "quocumque": {
+      "lema": "quocumque",
+      "classe": "advérbio",
+      "def": [
+        "Para onde quer que."
+      ],
+      "nota": "Para onde quer que."
+    }
+  },
+  "ocorrencias": {}
+}

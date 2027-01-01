@@ -1,0 +1,263 @@
+{
+  "verbetes": {
+    "sero": {
+      "lema": "sero",
+      "classe": "advérbio",
+      "def": [
+        "Tarde."
+      ],
+      "nota": "Tarde."
+    },
+    "te": {
+      "lema": "tu",
+      "classe": "pronome",
+      "forma": "acusativo singular",
+      "def": [
+        "Tu."
+      ],
+      "nota": "Objeto de amavi: te."
+    },
+    "amavi": {
+      "lema": "amo",
+      "classe": "verbo",
+      "forma": "perfeito do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Amar."
+      ],
+      "nota": "Amei."
+    },
+    "pulchritudo": {
+      "lema": "pulchritudo",
+      "classe": "substantivo feminino",
+      "forma": "vocativo singular",
+      "def": [
+        "A beleza; a formosura."
+      ],
+      "nota": "A quem ele fala: ó beleza."
+    },
+    "tam": {
+      "lema": "tam",
+      "classe": "advérbio",
+      "def": [
+        "Tão."
+      ],
+      "nota": "Tão."
+    },
+    "antiqua": {
+      "lema": "antiquus",
+      "classe": "adjetivo",
+      "forma": "vocativo feminino singular",
+      "def": [
+        "Antigo; velho."
+      ],
+      "nota": "Concorda com pulchritudo: antiga."
+    },
+    "et": {
+      "lema": "et",
+      "classe": "conjunção",
+      "def": [
+        "E."
+      ]
+    },
+    "nova": {
+      "lema": "novus",
+      "classe": "adjetivo",
+      "forma": "vocativo feminino singular",
+      "def": [
+        "Novo."
+      ],
+      "nota": "Concorda com pulchritudo: nova."
+    },
+    "ecce": {
+      "lema": "ecce",
+      "classe": "advérbio",
+      "def": [
+        "Eis; vede."
+      ],
+      "nota": "Eis."
+    },
+    "intus": {
+      "lema": "intus",
+      "classe": "advérbio",
+      "def": [
+        "Dentro; no interior."
+      ],
+      "nota": "Dentro."
+    },
+    "eras": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "imperfeito do indicativo, 2ª pessoa do singular",
+      "def": [
+        "Ser."
+      ],
+      "nota": "Estavas."
+    },
+    "ego": {
+      "lema": "ego",
+      "classe": "pronome",
+      "forma": "nominativo singular",
+      "def": [
+        "Eu."
+      ],
+      "nota": "Sujeito de eram, subentendido: eu."
+    },
+    "foris": {
+      "lema": "foris",
+      "classe": "advérbio",
+      "def": [
+        "Fora; do lado de fora."
+      ],
+      "nota": "Fora."
+    },
+    "ibi": {
+      "lema": "ibi",
+      "classe": "advérbio",
+      "def": [
+        "Aí; ali."
+      ],
+      "nota": "Ali."
+    },
+    "te#2": {
+      "lema": "tu",
+      "classe": "pronome",
+      "forma": "acusativo singular",
+      "def": [
+        "Tu."
+      ],
+      "nota": "Objeto de quaerebam: te."
+    },
+    "quaerebam": {
+      "lema": "quaero",
+      "classe": "verbo",
+      "forma": "imperfeito do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Procurar; buscar."
+      ],
+      "nota": "Procurava."
+    },
+    "in": {
+      "lema": "in",
+      "classe": "preposição",
+      "forma": "preposição com acusativo",
+      "def": [
+        "Em; para."
+      ]
+    },
+    "ista": {
+      "lema": "iste",
+      "classe": "pronome",
+      "forma": "acusativo neutro plural",
+      "def": [
+        "Esse; o que está aí."
+      ],
+      "nota": "Concorda com formosa: essas."
+    },
+    "formosa": {
+      "lema": "formosus",
+      "classe": "adjetivo",
+      "forma": "acusativo neutro plural",
+      "def": [
+        "Formoso; belo."
+      ],
+      "nota": "Substantivado, depois de in: coisas belas."
+    },
+    "quae": {
+      "lema": "qui",
+      "classe": "pronome",
+      "forma": "acusativo neutro plural",
+      "def": [
+        "Que; o qual."
+      ],
+      "nota": "Relativo, retoma formosa, objeto de fecisti: que."
+    },
+    "fecisti": {
+      "lema": "facio",
+      "classe": "verbo",
+      "forma": "perfeito do indicativo, 2ª pessoa do singular",
+      "def": [
+        "Fazer."
+      ],
+      "nota": "Fizeste."
+    },
+    "deformis": {
+      "lema": "deformis",
+      "classe": "adjetivo",
+      "forma": "nominativo masculino singular",
+      "def": [
+        "Disforme; feio."
+      ],
+      "nota": "Concorda com ego, subentendido: eu, disforme."
+    },
+    "inruebam": {
+      "lema": "irruo",
+      "classe": "verbo",
+      "forma": "imperfeito do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Lançar-se; precipitar-se."
+      ],
+      "nota": "Lançava-me."
+    },
+    "mecum": {
+      "partes": [
+        {
+          "lema": "ego",
+          "classe": "pronome",
+          "forma": "ablativo singular",
+          "def": [
+            "Eu."
+          ]
+        },
+        {
+          "lema": "cum",
+          "classe": "preposição",
+          "forma": "preposição com ablativo",
+          "def": [
+            "Com."
+          ]
+        }
+      ],
+      "nota": "Depois de cum: mim."
+    },
+    "tecum": {
+      "partes": [
+        {
+          "lema": "tu",
+          "classe": "pronome",
+          "forma": "ablativo singular",
+          "def": [
+            "Tu."
+          ]
+        },
+        {
+          "lema": "cum",
+          "classe": "preposição",
+          "forma": "preposição com ablativo",
+          "def": [
+            "Com."
+          ]
+        }
+      ],
+      "nota": "Depois de cum: ti."
+    },
+    "non": {
+      "lema": "non",
+      "classe": "advérbio",
+      "def": [
+        "Não."
+      ]
+    },
+    "eram": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "imperfeito do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Ser."
+      ],
+      "nota": "Estava."
+    }
+  },
+  "ocorrencias": {
+    "4.3": "te#2"
+  }
+}

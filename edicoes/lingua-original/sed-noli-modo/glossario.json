@@ -1,0 +1,72 @@
+{
+  "verbetes": {
+    "da": {
+      "lema": "do",
+      "classe": "verbo",
+      "forma": "imperativo presente, 2ª pessoa do singular",
+      "def": [
+        "Dar."
+      ],
+      "nota": "Dá."
+    },
+    "mihi": {
+      "lema": "ego",
+      "classe": "pronome",
+      "forma": "dativo singular",
+      "def": [
+        "Eu."
+      ],
+      "nota": "A quem: a mim."
+    },
+    "castitatem": {
+      "lema": "castitas",
+      "classe": "substantivo feminino",
+      "forma": "acusativo singular",
+      "def": [
+        "A castidade."
+      ],
+      "nota": "Objeto de da: a castidade."
+    },
+    "et": {
+      "lema": "et",
+      "classe": "conjunção",
+      "def": [
+        "E."
+      ]
+    },
+    "continentiam": {
+      "lema": "continentia",
+      "classe": "substantivo feminino",
+      "forma": "acusativo singular",
+      "def": [
+        "A continência; domínio de si."
+      ],
+      "nota": "Objeto de da: a continência."
+    },
+    "sed": {
+      "lema": "sed",
+      "classe": "conjunção",
+      "def": [
+        "Mas."
+      ]
+    },
+    "noli": {
+      "lema": "nolo",
+      "classe": "verbo",
+      "forma": "imperativo presente, 2ª pessoa do singular",
+      "def": [
+        "Não querer."
+      ],
+      "nota": "Não queiras: não o faças."
+    },
+    "modo": {
+      "lema": "modo",
+      "classe": "advérbio",
+      "def": [
+        "Somente; há pouco."
+      ],
+      "nota": "Agora, já."
+    }
+  },
+  "ocorrencias": {}
+}

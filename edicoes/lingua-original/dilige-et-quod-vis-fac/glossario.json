@@ -1,0 +1,48 @@
+{
+  "verbetes": {
+    "dilige": {
+      "lema": "diligo",
+      "classe": "verbo",
+      "forma": "imperativo presente, 2ª pessoa do singular",
+      "def": [
+        "Amar."
+      ],
+      "nota": "Ama."
+    },
+    "et": {
+      "lema": "et",
+      "classe": "conjunção",
+      "def": [
+        "E."
+      ]
+    },
+    "quod": {
+      "lema": "qui",
+      "classe": "pronome",
+      "forma": "acusativo neutro singular",
+      "def": [
+        "Que; o qual."
+      ],
+      "nota": "Relativo, objeto de vis: o que."
+    },
+    "vis": {
+      "lema": "volo",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 2ª pessoa do singular",
+      "def": [
+        "Querer."
+      ],
+      "nota": "Queres."
+    },
+    "fac": {
+      "lema": "facio",
+      "classe": "verbo",
+      "forma": "imperativo presente, 2ª pessoa do singular",
+      "def": [
+        "Fazer."
+      ],
+      "nota": "Faze."
+    }
+  },
+  "ocorrencias": {}
+}

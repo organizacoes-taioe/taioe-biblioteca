@@ -1,0 +1,23 @@
+{
+  "verbetes": {
+    "el": {"classe": "artigo definido", "def": ["Artigo definido masculino singular."], "lema": "el"},
+    "hombre": {"lema": "hombre", "classe": "substantivo masculino", "def": ["Ser humano; homem."]},
+    "es": {"classe": "verbo", "def": ["Ter algo uma determinada natureza, propriedade ou qualidade estável."], "forma": "presente do indicativo, 3ª pessoa do singular", "lema": "ser"},
+    "criado": {"lema": "criar", "classe": "verbo", "forma": "particípio passado", "def": ["Produzir algo do nada."], "nota": "«Es criado»: é criado."},
+    "para": {"classe": "preposição", "def": ["Indica o objetivo ou finalidade da ação."], "lema": "para"},
+    "hacer": {"classe": "verbo", "def": ["Produzir ou criar algo."], "forma": "infinitivo", "lema": "hacer"},
+    "y": {"classe": "conjunção", "def": ["Conjunção copulativa que une palavras ou orações."], "lema": "y"},
+    "a": {"lema": "a", "classe": "preposição", "def": ["Indica complemento direto de pessoa."]},
+    "dios": {"classe": "nome próprio", "def": ["O ser supremo das religiões monoteístas; Deus."], "lema": "Dios", "wiki": "en:Spanish"},
+    "nuestro": {"classe": "adjetivo possessivo", "def": ["Relativo à primeira pessoa do plural; o que nos pertence ou possuímos."], "lema": "nuestro"},
+    "señor": {"lema": "Señor", "classe": "nome próprio", "def": ["Deus, o criador nas religiões monoteístas."]},
+    "esto": {"classe": "pronome demonstrativo", "def": ["Empregado para indicar uma coisa próxima no espaço ou no tempo."], "forma": "neutro", "lema": "esto"},
+    "su": {"classe": "adjetivo possessivo", "def": ["Adjetivo possessivo da terceira pessoa; dele, dela, deles, delas."], "lema": "su"},
+    "ánima": {"lema": "ánima", "classe": "substantivo feminino", "def": ["Essência ou força imaterial que mantém a vida ou dá o ser; alma."], "nota": "Forma antiga e culta: hoje se diz «alma»."},
+    "alabar": {"lema": "alabar", "classe": "verbo", "forma": "infinitivo", "def": ["Expressar uma avaliação positiva ou celebrar as bondades de alguém ou de algo, em geral com palavras."]},
+    "reverencia": {"lema": "reverencia", "classe": "substantivo feminino", "def": ["Respeito ou veneração que uma pessoa tem por outra."]},
+    "servir": {"lema": "servir", "classe": "verbo", "forma": "infinitivo", "def": ["Prestar serviço a alguém."]},
+    "mediante": {"lema": "mediante", "classe": "preposição", "def": ["Indica o procedimento ou a forma como se faz algo."]},
+    "salvar": {"lema": "salvar", "classe": "verbo", "forma": "infinitivo", "def": ["Dar a salvação religiosa, a glória eterna, à alma."]}
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "verbetes": {
+    "pues": {"classe": "conjunção", "def": ["Indica causa ou explicação: porque, visto que."], "lema": "pues"},
+    "no": {"classe": "advérbio", "def": ["Advérbio de negação, que nega a frase ou a expressão que segue."], "lema": "no"},
+    "el": {"classe": "artigo definido", "def": ["Artigo definido masculino singular."], "lema": "el"},
+    "a": {"lema": "a", "classe": "preposição", "def": ["Indica complemento circunstancial de modo."], "nota": "«A solas»: a sós."},
+    "cómo": {"classe": "advérbio interrogativo", "def": ["De que maneira."], "lema": "cómo"},
+    "de": {"lema": "de", "classe": "preposição", "def": ["Liga o verbo ao infinitivo que o completa."]},
+    "mira": {"lema": "mirar", "classe": "verbo", "forma": "imperativo, 2ª pessoa do singular", "def": ["Observar, atender."], "nota": "«Mira que»: olha que, repara que."},
+    "que": {"lema": "que", "classe": "conjunção", "def": ["Introduz uma oração subordinada que funciona como sujeito ou objeto direto."]},
+    "más": {"classe": "advérbio", "def": ["Em comparação implícita ou explícita, indica maior quantidade, excesso, aumento, superioridade, preferência."], "lema": "más"},
+    "dos": {"classe": "numeral", "def": ["Que consta de um mais que a unidade (1+1)."], "lema": "dos"},
+    "solo": {"classe": "adjetivo", "def": ["Referido a um ser animado, que está sem a companhia de outros, que se encontra em solidão."], "lema": "solo"},
+    "temes": {"lema": "temer", "classe": "verbo", "forma": "presente do indicativo, 2ª pessoa do singular", "def": ["Ter de algo a sensação de que é nocivo e desejar afastar-se dele."]},
+    "caer": {"lema": "caer", "classe": "verbo", "forma": "infinitivo", "def": ["Ir ao chão por ter perdido o equilíbrio."], "nota": "Em sentido figurado: cair em falta ou pecado."},
+    "solas": {"lema": "a solas", "wiki": "en:Spanish", "classe": "advérbio", "def": ["Sozinho, sem companhia."], "nota": "Locução «a solas»."},
+    "presumes": {"lema": "presumir", "classe": "verbo", "forma": "presente do indicativo, 2ª pessoa do singular", "def": ["Gabar-se, alardear."], "nota": "«Presumir de»: gabar-se de, confiar que vai conseguir."},
+    "levantarte": {"lema": "levantar", "classe": "verbo", "forma": "infinitivo", "def": ["Mover algo aumentando a sua altura."], "nota": "Com o pronome «te»: levantar-te."},
+    "que#2": {"lema": "que", "classe": "conjunção", "def": ["Usa-se para construir frases comparativas."]},
+    "pueden": {"lema": "poder", "classe": "verbo", "forma": "presente do indicativo, 3ª pessoa do plural", "def": ["Ter a capacidade ou a faculdade de fazer algo."], "nota": "«Más pueden»: podem mais."},
+    "juntos": {"lema": "junto", "classe": "adjetivo", "forma": "masculino plural", "def": ["Unido, próximo."]},
+    "uno": {"lema": "uno", "classe": "numeral", "def": ["A quantidade de uma coisa sozinha, sem outras; um."]}
+  },
+  "ocorrencias": {"3.7": "que#2"}
+}

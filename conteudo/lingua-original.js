@@ -23,9 +23,18 @@ BIBLIOTECA.poemas({
 BIBLIOTECA.poemas({
   autor: "sao-joao-da-cruz",
   arquivo: "conteudo/sao-joao-da-cruz/lingua-original.js",
-  livros: [{"id": "obras-espirituales", "titulo": "Obras espirituales", "ano": 1618}],
+  livros: [{"id": "obras-espirituales", "titulo": "Obras espirituales", "ano": 1618}, {"id": "subida-del-monte-carmelo", "titulo": "Subida del Monte Carmelo", "ano": null}, {"id": "dichos-de-luz-y-amor", "titulo": "Dichos de luz y amor", "ano": null}, {"id": "dichos-de-luz-y-amor", "titulo": "Dichos de luz y amor", "ano": null}, {"id": "dichos-de-luz-y-amor", "titulo": "Dichos de luz y amor", "ano": null}, {"id": "dichos-de-luz-y-amor", "titulo": "Dichos de luz y amor", "ano": null}, {"id": "dichos-de-luz-y-amor", "titulo": "Dichos de luz y amor", "ano": null}, {"id": "dichos-de-luz-y-amor", "titulo": "Dichos de luz y amor", "ano": null}],
   poemas: [
-    {"id":"sao-joao-da-cruz-noche-oscura","titulo":"Noche oscura","forma":"liras","livro":0,"ordem":0,"versos":40,"lingua":"es","ano":1618,"glossario":true,"pt":{"tradutor":"Teófilo Braga","titulo":"A noite escura da alma","ano":1869}}
+    {"id":"sao-joao-da-cruz-noche-oscura","titulo":"Noche oscura","forma":"liras","livro":0,"ordem":0,"versos":40,"lingua":"es","ano":1618,"glossario":true,"pt":{"tradutor":"Teófilo Braga","titulo":"A noite escura da alma","ano":1869}},
+    {"id":"sao-joao-da-cruz-todo-y-nada","titulo":"Para venir a gustarlo todo","forma":"outras","livro":1,"ordem":1,"versos":24,"lingua":"es","ano":null,"glossario":true},
+    {"id":"sao-joao-da-cruz-a-la-tarde-te-examinaran","titulo":"A la tarde te examinarán en el amor","forma":"outras","livro":2,"ordem":2,"versos":3,"lingua":"es","ano":null,"glossario":true,"genero":"Máximas","prosa":true},
+    {"id":"sao-joao-da-cruz-el-alma-que-anda-en-amor","titulo":"El alma que anda en amor","forma":"outras","livro":3,"ordem":3,"versos":1,"lingua":"es","ano":null,"glossario":true,"genero":"Máximas","prosa":true},
+    {"id":"sao-joao-da-cruz-un-solo-pensamiento","titulo":"Un solo pensamiento del hombre","forma":"outras","livro":4,"ordem":4,"versos":3,"lingua":"es","ano":null,"glossario":true,"genero":"Máximas","prosa":true},
+    {"id":"sao-joao-da-cruz-una-palabra-hablo-el-padre","titulo":"Una palabra habló el Padre","forma":"outras","livro":5,"ordem":5,"versos":4,"lingua":"es","ano":null,"glossario":true,"genero":"Máximas","prosa":true},
+    {"id":"sao-joao-da-cruz-no-temes-el-caer-a-solas","titulo":"Pues no temes el caer a solas","forma":"outras","livro":6,"ordem":6,"versos":3,"lingua":"es","ano":null,"glossario":true,"genero":"Máximas","prosa":true},
+    {"id":"sao-joao-da-cruz-mios-son-los-cielos","titulo":"Míos son los cielos","forma":"outras","livro":7,"ordem":7,"versos":9,"lingua":"es","ano":null,"glossario":true,"genero":"Máximas","prosa":true},
+    {"id":"sao-joao-da-cruz-un-pastorcico","titulo":"Un pastorcico solo está penando","forma":"outras","livro":-1,"ordem":8,"versos":20,"lingua":"es","ano":null,"glossario":true},
+    {"id":"sao-joao-da-cruz-llama-de-amor-viva","titulo":"Llama de amor viva","forma":"outras","livro":-1,"ordem":9,"versos":24,"lingua":"es","ano":null,"glossario":true}
   ]
 });
 
@@ -435,9 +444,11 @@ BIBLIOTECA.poemas({
 BIBLIOTECA.poemas({
   autor: "lope-de-vega",
   arquivo: "conteudo/lope-de-vega/lingua-original.js",
-  livros: [{"id": "la-ni-a-de-plata", "titulo": "La niña de plata", "ano": 1612}],
+  livros: [{"id": "la-ni-a-de-plata", "titulo": "La niña de plata", "ano": 1612}, {"id": "rimas-sacras", "titulo": "Rimas sacras", "ano": 1614}, {"id": "rimas-sacras", "titulo": "Rimas sacras", "ano": 1614}],
   poemas: [
-    {"id":"lope-de-vega-soneto-a-violante","titulo":"Un soneto me manda hacer Violante","forma":"sonetos","livro":0,"ordem":0,"versos":14,"lingua":"es","ano":1612,"glossario":true}
+    {"id":"lope-de-vega-soneto-a-violante","titulo":"Un soneto me manda hacer Violante","forma":"sonetos","livro":0,"ordem":0,"versos":14,"lingua":"es","ano":1612,"glossario":true},
+    {"id":"lope-de-vega-que-tengo-yo","titulo":"¿Qué tengo yo, que mi amistad procuras?","forma":"sonetos","livro":1,"ordem":1,"versos":14,"lingua":"es","ano":1614,"glossario":true},
+    {"id":"lope-de-vega-pastor-que-con-tus-silbos","titulo":"Pastor que con tus silbos amorosos","forma":"sonetos","livro":2,"ordem":2,"versos":14,"lingua":"es","ano":1614,"glossario":true}
   ]
 });
 
@@ -599,9 +610,12 @@ BIBLIOTECA.poemas({
 BIBLIOTECA.poemas({
   autor: "federico-garcia-lorca",
   arquivo: "conteudo/federico-garcia-lorca/lingua-original.js",
-  livros: [{"id": "canciones", "titulo": "Canciones", "ano": 1927}],
+  livros: [{"id": "canciones", "titulo": "Canciones", "ano": 1927}, {"id": "canciones", "titulo": "Canciones", "ano": 1927}, {"id": "canciones", "titulo": "Canciones", "ano": 1927}, {"id": "canciones", "titulo": "Canciones", "ano": 1927}],
   poemas: [
-    {"id":"federico-garcia-lorca-cancion-de-jinete","titulo":"Canción de jinete","forma":"outras","livro":0,"ordem":0,"versos":16,"lingua":"es","ano":1927,"glossario":true}
+    {"id":"federico-garcia-lorca-cancion-de-jinete","titulo":"Canción de jinete","forma":"outras","livro":0,"ordem":0,"versos":16,"lingua":"es","ano":1927,"glossario":true},
+    {"id":"federico-garcia-lorca-cancion-tonta","titulo":"Canción tonta","forma":"outras","livro":1,"ordem":1,"versos":12,"lingua":"es","ano":1927,"glossario":true},
+    {"id":"federico-garcia-lorca-es-verdad","titulo":"¡Es verdad!","forma":"outras","livro":2,"ordem":2,"versos":11,"lingua":"es","ano":1927,"glossario":true},
+    {"id":"federico-garcia-lorca-despedida","titulo":"Despedida","forma":"outras","livro":3,"ordem":3,"versos":8,"lingua":"es","ano":1927,"glossario":true}
   ]
 });
 
@@ -645,9 +659,12 @@ BIBLIOTECA.poemas({
 BIBLIOTECA.poemas({
   autor: "santa-teresa-de-jesus",
   arquivo: "conteudo/santa-teresa-de-jesus/lingua-original.js",
-  livros: [],
+  livros: [{"id": "libro-de-la-vida", "titulo": "Libro de la vida", "ano": null}, {"id": "las-moradas-del-castillo-interior", "titulo": "Las moradas del castillo interior", "ano": null}],
   poemas: [
-    {"id":"santa-teresa-de-jesus-nada-te-turbe","titulo":"Nada te turbe","forma":"outras","livro":-1,"ordem":0,"versos":9,"lingua":"es","ano":null,"glossario":true}
+    {"id":"santa-teresa-de-jesus-nada-te-turbe","titulo":"Nada te turbe","forma":"outras","livro":-1,"ordem":0,"versos":9,"lingua":"es","ano":null,"glossario":true},
+    {"id":"santa-teresa-de-jesus-vivo-sin-vivir-en-mi","titulo":"Vivo sin vivir en mí","forma":"outras","livro":-1,"ordem":1,"versos":24,"lingua":"es","ano":null,"glossario":true},
+    {"id":"santa-teresa-de-jesus-tratar-de-amistad","titulo":"No es otra cosa oración mental","forma":"outras","livro":0,"ordem":2,"versos":5,"lingua":"es","ano":null,"glossario":true,"genero":"Espiritualidade","prosa":true},
+    {"id":"santa-teresa-de-jesus-castillo-de-diamante","titulo":"Un castillo todo de un diamante","forma":"outras","livro":1,"ordem":3,"versos":5,"lingua":"es","ano":null,"glossario":true,"genero":"Espiritualidade","prosa":true}
   ]
 });
 
@@ -657,5 +674,63 @@ BIBLIOTECA.poemas({
   livros: [{"id": "f-bulas-literarias", "titulo": "Fábulas literarias", "ano": 1782}],
   poemas: [
     {"id":"tomas-de-iriarte-el-burro-flautista","titulo":"El burro flautista","forma":"apologos","livro":0,"ordem":0,"versos":28,"lingua":"es","ano":1782,"glossario":true}
+  ]
+});
+
+BIBLIOTECA.poemas({
+  autor: "santo-inacio-de-loyola",
+  arquivo: "conteudo/santo-inacio-de-loyola/lingua-original.js",
+  livros: [{"id": "ejercicios-espirituales", "titulo": "Ejercicios espirituales", "ano": 1548}, {"id": "ejercicios-espirituales", "titulo": "Ejercicios espirituales", "ano": 1548}],
+  poemas: [
+    {"id":"santo-inacio-de-loyola-tomad-senor-y-recibid","titulo":"Tomad, Señor, y recibid","forma":"outras","livro":0,"ordem":0,"versos":9,"lingua":"es","ano":null,"glossario":true,"genero":"Espiritualidade","prosa":true},
+    {"id":"santo-inacio-de-loyola-principio-y-fundamento","titulo":"El hombre es criado para alabar","forma":"outras","livro":1,"ordem":1,"versos":4,"lingua":"es","ano":null,"glossario":true,"genero":"Espiritualidade","prosa":true}
+  ]
+});
+
+BIBLIOTECA.poemas({
+  autor: "anonimo",
+  arquivo: "conteudo/anonimo/lingua-original.js",
+  livros: [],
+  poemas: [
+    {"id":"anonimo-no-me-mueve-mi-dios","titulo":"No me mueve, mi Dios, para quererte","forma":"sonetos","livro":-1,"ordem":0,"versos":14,"lingua":"es","ano":null,"glossario":true}
+  ]
+});
+
+BIBLIOTECA.poemas({
+  autor: "fray-luis-de-leon",
+  arquivo: "conteudo/fray-luis-de-leon/lingua-original.js",
+  livros: [],
+  poemas: [
+    {"id":"fray-luis-de-leon-vida-retirada","titulo":"Vida retirada","forma":"odes","livro":-1,"ordem":0,"versos":5,"lingua":"es","ano":null,"glossario":true}
+  ]
+});
+
+BIBLIOTECA.poemas({
+  autor: "miguel-de-unamuno",
+  arquivo: "conteudo/miguel-de-unamuno/lingua-original.js",
+  livros: [{"id": "cancionero", "titulo": "Cancionero", "ano": 1953}, {"id": "cancionero", "titulo": "Cancionero", "ano": 1953}, {"id": "cancionero", "titulo": "Cancionero", "ano": 1953}],
+  poemas: [
+    {"id":"miguel-de-unamuno-madre-llevame-a-la-cama","titulo":"Madre, llévame a la cama","forma":"outras","livro":0,"ordem":0,"versos":21,"lingua":"es","ano":null,"glossario":true},
+    {"id":"miguel-de-unamuno-el-cuerpo-canta","titulo":"El cuerpo canta","forma":"outras","livro":1,"ordem":1,"versos":6,"lingua":"es","ano":null,"glossario":true},
+    {"id":"miguel-de-unamuno-me-destierro-a-la-memoria","titulo":"Me destierro a la memoria","forma":"outras","livro":2,"ordem":2,"versos":16,"lingua":"es","ano":null,"glossario":true}
+  ]
+});
+
+BIBLIOTECA.poemas({
+  autor: "vicente-huidobro",
+  arquivo: "conteudo/vicente-huidobro/lingua-original.js",
+  livros: [{"id": "el-espejo-de-agua", "titulo": "El espejo de agua", "ano": 1916}],
+  poemas: [
+    {"id":"vicente-huidobro-arte-poetica","titulo":"Arte poética","forma":"outras","livro":0,"ordem":0,"versos":18,"lingua":"es","ano":1916,"glossario":true}
+  ]
+});
+
+BIBLIOTECA.poemas({
+  autor: "miguel-hernandez",
+  arquivo: "conteudo/miguel-hernandez/lingua-original.js",
+  livros: [{"id": "el-hombre-acecha", "titulo": "El hombre acecha", "ano": 1939}],
+  poemas: [
+    {"id":"miguel-hernandez-cancion-ultima","titulo":"Canción última","forma":"outras","livro":0,"ordem":0,"versos":18,"lingua":"es","ano":1939,"glossario":true},
+    {"id":"miguel-hernandez-la-guerra-madre","titulo":"La guerra, madre","forma":"outras","livro":-1,"ordem":1,"versos":18,"lingua":"es","ano":1939,"glossario":true}
   ]
 });

@@ -1,0 +1,14 @@
+{
+  "verbetes": {
+    "el": {"classe": "artigo definido", "def": ["Artigo definido masculino singular."], "lema": "el"},
+    "alma": {"classe": "substantivo feminino", "def": ["Parte imaterial do ser humano, sede dos sentimentos; alma."], "lema": "alma"},
+    "que": {"classe": "pronome relativo", "def": ["Palavra usada para fazer referência a uma palavra ou frase expressa antes, o antecedente, ligando-a a uma ideia que será expressa depois."], "lema": "que"},
+    "en": {"classe": "preposição", "def": ["Seguida de um substantivo sem artigo, indica um estado."], "lema": "en"},
+    "amor": {"classe": "substantivo masculino", "def": ["Sentimento afetivo de atração, união e afinidade que se experimenta por uma pessoa, animal ou coisa."], "lema": "amor"},
+    "ni": {"classe": "conjunção", "def": ["Liga vocábulos ou orações expressando uma negação, junto de outras precedidas de oração negativa ou de vocábulo com negação."], "lema": "ni"},
+    "se": {"classe": "pronome pessoal", "def": ["Pronome reflexivo, que remete ao sujeito da oração na terceira pessoa."], "lema": "se"},
+    "anda": {"classe": "verbo", "def": ["Estar."], "forma": "presente do indicativo, 3ª pessoa do singular", "lema": "andar", "nota": "«Andar en amor»: viver no amor."},
+    "cansa": {"classe": "verbo", "def": ["Produzir fadiga ou cansaço."], "forma": "presente do indicativo, 3ª pessoa do singular", "lema": "cansar", "nota": "Primeiro sem pronome (não cansa os outros), depois com «se» (não se cansa)."}
+  },
+  "ocorrencias": {}
+}

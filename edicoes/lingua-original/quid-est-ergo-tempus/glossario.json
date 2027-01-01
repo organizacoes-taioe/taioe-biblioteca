@@ -1,0 +1,127 @@
+{
+  "verbetes": {
+    "quid": {
+      "lema": "quis",
+      "classe": "pronome",
+      "forma": "nominativo neutro singular",
+      "def": [
+        "Quem?; o quê?."
+      ],
+      "nota": "Predicativo de tempus: o que."
+    },
+    "est": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Ser."
+      ]
+    },
+    "ergo": {
+      "lema": "ergo",
+      "classe": "advérbio",
+      "def": [
+        "Logo; portanto."
+      ],
+      "nota": "Então."
+    },
+    "tempus": {
+      "lema": "tempus",
+      "classe": "substantivo neutro",
+      "forma": "nominativo singular",
+      "def": [
+        "O tempo."
+      ],
+      "nota": "Sujeito de est: o tempo."
+    },
+    "si": {
+      "lema": "si",
+      "classe": "conjunção",
+      "def": [
+        "Se: indica condição."
+      ],
+      "nota": "Se."
+    },
+    "nemo": {
+      "lema": "nemo",
+      "classe": "pronome",
+      "forma": "nominativo singular",
+      "def": [
+        "Ninguém; nenhuma pessoa."
+      ],
+      "nota": "Sujeito de quaerat: ninguém."
+    },
+    "ex": {
+      "lema": "ex",
+      "classe": "preposição",
+      "forma": "preposição com ablativo",
+      "def": [
+        "De; para fora de."
+      ]
+    },
+    "me": {
+      "lema": "ego",
+      "classe": "pronome",
+      "forma": "ablativo singular",
+      "def": [
+        "Eu."
+      ],
+      "nota": "Depois de ex: a mim."
+    },
+    "quaerat": {
+      "lema": "quaero",
+      "classe": "verbo",
+      "forma": "presente do subjuntivo, 3ª pessoa do singular",
+      "def": [
+        "Procurar; buscar."
+      ],
+      "nota": "Pergunte."
+    },
+    "scio": {
+      "lema": "scio",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Saber; conhecer."
+      ],
+      "nota": "Sei."
+    },
+    "quaerenti": {
+      "lema": "quaero",
+      "classe": "verbo",
+      "forma": "particípio presente, dativo masculino singular",
+      "def": [
+        "Procurar; buscar."
+      ],
+      "nota": "Substantivado, a quem: a quem pergunta."
+    },
+    "explicare": {
+      "lema": "explico",
+      "classe": "verbo",
+      "forma": "infinitivo presente",
+      "def": [
+        "Explicar; desdobrar."
+      ],
+      "nota": "Objeto de velim: explicar."
+    },
+    "velim": {
+      "lema": "volo",
+      "classe": "verbo",
+      "forma": "presente do subjuntivo, 1ª pessoa do singular",
+      "def": [
+        "Querer."
+      ],
+      "nota": "Queira."
+    },
+    "nescio": {
+      "lema": "nescio",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Não saber."
+      ],
+      "nota": "Não sei."
+    }
+  },
+  "ocorrencias": {}
+}

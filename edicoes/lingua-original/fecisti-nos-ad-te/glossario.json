@@ -1,0 +1,118 @@
+{
+  "verbetes": {
+    "fecisti": {
+      "lema": "facio",
+      "classe": "verbo",
+      "forma": "perfeito do indicativo, 2ª pessoa do singular",
+      "def": [
+        "Fazer."
+      ],
+      "nota": "Fizeste."
+    },
+    "nos": {
+      "lema": "nos",
+      "classe": "pronome",
+      "forma": "acusativo plural",
+      "def": [
+        "Nós."
+      ],
+      "nota": "Objeto de fecisti: nos."
+    },
+    "ad": {
+      "lema": "ad",
+      "classe": "preposição",
+      "forma": "preposição com acusativo",
+      "def": [
+        "Para; até, junto a."
+      ]
+    },
+    "te": {
+      "lema": "tu",
+      "classe": "pronome",
+      "forma": "acusativo singular",
+      "def": [
+        "Tu."
+      ],
+      "nota": "Depois de ad: para ti."
+    },
+    "et": {
+      "lema": "et",
+      "classe": "conjunção",
+      "def": [
+        "E."
+      ]
+    },
+    "inquietum": {
+      "lema": "inquietus",
+      "classe": "adjetivo",
+      "forma": "nominativo neutro singular",
+      "def": [
+        "Inquieto; sem descanso."
+      ],
+      "nota": "Predicativo de cor: inquieto."
+    },
+    "est": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Ser."
+      ]
+    },
+    "cor": {
+      "lema": "cor",
+      "classe": "substantivo neutro",
+      "forma": "nominativo singular",
+      "def": [
+        "O coração."
+      ],
+      "nota": "Sujeito de est: o coração."
+    },
+    "nostrum": {
+      "lema": "noster",
+      "classe": "adjetivo",
+      "forma": "nominativo neutro singular",
+      "def": [
+        "Nosso."
+      ],
+      "nota": "Concorda com cor: nosso."
+    },
+    "donec": {
+      "lema": "donec",
+      "classe": "conjunção",
+      "def": [
+        "Até que."
+      ],
+      "nota": "Até que."
+    },
+    "requiescat": {
+      "lema": "requiesco",
+      "classe": "verbo",
+      "forma": "presente do subjuntivo, 3ª pessoa do singular",
+      "def": [
+        "Descansar; repousar."
+      ],
+      "nota": "Descanse."
+    },
+    "in": {
+      "lema": "in",
+      "classe": "preposição",
+      "forma": "preposição com ablativo",
+      "def": [
+        "Em; para."
+      ]
+    },
+    "te#2": {
+      "lema": "tu",
+      "classe": "pronome",
+      "forma": "ablativo singular",
+      "def": [
+        "Tu."
+      ],
+      "nota": "Depois de in: ti."
+    }
+  },
+  "ocorrencias": {
+    "3.4": "te#2"
+  }
+}

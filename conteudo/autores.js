@@ -147,6 +147,39 @@ BIBLIOTECA.autor({
 });
 
 BIBLIOTECA.autor({
+  id: 'santo-anselmo',
+  area: 'catolicismo',
+  nome: 'Santo Anselmo',
+  nomeCompleto: 'Anselmo de Cantuária (Anselmus Cantuariensis)',
+  vida: '1033–1109',
+  ordem: 'Anselmo, Santo',
+  lingua: 'la',
+  nota: 'Monge beneditino nascido em Aosta, abade de Bec e arcebispo de Cantuária, doutor da Igreja. Na língua original, o latim.'
+});
+
+BIBLIOTECA.autor({
+  id: 'tomas-de-kempis',
+  area: 'catolicismo',
+  nome: 'Tomás de Kempis',
+  nomeCompleto: 'Thomas Hemerken a Kempis',
+  vida: '~1380–1471',
+  ordem: 'Kempis, Tomás de',
+  lingua: 'la',
+  nota: 'Cônego regular de Santo Agostinho nos Países Baixos, a quem se atribui a _Imitação de Cristo_. Na língua original, o latim.'
+});
+
+BIBLIOTECA.autor({
+  id: 'sao-bernardo',
+  area: 'catolicismo',
+  nome: 'São Bernardo',
+  nomeCompleto: 'Bernardo de Claraval (Bernardus Claraevallensis)',
+  vida: '1090–1153',
+  ordem: 'Bernardo, São',
+  lingua: 'la',
+  nota: 'Abade cisterciense de Claraval e doutor da Igreja. Na língua original, o latim.'
+});
+
+BIBLIOTECA.autor({
   id: 'sao-jeronimo',
   area: 'catolicismo',
   nome: 'São Jerônimo',

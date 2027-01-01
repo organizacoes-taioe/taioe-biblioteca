@@ -1,0 +1,48 @@
+{
+  "verbetes": {
+    "quid": {
+      "lema": "quis",
+      "classe": "pronome",
+      "forma": "acusativo neutro singular",
+      "def": [
+        "Quem?; o quê?."
+      ],
+      "nota": "Objeto de amo: o que."
+    },
+    "autem": {
+      "lema": "autem",
+      "classe": "conjunção",
+      "def": [
+        "Porém; mas."
+      ],
+      "nota": "Mas."
+    },
+    "amo": {
+      "lema": "amo",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Amar."
+      ],
+      "nota": "Amo."
+    },
+    "cum": {
+      "lema": "cum",
+      "classe": "conjunção",
+      "def": [
+        "Quando; no momento em que."
+      ],
+      "nota": "Quando."
+    },
+    "te": {
+      "lema": "tu",
+      "classe": "pronome",
+      "forma": "acusativo singular",
+      "def": [
+        "Tu."
+      ],
+      "nota": "Objeto de amo: te."
+    }
+  },
+  "ocorrencias": {}
+}

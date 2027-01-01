@@ -1,0 +1,56 @@
+{
+  "verbetes": {
+    "nam": {
+      "lema": "nam",
+      "classe": "conjunção",
+      "def": [
+        "Porque; pois."
+      ],
+      "nota": "Pois."
+    },
+    "homo": {
+      "lema": "homo",
+      "classe": "substantivo masculino",
+      "forma": "nominativo singular",
+      "def": [
+        "O homem; ser humano."
+      ],
+      "nota": "Sujeito de proponit: o homem."
+    },
+    "proponit": {
+      "lema": "propono",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Propor; pôr diante."
+      ],
+      "nota": "Propõe."
+    },
+    "sed": {
+      "lema": "sed",
+      "classe": "conjunção",
+      "def": [
+        "Mas."
+      ]
+    },
+    "deus": {
+      "lema": "deus",
+      "classe": "substantivo masculino",
+      "forma": "nominativo singular",
+      "def": [
+        "O deus."
+      ],
+      "nota": "Sujeito de disponit: Deus."
+    },
+    "disponit": {
+      "lema": "dispono",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Dispor; ordenar."
+      ],
+      "nota": "Dispõe."
+    }
+  },
+  "ocorrencias": {}
+}

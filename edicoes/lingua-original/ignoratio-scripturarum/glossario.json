@@ -1,0 +1,51 @@
+{
+  "verbetes": {
+    "ignoratio": {
+      "lema": "ignoratio",
+      "classe": "substantivo feminino",
+      "forma": "nominativo singular",
+      "def": [
+        "A ignorância; desconhecimento."
+      ],
+      "nota": "Sujeito de est: a ignorância."
+    },
+    "scripturarum": {
+      "lema": "scriptura",
+      "classe": "substantivo feminino",
+      "forma": "genitivo plural",
+      "def": [
+        "A escritura."
+      ],
+      "nota": "De quê: das Escrituras."
+    },
+    "ignoratio#2": {
+      "lema": "ignoratio",
+      "classe": "substantivo feminino",
+      "forma": "nominativo singular",
+      "def": [
+        "A ignorância; desconhecimento."
+      ],
+      "nota": "Predicativo: a ignorância."
+    },
+    "christi": {
+      "lema": "Christus",
+      "classe": "nome próprio",
+      "forma": "genitivo singular",
+      "def": [
+        "Cristo, o Ungido: título de Jesus."
+      ],
+      "nota": "De quem: de Cristo."
+    },
+    "est": {
+      "lema": "sum",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 3ª pessoa do singular",
+      "def": [
+        "Ser."
+      ]
+    }
+  },
+  "ocorrencias": {
+    "1.3": "ignoratio#2"
+  }
+}

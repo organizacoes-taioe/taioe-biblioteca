@@ -734,3 +734,57 @@ BIBLIOTECA.poemas({
     {"id":"miguel-hernandez-la-guerra-madre","titulo":"La guerra, madre","forma":"outras","livro":-1,"ordem":1,"versos":18,"lingua":"es","ano":1939,"glossario":true}
   ]
 });
+
+BIBLIOTECA.poemas({
+  autor: "santo-agostinho",
+  arquivo: "conteudo/santo-agostinho/lingua-original.js",
+  livros: [{"id": "confessiones", "titulo": "Confessiones", "ano": null}, {"id": "confessiones", "titulo": "Confessiones", "ano": null}, {"id": "confessiones", "titulo": "Confessiones", "ano": null}, {"id": "confessiones", "titulo": "Confessiones", "ano": null}, {"id": "confessiones", "titulo": "Confessiones", "ano": null}, {"id": "confessiones", "titulo": "Confessiones", "ano": null}, {"id": "confessiones", "titulo": "Confessiones", "ano": null}, {"id": "confessiones", "titulo": "Confessiones", "ano": null}, {"id": "confessiones", "titulo": "Confessiones", "ano": null}, {"id": "in-epistolam-ioannis-ad-parthos-tractatus", "titulo": "In Epistolam Ioannis ad Parthos tractatus", "ano": null}],
+  poemas: [
+    {"id":"santo-agostinho-fecisti-nos-ad-te","titulo":"Fecisti nos ad te","forma":"outras","livro":0,"ordem":0,"versos":3,"lingua":"la","ano":null,"glossario":true,"genero":"Espiritualidade","prosa":true},
+    {"id":"santo-agostinho-salus-tua-ego-sum","titulo":"Salus tua ego sum","forma":"outras","livro":1,"ordem":1,"versos":1,"lingua":"la","ano":null,"glossario":true,"genero":"Espiritualidade","prosa":true},
+    {"id":"santo-agostinho-interior-intimo-meo","titulo":"Interior intimo meo","forma":"outras","livro":2,"ordem":2,"versos":2,"lingua":"la","ano":null,"glossario":true,"genero":"Espiritualidade","prosa":true},
+    {"id":"santo-agostinho-sed-noli-modo","titulo":"Sed noli modo","forma":"outras","livro":3,"ordem":3,"versos":1,"lingua":"la","ano":null,"glossario":true,"genero":"Espiritualidade","prosa":true},
+    {"id":"santo-agostinho-sero-te-amavi","titulo":"Sero te amavi","forma":"outras","livro":4,"ordem":4,"versos":6,"lingua":"la","ano":null,"glossario":true,"genero":"Espiritualidade","prosa":true},
+    {"id":"santo-agostinho-da-quod-iubes","titulo":"Da quod iubes","forma":"outras","livro":5,"ordem":5,"versos":1,"lingua":"la","ano":null,"glossario":true,"genero":"Espiritualidade","prosa":true},
+    {"id":"santo-agostinho-pondus-meum-amor-meus","titulo":"Pondus meum amor meus","forma":"outras","livro":6,"ordem":6,"versos":2,"lingua":"la","ano":null,"glossario":true,"genero":"Espiritualidade","prosa":true},
+    {"id":"santo-agostinho-quid-est-ergo-tempus","titulo":"Quid est ergo tempus?","forma":"outras","livro":7,"ordem":7,"versos":3,"lingua":"la","ano":null,"glossario":true,"genero":"Espiritualidade","prosa":true},
+    {"id":"santo-agostinho-quid-autem-amo","titulo":"Quid autem amo, cum te amo?","forma":"outras","livro":8,"ordem":8,"versos":1,"lingua":"la","ano":null,"glossario":true,"genero":"Espiritualidade","prosa":true},
+    {"id":"santo-agostinho-dilige-et-quod-vis-fac","titulo":"Dilige, et quod vis fac","forma":"outras","livro":9,"ordem":9,"versos":1,"lingua":"la","ano":null,"glossario":true,"genero":"Espiritualidade","prosa":true}
+  ]
+});
+
+BIBLIOTECA.poemas({
+  autor: "sao-bernardo",
+  arquivo: "conteudo/sao-bernardo/lingua-original.js",
+  livros: [{"id": "sermones-in-canticum-canticorum", "titulo": "Sermones in Canticum Canticorum", "ano": null}],
+  poemas: [
+    {"id":"sao-bernardo-amo-quia-amo","titulo":"Amo, quia amo","forma":"outras","livro":0,"ordem":0,"versos":1,"lingua":"la","ano":null,"glossario":true,"genero":"Espiritualidade","prosa":true}
+  ]
+});
+
+BIBLIOTECA.poemas({
+  autor: "santo-anselmo",
+  arquivo: "conteudo/santo-anselmo/lingua-original.js",
+  livros: [{"id": "proslogion", "titulo": "Proslogion", "ano": null}],
+  poemas: [
+    {"id":"santo-anselmo-credo-ut-intelligam","titulo":"Credo, ut intelligam","forma":"outras","livro":0,"ordem":0,"versos":2,"lingua":"la","ano":null,"glossario":true,"genero":"Espiritualidade","prosa":true}
+  ]
+});
+
+BIBLIOTECA.poemas({
+  autor: "tomas-de-kempis",
+  arquivo: "conteudo/tomas-de-kempis/lingua-original.js",
+  livros: [{"id": "de-imitatione-christi", "titulo": "De imitatione Christi", "ano": null}],
+  poemas: [
+    {"id":"tomas-de-kempis-homo-proponit","titulo":"Homo proponit, sed Deus disponit","forma":"outras","livro":0,"ordem":0,"versos":1,"lingua":"la","ano":null,"glossario":true,"genero":"Espiritualidade","prosa":true}
+  ]
+});
+
+BIBLIOTECA.poemas({
+  autor: "sao-jeronimo",
+  arquivo: "conteudo/sao-jeronimo/lingua-original.js",
+  livros: [{"id": "commentaria-in-isaiam", "titulo": "Commentaria in Isaiam", "ano": null}],
+  poemas: [
+    {"id":"sao-jeronimo-ignoratio-scripturarum","titulo":"Ignoratio Scripturarum","forma":"outras","livro":0,"ordem":0,"versos":1,"lingua":"la","ano":null,"glossario":true,"genero":"Espiritualidade","prosa":true}
+  ]
+});

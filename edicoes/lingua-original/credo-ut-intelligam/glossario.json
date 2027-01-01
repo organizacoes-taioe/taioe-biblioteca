@@ -1,0 +1,81 @@
+{
+  "verbetes": {
+    "neque": {
+      "lema": "nec",
+      "classe": "conjunção",
+      "def": [
+        "Nem; e não."
+      ],
+      "nota": "Nem."
+    },
+    "enim": {
+      "lema": "enim",
+      "classe": "conjunção",
+      "def": [
+        "Pois; com efeito."
+      ],
+      "nota": "Pois."
+    },
+    "quaero": {
+      "lema": "quaero",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Procurar; buscar."
+      ],
+      "nota": "Procuro."
+    },
+    "intelligere": {
+      "lema": "intellego",
+      "classe": "verbo",
+      "forma": "infinitivo presente",
+      "def": [
+        "Compreender; entender."
+      ],
+      "nota": "Objeto de quaero: compreender."
+    },
+    "ut": {
+      "lema": "ut",
+      "classe": "advérbio",
+      "def": [
+        "Como; para que."
+      ],
+      "nota": "Para que."
+    },
+    "credam": {
+      "lema": "credo",
+      "classe": "verbo",
+      "forma": "presente do subjuntivo, 1ª pessoa do singular",
+      "def": [
+        "Crer."
+      ],
+      "nota": "Creia."
+    },
+    "sed": {
+      "lema": "sed",
+      "classe": "conjunção",
+      "def": [
+        "Mas."
+      ]
+    },
+    "credo": {
+      "lema": "credo",
+      "classe": "verbo",
+      "forma": "presente do indicativo, 1ª pessoa do singular",
+      "def": [
+        "Crer."
+      ],
+      "nota": "Creio."
+    },
+    "intelligam": {
+      "lema": "intellego",
+      "classe": "verbo",
+      "forma": "presente do subjuntivo, 1ª pessoa do singular",
+      "def": [
+        "Compreender; entender."
+      ],
+      "nota": "Compreenda."
+    }
+  },
+  "ocorrencias": {}
+}
